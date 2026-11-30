@@ -1,0 +1,935 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "chapter_title": "The End of Bipolarity (Contemporary World Politics)",
+    "chapter_title_hindi": "दो ध्रुवीयता का अंत (समकालीन विश्व राजनीति)",
+    "subject": "Political Science",
+    "target_class": "Class XII",
+    "total_questions": 24,
+    "question_range": "Q1 to Q24",
+    "source_language": "hi",
+    "target_language": "en",
+    "version": "1.0",
+    "note": "Complete 24-question bilingual MCQ bank for NCERT/HPBOSE Class 12 Political Science (Contemporary World Politics, Chapter 1: The End of Bipolarity) tailored for Hindi-medium learners with clear English counterparts. Pure Unicode, zero trailing commas, zero citation tags, balanced options (6 A, 6 B, 6 C, 6 D)."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Political Science Curriculum & JSON Schema Validator",
+    "corrections": [],
+    "notes": "Verified all 24 questions covering the Berlin Wall (1961–1989), Russian Revolution (1917) and USSR formation, Soviet system features and flaws, Mikhail Gorbachev's reforms (Perestroika and Glasnost), August 1991 coup, Boris Yeltsin and the Belavezha Accords (Dec 1991), CIS formation, causes and consequences of Soviet disintegration, Shock Therapy and its socio-economic fallout, tensions/conflicts in post-Soviet republics (Chechnya, Dagestan, Tajikistan, Georgia, Ukraine, Czechoslovakia, Yugoslavia), and India's relations with post-communist countries/Russia. Options balanced to 6 A, 6 B, 6 C, and 6 D."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "hi": "शीत युद्ध के सबसे बड़े प्रतीक 'बर्लिन की दीवार' का निर्माण कब हुआ था और इसे पूर्वी बर्लिन की जनता द्वारा कब गिराया गया?",
+        "en": "When was the Berlin Wall—the greatest symbol of the Cold War—built, and when was it toppled by the people of East Berlin?"
+      },
+      "options": {
+        "a": {
+          "hi": "निर्माण 1945 में; गिराया गया 1985 में",
+          "en": "Built in 1945; toppled in 1985"
+        },
+        "b": {
+          "hi": "निर्माण 1961 में; गिराया गया 9 नवंबर 1989 को",
+          "en": "Built in 1961; toppled on 9 November 1989"
+        },
+        "c": {
+          "hi": "निर्माण 1950 में; गिराया गया 25 दिसंबर 1991 को",
+          "en": "Built in 1950; toppled on 25 December 1991"
+        },
+        "d": {
+          "hi": "निर्माण 1971 में; गिराया गया 15 अगस्त 1990 को",
+          "en": "Built in 1971; toppled on 15 August 1990"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "150 किलोमीटर से भी अधिक लंबी यह दीवार 28 वर्षों तक खड़ी रही और पूँजीवादी व साम्यवादी दुनिया के बीच विभाजन का प्रतीक थी।",
+        "en": "Over 150 km long, this wall stood for 28 years and symbolized the division between the capitalist and communist worlds."
+      },
+      "explanation": {
+        "hi": "बर्लिन की दीवार 1961 में पश्चिमी बर्लिन को पूर्वी बर्लिन से अलग करने के लिए बनाई गई थी। 28 वर्षों तक खड़े रहने के बाद 9 नवंबर 1989 को पूर्वी जर्मनी की जनता ने इसे गिरा दिया, जिससे जर्मनी के एकीकरण और साम्यवादी खेमे के पतन की शुरुआत हुई।",
+        "en": "Built in 1961 to separate East Berlin from West Berlin, the Berlin Wall stood for 28 years before being broken down by the people on 9 November 1989, marking the beginning of German unification and the collapse of the communist bloc."
+      },
+      "key_takeaway": {
+        "hi": "1961 में बनी बर्लिन की दीवार 9 नवंबर 1989 को गिराई गई, जो शीत युद्ध के अंत का निर्णायक संकेत था।",
+        "en": "Built in 1961 and toppled on 9 November 1989, the Berlin Wall's fall signalled the end of the Cold War."
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "hi": "समाजवादी सोवियत गणराज्य (USSR) किस वर्ष की समाजवादी क्रांति के बाद अस्तित्व में आया और इस क्रांति के प्रमुख नायक कौन थे?",
+        "en": "After which year's socialist revolution did the Union of Soviet Socialist Republics (USSR) come into being, and who was its principal leader?"
+      },
+      "options": {
+        "a": {
+          "hi": "1905 की क्रांति; जोसेफ़ स्टालिन",
+          "en": "1905 Revolution; Joseph Stalin"
+        },
+        "b": {
+          "hi": "1945 की क्रांति; निकिता ख्रुश्चेव",
+          "en": "1945 Revolution; Nikita Khrushchev"
+        },
+        "c": {
+          "hi": "1917 की रूसी समाजवादी क्रांति; व्लादिमीर लेनिन",
+          "en": "1917 Russian Socialist Revolution; Vladimir Lenin"
+        },
+        "d": {
+          "hi": "1929 की क्रांति; लियोनिद ब्रेझनेव",
+          "en": "1929 Revolution; Leonid Brezhnev"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "यह क्रांति पूँजीवादी व्यवस्था के विरोध में हुई थी और समाजवाद के आदर्शों तथा समतामूलक समाज की आवश्यकता से प्रेरित थी।",
+        "en": "This revolution opposed capitalism and was inspired by the ideals of socialism and the need for an egalitarian society."
+      },
+      "explanation": {
+        "hi": "समाजवादी सोवियत गणराज्य (USSR) रूस में 1917 की समाजवादी क्रांति के बाद अस्तित्व में आया। व्लादिमीर लेनिन बोल्शेविक कम्युनिस्ट पार्टी के संस्थापक और इस क्रांति के नायक थे।",
+        "en": "The USSR came into existence following the 1917 socialist revolution in Russia, led by Vladimir Lenin, founder of the Bolshevik Communist Party."
+      },
+      "key_takeaway": {
+        "hi": "1917 की रूसी क्रांति के बाद व्लादिमीर लेनिन के नेतृत्व में सोवियत संघ (USSR) की स्थापना हुई।",
+        "en": "The USSR emerged after the 1917 Russian Revolution under Vladimir Lenin's leadership."
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "hi": "सोवियत राजनीतिक और आर्थिक प्रणाली (Soviet System) की प्रमुख विशेषताएँ क्या थीं?",
+        "en": "What were the defining features of the Soviet political and economic system?"
+      },
+      "options": {
+        "a": {
+          "hi": "योजनाबद्ध एवं राज्य-नियंत्रित अर्थव्यवस्था, भूमि व उत्पादक संपदा पर राज्य का स्वामित्व, न्यूनतम जीवन-स्तर की गारंटी और कम्युनिस्ट पार्टी की एकदलीय सत्ता",
+          "en": "Planned and state-controlled economy, state ownership of land and productive assets, guaranteed minimum standard of living, and one-party dominance of the Communist Party"
+        },
+        "b": {
+          "hi": "मुक्त बाज़ार पूँजीवाद और बहुदलीय संसदीय लोकतंत्र",
+          "en": "Free-market capitalism and multi-party parliamentary democracy"
+        },
+        "c": {
+          "hi": "संपूर्ण कृषि और उद्योगों का निजी स्वामित्व",
+          "en": "Complete private ownership of agriculture and industries"
+        },
+        "d": {
+          "hi": "धार्मिक कानूनों पर आधारित राजतंत्र",
+          "en": "A monarchy governed by religious laws"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "सोवियत प्रणाली में निजी संपत्ति की संस्था को समाप्त कर राज्य को सर्वोपरि भूमिका दी गई थी तथा किसी अन्य राजनीतिक दल या विपक्ष के लिए कोई स्थान नहीं था।",
+        "en": "The Soviet system abolished private property, gave primacy to the state, and allowed no other political party or opposition."
+      },
+      "explanation": {
+        "hi": "सोवियत प्रणाली की धुरी कम्युनिस्ट पार्टी थी। अर्थव्यवस्था योजनाबद्ध और राज्य के नियंत्रण में थी, सभी नागरिकों के लिए न्यूनतम जीवन-स्तर (स्वास्थ्य, शिक्षा, रोजगार) सुनिश्चित था और बेरोज़गारी नहीं थी।",
+        "en": "Centred around the Communist Party with no opposition allowed, the Soviet system featured a state-planned economy, state ownership of productive assets, zero unemployment, and subsidized basic welfare."
+      },
+      "key_takeaway": {
+        "hi": "राज्य-नियंत्रित अर्थव्यवस्था, कल्याणकारी सुरक्षा और कम्युनिस्ट पार्टी का एकाधिकार सोवियत प्रणाली के मुख्य आधार थे।",
+        "en": "A state-planned economy, welfare guarantees, and Communist Party monopoly defined the Soviet system."
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "hi": "द्वितीय विश्व युद्ध के बाद पूर्वी यूरोप के जिन देशों को सोवियत सेना ने फासीवादी ताकतों से मुक्त कराया था और जहाँ सोवियत प्रणाली लागू की गई, उन्हें किस नाम से जाना गया?",
+        "en": "What were the East European countries liberated by the Soviet army after World War II—which adopted the Soviet political and economic system—collectively called?"
+      },
+      "options": {
+        "a": {
+          "hi": "प्रथम दुनिया (First World)",
+          "en": "The First World"
+        },
+        "b": {
+          "hi": "तीसरी दुनिया (Third World)",
+          "en": "The Third World"
+        },
+        "c": {
+          "hi": "गुटनिरपेक्ष आंदोलन (NAM)",
+          "en": "Non-Aligned Movement (NAM)"
+        },
+        "d": {
+          "hi": "दूसरी दुनिया (Second World) या समाजवादी खेमा (वारसॉ पैक्ट के सदस्य)",
+          "en": "The Second World or the Socialist Bloc (held together by the Warsaw Pact)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "इस सैन्य गठबंधन का नेतृत्व सोवियत संघ करता था और यह पूरे पूर्वी यूरोप में सबसे ताकतवर शक्ति था।",
+        "en": "This military alliance was led by the USSR, which stood as the dominant power across Eastern Europe."
+      },
+      "explanation": {
+        "hi": "पूर्वी यूरोप के इन देशों की राजनीतिक और सामाजिक व्यवस्था को सोवियत संघ की समाजवादी प्रणाली की तर्ज पर ढाला गया था। इन्हें ही 'समाजवादी खेमे' के देश या 'दूसरी दुनिया' (Second World) कहा गया, जिन्हें 'वारसॉ पैक्ट' नामक सैन्य संधि ने एक सूत्र में बाँध रखा था।",
+        "en": "These East European nations modelled on the USSR formed the 'Second World' or the 'Socialist Bloc', bound together by a military alliance known as the Warsaw Pact."
+      },
+      "key_takeaway": {
+        "hi": "सोवियत नेतृत्व वाले पूर्वी यूरोपीय समाजवादी देशों को 'दूसरी दुनिया' कहा गया, जो वारसॉ पैक्ट से जुड़े थे।",
+        "en": "Soviet-aligned East European states formed the 'Second World', united under the Warsaw Pact."
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "hi": "आगे चलकर सोवियत प्रणाली में कौन-सी गंभीर कमज़ोरियाँ उत्पन्न हो गईं जिससे आम नागरिकों का जीवन कठिन हो गया?",
+        "en": "What serious weaknesses gradually crept into the Soviet system, making life difficult for ordinary citizens?"
+      },
+      "options": {
+        "a": {
+          "hi": "प्रणाली का अत्यंत नौकरशाही और सत्तावादी होना, लोकतंत्र व अभिव्यक्ति की स्वतंत्रता का अभाव, तथा हथियारों की होड़ के कारण उपभोक्ता वस्तुओं की भारी कमी",
+          "en": "Excessive bureaucratisation and authoritarianism, lack of democracy and freedom of speech, and acute shortages of consumer goods due to the arms race"
+        },
+        "b": {
+          "hi": "विदेशी बहुराष्ट्रीय कंपनियों का पूर्ण नियंत्रण",
+          "en": "Total takeover by foreign multinational corporations"
+        },
+        "c": {
+          "hi": "सैन्य खर्च को पूरी तरह शून्य कर देना",
+          "en": "Reducing military expenditure completely to zero"
+        },
+        "d": {
+          "hi": "हर महीने होने वाले आम चुनावों का अत्यधिक खर्च",
+          "en": "Heavy expenses from holding general elections every month"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "लोग अपनी असहमति प्रायः चुटकुलों और कार्टूनों में व्यक्त करते थे; साथ ही 1979 में अफ़ग़ानिस्तान में सोवियत हस्तक्षेप ने अर्थव्यवस्था को और कमज़ोर कर दिया।",
+        "en": "People often expressed dissent through jokes and cartoons, while the 1979 Soviet intervention in Afghanistan further drained the economy."
+      },
+      "explanation": {
+        "hi": "धीरे-धीरे सोवियत प्रणाली पर नौकरशाही का शिकंजा कसता गया और वह सत्तावादी होती गई। लोकतंत्र व अभिव्यक्ति की आज़ादी नहीं थी, हथियारों की होड़ में भारी संसाधन लगाने से उपभोक्ता वस्तुओं (जैसे भोजन) का आयात बढ़ गया और 1970 के दशक के अंत तक अर्थव्यवस्था ठहर-सी गई।",
+        "en": "The Soviet system became increasingly bureaucratic and authoritarian, lacking democracy and free speech. Heavy military spending caused chronic shortages of consumer goods, and by the late 1970s the economy stagnated."
+      },
+      "key_takeaway": {
+        "hi": "नौकरशाही, सत्तावाद, लोकतंत्र का अभाव और हथियारों की होड़ से उपजी आर्थिक गतिरोध ने सोवियत संघ को खोखला कर दिया।",
+        "en": "Authoritarian bureaucracy, lack of democracy, and economic stagnation from the arms race weakened the USSR."
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "hi": "1985 में सोवियत संघ की कम्युनिस्ट पार्टी के महासचिव बने मिखाइल गोर्बाचेव ने कौन-सी दो प्रसिद्ध सुधार नीतियाँ शुरू कीं?",
+        "en": "Which two famous reform policies were introduced by Mikhail Gorbachev after becoming General Secretary of the Communist Party of the Soviet Union in 1985?"
+      },
+      "options": {
+        "a": {
+          "hi": "शॉक थेरेपी और निजीकरण",
+          "en": "Shock Therapy and Privatisation"
+        },
+        "b": {
+          "hi": "पेरेस्त्रोइका (पुनर्रचना / Perestroika) और ग्लासनोस्त (खुलापन / Glasnost)",
+          "en": "Perestroika (Restructuring) and Glasnost (Openness)"
+        },
+        "c": {
+          "hi": "वारसॉ पैक्ट और मार्शल प्लान",
+          "en": "Warsaw Pact and Marshall Plan"
+        },
+        "d": {
+          "hi": "पंचशील और गुटनिरपेक्षता",
+          "en": "Panchsheel and Non-Alignment"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "गोर्बाचेव पश्चिम के साथ संबंधों को सामान्य बनाने और सोवियत संघ को लोकतांत्रिक व आधुनिक रूप देने के लिए आर्थिक और राजनीतिक सुधार लाना चाहते थे।",
+        "en": "Gorbachev sought to normalize relations with the West and democratize and modernize the USSR through economic and political reforms."
+      },
+      "explanation": {
+        "hi": "1985 में महासचिव बनने के बाद मिखाइल गोर्बाचेव ने सोवियत व्यवस्था में सुधार के लिए 'पेरेस्त्रोइका' (आर्थिक व राजनीतिक पुनर्रचना) और 'ग्लासनोस्त' (खुलापन व पारदर्शिता) की नीतियाँ आरंभ कीं।",
+        "en": "Becoming General Secretary in 1985, Mikhail Gorbachev launched 'Perestroika' (economic and political restructuring) and 'Glasnost' (openness) to reform the Soviet system."
+      },
+      "key_takeaway": {
+        "hi": "मिखाइल गोर्बाचेव ने 1985 में 'पेरेस्त्रोइका' (पुनर्रचना) और 'ग्लासनोस्त' (खुलापन) की सुधार नीतियाँ चलाईं।",
+        "en": "Mikhail Gorbachev introduced Perestroika (restructuring) and Glasnost (openness) in 1985."
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "hi": "गोर्बाचेव की सुधार नीतियों का अनपेक्षित परिणाम क्या निकला?",
+        "en": "What was the unintended consequence of Gorbachev's reform policies?"
+      },
+      "options": {
+        "a": {
+          "hi": "सोवियत अर्थव्यवस्था तुरंत अमेरिका से आगे निकल गई",
+          "en": "The Soviet economy immediately overtook the United States"
+        },
+        "b": {
+          "hi": "पूर्वी यूरोप के सभी देशों ने सोवियत सेना को और अधिक संख्या में बुलाया",
+          "en": "All East European nations invited even more Soviet troops"
+        },
+        "c": {
+          "hi": "कम्युनिस्ट पार्टी के कट्टरपंथी और तेज़ सुधार चाहने वाले दोनों वर्ग असंतुष्ट हो गए, तथा ऐसी शक्तियाँ और अपेक्षाएँ उभरीं जिन पर गोर्बाचेव का नियंत्रण नहीं रहा",
+          "en": "Both Communist Party hardliners and impatient reformers grew dissatisfied, unleashing forces and expectations that slipped beyond Gorbachev's control"
+        },
+        "d": {
+          "hi": "शीत युद्ध अगले पचास वर्षों के लिए और तीव्र हो गया",
+          "en": "The Cold War intensified for another fifty years"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "कट्टरपंथियों को लगा कि गोर्बाचेव बहुत तेज़ी से जा रहे हैं और उनके विशेषाधिकार छिन रहे हैं, जबकि आम जनता को लगा कि सुधार बहुत धीमे हैं।",
+        "en": "Hardliners felt Gorbachev was moving too fast and eroding their privileges, while ordinary citizens felt reforms were moving too slowly."
+      },
+      "explanation": {
+        "hi": "गोर्बाचेव के सुधारों से दोनों पक्ष नाराज़ हो गए: कम्युनिस्ट पार्टी के नेताओं को लगा कि उनकी सत्ता और विशेषाधिकार कम हो रहे हैं, जबकि जनता सुधारों की धीमी गति से निराश थी। परिणामस्वरूप गोर्बाचेव का समर्थन हर तरफ से घटता गया और व्यवस्था उनके नियंत्रण से बाहर निकल गई।",
+        "en": "Gorbachev's reforms alienated both sides: Party leaders resented losing power and privileges, while citizens felt changes were too slow, causing events to spiral out of Gorbachev's control."
+      },
+      "key_takeaway": {
+        "hi": "गोर्बाचेव की सुधार नीतियों ने दोहरे असंतोष को जन्म दिया जिससे घटनाक्रम उनके नियंत्रण से बाहर हो गया।",
+        "en": "Gorbachev's reforms triggered dual dissatisfaction, setting off events beyond his control."
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "hi": "अगस्त 1991 में कम्युनिस्ट पार्टी के गरमपंथियों (Hardliners) द्वारा किए गए तख्तापलट (Coup) के विरोध में किस नेता ने महत्वपूर्ण भूमिका निभाई और वे एक राष्ट्रीय नायक के रूप में उभरे?",
+        "en": "Which leader played a pivotal role in opposing the August 1991 coup staged by Communist Party hardliners and emerged as a national hero?"
+      },
+      "options": {
+        "a": {
+          "hi": "व्लादिमीर पुतिन",
+          "en": "Vladimir Putin"
+        },
+        "b": {
+          "hi": "निकिता ख्रुश्चेव",
+          "en": "Nikita Khrushchev"
+        },
+        "c": {
+          "hi": "लियोनिद ब्रेझनेव",
+          "en": "Leonid Brezhnev"
+        },
+        "d": {
+          "hi": "बोरिस येल्तसिन (Boris Yeltsin)",
+          "en": "Boris Yeltsin"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "वे रूसी गणराज्य में आम चुनाव जीत चुके थे और उन्होंने केंद्रीकृत सोवियत नियंत्रण को अस्वीकार करना शुरू कर दिया था।",
+        "en": "He had won a popular election in the Russian Republic and began shaking off centralized Soviet control."
+      },
+      "explanation": {
+        "hi": "अगस्त 1991 में कम्युनिस्ट पार्टी के कट्टरपंथियों ने तख्तापलट का प्रयास किया, परंतु तब तक जनता को स्वतंत्रता का स्वाद मिल चुका था। बोरिस येल्तसिन ने इस तख्तापलट के विरोध में निर्णायक नेतृत्व किया और वे एक नायक के रूप में उभरे।",
+        "en": "In August 1991, Communist Party hardliners attempted a coup, but Boris Yeltsin led the popular resistance against it and emerged as a national hero."
+      },
+      "key_takeaway": {
+        "hi": "अगस्त 1991 के तख्तापलट का विरोध कर बोरिस येल्तसिन एक प्रमुख नेता के रूप में उभरे।",
+        "en": "Boris Yeltsin emerged as a national hero by leading resistance against the August 1991 coup."
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "hi": "दिसंबर 1991 में बोरिस येल्तसिन के नेतृत्व में किन तीन प्रमुख सोवियत गणराज्यों ने सोवियत संघ की समाप्ति की घोषणा की?",
+        "en": "In December 1991, under Boris Yeltsin's leadership, which three major Soviet republics declared that the Soviet Union was disbanded?"
+      },
+      "options": {
+        "a": {
+          "hi": "रूस, यूक्रेन और बेलारूस",
+          "en": "Russia, Ukraine, and Belarus"
+        },
+        "b": {
+          "hi": "एस्टोनिया, लातविया और लिथुआनिया",
+          "en": "Estonia, Latvia, and Lithuania"
+        },
+        "c": {
+          "hi": "कज़ाख़िस्तान, उज़्बेकिस्तान और ताजिकिस्तान",
+          "en": "Kazakhstan, Uzbekistan, and Tajikistan"
+        },
+        "d": {
+          "hi": "जॉर्जिया, आर्मेनिया और अज़रबैजान",
+          "en": "Georgia, Armenia, and Azerbaijan"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "इसके साथ ही कम्युनिस्ट पार्टी पर प्रतिबंध लगा दिया गया और स्वतंत्र राज्यों के राष्ट्रकुल (CIS) का गठन किया गया।",
+        "en": "Alongside this declaration, the Communist Party was banned and the Commonwealth of Independent States (CIS) was formed."
+      },
+      "explanation": {
+        "hi": "दिसंबर 1991 में बोरिस येल्तसिन के नेतृत्व में सोवियत संघ के तीन बड़े गणराज्यों—रूस, यूक्रेन और बेलारूस—ने सोवियत संघ की समाप्ति की घोषणा कर दी और स्वतंत्र राज्यों के राष्ट्रकुल (CIS) की स्थापना की। 25 दिसंबर 1991 को गोर्बाचेव ने राष्ट्रपति पद से इस्तीफ़ा दे दिया।",
+        "en": "In December 1991, under Boris Yeltsin, three major republics—Russia, Ukraine, and Belarus—declared the USSR disbanded and formed the Commonwealth of Independent States (CIS)."
+      },
+      "key_takeaway": {
+        "hi": "दिसंबर 1991 में रूस, यूक्रेन और बेलारूस ने सोवियत संघ के विघटन की घोषणा की और CIS का गठन किया।",
+        "en": "In December 1991, Russia, Ukraine, and Belarus declared the dissolution of the USSR and created the CIS."
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "hi": "सोवियत संघ के विघटन के बाद किस देश को संयुक्त राष्ट्र सुरक्षा परिषद में सोवियत संघ की स्थायी सीट तथा उसके अंतरराष्ट्रीय संधियों-करारों का उत्तराधिकारी स्वीकार किया गया?",
+        "en": "After the disintegration of the USSR, which country was accepted as its successor state in the UN Security Council and inherited all international treaties and commitments?"
+      },
+      "options": {
+        "a": {
+          "hi": "यूक्रेन",
+          "en": "Ukraine"
+        },
+        "b": {
+          "hi": "रूस (Russian Federation)",
+          "en": "Russia (Russian Federation)"
+        },
+        "c": {
+          "hi": "कज़ाख़िस्तान",
+          "en": "Kazakhstan"
+        },
+        "d": {
+          "hi": "बेलारूस",
+          "en": "Belarus"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "सोवियत संघ के विघटन के बाद एकमात्र परमाणु शक्ति संपन्न उत्तराधिकारी राज्य के रूप में भी इसी देश को मान्यता मिली।",
+        "en": "It was also recognized as the sole post-Soviet nuclear state."
+      },
+      "explanation": {
+        "hi": "रूस को सोवियत संघ का उत्तराधिकारी राज्य स्वीकार किया गया। उसे संयुक्त राष्ट्र सुरक्षा परिषद में सोवियत संघ की स्थायी सीट मिली और उसने सोवियत संघ की सभी अंतरराष्ट्रीय संधियों व समझौतों को निभाने का दायित्व लिया।",
+        "en": "Russia was accepted as the successor state of the Soviet Union, inheriting the USSR's permanent seat in the UN Security Council and all its international treaties and commitments."
+      },
+      "key_takeaway": {
+        "hi": "रूस सोवियत संघ का उत्तराधिकारी बना और उसे संयुक्त राष्ट्र सुरक्षा परिषद की स्थायी सीट प्राप्त हुई।",
+        "en": "Russia succeeded the USSR and inherited its permanent seat in the UN Security Council."
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "hi": "सोवियत संघ के विघटन के लिए सबसे तात्कालिक और प्रमुख कारण इतिहासकार किसे मानते हैं?",
+        "en": "What do historians identify as the most immediate and decisive cause of the disintegration of the Soviet Union?"
+      },
+      "options": {
+        "a": {
+          "hi": "अमेरिका द्वारा मास्को पर सीधा परमाणु हमला",
+          "en": "A direct nuclear attack on Moscow by the United States"
+        },
+        "b": {
+          "hi": "पूरे सोवियत संघ में आया एक विनाशकारी भूकंप",
+          "en": "A devastating earthquake across the entire USSR"
+        },
+        "c": {
+          "hi": "विभिन्न गणराज्यों (विशेषकर रूस, बाल्टिक गणराज्यों—एस्टोनिया, लातविया, लिथुआनिया—यूक्रेन और जॉर्जिया) में राष्ट्रीयता और संप्रभुता की भावना का उभार",
+          "en": "The rise of nationalism and the desire for sovereignty within various republics (including Russia, the Baltic republics—Estonia, Latvia, Lithuania—Ukraine, and Georgia)"
+        },
+        "d": {
+          "hi": "चीन के साथ हुए सीमा समझौते का विरोध",
+          "en": "Protests against a border agreement with China"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "आश्चर्यजनक रूप से राष्ट्रवादी असंतोष मध्य एशियाई गणराज्यों के बजाय अधिक समृद्ध यूरोपीय व बाल्टिक गणराज्यों में सबसे प्रबल था।",
+        "en": "Surprisingly, nationalist dissatisfaction was strongest in the more prosperous European and Baltic republics rather than Central Asia."
+      },
+      "explanation": {
+        "hi": "सोवियत संघ के विघटन का सबसे बड़ा और तात्कालिक कारण विभिन्न गणराज्यों—विशेषकर रूस, बाल्टिक गणराज्यों (एस्टोनिया, लातविया, लिथुआनिया), यूक्रेन और जॉर्जिया—में राष्ट्रीयता और संप्रभुता की इच्छा का उभार था।",
+        "en": "The rise of nationalism and the desire for sovereignty across republics—including Russia, the Baltic states (Estonia, Latvia, Lithuania), Ukraine, and Georgia—proved to be the final and most immediate cause of the USSR's collapse."
+      },
+      "key_takeaway": {
+        "hi": "गणराज्यों में राष्ट्रीयता और संप्रभुता की भावना का उभार सोवियत विघटन का सबसे तात्कालिक कारण बना।",
+        "en": "The surge of nationalism and desire for sovereignty among republics was the immediate cause of Soviet disintegration."
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "hi": "सोवियत संघ के विघटन के प्रमुख वैश्विक परिणामों में निम्नलिखित में से कौन-सा शामिल है?",
+        "en": "Which of the following was a major global consequence of the disintegration of the Soviet Union?"
+      },
+      "options": {
+        "a": {
+          "hi": "शीत युद्ध की समाप्ति, विश्व राजनीति में शक्ति-संबंधों का बदलाव (अमेरिका का एकमात्र महाशक्ति के रूप में उभरना) तथा अनेक नए स्वतंत्र देशों का उदय",
+          "en": "End of Cold War confrontations, shift in global power relations (emergence of the US as the sole superpower), and the emergence of many new independent countries"
+        },
+        "b": {
+          "hi": "वारसॉ पैक्ट का पूरे विश्व में विस्तार",
+          "en": "Expansion of the Warsaw Pact across the entire globe"
+        },
+        "c": {
+          "hi": "संयुक्त राष्ट्र संघ की समाप्ति",
+          "en": "Dissolution of the United Nations"
+        },
+        "d": {
+          "hi": "विश्व भर में समाजवादी अर्थव्यवस्था की पुनर्स्थापना",
+          "en": "Restoration of socialist economies worldwide"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "इस घटना से दोनों महाशक्तियों के बीच विचारधारात्मक विवाद और हथियारों की होड़ समाप्त हुई तथा पूँजीवादी अर्थव्यवस्था प्रमुख वैश्विक व्यवस्था बनी।",
+        "en": "It ended ideological disputes and the arms race between the two blocs, making capitalism the dominant global economic system."
+      },
+      "explanation": {
+        "hi": "सोवियत विघटन के तीन दूरगामी परिणाम हुए: (1) शीत युद्ध के दौर के संघर्षों और हथियारों की होड़ की समाप्ति, (2) विश्व राजनीति में शक्ति संतुलन बदलना जिससे अमेरिका एकमात्र महाशक्ति बन गया और पूँजीवादी लोकतंत्र अग्रणी बना, तथा (3) 15 नए स्वतंत्र देशों का उदय।",
+        "en": "Soviet disintegration ended Cold War rivalries, shifted global power to leave the US as the sole superpower with capitalist democracy dominant, and created 15 new independent states."
+      },
+      "key_takeaway": {
+        "hi": "सोवियत विघटन से शीत युद्ध समाप्त हुआ, एकध्रुवीय अमेरिकी वर्चस्व उभरा और 15 नए देश अस्तित्व में आए।",
+        "en": "The USSR's collapse ended the Cold War, left the US as sole superpower, and birthed 15 new nations."
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "hi": "साम्यवाद के पतन के बाद रूस, मध्य एशिया और पूर्वी यूरोप के देशों में विश्व बैंक और अंतरराष्ट्रीय मुद्रा कोष (IMF) द्वारा निर्देशित संक्रमण के मॉडल को किस नाम से जाना गया?",
+        "en": "What was the model of transition in Russia, Central Asia, and East Europe—influenced by the World Bank and the IMF—after the collapse of communism called?"
+      },
+      "options": {
+        "a": {
+          "hi": "हरित क्रांति (Green Revolution)",
+          "en": "Green Revolution"
+        },
+        "b": {
+          "hi": "शॉक थेरेपी — 'आघात पहुँचाकर उपचार करना' (Shock Therapy)",
+          "en": "Shock Therapy"
+        },
+        "c": {
+          "hi": "न्यू डील (New Deal)",
+          "en": "New Deal"
+        },
+        "d": {
+          "hi": "पंचवर्षीय योजना (Five-Year Plan)",
+          "en": "Five-Year Plan"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "इसका मूल अर्थ था सत्तावादी समाजवादी व्यवस्था से लोकतांत्रिक पूँजीवादी व्यवस्था की ओर तीव्र और पूर्ण संक्रमण।",
+        "en": "It meant a painful, rapid, and complete transition from an authoritarian socialist system to a democratic capitalist system."
+      },
+      "explanation": {
+        "hi": "रूस, मध्य एशिया और पूर्वी यूरोप के देशों में साम्यवाद से पूँजीवाद की ओर संक्रमण का एक खास मॉडल अपनाया गया जो विश्व बैंक और IMF द्वारा निर्देशित था। इसे 'शॉक थेरेपी' (आघात पहुँचाकर उपचार करना) कहा गया।",
+        "en": "The transition model from communism to capitalism in Russia, Central Asia, and East Europe—guided by the World Bank and IMF—came to be known as 'Shock Therapy'."
+      },
+      "key_takeaway": {
+        "hi": "विश्व बैंक और IMF द्वारा निर्देशित पूँजीवादी संक्रमण के मॉडल को 'शॉक थेरेपी' कहा गया।",
+        "en": "The World Bank and IMF-guided capitalist transition model was termed 'Shock Therapy'."
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "hi": "'शॉक थेरेपी' के अंतर्गत अपनाए गए प्रमुख आर्थिक कदम कौन-से थे?",
+        "en": "Which major economic measures were implemented under 'Shock Therapy'?"
+      },
+      "options": {
+        "a": {
+          "hi": "राज्य के स्वामित्व का पूर्ण निजीकरण, सामूहिक फार्मों की जगह निजी खेती, मुक्त व्यापार व्यवस्था अपनाना और पश्चिमी आर्थिक व्यवस्था से जुड़ना",
+          "en": "Full privatisation of state assets, replacing collective farms with private farming, adopting free trade, and integrating into the Western economic system"
+        },
+        "b": {
+          "hi": "सभी निजी बैंकों का राष्ट्रीयकरण और विदेशी व्यापार पर प्रतिबंध",
+          "en": "Nationalisation of all private banks and ban on foreign trade"
+        },
+        "c": {
+          "hi": "सोवियत खेमे की पुरानी व्यापारिक संधियों को पुनः लागू करना",
+          "en": "Re-enforcing old Soviet-bloc trade alliances"
+        },
+        "d": {
+          "hi": "मुद्रा के उपयोग को समाप्त कर वस्तु-विनिमय प्रणाली लागू करना",
+          "en": "Abolishing currency in favour of a barter system"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "शॉक थेरेपी की मान्यता थी कि मिल्कियत का सबसे प्रभावी रूप निजी स्वामित्व होगा और मुक्त बाज़ार ही विकास का एकमात्र रास्ता है।",
+        "en": "Shock Therapy assumed private ownership was the dominant pattern of property and free trade was essential for development."
+      },
+      "explanation": {
+        "hi": "शॉक थेरेपी के तहत राज्य की संपदा का तेज़ी से निजीकरण किया गया, सामूहिक फार्मों को निजी फार्मों में बदला गया, मुक्त व्यापार व प्रत्यक्ष विदेशी निवेश (FDI) को खोला गया तथा पूर्व सोवियत खेमे के आपसी व्यापारिक संबंध समाप्त कर उन्हें सीधे पश्चिमी देशों से जोड़ा गया।",
+        "en": "Shock Therapy entailed rapid privatisation of state property, conversion of collective farms into private farms, opening up to free trade and FDI, and redirecting trade from the old Soviet bloc toward Western economies."
+      },
+      "key_takeaway": {
+        "hi": "निजीकरण, मुक्त व्यापार, विदेशी निवेश और पश्चिमी अर्थव्यवस्थाओं से जुड़ाव शॉक थेरेपी के मुख्य स्तंभ थे।",
+        "en": "Privatisation, free trade, FDI, and integration with Western markets formed the core of Shock Therapy."
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "hi": "1990 के दशक में अपनाई गई 'शॉक थेरेपी' का रूस और पूर्व सोवियत देशों की अर्थव्यवस्था व समाज पर क्या दुष्परिणाम पड़ा?",
+        "en": "What were the devastating socio-economic consequences of 'Shock Therapy' in Russia and former Soviet states during the 1990s?"
+      },
+      "options": {
+        "a": {
+          "hi": "रूस का विशाल राज्य-नियंत्रित औद्योगिक ढाँचा चरमरा गया, लगभग 90% उद्योगों को औने-पौने दामों पर बेचा गया ('इतिहास की सबसे बड़ी गराज सेल'), रूबल में भारी गिरावट आई, मुद्रास्फीति बढ़ी और समाज कल्याण की पुरानी व्यवस्था नष्ट हो गई",
+          "en": "Russia's large state-controlled industrial complex collapsed, about 90% of industries were sold off cheaply ('the largest garage sale in history'), the rouble plunged, inflation soared, and the old welfare system was destroyed"
+        },
+        "b": {
+          "hi": "सभी नागरिकों की आय में तत्काल दस गुना वृद्धि हुई और गरीबी पूरी तरह मिट गई",
+          "en": "All citizens' incomes immediately rose tenfold and poverty vanished completely"
+        },
+        "c": {
+          "hi": "रूबल दुनिया की सबसे मज़बूत मुद्रा बन गई",
+          "en": "The rouble became the strongest currency in the world"
+        },
+        "d": {
+          "hi": "लोकतांत्रिक संस्थाएँ तुरंत अत्यंत मज़बूत हो गईं",
+          "en": "Democratic institutions immediately grew exceptionally strong"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "अधिकांश नागरिकों ने अपने अधिकार पत्र (Vouchers) काले बाज़ार में बेच दिए क्योंकि उन्हें धन की तत्काल आवश्यकता थी, और एक माफ़िया वर्ग का उदय हुआ।",
+        "en": "Most citizens sold their privatisation vouchers in the black market because they needed money urgently, enabling the rise of a mafia class."
+      },
+      "explanation": {
+        "hi": "शॉक थेरेपी जनता को उपभोग के आनंदलोक तक ले जाने के बजाय तबाही लाई। रूस का औद्योगिक ढाँचा ध्वस्त हो गया, 90% उद्योग निजी हाथों में सस्ते दामों पर चले गए (जिसे 'इतिहास की सबसे बड़ी गराज सेल' कहा गया), रूबल का मूल्य तेज़ी से गिरा, और सरकारी रियायतें खत्म होने से भारी गरीबी व आर्थिक असमानता फैल गई।",
+        "en": "Shock Therapy brought economic ruin: Russia's industrial complex collapsed, 90% of industries were underpriced and sold ('the largest garage sale in history'), the rouble collapsed, inflation wiped out savings, and withdrawal of subsidies pushed millions into poverty."
+      },
+      "key_takeaway": {
+        "hi": "शॉक थेरेपी से औद्योगिक पतन, 'इतिहास की सबसे बड़ी गराज सेल', मुद्रास्फीति और सामाजिक सुरक्षा का विनाश हुआ।",
+        "en": "Shock Therapy caused industrial collapse, 'the largest garage sale in history', hyperinflation, and loss of social welfare."
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "hi": "सोवियत संघ के विघटन के बाद रूस के किन दो गणराज्यों में हिंसक अलगाववादी आंदोलन चले?",
+        "en": "In which two republics of Russia did violent secessionist movements erupt after the disintegration of the USSR?"
+      },
+      "options": {
+        "a": {
+          "hi": "ताजिकिस्तान और उज़्बेकिस्तान",
+          "en": "Tajikistan and Uzbekistan"
+        },
+        "b": {
+          "hi": "चेचन्या और दागिस्तान (Chechnya and Dagestan)",
+          "en": "Chechnya and Dagestan"
+        },
+        "c": {
+          "hi": "यूक्रेन और जॉर्जिया",
+          "en": "Ukraine and Georgia"
+        },
+        "d": {
+          "hi": "एस्टोनिया और लातविया",
+          "en": "Estonia and Latvia"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "मास्को ने इन विद्रोहों से निपटने के लिए अंधाधुंध सैन्य बमबारी का सहारा लिया जिससे मानवाधिकारों का व्यापक उल्लंघन हुआ।",
+        "en": "Moscow's indiscriminate military bombings to crush these rebels led to widespread human rights violations."
+      },
+      "explanation": {
+        "hi": "रूस के दो गणराज्यों—चेचन्या और दागिस्तान—में हिंसक अलगाववादी आंदोलन चले। मास्को द्वारा चेचन विद्रोहियों से निपटने के लिए की गई सैन्य कार्रवाई में मानवाधिकारों का भारी उल्लंघन हुआ, फिर भी आज़ादी की आवाज़ पूरी तरह नहीं दबी।",
+        "en": "Two republics within Russia—Chechnya and Dagestan—experienced violent secessionist movements, met with heavy military bombardment by Moscow."
+      },
+      "key_takeaway": {
+        "hi": "रूस के चेचन्या और दागिस्तान गणराज्यों में हिंसक अलगाववादी संघर्ष हुए।",
+        "en": "Chechnya and Dagestan within Russia witnessed violent secessionist conflicts."
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "hi": "मध्य एशिया का कौन-सा देश 10 वर्षों तक (2001 तक) भयंकर गृहयुद्ध (Civil war) की चपेट में रहा?",
+        "en": "Which Central Asian country remained in the grip of a civil war for ten years until 2001?"
+      },
+      "options": {
+        "a": {
+          "hi": "कज़ाख़िस्तान",
+          "en": "Kazakhstan"
+        },
+        "b": {
+          "hi": "तुर्कमेनिस्तान",
+          "en": "Turkmenistan"
+        },
+        "c": {
+          "hi": "ताजिकिस्तान (Tajikistan)",
+          "en": "Tajikistan"
+        },
+        "d": {
+          "hi": "किर्गिज़स्तान",
+          "en": "Kyrgyzstan"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "मध्य एशियाई गणराज्यों में हाइड्रोकार्बन (पेट्रोलियम व गैस) संसाधनों का विशाल भंडार होने के कारण बाहरी शक्तियों की प्रतिस्पर्धा भी बढ़ी।",
+        "en": "Vast hydrocarbon resources in Central Asia also attracted intense competition from outside powers."
+      },
+      "explanation": {
+        "hi": "मध्य एशिया में ताजिकिस्तान 10 वर्षों तक यानी 2001 तक गृहयुद्ध की चपेट में रहा। इस पूरे क्षेत्र में अनेक सांप्रदायिक संघर्ष भी चलते रहे।",
+        "en": "In Central Asia, Tajikistan witnessed a prolonged civil war that lasted for ten years until 2001, alongside sectarian conflicts across the region."
+      },
+      "key_takeaway": {
+        "hi": "ताजिकिस्तान 2001 तक दस वर्षों तक गृहयुद्ध से जूझता रहा।",
+        "en": "Tajikistan endured a ten-year civil war lasting until 2001."
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "hi": "पूर्वी यूरोप के किन दो देशों के विभाजन की प्रकृति एक-दूसरे के बिल्कुल विपरीत थी—जहाँ एक का विभाजन शांतिपूर्ण रहा और दूसरे का अत्यंत रक्तरंजित विघटन हुआ?",
+        "en": "Which two East European countries experienced contrasting fates—one splitting peacefully into two nations and the other breaking apart violently in bloodshed?"
+      },
+      "options": {
+        "a": {
+          "hi": "पोलैंड और हंगरी",
+          "en": "Poland and Hungary"
+        },
+        "b": {
+          "hi": "रोमानिया और बुल्गारिया",
+          "en": "Romania and Bulgaria"
+        },
+        "c": {
+          "hi": "अल्बानिया और ऑस्ट्रिया",
+          "en": "Albania and Austria"
+        },
+        "d": {
+          "hi": "चेकोस्लोवाकिया (शांतिपूर्ण रूप से चेक व स्लोवाक दो देशों में बँटा) और यूगोस्लाविया (गंभीर जातीय हिंसा व गृहयुद्ध के साथ कई प्रांतों में टूटा)",
+          "en": "Czechoslovakia (split peacefully into Czech and Slovak states) and Yugoslavia (broke apart violently into several provinces amid ethnic bloodshed)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "1991 के बाद यूगोस्लाविया कई प्रांतों—जैसे बोस्निया-हर्ज़ेगोविना, स्लोवेनिया और क्रोएशिया—में टूट गया और नाटो (NATO) को हस्तक्षेप करना पड़ा।",
+        "en": "After 1991, Yugoslavia broke apart into provinces like Bosnia-Herzegovina, Slovenia, and Croatia, leading to NATO intervention."
+      },
+      "explanation": {
+        "hi": "पूर्वी यूरोप में चेकोस्लोवाकिया शांतिपूर्ण ढंग से दो स्वतंत्र देशों—चेक तथा स्लोवाक—में विभाजित हो गया। इसके विपरीत, बाल्कन क्षेत्र के यूगोस्लाविया में 1991 के बाद भयंकर जातीय संघर्ष और गृहयुद्ध हुआ तथा वह कई स्वतंत्र देशों में टूट गया।",
+        "en": "Czechoslovakia split peacefully into two independent nations (Czechia and Slovakia), whereas Yugoslavia broke apart violently after 1991 into several republics amid severe ethnic conflict."
+      },
+      "key_takeaway": {
+        "hi": "चेकोस्लोवाकिया का विभाजन शांतिपूर्ण रहा, जबकि यूगोस्लाविया भीषण जातीय हिंसा के साथ विघटित हुआ।",
+        "en": "Czechoslovakia divided peacefully, whereas Yugoslavia disintegrated amid severe ethnic bloodshed."
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "hi": "भारत और रूस दोनों किस प्रकार की विश्व व्यवस्था (World Order) का सपना साझा करते हैं?",
+        "en": "What kind of world order do both India and Russia share a vision for?"
+      },
+      "options": {
+        "a": {
+          "hi": "संपूर्ण विश्व में सैन्य शासन वाली व्यवस्था",
+          "en": "A world order governed by military dictatorships"
+        },
+        "b": {
+          "hi": "केवल एक महाशक्ति के पूर्ण वर्चस्व वाली एकध्रुवीय विश्व व्यवस्था",
+          "en": "A unipolar world order dominated solely by a single superpower"
+        },
+        "c": {
+          "hi": "सभी अंतरराष्ट्रीय संगठनों को समाप्त करने वाली व्यवस्था",
+          "en": "An order abolishing all international organisations"
+        },
+        "d": {
+          "hi": "बहुध्रुवीय विश्व व्यवस्था (Multipolar world order), जिसमें अंतरराष्ट्रीय फलक पर कई शक्तियाँ मौजूद हों, सामूहिक सुरक्षा हो और विवादों का समाधान बातचीत से हो",
+          "en": "A multipolar world order, with the coexistence of several powers in the international system, collective security, and negotiated settlement of conflicts"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "2001 के भारत-रूस सामरिक समझौते के अंग के रूप में दोनों देशों के बीच 80 द्विपक्षीय दस्तावेजों पर हस्ताक्षर हुए थे।",
+        "en": "More than 80 bilateral agreements were signed between India and Russia as part of the Indo-Russian Strategic Agreement of 2001."
+      },
+      "explanation": {
+        "hi": "भारत और रूस दोनों का सपना 'बहुध्रुवीय विश्व व्यवस्था' का है, जिसका अर्थ है अंतरराष्ट्रीय स्तर पर कई शक्तियों का सह-अस्तित्व, सामूहिक सुरक्षा, क्षेत्रीयता को अधिक जगह, अंतर्राष्ट्रीय संघर्षों का बातचीत द्वारा समाधान और संयुक्त राष्ट्र जैसी संस्थाओं का लोकतांत्रिक सशक्तिकरण।",
+        "en": "India and Russia share a vision of a multipolar world order—meaning coexistence of several powers, collective security, greater regionalism, negotiated settlements, and strengthening the UN."
+      },
+      "key_takeaway": {
+        "hi": "भारत और रूस सामूहिक सुरक्षा और शांतिपूर्ण सह-अस्तित्व पर आधारित बहुध्रुवीय विश्व व्यवस्था के समर्थक हैं।",
+        "en": "India and Russia champion a multipolar world order anchored in collective security and peaceful negotiation."
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "hi": "भारत और रूस के पारस्परिक लाभकारी संबंधों में निम्नलिखित में से कौन-से क्षेत्र शामिल हैं?",
+        "en": "Which areas of mutual benefit characterize India–Russia bilateral relations?"
+      },
+      "options": {
+        "a": {
+          "hi": "केवल खेलकूद प्रतियोगिताओं का आयोजन",
+          "en": "Only organizing sports tournaments"
+        },
+        "b": {
+          "hi": "कश्मीर मुद्दे पर रूस का समर्थन, ऊर्जा आपूर्ति, अंतरराष्ट्रीय आतंकवाद से संबंधित सूचनाओं का आदान-प्रदान, रक्षा उपकरणों की आपूर्ति तथा अंतरिक्ष व परमाणु ऊर्जा में सहयोग",
+          "en": "Russian support on Kashmir, energy supplies, sharing information on international terrorism, defence equipment supplies, and cooperation in space and nuclear energy"
+        },
+        "c": {
+          "hi": "भारत द्वारा रूस से किसी भी रक्षा उपकरण की खरीद पर पूर्ण प्रतिबंध",
+          "en": "A total ban by India on purchasing any defence equipment from Russia"
+        },
+        "d": {
+          "hi": "दोनों देशों के बीच राजनयिक संबंधों की समाप्ति",
+          "en": "Termination of diplomatic ties between the two countries"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "भारत रूस के लिए हथियारों का दूसरा सबसे बड़ा खरीदार देश है और भारतीय सेना को अधिकांश सैन्य साजो-सामान रूस से प्राप्त होता है।",
+        "en": "India is the second largest arms market for Russia, receiving most of its military hardware from Russia."
+      },
+      "explanation": {
+        "hi": "भारत को रूस के साथ अपने संबंधों से कश्मीर मुद्दे पर समर्थन, ऊर्जा आपूर्ति, आतंकवाद विरोधी खुफिया सहयोग, मध्य एशिया में पहुँच तथा रक्षा उपकरणों व क्रायोजेनिक रॉकेट जैसी अंतरिक्ष तकनीक में बड़ा लाभ मिलता है, जबकि रूस को भारत के रूप में दूसरा सबसे बड़ा हथियार बाज़ार मिलता है।",
+        "en": "India benefits from Russian support on Kashmir, energy supplies, counter-terrorism intelligence, access to Central Asia, and defence/space technology, while Russia gains its second-largest arms market."
+      },
+      "key_takeaway": {
+        "hi": "रक्षा, ऊर्जा, अंतरिक्ष, परमाणु सहयोग और बहुध्रुवीय कूटनीति भारत-रूस साझेदारी के प्रमुख आधार हैं।",
+        "en": "Defence, energy, space, nuclear cooperation, and multipolar diplomacy form the pillars of India–Russia ties."
+      }
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "hi": "निम्नलिखित घटनाओं को सही कालानुक्रमिक क्रम (Chronological order) में व्यवस्थित कीजिए:\n(i) बर्लिन की दीवार का गिरना\n(ii) रूसी समाजवादी क्रांति\n(iii) अफ़ग़ानिस्तान पर सोवियत आक्रमण\n(iv) सोवियत संघ का औपचारिक विघटन",
+        "en": "Arrange the following events in correct chronological order:\n(i) Fall of the Berlin Wall\n(ii) Russian Socialist Revolution\n(iii) Soviet invasion of Afghanistan\n(iv) Formal disintegration of the USSR"
+      },
+      "options": {
+        "a": {
+          "hi": "(i) → (ii) → (iii) → (iv)",
+          "en": "(i) → (ii) → (iii) → (iv)"
+        },
+        "b": {
+          "hi": "(ii) → (i) → (iii) → (iv)",
+          "en": "(ii) → (i) → (iii) → (iv)"
+        },
+        "c": {
+          "hi": "(ii) → (iii) → (i) → (iv)",
+          "en": "(ii) → (iii) → (i) → (iv)"
+        },
+        "d": {
+          "hi": "(iii) → (ii) → (iv) → (i)",
+          "en": "(iii) → (ii) → (iv) → (i)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "तिथियाँ मिलाइए: रूसी क्रांति (1917), अफ़ग़ानिस्तान हस्तक्षेप (1979), बर्लिन की दीवार गिरना (नवंबर 1989), और सोवियत विघटन (दिसंबर 1991)।",
+        "en": "Match the dates: Russian Revolution (1917), Afghanistan intervention (1979), Fall of Berlin Wall (Nov 1989), and Soviet disintegration (Dec 1991)."
+      },
+      "explanation": {
+        "hi": "सही कालानुक्रम है: (ii) रूसी समाजवादी क्रांति (1917) → (iii) अफ़ग़ानिस्तान पर सोवियत आक्रमण (1979) → (i) बर्लिन की दीवार का गिरना (नवंबर 1989) → (iv) सोवियत संघ का विघटन (दिसंबर 1991)।",
+        "en": "The correct chronological sequence is: (ii) Russian Socialist Revolution (1917) → (iii) Soviet invasion of Afghanistan (1979) → (i) Fall of the Berlin Wall (Nov 1989) → (iv) Disintegration of the USSR (Dec 1991)."
+      },
+      "key_takeaway": {
+        "hi": "कालक्रम: 1917 (रूसी क्रांति) → 1979 (अफ़ग़ानिस्तान) → 1989 (बर्लिन की दीवार) → 1991 (सोवियत विघटन)।",
+        "en": "Timeline: 1917 (Russian Revolution) → 1979 (Afghanistan) → 1989 (Berlin Wall) → 1991 (USSR collapse)."
+      }
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "hi": "सोवियत संघ के कुल कितने गणराज्य थे जिनके विघटन से 15 नए स्वतंत्र देशों का उदय हुआ?",
+        "en": "How many constituent republics made up the USSR, whose disintegration led to the emergence of 15 new independent countries?"
+      },
+      "options": {
+        "a": {
+          "hi": "10 गणराज्य",
+          "en": "10 republics"
+        },
+        "b": {
+          "hi": "12 गणराज्य",
+          "en": "12 republics"
+        },
+        "c": {
+          "hi": "20 गणराज्य",
+          "en": "20 republics"
+        },
+        "d": {
+          "hi": "15 गणराज्य",
+          "en": "15 republics"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "कागज़ पर इन सभी गणराज्यों को अपने-अपने मामले निपटाने की स्वायत्तता थी, पर व्यवहार में रूस का वर्चस्व था।",
+        "en": "On paper all 15 republics had autonomy to manage their own affairs, though in practice Russia dominated."
+      },
+      "explanation": {
+        "hi": "सोवियत संघ 15 अलग-अलग गणराज्यों को आपस में मिलाकर बनाया गया था। 1991 में इसके विघटन के साथ ही ये सभी 15 गणराज्य स्वतंत्र देशों के रूप में विश्व मानचित्र पर उभरे।",
+        "en": "The USSR was a union of 15 constituent republics; upon its dissolution in 1991, all 15 emerged as independent states."
+      },
+      "key_takeaway": {
+        "hi": "सोवियत संघ 15 गणराज्यों से मिलकर बना था, जो 1991 में स्वतंत्र देश बन गए।",
+        "en": "The USSR comprised 15 republics that became independent nations in 1991."
+      }
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "hi": "कम्युनिस्ट शासन के बाद पूर्व सोवियत गणराज्यों में लोकतांत्रिक संस्थाओं का विकास कमज़ोर क्यों रहा?",
+        "en": "Why did democratic institutions remain weak in former Soviet republics immediately after the end of communist rule?"
+      },
+      "options": {
+        "a": {
+          "hi": "क्योंकि नागरिकों ने मतदान करने से पूर्ण बहिष्कार किया था",
+          "en": "Because citizens completely boycotted voting"
+        },
+        "b": {
+          "hi": "क्योंकि उन देशों ने किसी भी संविधान को बनाने से मना कर दिया था",
+          "en": "Because those countries refused to draft any constitutions at all"
+        },
+        "c": {
+          "hi": "क्योंकि न्यायपालिका ने सभी चुनावों को असंवैधानिक घोषित कर दिया था",
+          "en": "Because the judiciary declared all elections unconstitutional"
+        },
+        "d": {
+          "hi": "क्योंकि संविधान अत्यंत जल्दबाज़ी में तैयार किए गए और अधिकांश देशों (विशेषकर मध्य एशियाई देशों जैसे तुर्कमेनिस्तान व उज़्बेकिस्तान) में राष्ट्रपति को अत्यधिक शक्तियाँ देकर सत्तावादी शासन बना रहा",
+          "en": "Because constitutions were drafted in a hurry and most countries (especially in Central Asia like Turkmenistan and Uzbekistan) vested sweeping powers in strong executive presidents, preserving authoritarian rule"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "उदाहरण के लिए तुर्कमेनिस्तान और उज़्बेकिस्तान के राष्ट्रपतियों ने पहले 10 वर्षों के लिए स्वयं को सत्ता में बहाल किया और फिर यह अवधि 10 साल और बढ़ा ली।",
+        "en": "For instance, the presidents of Turkmenistan and Uzbekistan appointed themselves to power first for 10 years and then extended it for another 10 years."
+      },
+      "explanation": {
+        "hi": "आर्थिक बदलावों को प्राथमिकता देने के कारण लोकतांत्रिक संस्थाओं के निर्माण पर पर्याप्त ध्यान नहीं दिया गया। संविधान जल्दबाज़ी में बने और रूस सहित अनेक देशों में कार्यपालिका राष्ट्रपति को व्यापक शक्तियाँ मिलीं, जिससे संसद कमज़ोर रही।",
+        "en": "Prioritizing economic transition over institutional building led to hastily drafted constitutions with overly powerful executive presidents and weak parliaments, particularly in Central Asia."
+      },
+      "key_takeaway": {
+        "hi": "जल्दबाज़ी में बने संविधानों और अत्यधिक शक्तिशाली राष्ट्रपति पद के कारण कई उत्तर-सोवियत देशों में लोकतंत्र कमज़ोर रहा।",
+        "en": "Hastily drafted constitutions and overly strong presidencies weakened democratic institution-building in post-Soviet states."
+      }
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "hi": "अध्याय 'दो ध्रुवीयता का अंत' का मुख्य ऐतिहासिक निष्कर्ष क्या है?",
+        "en": "What is the central historical conclusion of the chapter 'The End of Bipolarity'?"
+      },
+      "options": {
+        "a": {
+          "hi": "शीत युद्ध अभी भी दो महाशक्तियों के बीच जारी है",
+          "en": "The Cold War still continues between two superpowers"
+        },
+        "b": {
+          "hi": "शॉक थेरेपी ने बिना किसी कठिनाई के सभी देशों को समृद्ध बना दिया",
+          "en": "Shock Therapy effortlessly made every post-communist nation prosperous"
+        },
+        "c": {
+          "hi": "1991 में सोवियत संघ के विघटन के साथ द्विध्रुवीय विश्व व्यवस्था और शीत युद्ध का अंत हुआ, 15 नए राष्ट्र उभरे, और बहुध्रुवीय विश्व व्यवस्था के निर्माण की नई चुनौतियाँ सामने आईं",
+          "en": "The 1991 disintegration of the USSR ended bipolarity and the Cold War, gave rise to 15 new nations, and opened new debates around building a multipolar world order"
+        },
+        "d": {
+          "hi": "भारत ने सोवियत विघटन के बाद रूस से सभी संबंध समाप्त कर लिए",
+          "en": "India severed all ties with Russia after the Soviet collapse"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "बर्लिन की दीवार के पतन, सोवियत विघटन, शॉक थेरेपी और भारत-रूस बहुध्रुवीय दृष्टिकोण को एक साथ जोड़िए।",
+        "en": "Bring together the fall of the Berlin Wall, Soviet disintegration, Shock Therapy, and the Indo-Russian multipolar vision."
+      },
+      "explanation": {
+        "hi": "यह अध्याय दर्शाता है कि आंतरिक आर्थिक-राजनीतिक कमज़ोरियों और राष्ट्रवादी आकांक्षाओं के कारण 1991 में सोवियत संघ का विघटन हुआ, जिससे द्विध्रुवीयता समाप्त हुई और विश्व राजनीति बहुध्रुवीयता व वैश्वीकरण के नए दौर में प्रवेश कर गई।",
+        "en": "The chapter shows how internal economic-political stagnation and nationalist aspirations led to the 1991 collapse of the USSR, ending bipolarity and ushering in new challenges of unipolarity versus multipolarity."
+      },
+      "key_takeaway": {
+        "hi": "सोवियत संघ के विघटन ने द्विध्रुवीय शीत युद्ध का अंत कर विश्व राजनीति को नए शक्ति-संतुलन की ओर मोड़ा।",
+        "en": "The collapse of the USSR ended Cold War bipolarity and reshaped global power relations."
+      }
+    }
+  ]
+}
