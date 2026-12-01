@@ -27,20 +27,20 @@
       },
       "options": {
         "a": {
-          "hi": "कालीबंगन; लगभग 3500 से 2800 ईसा पूर्व",
-          "en": "Kalibangan; c. 3500 to 2800 BCE"
+          "hi": "कालीबंगन; लगभग 3500–2800 ईसा पूर्व",
+          "en": "Kalibangan; c. 3500–2800 BCE"
         },
         "b": {
-          "hi": "हड़प्पा (जहाँ यह संस्कृति पहली बार खोजी गई थी); लगभग 2600 से 1900 ईसा पूर्व",
-          "en": "Harappa (where the culture was first discovered); c. 2600 to 1900 BCE"
+          "hi": "हड़प्पा; लगभग 2600–1900 ईसा पूर्व",
+          "en": "Harappa; c. 2600–1900 BCE"
         },
         "c": {
-          "hi": "लोथल; लगभग 1500 से 1000 ईसा पूर्व",
-          "en": "Lothal; c. 1500 to 1000 BCE"
+          "hi": "लोथल; लगभग 1500–1000 ईसा पूर्व",
+          "en": "Lothal; c. 1500–1000 BCE"
         },
         "d": {
-          "hi": "धौलावीरा; लगभग 2000 से 1200 ईसा पूर्व",
-          "en": "Dholavira; c. 2000 to 1200 BCE"
+          "hi": "धौलावीरा; लगभग 2000–1200 ईसा पूर्व",
+          "en": "Dholavira; c. 2000–1200 BCE"
         }
       },
       "correct_option": "b",
@@ -65,20 +65,20 @@
       },
       "options": {
         "a": {
-          "hi": "लोहे की तलवारें",
-          "en": "Iron swords"
+          "hi": "लोहे की तलवारें और काँसे के भाले",
+          "en": "Iron swords and bronze spears"
         },
         "b": {
-          "hi": "सोने के सिक्के",
-          "en": "Gold coins"
+          "hi": "सोने के सिक्के और चाँदी की मुद्राएँ",
+          "en": "Gold coins and silver currency"
         },
         "c": {
-          "hi": "हड़प्पाई मुहर (Harappan seal), जिस पर सामान्यतः जानवरों के चित्र और एक अपठित लिपि के चिह्न उत्कीर्ण होते थे",
-          "en": "The Harappan seal, typically engraved with animal motifs and signs from an undeciphered script"
+          "hi": "हड़प्पाई मुहर, जिस पर पशु चित्र व लिपि थी",
+          "en": "Harappan seal with animal motifs and script"
         },
         "d": {
-          "hi": "काँच के दर्पण",
-          "en": "Glass mirrors"
+          "hi": "काँच के दर्पण और हाथीदाँत के पासे",
+          "en": "Glass mirrors and ivory dice"
         }
       },
       "correct_option": "c",
@@ -141,19 +141,19 @@
       },
       "options": {
         "a": {
-          "hi": "मोहनजोदड़ो और हड़प्पा",
+          "hi": "मोहनजोदड़ो और हड़प्पा से",
           "en": "Mohenjodaro and Harappa"
         },
         "b": {
-          "hi": "चोलिस्तान के कई स्थलों और बनावली (हरियाणा) से",
-          "en": "Several sites in Cholistan and Banawali (Haryana)"
+          "hi": "चोलिस्तान व बनावली से",
+          "en": "Cholistan and Banawali"
         },
         "c": {
-          "hi": "नागेश्वर और बालाकोट",
+          "hi": "नागेश्वर और बालाकोट से",
           "en": "Nageshwar and Balakot"
         },
         "d": {
-          "hi": "रंगपुर और कोटदीजी",
+          "hi": "रंगपुर और कोटदीजी से",
           "en": "Rangpur and Kot Diji"
         }
       },
@@ -179,20 +179,20 @@
       },
       "options": {
         "a": {
-          "hi": "नहरों के अवशेष शोरतुगई (अफ़ग़ानिस्तान) से तथा जलाशय धौलावीरा (गुजरात) से",
-          "en": "Canal traces at Shortughai (Afghanistan) and water reservoirs at Dholavira (Gujarat)"
+          "hi": "शोरतुगई नहरें व धौलावीरा जलाशय",
+          "en": "Shortughai canals & Dholavira reservoirs"
         },
         "b": {
-          "hi": "नहरों के अवशेष लोथल से तथा जलाशय हड़प्पा से",
-          "en": "Canal traces at Lothal and reservoirs at Harappa"
+          "hi": "लोथल नहरें व हड़प्पा जलाशय",
+          "en": "Lothal canals & Harappa reservoirs"
         },
         "c": {
-          "hi": "नहरों के अवशेष कालीबंगन से तथा जलाशय मोहनजोदड़ो से",
-          "en": "Canal traces at Kalibangan and reservoirs at Mohenjodaro"
+          "hi": "कालीबंगन नहरें व मोहनजोदड़ो जलाशय",
+          "en": "Kalibangan canals & Mohenjodaro reservoirs"
         },
         "d": {
-          "hi": "नहरों के अवशेष बनावली से तथा जलाशय चन्हूदड़ो से",
-          "en": "Canal traces at Banawali and reservoirs at Chanhudaro"
+          "hi": "बनावली नहरें व चन्हूदड़ो जलाशय",
+          "en": "Banawali canals & Chanhudaro reservoirs"
         }
       },
       "correct_option": "a",
@@ -225,8 +225,8 @@
           "en": "Temple Complex and Commercial Port"
         },
         "c": {
-          "hi": "दुर्ग (Citadel — छोटा लेकिन ऊँचाई पर बना) और निचला शहर (Lower Town — कहीं अधिक बड़ा लेकिन नीचे बनाया गया)",
-          "en": "The Citadel (smaller but higher) and the Lower Town (much larger but lower)"
+          "hi": "ऊँचा दुर्ग और बड़ा निचला शहर",
+          "en": "Elevated Citadel and larger Lower Town"
         },
         "d": {
           "hi": "उत्तरी बाज़ार और दक्षिणी कृषि क्षेत्र",
@@ -293,20 +293,20 @@
       },
       "options": {
         "a": {
-          "hi": "सड़कें और गलियाँ लगभग एक 'ग्रिड' पद्धति में बनाई गई थीं जो एक-दूसरे को समकोण पर काटती थीं; पहले नालियों के साथ गलियाँ बनाई गईं और फिर उनके अगल-बगल आवास बनाए गए",
-          "en": "Roads and streets were laid out along an approximate 'grid' pattern intersecting at right angles; streets with drains were laid out first and houses built along them"
+          "hi": "ग्रिड गलियों व ढकी नालियों के साथ नियोजित जल निकास",
+          "en": "Planned grid streets with covered drains laid first"
         },
         "b": {
-          "hi": "घरों का गंदा पानी खुले में सड़कों पर बहने दिया जाता था",
-          "en": "Household wastewater was allowed to flow openly onto the streets"
+          "hi": "घरों का गंदा पानी खुले में सड़कों पर बहना",
+          "en": "Household wastewater flowing openly onto streets"
         },
         "c": {
-          "hi": "नालियों को ऊपर से कभी ढका नहीं जाता था",
-          "en": "Drains were never covered from the top"
+          "hi": "नालियों को ऊपर से कभी न ढका जाना",
+          "en": "Street drains left completely uncovered"
         },
         "d": {
-          "hi": "जल निकास प्रणाली केवल मोहनजोदड़ो के दुर्ग तक ही सीमित थी",
-          "en": "Drainage systems existed only inside the Citadel of Mohenjodaro"
+          "hi": "जल निकास केवल दुर्ग तक सीमित होना",
+          "en": "Drainage restricted only to the Citadel"
         }
       },
       "correct_option": "a",
@@ -331,20 +331,20 @@
       },
       "options": {
         "a": {
-          "hi": "आँगन के चारों ओर कमरे बने होते थे, और एकांतता (Privacy) बनाए रखने के लिए भूमि तल की दीवारों में खिड़कियाँ नहीं होती थीं तथा मुख्य द्वार से आँगन का सीधा अवलोकन नहीं होता था",
-          "en": "Rooms were centred on a courtyard, and to maintain privacy there were no windows in ground-level walls and the main entrance did not give a direct view of the interior"
+          "hi": "आँगन-केंद्रित आवास व एकांतता हेतु बिना खिड़कियों वाली भूतल दीवारें",
+          "en": "Courtyard layout with no ground-floor windows for privacy"
         },
         "b": {
-          "hi": "सभी घरों की खिड़कियाँ मुख्य सड़क की ओर खुली रहती थीं",
-          "en": "All house windows opened directly onto the main street"
+          "hi": "सभी खिड़कियाँ मुख्य सड़क की ओर खुलना",
+          "en": "All windows opening directly onto the main street"
         },
         "c": {
-          "hi": "किसी भी घर में स्नानागार या कुआँ नहीं होता था",
-          "en": "No house contained a bathroom or a well"
+          "hi": "किसी भी घर में स्नानागार या कुआँ न होना",
+          "en": "Complete absence of bathrooms or wells in houses"
         },
         "d": {
-          "hi": "सभी मकान केवल बाँस और फूस से बनाए जाते थे",
-          "en": "All houses were constructed solely of bamboo and thatch"
+          "hi": "केवल बाँस व फूस से कच्चे घर बनाना",
+          "en": "Houses built solely of bamboo and thatch"
         }
       },
       "correct_option": "a",
@@ -369,20 +369,20 @@
       },
       "options": {
         "a": {
-          "hi": "यह आँगन में बना एक आयताकार जलाशय था जिसके चारों ओर गलियारे बने थे, इसके तल व किनारों पर ईंटों और जिप्सम के गारे से जलबद्धता की गई थी, तथा इसका प्रयोग संभवतः विशेष आनुष्ठानिक स्नान के लिए होता था",
-          "en": "It was a rectangular tank in a courtyard surrounded by corridors, made watertight using bricks and gypsum mortar, likely used for a special ritual bath"
+          "hi": "जलबद्ध आयताकार जलाशय, जो संभवतः आनुष्ठानिक स्नान हेतु था",
+          "en": "Watertight rectangular tank likely used for ritual bathing"
         },
         "b": {
-          "hi": "यह केवल अनाज और कपास भंडारण करने का गोदाम था",
-          "en": "It was strictly a granary for storing wheat and cotton"
+          "hi": "केवल अनाज व कपास रखने का बड़ा गोदाम",
+          "en": "Large granary meant only for storing grain and cotton"
         },
         "c": {
-          "hi": "यह एक खुला अखाड़ा था जहाँ रथों की दौड़ होती थी",
-          "en": "It was an open arena used for chariot races"
+          "hi": "रथों की दौड़ के लिए बना खुला अखाड़ा",
+          "en": "Open arena built for holding chariot races"
         },
         "d": {
-          "hi": "इसके तीनों ओर 20 स्नानघर बने हुए थे",
-          "en": "It was flanked by 20 bathrooms on three sides"
+          "hi": "तीनों ओर बीस स्नानघरों से घिरा कारखाना",
+          "en": "Workshop surrounded by twenty bathrooms on three sides"
         }
       },
       "correct_option": "a",
@@ -407,20 +407,20 @@
       },
       "options": {
         "a": {
-          "hi": "हड़प्पावासी मृतकों के साथ बड़ी मात्रा में स्वर्ण आभूषण दफ़नाने में विश्वास करते थे",
-          "en": "Harappans believed in burying vast quantities of gold jewellery with the dead"
+          "hi": "मृतकों के साथ विशाल स्वर्ण भंडार दफ़नाने की प्रथा",
+          "en": "Burying vast gold hoards with the dead"
         },
         "b": {
-          "hi": "मृतकों को प्रायः गर्तों (गड्ढों) में दफ़नाया जाता था; कुछ कब्रों में मृद्भांड व आभूषण (जैसे शंख के छल्ले, जैस्पर मनके) मिले हैं, परंतु कुल मिलाकर हड़प्पावासी मृतकों के साथ बहुमूल्य वस्तुएँ दफ़नाने में विश्वास नहीं करते थे",
-          "en": "The dead were generally laid in pits; some graves contained pottery and ornaments (like shell rings and jasper beads), but on the whole Harappans did not believe in burying precious things with the dead"
+          "hi": "गर्तों में शवाधान; मृद्भांड व साधारण आभूषण, पर अत्यधिक धन नहीं",
+          "en": "Pit burials with pottery & modest ornaments, not lavish wealth"
         },
         "c": {
-          "hi": "हड़प्पा में विशाल पिरामिड बनाकर राजाओं को दफ़नाया जाता था",
-          "en": "Kings were buried inside massive stone pyramids"
+          "hi": "मिस्र के पिरामिडों जैसे विशाल शाही मकबरे",
+          "en": "Monumental stone pyramids built for rulers"
         },
         "d": {
-          "hi": "किसी भी कब्र में मिट्टी का कोई बर्तन नहीं मिला है",
-          "en": "No pottery has ever been found in any Harappan grave"
+          "hi": "किसी भी कब्र में मिट्टी के पात्र न मिलना",
+          "en": "Complete absence of pottery in all graves"
         }
       },
       "correct_option": "b",
@@ -445,20 +445,20 @@
       },
       "options": {
         "a": {
-          "hi": "एक प्रकार का प्राकृतिक संगमरमर जो हर घर में पाया जाता था",
-          "en": "A natural marble found in every household"
+          "hi": "हर घर में मिलने वाला प्राकृतिक संगमरमर",
+          "en": "Natural marble found in every household"
         },
         "b": {
-          "hi": "घिसी हुई रेत अथवा बालू तथा रंग और चिपचिपे पदार्थ के मिश्रण को पकाकर बनाया गया कृत्रिम पदार्थ; इसे बनाना कठिन था और इससे बने पात्र दुर्लभ होने के कारण कीमती माने जाते थे",
-          "en": "An artificial material made by firing ground sand or silica mixed with colour and gum; it was difficult to make and rare, hence considered precious"
+          "hi": "बालू, रंग व गोंद को पकाकर बना दुर्लभ कृत्रिम पदार्थ",
+          "en": "Rare fired silica-gum material valued as a luxury"
         },
         "c": {
-          "hi": "खेतों में उपयोग होने वाला एक साधारण मिट्टी का हल",
-          "en": "An ordinary clay plough used in farming"
+          "hi": "खेतों में जोताई के लिए बना साधारण हल",
+          "en": "Ordinary wooden plough used in farming"
         },
         "d": {
-          "hi": "पशुओं के चारे के लिए बनाई गई बड़ी नाँद",
-          "en": "A large trough used for feeding cattle"
+          "hi": "पशुओं को चारा खिलाने की बड़ी नाँद",
+          "en": "Large trough made for feeding livestock"
         }
       },
       "correct_option": "b",
@@ -487,16 +487,16 @@
           "en": "Mohenjodaro (125 hectares)"
         },
         "b": {
-          "hi": "चन्हूदड़ो (7 हेक्टेयर से भी कम)",
-          "en": "Chanhudaro (less than 7 hectares)"
+          "hi": "चन्हूदड़ो (7 हेक्टेयर से कम)",
+          "en": "Chanhudaro (under 7 hectares)"
         },
         "c": {
-          "hi": "राखीगढ़ी",
-          "en": "Rakhigarhi"
+          "hi": "राखीगढ़ी (हरियाणा)",
+          "en": "Rakhigarhi (Haryana)"
         },
         "d": {
-          "hi": "अमरी",
-          "en": "Amri"
+          "hi": "अमरी (सिंध)",
+          "en": "Amri (Sindh)"
         }
       },
       "correct_option": "b",
@@ -559,20 +559,20 @@
       },
       "options": {
         "a": {
-          "hi": "लाजवर्द मणि (Lapis lazuli) — शोरतुगई (अफ़ग़ानिस्तान); कार्निलियन — लोथल (गुजरात); सेलखड़ी — दक्षिणी राजस्थान व उत्तरी गुजरात; ताँबा — खेतड़ी (राजस्थान)",
-          "en": "Lapis lazuli — Shortughai (Afghanistan); Carnelian — Lothal (Gujarat); Steatite — South Rajasthan & North Gujarat; Copper — Khetri (Rajasthan)"
+          "hi": "लाजवर्द-शोरतुगई, कार्निलियन-लोथल, सेलखड़ी-राजस्थान/गुजरात, ताँबा-खेतड़ी",
+          "en": "Lapis-Shortughai, Carnelian-Lothal, Steatite-Raj/Guj, Copper-Khetri"
         },
         "b": {
-          "hi": "ताँबा — दक्षिण भारत; सोना — मोहनजोदड़ो",
-          "en": "Copper — South India; Gold — Mohenjodaro"
+          "hi": "ताँबा-दक्षिण भारत, सोना-मोहनजोदड़ो",
+          "en": "Copper-South India, Gold-Mohenjodaro"
         },
         "c": {
-          "hi": "शंख — हिमालय; लाजवर्द मणि — बालाकोट",
-          "en": "Shell — Himalayas; Lapis lazuli — Balakot"
+          "hi": "शंख-हिमालय, लाजवर्द-बालाकोट",
+          "en": "Shell-Himalayas, Lapis-Balakot"
         },
         "d": {
-          "hi": "सेलखड़ी — मेसोपोटामिया; सोना — कालीबंगन",
-          "en": "Steatite — Mesopotamia; Gold — Kalibangan"
+          "hi": "सेलखड़ी-मेसोपोटामिया, सोना-कालीबंगन",
+          "en": "Steatite-Mesopotamia, Gold-Kalibangan"
         }
       },
       "correct_option": "a",
@@ -609,8 +609,8 @@
           "en": "Greece, Rome, and Turkey"
         },
         "d": {
-          "hi": "दिलमुन (बहरीन द्वीप), मगन (ओमान) और मेलुहा (संभवतः हड़प्पा क्षेत्र)",
-          "en": "Dilmun (the island of Bahrain), Magan (Oman), and Meluhha (possibly the Harappan region)"
+          "hi": "दिलमुन (बहरीन), मगन (ओमान) और मेलुहा (हड़प्पा क्षेत्र)",
+          "en": "Dilmun (Bahrain), Magan (Oman), and Meluhha (Harappan region)"
         }
       },
       "correct_option": "d",
@@ -635,20 +635,20 @@
       },
       "options": {
         "a": {
-          "hi": "यह वर्णमाला पर आधारित थी और बाएँ से दाएँ लिखी जाती थी",
-          "en": "It was alphabetical and written strictly from left to right"
+          "hi": "वर्णमाला आधारित और बाएँ से दाएँ लिखी जाने वाली लिपि",
+          "en": "Alphabetical script written strictly left to right"
         },
         "b": {
-          "hi": "यह एक चित्रात्मक (Pictographic) लिपि थी जिसमें चिह्नों की संख्या लगभग 375 से 400 के बीच थी, इसे सामान्यतः दाएँ से बाएँ लिखा जाता था, और यह आज तक अपठित (Undeciphered) है",
-          "en": "It was a pictographic/logo-syllabic script with around 375 to 400 signs, generally written from right to left, and remains undeciphered to this day"
+          "hi": "लगभग 375–400 चिह्नों वाली अपठित लिपि, प्रायः दाएँ से बाएँ",
+          "en": "Undeciphered script (~375–400 signs), usually right to left"
         },
         "c": {
-          "hi": "यह देवनागरी लिपि की जननी थी और इसे पूरी तरह पढ़ा जा चुका है",
-          "en": "It was the direct ancestor of Devanagari and has been completely deciphered"
+          "hi": "देवनागरी की मूल लिपि, जो पूरी तरह पढ़ी जा चुकी है",
+          "en": "Direct source of Devanagari and completely deciphered"
         },
         "d": {
-          "hi": "इसमें केवल 26 अक्षर थे और लंबे महाकाव्य लिखे गए थे",
-          "en": "It contained only 26 letters and was used to write long epics"
+          "hi": "केवल 26 अक्षरों वाली लिपि जिसमें महाकाव्य लिखे गए",
+          "en": "26-letter script used to compose long epics"
         }
       },
       "correct_option": "b",
@@ -673,23 +673,23 @@
       },
       "options": {
         "a": {
-          "hi": "केवल लकड़ी के गोल टुकड़ों से",
-          "en": "Only round pieces of wood"
+          "hi": "केवल लकड़ी के गोल टुकड़ों के मानक",
+          "en": "Only round wooden tokens"
         },
         "b": {
-          "hi": "सीपियों और कौड़ियों की गिनती से",
-          "en": "By counting shells and cowries"
+          "hi": "सीपियों और कौड़ियों की गिनती",
+          "en": "Counting shells and cowries"
         },
         "c": {
-          "hi": "लोहे के षट्कोणीय बाट जिन पर राजा की मुहर अंकित थी",
-          "en": "Hexagonal iron weights stamped with the king's seal"
+          "hi": "शाही मुहर लगे लोहे के षट्कोणीय बाट",
+          "en": "Hexagonal iron weights bearing royal stamps"
         },
         "d": {
-          "hi": "चर्ट (Chert) नामक पत्थर से बने घनाकार (Cubical) बाट, जिन पर कोई निशान नहीं था; इनके निचले मानदंड द्विआधारी (1, 2, 4, 8, 16, 32... 12,800 तक) तथा ऊपरी मानदंड दशमलव प्रणाली का अनुसरण करते थे",
-          "en": "Cubical weights made of chert with no markings; lower denominations were binary (1, 2, 4, 8, 16, 32... up to 12,800) while higher denominations followed the decimal system"
+          "hi": "बिना निशान वाले चर्ट घनाकार बाट; द्विआधारी व दशमलव प्रणाली",
+          "en": "Unmarked cubical chert weights; binary & decimal scales"
         }
       },
-      "correct_option": "d",
+      "correct_option": "b",
       "hint": {
         "hi": "छोटे बाटों का प्रयोग संभवतः आभूषणों और मनकों को तौलने के लिए किया जाता था, और धातु से बने तराजू के पलड़े भी मिले हैं।",
         "en": "Smaller weights were likely used for weighing jewellery and beads, and metal scale-pans have also been found."
@@ -711,23 +711,23 @@
       },
       "options": {
         "a": {
-          "hi": "क्योंकि मूर्ति के नीचे संस्कृत में 'पुरोहित-राजा' लिखा हुआ था",
-          "en": "Because 'Priest-King' was inscribed in Sanskrit beneath the statue"
+          "hi": "मूर्ति के नीचे संस्कृत में नाम खुदा होने के कारण",
+          "en": "Because the title was carved in Sanskrit below it"
         },
         "b": {
-          "hi": "क्योंकि मूर्ति के हाथों में सोने का मुकुट और राजदंड था",
+          "hi": "मूर्ति के हाथ में सोने का मुकुट व राजदंड होने के कारण",
           "en": "Because the statue held a golden crown and sceptre"
         },
         "c": {
-          "hi": "क्योंकि पुरातत्वविद् मेसोपोटामिया के इतिहास और वहाँ के 'पुरोहित-राजाओं' से परिचित थे और उन्हें वैसी ही समानांतरता सिंधु क्षेत्र में दिखाई दी",
-          "en": "Because archaeologists were familiar with Mesopotamian history and its 'priest-kings' and found parallels in the Indus region"
+          "hi": "मेसोपोटामिया के 'पुरोहित-राजाओं' से समानांतरता के कारण",
+          "en": "Due to parallels with Mesopotamian 'priest-kings'"
         },
         "d": {
-          "hi": "क्योंकि यह मूर्ति एक भव्य मंदिर के गर्भगृह में मिली थी",
-          "en": "Because the statue was found inside the sanctum of a grand temple"
+          "hi": "मंदिर के गर्भगृह में मूर्ति मिलने के कारण",
+          "en": "Because it lay inside a grand temple sanctum"
         }
       },
-      "correct_option": "c",
+      "correct_option": "b",
       "hint": {
         "hi": "हड़प्पा समाज में शासकों की प्रकृति पर मतभेद हैं—कुछ पुरातत्वविद् मानते हैं कि कोई शासक नहीं था और सबकी स्थिति समान थी, जबकि कुछ कई राजाओं या एक राज्य की बात करते हैं।",
         "en": "Archaeologists hold differing views on Harappan governance—ranging from an egalitarian society with no rulers to multiple rulers or a single state."
@@ -749,23 +749,23 @@
       },
       "options": {
         "a": {
-          "hi": "दक्षिण भारत में नई हड़प्पा राजधानियों की स्थापना",
-          "en": "Establishment of new Harappan capitals in South India"
+          "hi": "दक्षिण भारत में नई हड़प्पा राजधानियों का बसना",
+          "en": "New Harappan capitals founded in South India"
         },
         "b": {
-          "hi": "विदेशी आक्रमणकारियों द्वारा सभी शहरों में लोहे के किले बनाना",
-          "en": "Construction of iron fortresses across all cities by foreign invaders"
+          "hi": "विदेशी हमलावरों द्वारा शहरों में लोहे के किले बनाना",
+          "en": "Foreign invaders building iron forts in cities"
         },
         "c": {
-          "hi": "समुद्री व्यापार का दस गुना बढ़ जाना और नई लिपि का आविष्कार",
-          "en": "A tenfold surge in maritime trade and invention of a new script"
+          "hi": "समुद्री व्यापार में दस गुना वृद्धि और नई लिपि का बनना",
+          "en": "Tenfold rise in sea trade and new script invention"
         },
         "d": {
-          "hi": "विशिष्ट पुरावस्तुओं (बाट, मुहरें, विशिष्ट मनके) का समाप्त होना, लेखन, लंबी दूरी के व्यापार व शिल्प विशेषज्ञता का लुप्त होना, और विशाल सार्वजनिक संरचनाओं का निर्माण बंद होकर ग्रामीण जीवन-शैली का उदय",
-          "en": "Disappearance of distinctive artefacts (weights, seals, special beads), loss of writing, long-distance trade and craft specialization, halt in large public structures, and shift to a rural way of life"
+          "hi": "विशिष्ट वस्तुओं, लेखन व व्यापार का लोप; ग्रामीण जीवन की वापसी",
+          "en": "Loss of seals, weights, script & trade; shift to rural life"
         }
       },
-      "correct_option": "d",
+      "correct_option": "a",
       "hint": {
         "hi": "इन परिवर्तनों के पीछे जलवायु परिवर्तन, वनों की कटाई, अत्यधिक बाढ़, नदियों का सूखना या मार्ग बदलना तथा भूमि का अत्यधिक उपयोग जैसे कारण प्रस्तावित किए गए हैं।",
         "en": "Proposed causes include climatic change, deforestation, excessive floods, shifting/drying of rivers, and overuse of the landscape."
@@ -795,7 +795,7 @@
           "en": "R.E.M. Wheeler"
         },
         "c": {
-          "hi": "अलेक्ज़ेंडर कनिंघम (Alexander Cunningham)",
+          "hi": "अलेक्ज़ेंडर कनिंघम",
           "en": "Alexander Cunningham"
         },
         "d": {
@@ -837,8 +837,8 @@
           "en": "S.N. Roy"
         },
         "d": {
-          "hi": "जॉन मार्शल (John Marshall), भारतीय पुरातत्व सर्वेक्षण के डायरेक्टर जनरल",
-          "en": "John Marshall, Director-General of the Archaeological Survey of India"
+          "hi": "जॉन मार्शल",
+          "en": "John Marshall"
         }
       },
       "correct_option": "d",
@@ -875,11 +875,11 @@
           "en": "François Bernier"
         },
         "d": {
-          "hi": "आर. ई. एम. व्हीलर (R.E.M. Wheeler)",
+          "hi": "आर. ई. एम. व्हीलर",
           "en": "R.E.M. Wheeler"
         }
       },
-      "correct_option": "d",
+      "correct_option": "a",
       "hint": {
         "hi": "वे एक पूर्व ब्रिगेडियर भी थे और उन्होंने पुरातत्व की पद्धति में सैन्य परिशुद्धता का समावेश किया।",
         "en": "A former army brigadier, he brought military precision to archaeological excavation methods."
@@ -901,20 +901,20 @@
       },
       "options": {
         "a": {
-          "hi": "विशाल स्नानागार में मिले सोने के सिक्के",
+          "hi": "विशाल स्नानागार में मिले स्वर्ण सिक्के",
           "en": "Gold coins found inside the Great Bath"
         },
         "b": {
-          "hi": "लोथल के बंदरगाह पर मिले जले हुए जहाज",
+          "hi": "लोथल के बंदरगाह पर मिले जले जहाज",
           "en": "Burnt ships found at Lothal's dockyard"
         },
         "c": {
-          "hi": "मोहनजोदड़ो की एक संकरी गली ('डेडमैन लेन') में मिले सोलह लोगों के अस्थि-पंजर और आभूषण, जहाँ व्यापक विनाश या युद्ध के कोई साक्ष्य नहीं मिले",
-          "en": "Sixteen skeletons with ornaments found in a narrow lane ('Deadman Lane') of Mohenjodaro, despite the absence of any evidence of widespread destruction or warfare"
+          "hi": "मोहनजोदड़ो की 'डेडमैन लेन' में मिले सोलह कंकाल",
+          "en": "Sixteen skeletons in Mohenjodaro's 'Deadman Lane'"
         },
         "d": {
           "hi": "धौलावीरा के जलाशयों में मिले लोहे के अस्त्र",
-          "en": "Iron weapons found inside Dholavira's reservoirs"
+          "en": "Iron weapons found in Dholavira's reservoirs"
         }
       },
       "correct_option": "c",
