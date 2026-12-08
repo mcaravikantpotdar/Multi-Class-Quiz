@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "domain_number": 3,
+    "part": 1,
+    "chapter_title": "Digital India and Telecom Infrastructure",
+    "domain_title": "Digital India and Telecom Infrastructure",
+    "chapter_title_hindi": "डिजिटल इंडिया और दूरसंचार अवसंरचना",
+    "domain_title_hindi": "डिजिटल इंडिया और दूरसंचार अवसंरचना",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 3 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Digital India Launch, Page 16] In which year was the flagship Digital India programme launched by the Government of India?",
+        "hi": "[विषय: डिजिटल इंडिया शुरुआत, पृष्ठ 16] भारत सरकार द्वारा प्रमुख डिजिटल इंडिया कार्यक्रम किस वर्ष शुरू किया गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "2014",
+          "hi": "2014"
+        },
+        "b": {
+          "en": "2015",
+          "hi": "2015"
+        },
+        "c": {
+          "en": "2018",
+          "hi": "2018"
+        },
+        "d": {
+          "en": "2020",
+          "hi": "2020"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember the flagship digital transformation initiative launched on 1 July 2015 with three key vision areas.",
+        "hi": "1 जुलाई 2015 को तीन प्रमुख विज़न क्षेत्रों के साथ शुरू की गई ऐतिहासिक डिजिटल परिवर्तन पहल को याद करें।"
+      },
+      "explanation": {
+        "en": "The Digital India programme was launched in 2015 with three key vision areas: digital infrastructure as a core utility, governance on demand, and digital empowerment.",
+        "hi": "डिजिटल इंडिया कार्यक्रम 2015 में तीन विजन क्षेत्रों: डिजिटल अवसंरचना, ऑन-डिमांड गवर्नेंस और नागरिकों के डिजिटल सशक्तिकरण के साथ शुरू किया गया।"
+      },
+      "key_takeaway": {
+        "en": "Digital India Launched = 2015",
+        "hi": "डिजिटल इंडिया कार्यक्रम 2015 में तीन विजन क्षेत्रों: डिजिटल अवसंरचना, ऑन-डिमांड गवर्नेंस और नागरिकों के डिजिटल सशक्तिकरण के साथ शुरू किया गया।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Optical Fibre Physics, Page 16] Which fundamental optical physical phenomenon allows light pulses to travel through an optical fibre core without escaping?",
+        "hi": "[विषय: ऑप्टिकल फाइबर भौतिकी, पृष्ठ 16] कौन सी मूलभूत प्रकाशिक घटना प्रकाश की किरणों को ऑप्टिकल फाइबर के भीतर से बाहर निकले बिना आगे बढ़ने देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Diffraction",
+          "hi": "प्रकाश का विवर्तन"
+        },
+        "b": {
+          "en": "Optical Dispersion",
+          "hi": "प्रकाश का विक्षेपण"
+        },
+        "c": {
+          "en": "Light Polarization",
+          "hi": "प्रकाश का ध्रुवीकरण"
+        },
+        "d": {
+          "en": "Total Internal Reflection",
+          "hi": "पूर्ण आंतरिक परावर्तन"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Recall the optical physics law where light strikes the core-cladding boundary at an angle greater than the critical angle.",
+        "hi": "प्रकाशिकी के उस भौतिक नियम को याद करें जहाँ प्रकाश कोर-क्लैडिंग सीमा पर क्रांतिक कोण (Critical Angle) से अधिक कोण पर टकराता है।"
+      },
+      "explanation": {
+        "en": "Light remains trapped inside the glass core due to Total Internal Reflection (TIR), as the core has a higher refractive index than the surrounding cladding.",
+        "hi": "ऑप्टिकल फाइबर के कोर में प्रकाश 'पूर्ण आंतरिक परावर्तन' (Total Internal Reflection) के कारण दीवारों से टकराकर बिना बाहर निकले आगे बढ़ता है।"
+      },
+      "key_takeaway": {
+        "en": "OFC Principle = Total Internal Reflection (TIR)",
+        "hi": "ऑप्टिकल फाइबर के कोर में प्रकाश 'पूर्ण आंतरिक परावर्तन' (Total Internal Reflection) के कारण दीवारों से टकराकर बिना बाहर निकले आगे बढ़ता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Submarine Cables, Page 16] Approximately what percentage of India's international internet and data traffic is carried by undersea submarine optical fibre cables?",
+        "hi": "[विषय: सबमरीन केबल्स, पृष्ठ 16] भारत के अंतरराष्ट्रीय इंटरनेट और डेटा ट्रैफिक का लगभग कितना प्रतिशत समुद्र के नीचे बिछी सबमरीन केबलों द्वारा ले जाया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Around 25%",
+          "hi": "लगभग 25%"
+        },
+        "b": {
+          "en": "Over 95%",
+          "hi": "95% से अधिक"
+        },
+        "c": {
+          "en": "Around 50%",
+          "hi": "लगभग 50%"
+        },
+        "d": {
+          "en": "Less than 10%",
+          "hi": "10% से कम"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "While satellites handle specialized remote links, the vast overwhelming majority of transcontinental internet data rides through undersea optical glass.",
+        "hi": "हालांकि उपग्रह दूरदराज के संपर्कों को संभालते हैं, लेकिन अंतरमहाद्वीपीय इंटरनेट डेटा का 95% से अधिक हिस्सा समुद्र के नीचे बिछी फाइबर केबलों से गुजरता है।"
+      },
+      "explanation": {
+        "en": "Submarine cables carry over 95% of India's international data and voice traffic; only a tiny fraction travels via satellite.",
+        "hi": "भारत के अंतरराष्ट्रीय डेटा ट्रैफिक का 95% से अधिक हिस्सा समुद्र के नीचे बिछी ऑप्टिकल फाइबर केबलों के जरिए जाता है, सैटेलाइट से नहीं।"
+      },
+      "key_takeaway": {
+        "en": "Submarine Cables Carry = Over 95% of International Data",
+        "hi": "भारत के अंतरराष्ट्रीय डेटा ट्रैफिक का 95% से अधिक हिस्सा समुद्र के नीचे बिछी ऑप्टिकल फाइबर केबलों के जरिए जाता है, सैटेलाइट से नहीं।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: Cable Landing Stations, Page 16] Which Indian coastal city serves as the country's primary and largest submarine cable landing hub?",
+        "hi": "[विषय: केबल लैंडिंग स्टेशन, पृष्ठ 16] कौन सा भारतीय तटीय शहर देश का प्राथमिक और सबसे बड़ा सबमरीन केबल लैंडिंग हब है?"
+      },
+      "options": {
+        "a": {
+          "en": "Kolkata",
+          "hi": "कोलकाता"
+        },
+        "b": {
+          "en": "Mumbai",
+          "hi": "मुंबई"
+        },
+        "c": {
+          "en": "Kochi",
+          "hi": "कोच्चि"
+        },
+        "d": {
+          "en": "Goa",
+          "hi": "गोवा"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for India's financial capital on the Arabian Sea, home to the largest cluster of international submarine Cable Landing Stations.",
+        "hi": "अरब सागर के तट पर स्थित भारत की वित्तीय राजधानी को देखें, जहाँ अंतरराष्ट्रीय सबमरीन केबल लैंडिंग स्टेशनों का सबसे बड़ा केंद्र है।"
+      },
+      "explanation": {
+        "en": "Mumbai is India's principal international cable landing hub, followed by Chennai, Kochi, Tuticorin, and Thiruvananthapuram.",
+        "hi": "मुंबई भारत का मुख्य और सबसे बड़ा अंतरराष्ट्रीय सबमरीन केबल लैंडिंग स्टेशन हब है।"
+      },
+      "key_takeaway": {
+        "en": "Main Submarine Cable Hub = Mumbai",
+        "hi": "मुंबई भारत का मुख्य और सबसे बड़ा अंतरराष्ट्रीय सबमरीन केबल लैंडिंग स्टेशन हब है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Backhaul Infrastructure, Page 16] What is the telecom link connecting a mobile cell tower back to the core switching network called?",
+        "hi": "[विषय: बैकहॉल अवसंरचना, पृष्ठ 16] मोबाइल सेल टावर को मुख्य कोर नेटवर्क से जोड़ने वाले ट्रांसमिशन लिंक को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Backhaul",
+          "hi": "बैकहॉल"
+        },
+        "b": {
+          "en": "Radio Access Network (RAN)",
+          "hi": "रेडियो एक्सेस नेटवर्क"
+        },
+        "c": {
+          "en": "Local Loop",
+          "hi": "लोकल लूप"
+        },
+        "d": {
+          "en": "Downlink",
+          "hi": "डाउनलिंक"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of the structural transport artery that carries aggregated traffic from the edge cell site back into the core backbone network.",
+        "hi": "उस परिवहन कड़ी के बारे में सोचें जो सेल टावर से एकत्र किए गए डेटा को मुख्य कोर नेटवर्क में वापस ले जाती है।"
+      },
+      "explanation": {
+        "en": "Backhaul connects cell towers to the core network using high-capacity optical fibre or point-to-point microwave radio links.",
+        "hi": "बैकहॉल (Backhaul) वह कड़ी है जो मोबाइल टावर को मुख्य कोर नेटवर्क और इंटरनेट से जोड़ती है (फाइबर या माइक्रोवेव द्वारा)।"
+      },
+      "key_takeaway": {
+        "en": "Tower to Core Link = Backhaul (OFC or Microwave)",
+        "hi": "बैकहॉल (Backhaul) वह कड़ी है जो मोबाइल टावर को मुख्य कोर नेटवर्क और इंटरनेट से जोड़ती है (फाइबर या माइक्रोवेव द्वारा)।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: IP Addressing, Page 16] How many bits are used in an IPv4 address and an IPv6 address, respectively?",
+        "hi": "[विषय: आईपी एड्रेसिंग, पृष्ठ 16] क्रमशः एक IPv4 पते और एक IPv6 पते में कितने बिट्स का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "32 bits and 128 bits",
+          "hi": "32 बिट और 128 बिट"
+        },
+        "b": {
+          "en": "16 bits and 64 bits",
+          "hi": "16 बिट और 64 बिट"
+        },
+        "c": {
+          "en": "64 bits and 256 bits",
+          "hi": "64 बिट और 256 बिट"
+        },
+        "d": {
+          "en": "8 bits and 32 bits",
+          "hi": "8 बिट और 32 बिट"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Contrast the older 32-bit dotted-decimal scheme with the modern 128-bit hexadecimal addressing format designed to connect trillions of IoT nodes.",
+        "hi": "पुराने 32-बिट डॉटेड-दशमलव प्रारूप की तुलना आधुनिक 128-बिट हेक्साडेसिमल प्रारूप से करें जो खरबों IoT उपकरणों को जोड़ने के लिए बना है।"
+      },
+      "explanation": {
+        "en": "An IPv4 address has 32 bits (yielding ~4.3 billion addresses), while an IPv6 address has 128 bits, providing virtually limitless addresses for IoT.",
+        "hi": "IPv4 में 32 बिट्स होते हैं, जबकि IPv6 में 128 बिट्स होते हैं।"
+      },
+      "key_takeaway": {
+        "en": "IP Address Lengths = IPv4 is 32-bit | IPv6 is 128-bit",
+        "hi": "IPv4 में 32 बिट्स होते हैं, जबकि IPv6 में 128 बिट्स होते हैं।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: DNS Role, Page 16] Which system translates human-friendly domain names (like dot.gov.in) into machine-readable IP addresses?",
+        "hi": "[विषय: DNS की भूमिका, पृष्ठ 16] कौन सी प्रणाली आसान डोमेन नामों (जैसे dot.gov.in) को मशीनों द्वारा समझे जाने वाले आईपी पते में बदलती है?"
+      },
+      "options": {
+        "a": {
+          "en": "DNS (Domain Name System)",
+          "hi": "DNS (Domain Name System)"
+        },
+        "b": {
+          "en": "DHCP",
+          "hi": "DHCP"
+        },
+        "c": {
+          "en": "NAT",
+          "hi": "NAT"
+        },
+        "d": {
+          "en": "SIP",
+          "hi": "SIP"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of the internet's global automated 'phonebook' that looks up IP addresses for easy alphabetic web domains.",
+        "hi": "इंटरनेट की उस वैश्विक 'फोनबुक' के बारे में सोचें जो याद रखने में आसान वेब नामों को संख्यात्मक IP पतों में बदलती है।"
+      },
+      "explanation": {
+        "en": "The Domain Name System (DNS) functions as the internet's phonebook, mapping alphabetical domain names to numerical IP addresses.",
+        "hi": "डोमेन नेम सिस्टम (DNS) डोमेन नामों को संबंधित कंप्यूटर आईपी पते में परिवर्तित करता है।"
+      },
+      "key_takeaway": {
+        "en": "Domain Names to IP = DNS (Domain Name System)",
+        "hi": "डोमेन नेम सिस्टम (DNS) डोमेन नामों को संबंधित कंप्यूटर आईपी पते में परिवर्तित करता है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: DHCP, Page 16] Which network protocol automatically assigns IP addresses to devices when they connect to a local network?",
+        "hi": "[विषय: DHCP प्रोटोकॉल, पृष्ठ 16] जब कोई उपकरण स्थानीय नेटवर्क से जुड़ता है तो उसे स्वचालित रूप से आईपी पता कौन सा प्रोटोकॉल आवंटित करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "FTP",
+          "hi": "FTP"
+        },
+        "b": {
+          "en": "HTTP",
+          "hi": "HTTP"
+        },
+        "c": {
+          "en": "DHCP (Dynamic Host Configuration Protocol)",
+          "hi": "DHCP (Dynamic Host Configuration Protocol)"
+        },
+        "d": {
+          "en": "SMTP",
+          "hi": "SMTP"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the protocol responsible for 'dynamically configuring' host parameters and leasing IP addresses when you join Wi-Fi.",
+        "hi": "वाई-फाई से जुड़ने पर होस्ट पैरामीटर को गतिशील रूप से कॉन्फ़िगर करने और IP पते आवंटित करने वाले प्रोटोकॉल को देखें।"
+      },
+      "explanation": {
+        "en": "DHCP (Dynamic Host Configuration Protocol) automatically allocates and configures IP addresses on network devices.",
+        "hi": "DHCP प्रोटोकॉल नेटवर्क से जुड़ने वाले फोन और कंप्यूटर को अपने आप नया आईपी एड्रेस देता है।"
+      },
+      "key_takeaway": {
+        "en": "Auto-Assign IP = DHCP (Dynamic Host Configuration Protocol)",
+        "hi": "DHCP प्रोटोकॉल नेटवर्क से जुड़ने वाले फोन और कंप्यूटर को अपने आप नया आईपी एड्रेस देता है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Bits vs Bytes, Page 16] If a broadband connection has a download speed of 100 Mbps (megabits per second), what is the maximum theoretical file download rate in MB/s (megabytes per second)?",
+        "hi": "[विषय: बिट्स बनाम बाइट्स, पृष्ठ 16] यदि किसी ब्रॉडबैंड कनेक्शन की गति 100 Mbps (मेगाबिट्स प्रति सेकंड) है, तो सैद्धांतिक फाइल डाउनलोड गति कितने MB/s (मेगाबाइट्स प्रति सेकंड) होगी?"
+      },
+      "options": {
+        "a": {
+          "en": "100 MB/s",
+          "hi": "100 MB/s"
+        },
+        "b": {
+          "en": "50 MB/s",
+          "hi": "50 MB/s"
+        },
+        "c": {
+          "en": "12.5 MB/s",
+          "hi": "12.5 MB/s"
+        },
+        "d": {
+          "en": "8 MB/s",
+          "hi": "8 MB/s"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Remember that data storage files are measured in Bytes, where 1 Byte equals exactly 8 bits of network transmission speed.",
+        "hi": "याद रखें कि डेटा स्टोरेज फाइलें बाइट्स में मापी जाती हैं, जहाँ 1 बाइट नेटवर्क ट्रांसमिशन गति के ठीक 8 बिट्स के बराबर होता है।"
+      },
+      "explanation": {
+        "en": "Since 1 byte equals 8 bits, 100 Mbps divided by 8 equals 12.5 Megabytes per second (MB/s).",
+        "hi": "1 बाइट में 8 बिट्स होते हैं, इसलिए 100 Mbps को 8 से भाग देने पर 12.5 मेगाबाइट प्रति सेकंड (MB/s) प्राप्त होता है।"
+      },
+      "key_takeaway": {
+        "en": "100 Mbps ÷ 8 = 12.5 MB/s (1 Byte = 8 bits)",
+        "hi": "1 बाइट में 8 बिट्स होते हैं, इसलिए 100 Mbps को 8 से भाग देने पर 12.5 मेगाबाइट प्रति सेकंड (MB/s) प्राप्त होता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: GatiShakti Sanchar, Page 16] What is the single-window online portal launched by DoT for rapid Right of Way (RoW) clearances for telecom infrastructure?",
+        "hi": "[विषय: गतिशक्ति संचार, पृष्ठ 16] दूरसंचार अवसंरचना के लिए राइट ऑफ वे (RoW) मंजूरियों को सुगम बनाने हेतु DoT द्वारा शुरू किया गया सिंगल-विंडो पोर्टल कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Tarang Sanchar",
+          "hi": "तरंग संचार"
+        },
+        "b": {
+          "en": "Chakshu",
+          "hi": "चक्षु"
+        },
+        "c": {
+          "en": "GatiShakti Sanchar",
+          "hi": "गतिशक्ति संचार"
+        },
+        "d": {
+          "en": "Sanchar Mitra",
+          "hi": "संचार मित्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the integrated PM GatiShakti portal specifically dedicated to 'Sanchar' (communications) Right of Way approvals.",
+        "hi": "विशेष रूप से राइट ऑफ वे (RoW) स्वीकृतियों के लिए समर्पित पीएम गतिशक्ति 'संचार' पोर्टल को देखें।"
+      },
+      "explanation": {
+        "en": "The GatiShakti Sanchar portal serves as a unified single-window platform for obtaining Right of Way (RoW) approvals for optical fibre and telecom towers.",
+        "hi": "गतिशक्ति संचार पोर्टल (GatiShakti Sanchar) ऑप्टिकल फाइबर बिछाने और टावर लगाने की ऑनलाइन सिंगल-विंडो मंजूरी प्रदान करता है।"
+      },
+      "key_takeaway": {
+        "en": "Single Window for RoW = GatiShakti Sanchar Portal",
+        "hi": "गतिशक्ति संचार पोर्टल (GatiShakti Sanchar) ऑप्टिकल फाइबर बिछाने और टावर लगाने की ऑनलाइन सिंगल-विंडो मंजूरी प्रदान करता है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: NBM 2.0 Targets, Page 16] Under National Broadband Mission (NBM 2.0), what is the national average fixed-broadband download speed target set for 2030?",
+        "hi": "[विषय: NBM 2.0 लक्ष्य, पृष्ठ 16] राष्ट्रीय ब्रॉडबैंड मिशन (NBM 2.0) के तहत 2030 तक राष्ट्रीय औसत फिक्स्ड-ब्रॉडबैंड डाउनलोड गति का क्या लक्ष्य रखा गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "At least 100 Mbps",
+          "hi": "कम से कम 100 Mbps"
+        },
+        "b": {
+          "en": "At least 10 Mbps",
+          "hi": "कम से कम 10 Mbps"
+        },
+        "c": {
+          "en": "At least 1 Gbps",
+          "hi": "कम से कम 1 Gbps"
+        },
+        "d": {
+          "en": "At least 2 Mbps",
+          "hi": "कम से कम 2 Mbps"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Under National Broadband Mission 2.0, the nationwide broadband speed benchmark is aligned with the baseline triple-digit megabit target.",
+        "hi": "राष्ट्रीय ब्रॉडबैंड मिशन 2.0 के तहत राष्ट्रव्यापी ब्रॉडबैंड गति का लक्ष्य तीन अंकों वाले 100 Mbps के आंकड़े पर निर्धारित है।"
+      },
+      "explanation": {
+        "en": "NBM 2.0 targets a national average fixed-broadband download speed of at least 100 Mbps by the year 2030.",
+        "hi": "NBM 2.0 ने वर्ष 2030 तक राष्ट्रीय स्तर पर औसत फिक्स्ड ब्रॉडबैंड स्पीड कम से कम 100 Mbps पहुंचाने का लक्ष्य तय किया है।"
+      },
+      "key_takeaway": {
+        "en": "NBM 2.0 Speed Target by 2030 = At least 100 Mbps",
+        "hi": "NBM 2.0 ने वर्ष 2030 तक राष्ट्रीय स्तर पर औसत फिक्स्ड ब्रॉडबैंड स्पीड कम से कम 100 Mbps पहुंचाने का लक्ष्य तय किया है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Green Telecom, Page 16] Under NBM 2.0, what percentage of mobile towers are targeted to be powered by sustainable/green energy by 2030?",
+        "hi": "[विषय: हरित दूरसंचार, पृष्ठ 16] NBM 2.0 के अंतर्गत 2030 तक कितने प्रतिशत मोबाइल टावरों को सौर या हरित ऊर्जा से संचालित करने का लक्ष्य है?"
+      },
+      "options": {
+        "a": {
+          "en": "10%",
+          "hi": "10%"
+        },
+        "b": {
+          "en": "30%",
+          "hi": "30%"
+        },
+        "c": {
+          "en": "75%",
+          "hi": "75%"
+        },
+        "d": {
+          "en": "100%",
+          "hi": "100%"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the round percentage representing nearly one-third of India's mobile tower fleet targeted for clean renewable energy by 2030.",
+        "hi": "2030 तक स्वच्छ ऊर्जा से संचालित करने के लिए लक्षित लगभग एक-तिहाई (30%) मोबाइल टावरों के प्रतिशत को देखें।"
+      },
+      "explanation": {
+        "en": "NBM 2.0 sets a target for 30% of mobile towers across India to be powered by sustainable/renewable energy sources by 2030.",
+        "hi": "NBM 2.0 के तहत 2030 तक 30% मोबाइल टावरों को पर्यावरण अनुकूल नवीकरणीय ऊर्जा से संचालित करने का लक्ष्य है।"
+      },
+      "key_takeaway": {
+        "en": "Green Towers Target by 2030 = 30% (NBM 2.0)",
+        "hi": "NBM 2.0 के तहत 2030 तक 30% मोबाइल टावरों को पर्यावरण अनुकूल नवीकरणीय ऊर्जा से संचालित करने का लक्ष्य है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: CDN Role, Page 16] What does a Content Delivery Network (CDN) do to accelerate website loading speeds for users?",
+        "hi": "[विषय: CDN की भूमिका, पृष्ठ 16] उपयोगकर्ताओं के लिए वेबसाइट खोलने की गति तेज करने के लिए कंटेंट डिलीवरी नेटवर्क (CDN) क्या करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Increases screen refresh rate",
+          "hi": "स्क्रीन का रिफ्रेश रेट बढ़ाता है"
+        },
+        "b": {
+          "en": "Converts web pages into audio",
+          "hi": "वेब पेज को ऑडियो में बदलता है"
+        },
+        "c": {
+          "en": "Caches copies of content on edge servers geographically closer to users",
+          "hi": "भौगोलिक रूप से उपयोगकर्ताओं के करीब स्थित सर्वरों पर सामग्री को स्टोर रखता है"
+        },
+        "d": {
+          "en": "Eliminates the need for IP addresses",
+          "hi": "आईपी पते की आवश्यकता खत्म कर देता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Rather than fetching media from an origin server on another continent, this network caches copies on edge servers geographically near the user.",
+        "hi": "दूसरे महाद्वीप के सर्वर से डेटा लाने के बजाय, यह नेटवर्क उपयोगकर्ता के निकटतम एज सर्वर पर सामग्री की प्रतियां कैश करता है।"
+      },
+      "explanation": {
+        "en": "A CDN caches web content across distributed servers near end-users, drastically lowering latency and page load times.",
+        "hi": "CDN उपयोगकर्ताओं के निकटतम सर्वरों पर डेटा की प्रतियां सहेजता है, जिससे दूरी और लेटेंसी घटती है और वेबसाइट तुरंत खुलती है।"
+      },
+      "key_takeaway": {
+        "en": "CDN = Caches web content closer to users to reduce latency",
+        "hi": "CDN उपयोगकर्ताओं के निकटतम सर्वरों पर डेटा की प्रतियां सहेजता है, जिससे दूरी और लेटेंसी घटती है और वेबसाइट तुरंत खुलती है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: GPON, Page 16] Which optical technology standard is widely deployed in BharatNet to deliver Gigabit speeds over passive optical fibre?",
+        "hi": "[विषय: GPON मानक, पृष्ठ 16] भारतनेट में पैसिव ऑप्टिकल फाइबर पर गीगाबिट स्पीड प्रदान करने के लिए कौन सा मानक व्यापक रूप से उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "V.90 Modem",
+          "hi": "V.90 Modem"
+        },
+        "b": {
+          "en": "ADSL",
+          "hi": "ADSL"
+        },
+        "c": {
+          "en": "Dial-up",
+          "hi": "Dial-up"
+        },
+        "d": {
+          "en": "GPON (Gigabit Passive Optical Network)",
+          "hi": "GPON (Gigabit Passive Optical Network)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the passive optical distribution architecture standard capable of delivering gigabit speeds using optical splitters without active electronics.",
+        "hi": "सक्रिय इलेक्ट्रॉनिक्स के बिना ऑप्टिकल स्प्लिटर्स का उपयोग करके गीगाबिट गति देने वाले 'गीगाबिट पैसिव ऑप्टिकल नेटवर्क' मानक को देखें।"
+      },
+      "explanation": {
+        "en": "GPON (Gigabit Passive Optical Network) uses point-to-multipoint passive optical splitters to provide cost-effective broadband across villages.",
+        "hi": "GPON (गीगाबिट पैसिव ऑप्टिकल नेटवर्क) भारतनेट में फाइबर पर हाई-स्पीड ब्रॉडबैंड देने की मुख्य तकनीक है।"
+      },
+      "key_takeaway": {
+        "en": "Fibre Broadband Standard = GPON (Gigabit Passive Optical Network)",
+        "hi": "GPON (गीगाबिट पैसिव ऑप्टिकल नेटवर्क) भारतनेट में फाइबर पर हाई-स्पीड ब्रॉडबैंड देने की मुख्य तकनीक है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: TCP Protocol, Page 16] Which protocol delivers reliable, ordered, and error-checked data packet delivery across IP networks?",
+        "hi": "[विषय: TCP प्रोटोकॉल, पृष्ठ 16] आईपी नेटवर्क पर विश्वसनीय, क्रमबद्ध और त्रुटि-रहित डेटा पैकेट डिलीवरी कौन सा प्रोटोकॉल प्रदान करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "TCP (Transmission Control Protocol)",
+          "hi": "TCP (Transmission Control Protocol)"
+        },
+        "b": {
+          "en": "UDP",
+          "hi": "UDP"
+        },
+        "c": {
+          "en": "ICMP",
+          "hi": "ICMP"
+        },
+        "d": {
+          "en": "ARP",
+          "hi": "ARP"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Unlike connectionless UDP, this transmission control protocol establishes a 3-way handshake to guarantee in-order delivery and resend lost packets.",
+        "hi": "कनेक्शन रहित UDP के विपरीत, यह ट्रांसमिशन कंट्रोल प्रोटोकॉल पैकेट की गारंटीकृत और व्यवस्थित डिलीवरी सुनिश्चित करने के लिए 3-वे हैंडशेक करता है।"
+      },
+      "explanation": {
+        "en": "TCP (Transmission Control Protocol) is connection-oriented and ensures all packets arrive sequentially and without data loss.",
+        "hi": "TCP (ट्रांसमिशन कंट्रोल प्रोटोकॉल) इंटरनेट पर डेटा पैकेटों की सटीक, क्रमबद्ध और सुरक्षित डिलीवरी सुनिश्चित करता है।"
+      },
+      "key_takeaway": {
+        "en": "Reliable Connection-Oriented Delivery = TCP",
+        "hi": "TCP (ट्रांसमिशन कंट्रोल प्रोटोकॉल) इंटरनेट पर डेटा पैकेटों की सटीक, क्रमबद्ध और सुरक्षित डिलीवरी सुनिश्चित करता है।"
+      }
+    }
+  ]
+}

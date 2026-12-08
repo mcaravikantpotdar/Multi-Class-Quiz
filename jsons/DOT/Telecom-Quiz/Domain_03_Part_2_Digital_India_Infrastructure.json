@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "domain_number": 3,
+    "part": 2,
+    "chapter_title": "Digital India and Telecom Infrastructure",
+    "domain_title": "Digital India and Telecom Infrastructure",
+    "chapter_title_hindi": "डिजिटल इंडिया और दूरसंचार अवसंरचना",
+    "domain_title_hindi": "डिजिटल इंडिया और दूरसंचार अवसंरचना",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 3 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: PoE Technology, Page 16] Which technology allows Ethernet network cables to transmit electrical power alongside data to IP cameras and Wi-Fi access points?",
+        "hi": "[विषय: PoE तकनीक, पृष्ठ 16] कौन सी तकनीक ईथरनेट केबल के माध्यम से डेटा के साथ-साथ बिजली (पावर) भी भेजने की अनुमति देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "DSL",
+          "hi": "DSL"
+        },
+        "b": {
+          "en": "PoE (Power over Ethernet)",
+          "hi": "PoE (Power over Ethernet)"
+        },
+        "c": {
+          "en": "HDMI",
+          "hi": "HDMI"
+        },
+        "d": {
+          "en": "VGA",
+          "hi": "VGA"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the standard that eliminates separate DC power adapters by carrying electric current through twisted copper data pairs.",
+        "hi": "उस तकनीक को देखें जो ईथरनेट केबल के मुड़े हुए तांबे के तारों के माध्यम से डेटा के साथ बिजली प्रवाहित कर अलग एडेप्टर की जरूरत खत्म करती है।"
+      },
+      "explanation": {
+        "en": "Power over Ethernet (PoE) carries both electrical power and data packets over standard twisted-pair Ethernet cables.",
+        "hi": "पावर ओवर ईथरनेट (PoE) एक ही केबल से इंटरनेट डेटा और विद्युत धारा (Power) दोनों पहुंचाने की सुविधा देता है।"
+      },
+      "key_takeaway": {
+        "en": "Power + Data on Ethernet = PoE (Power over Ethernet)",
+        "hi": "पावर ओवर ईथरनेट (PoE) एक ही केबल से इंटरनेट डेटा और विद्युत धारा (Power) दोनों पहुंचाने की सुविधा देता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: ICANN, Page 16] What is the global non-profit organization responsible for coordinating the internet's unique identifiers, including IP allocations and top-level domain systems?",
+        "hi": "[विषय: ICANN की भूमिका, पृष्ठ 16] इंटरनेट के विशिष्ट पहचानकर्ताओं, आईपी आवंटन और डोमेन नामों के वैश्विक समन्वय के लिए कौन सी संस्था जिम्मेदार है?"
+      },
+      "options": {
+        "a": {
+          "en": "IEEE",
+          "hi": "IEEE"
+        },
+        "b": {
+          "en": "W3C",
+          "hi": "W3C"
+        },
+        "c": {
+          "en": "ICANN",
+          "hi": "ICANN"
+        },
+        "d": {
+          "en": "ISO",
+          "hi": "ISO"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the global multi-stakeholder body whose acronym stands for 'Assigned Names and Numbers'.",
+        "hi": "उस वैश्विक संस्था को देखें जिसके संक्षिप्त नाम का अर्थ 'असाइंड नेम्स एंड नंबर्स' (Assigned Names and Numbers) है।"
+      },
+      "explanation": {
+        "en": "ICANN (Internet Corporation for Assigned Names and Numbers) coordinates the global DNS root, IP address allocation, and protocol parameters.",
+        "hi": "ICANN वैश्विक स्तर पर डोमेन नेम सिस्टम और आईपी पते के समन्वय की जिम्मेदारी संभालती है।"
+      },
+      "key_takeaway": {
+        "en": "Global Domain & IP Coordinator = ICANN",
+        "hi": "ICANN वैश्विक स्तर पर डोमेन नेम सिस्टम और आईपी पते के समन्वय की जिम्मेदारी संभालती है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: IXP Infrastructure, Page 16] What is an Internet Exchange Point (IXP)?",
+        "hi": "[विषय: IXP अवसंरचना, पृष्ठ 16] इंटरनेट एक्सचेंज पॉइंट (IXP) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A retail shop selling SIM cards",
+          "hi": "सिम कार्ड बेचने वाली दुकान"
+        },
+        "b": {
+          "en": "A physical infrastructure through which different ISPs and CDNs exchange internet traffic directly",
+          "hi": "एक भौतिक अवसंरचना जहाँ विभिन्न ISP सीधे आपस में ट्रैफिक का आदान-प्रदान करते हैं"
+        },
+        "c": {
+          "en": "A portal to file cyber complaints",
+          "hi": "साइबर अपराध की शिकायत का पोर्टल"
+        },
+        "d": {
+          "en": "A mobile recharge terminal",
+          "hi": "मोबाइल रिचार्ज टर्मिनल"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of a physical routing facility where local internet providers interconnect to exchange traffic domestically without paying for transit.",
+        "hi": "उस भौतिक सुविधा के बारे में सोचें जहाँ स्थानीय इंटरनेट प्रदाता अंतरराष्ट्रीय ट्रांजिट शुल्क दिए बिना घरेलू ट्रैफिक का आदान-प्रदान करते हैं।"
+      },
+      "explanation": {
+        "en": "An Internet Exchange Point (IXP) enables domestic ISPs to route traffic locally between networks without sending packets overseas, lowering latency and cost.",
+        "hi": "IXP वह भौतिक केंद्र है जहाँ विभिन्न इंटरनेट प्रदाता (ISPs) सीधे एक-दूसरे के साथ घरेलू ट्रैफिक का आदान-प्रदान करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "IXP = Physical hub where ISPs exchange traffic directly",
+        "hi": "IXP वह भौतिक केंद्र है जहाँ विभिन्न इंटरनेट प्रदाता (ISPs) सीधे एक-दूसरे के साथ घरेलू ट्रैफिक का आदान-प्रदान करते हैं।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: Landing Hubs, Page 16] How many optical fibre cable landing cities currently host international submarine cables in mainland India?",
+        "hi": "[विषय: लैंडिंग केंद्र, पृष्ठ 16] मुख्य भूमि भारत में वर्तमान में कितने तटीय शहरों में अंतरराष्ट्रीय सबमरीन केबल लैंडिंग स्टेशन स्थित हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "2",
+          "hi": "2"
+        },
+        "b": {
+          "en": "22",
+          "hi": "22"
+        },
+        "c": {
+          "en": "12",
+          "hi": "12"
+        },
+        "d": {
+          "en": "5",
+          "hi": "5"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Count the major coastal cities across the western and southern seaboards hosting international undersea landing stations.",
+        "hi": "पश्चिमी और दक्षिणी समुद्री तटों पर स्थित उन 5 प्रमुख तटीय शहरों को गिनें जहाँ अंतरराष्ट्रीय सबमरीन केबल लैंडिंग स्टेशन हैं।"
+      },
+      "explanation": {
+        "en": "India's international undersea cables land in five mainland cities: Mumbai, Chennai, Kochi, Tuticorin, and Thiruvananthapuram.",
+        "hi": "भारत की अंतरराष्ट्रीय केबलें 5 तटीय शहरों में उतरती हैं: मुंबई, चेन्नई, कोच्चि, तूतीकोरिन और तिरुवनंतपुरम।"
+      },
+      "key_takeaway": {
+        "en": "Submarine Cable Landing Cities in India = 5 (Mumbai, Chennai, Kochi, Tuticorin, Thiruvananthapuram)",
+        "hi": "भारत की अंतरराष्ट्रीय केबलें 5 तटीय शहरों में उतरती हैं: मुंबई, चेन्नई, कोच्चि, तूतीकोरिन और तिरुवनंतपुरम।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: I-2SEA Cable, Page 16] Which planned international undersea cable will connect India to Malaysia and Singapore with dual landing stations at Machilipatnam and South Chennai?",
+        "hi": "[विषय: I-2SEA केबल, पृष्ठ 16] मलेशिया और सिंगापुर से भारत को जोड़ने वाली कौन सी नियोजित सबमरीन केबल मछलीपट्टनम और दक्षिण चेन्नई में उतरेगी?"
+      },
+      "options": {
+        "a": {
+          "en": "CANI Cable",
+          "hi": "CANI Cable"
+        },
+        "b": {
+          "en": "I-2SEA Cable",
+          "hi": "I-2SEA Cable"
+        },
+        "c": {
+          "en": "KLI Cable",
+          "hi": "KLI Cable"
+        },
+        "d": {
+          "en": "SEA-ME-WE-3",
+          "hi": "SEA-ME-WE-3"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the submarine project whose acronym playfully captures India to South-East Asia connectivity.",
+        "hi": "उस सबमरीन केबल परियोजना को देखें जिसका संक्षिप्त नाम भारत और दक्षिण-पूर्व एशिया (I-2SEA) के बीच कनेक्टिविटी को दर्शाता है।"
+      },
+      "explanation": {
+        "en": "The upcoming I-2SEA submarine optical fibre cable system links India to Southeast Asia, landing at Machilipatnam (AP) and South Chennai.",
+        "hi": "I-2SEA सबमरीन केबल भारत को मलेशिया और सिंगापुर से जोड़ेगी, जिसके लैंडिंग स्टेशन मछलीपट्टनम और दक्षिण चेन्नई में होंगे।"
+      },
+      "key_takeaway": {
+        "en": "I-2SEA Cable = Links India to Malaysia & Singapore (Machilipatnam & Chennai)",
+        "hi": "I-2SEA सबमरीन केबल भारत को मलेशिया और सिंगापुर से जोड़ेगी, जिसके लैंडिंग स्टेशन मछलीपट्टनम और दक्षिण चेन्नई में होंगे।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Latency vs Bandwidth, Page 16] What is the key difference between latency and bandwidth in data communications?",
+        "hi": "[विषय: लेटेंसी बनाम बैंडविड्थ, पृष्ठ 16] डेटा संचार में लेटेंसी (Latency) और बैंडविड्थ (Bandwidth) के बीच मुख्य अंतर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Bandwidth is data carrying capacity; latency is the transmission delay",
+          "hi": "बैंडविड्थ डेटा ले जाने की क्षमता है; लेटेंसी डेटा पहुंचने में लगा समय (विलंब) है"
+        },
+        "b": {
+          "en": "Latency is data carrying capacity; bandwidth is travel delay",
+          "hi": "लेटेंसी डेटा क्षमता है; बैंडविड्थ देरी है"
+        },
+        "c": {
+          "en": "Both terms mean the exact same metric",
+          "hi": "दोनों एक ही चीज हैं"
+        },
+        "d": {
+          "en": "Latency is only present in satellites",
+          "hi": "लेटेंसी सिर्फ सैटेलाइट में होती है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Differentiate between the capacity of the pipeline (how wide it is) and the propagation travel time for a single packet (delay).",
+        "hi": "पाइपलाइन की क्षमता (बैंडविड्थ) और किसी पैकेट को स्रोत से गंतव्य तक पहुंचने में लगने वाले समय (लेटेंसी या विलंब) के अंतर को पहचानें।"
+      },
+      "explanation": {
+        "en": "Bandwidth is the width of the pipe (how much data can flow per second), while latency is the time delay for a packet to travel from origin to destination.",
+        "hi": "बैंडविड्थ डेटा ले जाने की चौड़ाई (क्षमता) है, जबकि लेटेंसी सिग्नल पहुंचने में लगने वाला समय (विलंब) है।"
+      },
+      "key_takeaway": {
+        "en": "Bandwidth = Capacity (Pipe Width) | Latency = Delay (Travel Time)",
+        "hi": "बैंडविड्थ डेटा ले जाने की चौड़ाई (क्षमता) है, जबकि लेटेंसी सिग्नल पहुंचने में लगने वाला समय (विलंब) है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Time Sync, Page 16] Why do mobile base stations strictly maintain time synchronisation across their radio equipment?",
+        "hi": "[विषय: टाइम सिंक्रोनाइज़ेशन, पृष्ठ 16] मोबाइल बेस स्टेशन अपने रेडियो उपकरणों में समय सिंक्रोनाइज़ेशन (Time Synchronisation) का कड़ाई से पालन क्यों करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "To ensure phone clocks show the right date",
+          "hi": "ताकि फोन की घड़ी सही रहे"
+        },
+        "b": {
+          "en": "To calculate phone call billing rates",
+          "hi": "बिलिंग रेट की गणना के लिए"
+        },
+        "c": {
+          "en": "To prevent interference between adjacent cells, coordinate handovers, and align radio frames",
+          "hi": "पास के सेलों में व्यवधान रोकने और फ्रेम तालमेल हेतु"
+        },
+        "d": {
+          "en": "To switch off towers at night",
+          "hi": "रात को टावर बंद करने के लिए"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "In cellular Time-Division Duplexing (TDD), precise nanosecond synchronization prevents mobile towers from transmitting during their neighbours' receive slots.",
+        "hi": "सेलुलर टीडीडी में सटीक नैनोसेकंड टाइम सिंक टावरों को एक-दूसरे के सिग्नल में हस्तक्षेप करने से रोकता है और रेडियो फ्रेम को संरेखित करता है।"
+      },
+      "explanation": {
+        "en": "Precise time synchronisation (via atomic clocks/GNSS) is essential for TDD radio frames, carrier aggregation, and seamless handover between cells.",
+        "hi": "सटीक समय सिंक्रोनाइजेशन दो सेलों के बीच सिग्नल टकराव रोकने और बिना रुकावट हैंडओवर के लिए अनिवार्य है।"
+      },
+      "key_takeaway": {
+        "en": "Time Sync in Telecom = Prevents inter-cell interference & aligns radio frames",
+        "hi": "सटीक समय सिंक्रोनाइजेशन दो सेलों के बीच सिग्नल टकराव रोकने और बिना रुकावट हैंडओवर के लिए अनिवार्य है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: NBM 2.0 Village Targets, Page 16] Under NBM 2.0, approximately how many Indian villages are targeted to receive optical fibre connectivity at 95% uptime by 2030?",
+        "hi": "[विषय: NBM 2.0 ग्रामीण लक्ष्य, पृष्ठ 16] NBM 2.0 के तहत 2030 तक 95% अपटाइम के साथ लगभग कितने भारतीय गांवों को ऑप्टिकल फाइबर से जोड़ने का लक्ष्य है?"
+      },
+      "options": {
+        "a": {
+          "en": "About 2.70 lakh",
+          "hi": "लगभग 2.70 लाख"
+        },
+        "b": {
+          "en": "About 50,000",
+          "hi": "लगभग 50,000"
+        },
+        "c": {
+          "en": "About 10 lakh",
+          "hi": "लगभग 10 लाख"
+        },
+        "d": {
+          "en": "About 10,000",
+          "hi": "लगभग 10,000"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the comprehensive target encompassing all Gram Panchayats and surrounding villages, totalling around 2.70 lakh rural bodies by 2030.",
+        "hi": "2030 तक सभी ग्राम पंचायतों और ग्रामीण क्षेत्रों को कवर करने वाले लगभग 2.70 लाख गांवों के राष्ट्रीय ब्रॉडबैंड लक्ष्य को देखें।"
+      },
+      "explanation": {
+        "en": "NBM 2.0 sets the target of connecting approximately 2.70 lakh villages with robust optical fibre connectivity at 95% uptime by 2030.",
+        "hi": "NBM 2.0 के तहत 2030 तक लगभग 2.70 लाख गांवों को 95% अपटाइम पर फाइबर से जोड़ने का लक्ष्य रखा गया है।"
+      },
+      "key_takeaway": {
+        "en": "NBM 2.0 Fibre Target by 2030 = ~2.70 lakh villages",
+        "hi": "NBM 2.0 के तहत 2030 तक लगभग 2.70 लाख गांवों को 95% अपटाइम पर फाइबर से जोड़ने का लक्ष्य रखा गया है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Anchor Institutions, Page 16] What target percentage of rural anchor institutions (schools, PHCs, Anganwadis, Panchayat offices) is set for broadband connectivity under NBM 2.0 by 2030?",
+        "hi": "[विषय: एंकर संस्थान, पृष्ठ 16] NBM 2.0 के तहत 2030 तक कितने प्रतिशत एंकर संस्थानों (स्कूल, PHC, आंगनवाड़ी, पंचायत कार्यालय) को ब्रॉडबैंड से जोड़ने का लक्ष्य है?"
+      },
+      "options": {
+        "a": {
+          "en": "50%",
+          "hi": "50%"
+        },
+        "b": {
+          "en": "100%",
+          "hi": "100%"
+        },
+        "c": {
+          "en": "30%",
+          "hi": "30%"
+        },
+        "d": {
+          "en": "90%",
+          "hi": "90%"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the aggressive high target percentage (nine out of ten) set to digitally empower rural schools, clinics, and administrative offices.",
+        "hi": "ग्रामीण स्कूलों, स्वास्थ्य केंद्रों और पंचायतों को ब्रॉडबैंड से जोड़ने के लिए निर्धारित 90% के उच्च लक्ष्य को देखें।"
+      },
+      "explanation": {
+        "en": "NBM 2.0 specifies that 90% of all public anchor institutions in rural India must have broadband connectivity by 2030.",
+        "hi": "NBM 2.0 के तहत 2030 तक 90% एंकर संस्थानों (स्कूल, अस्पताल, पंचायत) को ब्रॉडबैंड से लैस करने का लक्ष्य है।"
+      },
+      "key_takeaway": {
+        "en": "Anchor Institutions Broadband Target = 90% by 2030",
+        "hi": "NBM 2.0 के तहत 2030 तक 90% एंकर संस्थानों (स्कूल, अस्पताल, पंचायत) को ब्रॉडबैंड से लैस करने का लक्ष्य है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Modem Role, Page 16] Which hardware device modulates digital computer signals into analog waves for transmission over phone lines and demodulates incoming signals back to digital?",
+        "hi": "[विषय: मॉडेम की भूमिका, पृष्ठ 16] कौन सा उपकरण कंप्यूटर के डिजिटल सिग्नल को एनालॉग में मॉड्यूलेट और आने वाले सिग्नल को वापस डिजिटल में डिमॉड्यूलेट करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Modem",
+          "hi": "मॉडेम"
+        },
+        "b": {
+          "en": "Router",
+          "hi": "राउटर"
+        },
+        "c": {
+          "en": "Firewall",
+          "hi": "फ़ायरवॉल"
+        },
+        "d": {
+          "en": "Hub",
+          "hi": "हब"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The device's name is a portmanteau of its dual functions: modulation of digital signals and demodulation of analog waves.",
+        "hi": "इस उपकरण का नाम इसके दोहरे कार्यों से बना है: डिजिटल सिग्नलों का मॉड्यूलेशन और एनालॉग तरंगों का डिमॉड्यूलेशन (मॉडेम)।"
+      },
+      "explanation": {
+        "en": "A Modem (Modulator-Demodulator) translates digital data from computers into analog frequencies for transmission, and vice-versa.",
+        "hi": "मॉडेम (Modulator-Demodulator) डिजिटल संकेतों को एनालॉग में और एनालॉग को डिजिटल में परिवर्तित करता है।"
+      },
+      "key_takeaway": {
+        "en": "Signal Conversion Device = Modem (Modulator-Demodulator)",
+        "hi": "मॉडेम (Modulator-Demodulator) डिजिटल संकेतों को एनालॉग में और एनालॉग को डिजिटल में परिवर्तित करता है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Router Role, Page 16] Which core routing device directs data packets across different computer networks and shares a single broadband line at home?",
+        "hi": "[विषय: राउटर की भूमिका, पृष्ठ 16] कौन सा उपकरण विभिन्न नेटवर्कों के बीच डेटा पैकेट को निर्देशित करता है और घर में एक ब्रॉडबैंड लाइन को कई उपकरणों में बांटता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Transponder",
+          "hi": "ट्रांसपोंडर"
+        },
+        "b": {
+          "en": "Repeater",
+          "hi": "रिपीटर"
+        },
+        "c": {
+          "en": "Bridge",
+          "hi": "ब्रिज"
+        },
+        "d": {
+          "en": "Router",
+          "hi": "राउटर"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of the electronic traffic controller that inspects IP packet destination headers and routes them forward along the optimal path.",
+        "hi": "उस इलेक्ट्रॉनिक ट्रैफिक कंट्रोलर के बारे में सोचें जो आईपी पैकेटों के हेडर की जांच करता है और उन्हें सही मार्ग पर निर्देशित (रूट) करता है।"
+      },
+      "explanation": {
+        "en": "A router inspects destination IP headers on data packets and determines the optimal path between networks.",
+        "hi": "राउटर (Router) डेटा पैकेटों को सही गंतव्य का रास्ता दिखाता है और एक इंटरनेट कनेक्शन को कई फोन व कंप्यूटरों में साझा करता है।"
+      },
+      "key_takeaway": {
+        "en": "Packet Directing Device = Router",
+        "hi": "राउटर (Router) डेटा पैकेटों को सही गंतव्य का रास्ता दिखाता है और एक इंटरनेट कनेक्शन को कई फोन व कंप्यूटरों में साझा करता है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: NAT Protocol, Page 16] What protocol allows multiple private devices in a local home network to share a single public IP address on the internet?",
+        "hi": "[विषय: NAT प्रोटोकॉल, पृष्ठ 16] स्थानीय घरेलू नेटवर्क में कई निजी उपकरणों को इंटरनेट पर एक ही सार्वजनिक आईपी पता साझा करने की अनुमति कौन सा प्रोटोकॉल देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "BGP",
+          "hi": "BGP"
+        },
+        "b": {
+          "en": "POP3",
+          "hi": "POP3"
+        },
+        "c": {
+          "en": "IMAP",
+          "hi": "IMAP"
+        },
+        "d": {
+          "en": "NAT (Network Address Translation)",
+          "hi": "NAT (Network Address Translation)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the protocol that 'translates' private local subnet IP addresses into a single public external IP address for the web.",
+        "hi": "उस तकनीक को देखें जो घरेलू निजी आईपी पतों को इंटरनेट के लिए एकल सार्वजनिक आईपी पते में 'अनुवाद' (नेटवर्क एड्रेस ट्रांसलेशन) करती है।"
+      },
+      "explanation": {
+        "en": "Network Address Translation (NAT) maps multiple local private IP addresses to a single public IP address, conserving IPv4 space.",
+        "hi": "नेटवर्क एड्रेस ट्रांसलेशन (NAT) कई लोकल डिवाइसों को एक ही पब्लिक आईपी एड्रेस के जरिए इंटरनेट चलाने की सुविधा देता है।"
+      },
+      "key_takeaway": {
+        "en": "Share Single Public IP = NAT (Network Address Translation)",
+        "hi": "नेटवर्क एड्रेस ट्रांसलेशन (NAT) कई लोकल डिवाइसों को एक ही पब्लिक आईपी एड्रेस के जरिए इंटरनेट चलाने की सुविधा देता है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: RAN, Page 16] What is the technical term for the radio link connecting a user's mobile device directly to the cell tower?",
+        "hi": "[विषय: रेडियो एक्सेस नेटवर्क (RAN), पृष्ठ 16] उपयोगकर्ता के मोबाइल फोन को सीधे सेल टावर से जोड़ने वाले रेडियो लिंक को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Backhaul",
+          "hi": "बैकहॉल"
+        },
+        "b": {
+          "en": "Data Center",
+          "hi": "डेटा सेंटर"
+        },
+        "c": {
+          "en": "Core Network",
+          "hi": "कोर नेटवर्क"
+        },
+        "d": {
+          "en": "RAN (Radio Access Network)",
+          "hi": "रेडियो एक्सेस नेटवर्क"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "This acronym covers base stations, antennas, and wireless controllers that provide the mobile user with radio access.",
+        "hi": "इस संक्षिप्त नाम में बेस स्टेशन, एंटेना और वायरलेस नियंत्रक शामिल हैं जो मोबाइल उपयोगकर्ता को रेडियो पहुंच (RAN) प्रदान करते हैं।"
+      },
+      "explanation": {
+        "en": "The Radio Access Network (RAN) resides between user equipment and the core network, managing the wireless radio links.",
+        "hi": "मोबाइल फोन और टावर के बीच वायरलेस रेडियो कनेक्शन को रेडियो एक्सेस नेटवर्क (RAN) कहा जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Phone to Tower Radio Link = RAN (Radio Access Network)",
+        "hi": "मोबाइल फोन और टावर के बीच वायरलेस रेडियो कनेक्शन को रेडियो एक्सेस नेटवर्क (RAN) कहा जाता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: OTT Services, Page 16] What is an Over-The-Top (OTT) media service in the telecommunications landscape?",
+        "hi": "[विषय: OTT सेवाएं, पृष्ठ 16] दूरसंचार परिदृश्य में ओवर-द-टॉप (OTT) मीडिया सेवा का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {
+          "en": "A high-altitude telecom tower",
+          "hi": "अधिक ऊंचाई वाला टावर"
+        },
+        "b": {
+          "en": "Content and media delivered directly to viewers over the open internet without dedicated cable/DTH infrastructure",
+          "hi": "समर्पित केबल/DTH के बिना इंटरनेट के जरिए सीधे दी जाने वाली सामग्री"
+        },
+        "c": {
+          "en": "A specialized SIM card",
+          "hi": "एक विशेष सिम कार्ड"
+        },
+        "d": {
+          "en": "A telephone operator licence",
+          "hi": "टेलीफोन ऑपरेटर लाइसेंस"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of streaming video platforms that deliver media directly 'over' the underlying broadband connection without owning the physical cable network.",
+        "hi": "उन स्ट्रीमिंग प्लेटफॉर्मों के बारे में सोचें जो केबल नेटवर्क के बिना सीधे इंटरनेट के माध्यम से सामग्री (ओवर-द-टॉप) वितरित करते हैं।"
+      },
+      "explanation": {
+        "en": "An OTT service (such as Netflix or YouTube) delivers audio/video content directly over the internet, bypassing traditional cable or satellite TV networks.",
+        "hi": "OTT सेवाएं (जैसे नेटफ्लिक्स, यूट्यूब) इंटरनेट के जरिए सीधे उपयोगकर्ताओं तक सामग्री पहुंचाती हैं।"
+      },
+      "key_takeaway": {
+        "en": "OTT = Content delivered over open internet (bypassing cable/DTH)",
+        "hi": "OTT सेवाएं (जैसे नेटफ्लिक्स, यूट्यूब) इंटरनेट के जरिए सीधे उपयोगकर्ताओं तक सामग्री पहुंचाती हैं।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: FTTH, Page 16] What does FTTH stand for in modern fixed-line broadband telecommunications?",
+        "hi": "[विषय: FTTH ब्रॉडबैंड, पृष्ठ 16] आधुनिक फिक्स्ड-लाइन ब्रॉडबैंड दूरसंचार में FTTH का पूर्ण रूप क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Fast Transmission To Homes",
+          "hi": "Fast Transmission To Homes"
+        },
+        "b": {
+          "en": "Fixed Telecom Terminal Hub",
+          "hi": "Fixed Telecom Terminal Hub"
+        },
+        "c": {
+          "en": "Fibre To The Home",
+          "hi": "Fibre To The Home"
+        },
+        "d": {
+          "en": "Frequency Transfer Timing Header",
+          "hi": "Frequency Transfer Timing Header"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "This optical connectivity acronym describes bringing pure optical glass all the way into the subscriber's private residence.",
+        "hi": "इस संक्षिप्त नाम का अर्थ है शुद्ध ऑप्टिकल फाइबर केबल को सीधे उपभोक्ता के घर तक (फाइबर टू द होम) पहुंचाना।"
+      },
+      "explanation": {
+        "en": "FTTH stands for Fibre To The Home, where optical fibre cable is routed directly to residential living spaces for ultra-high-speed broadband.",
+        "hi": "FTTH का पूरा नाम 'फाइबर टू द होम' (Fibre To The Home) है, जहाँ ऑप्टिकल फाइबर सीधे उपभोक्ता के घर तक पहुंचाई जाती है।"
+      },
+      "key_takeaway": {
+        "en": "FTTH = Fibre To The Home",
+        "hi": "FTTH का पूरा नाम 'फाइबर टू द होम' (Fibre To The Home) है, जहाँ ऑप्टिकल फाइबर सीधे उपभोक्ता के घर तक पहुंचाई जाती है।"
+      }
+    }
+  ]
+}

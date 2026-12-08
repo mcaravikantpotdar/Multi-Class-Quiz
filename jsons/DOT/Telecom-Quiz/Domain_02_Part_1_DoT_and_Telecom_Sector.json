@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 2,
+    "domain_number": 2,
+    "part": 1,
+    "chapter_title": "General Awareness about DoT and the Telecom Sector",
+    "domain_title": "General Awareness about DoT and the Telecom Sector",
+    "chapter_title_hindi": "दूरसंचार विभाग (DoT) और दूरसंचार क्षेत्र के बारे में सामान्य जानकारी",
+    "domain_title_hindi": "दूरसंचार विभाग (DoT) और दूरसंचार क्षेत्र के बारे में सामान्य जानकारी",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 2 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Constitutional Status, Page 10] Under which List of the Seventh Schedule of the Constitution of India does 'Telecommunications' fall?",
+        "hi": "[विषय: संवैधानिक स्थिति, पृष्ठ 10] भारतीय संविधान की सातवीं अनुसूची की किस सूची के अंतर्गत 'दूरसंचार' विषय आता है?"
+      },
+      "options": {
+        "a": {
+          "en": "State List",
+          "hi": "राज्य सूची"
+        },
+        "b": {
+          "en": "Concurrent List",
+          "hi": "समवर्ती सूची"
+        },
+        "c": {
+          "en": "Residuary Municipal List",
+          "hi": "नगर निगम सूची"
+        },
+        "d": {
+          "en": "Union List",
+          "hi": "संघ सूची"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the constitutional schedule list that reserves national-scale infrastructure like railways, defence, and posts exclusively for Parliament.",
+        "hi": "संविधान की उस सूची को देखें जो रेलवे, रक्षा और डाक जैसी राष्ट्रीय स्तर की अवसंरचना को केवल संसद के अधिकार क्षेत्र में रखती है।"
+      },
+      "explanation": {
+        "en": "Telecommunications is Entry 31 in the Union List (List I) of the Constitution of India, empowering only the Central Government to frame laws and policies.",
+        "hi": "दूरसंचार भारतीय संविधान की संघ सूची (Union List) का विषय है, जिस पर कानून बनाने का अधिकार केवल केंद्र सरकार को है।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Subject = Union List (Entry 31, Central Govt)",
+        "hi": "दूरसंचार भारतीय संविधान की संघ सूची (Union List) का विषय है, जिस पर कानून बनाने का अधिकार केवल केंद्र सरकार को है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: DoT Headquarters, Page 10] Where is the national headquarters of the Department of Telecommunications (DoT) located?",
+        "hi": "[विषय: DoT मुख्यालय, पृष्ठ 10] दूरसंचार विभाग (DoT) का राष्ट्रीय मुख्यालय कहाँ स्थित है?"
+      },
+      "options": {
+        "a": {
+          "en": "Dak Bhawan, New Delhi",
+          "hi": "डाक भवन, नई दिल्ली"
+        },
+        "b": {
+          "en": "Shastri Bhawan, New Delhi",
+          "hi": "शास्त्री भवन, नई दिल्ली"
+        },
+        "c": {
+          "en": "Sanchar Bhawan, New Delhi",
+          "hi": "संचार भवन, नई दिल्ली"
+        },
+        "d": {
+          "en": "Electronics Niketan, New Delhi",
+          "hi": "इलेक्ट्रॉनिक्स निकेतन, नई दिल्ली"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The iconic headquarters building on Ashoka Road in New Delhi is named after the Hindi word for 'communication'.",
+        "hi": "नई दिल्ली में अशोका रोड स्थित प्रतिष्ठित मुख्यालय भवन का नाम 'कम्युनिकेशन' के हिंदी शब्द पर रखा गया है।"
+      },
+      "explanation": {
+        "en": "The headquarters of DoT is Sanchar Bhawan, located at 20 Ashoka Road, New Delhi.",
+        "hi": "दूरसंचार विभाग (DoT) का मुख्यालय संचार भवन, अशोका रोड, नई दिल्ली में स्थित है।"
+      },
+      "key_takeaway": {
+        "en": "DoT Headquarters = Sanchar Bhawan, New Delhi",
+        "hi": "दूरसंचार विभाग (DoT) का मुख्यालय संचार भवन, अशोका रोड, नई दिल्ली में स्थित है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: LSA Division, Page 10] Into how many Licensed Service Areas (LSAs) is India divided for telecom administration and regulatory monitoring?",
+        "hi": "[विषय: LSA विभाजन, पृष्ठ 10] दूरसंचार प्रशासन और नियामक निगरानी के लिए भारत को कितने लाइसेंस प्राप्त सेवा क्षेत्रों (LSAs) में विभाजित किया गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "18",
+          "hi": "18"
+        },
+        "b": {
+          "en": "28",
+          "hi": "28"
+        },
+        "c": {
+          "en": "22",
+          "hi": "22"
+        },
+        "d": {
+          "en": "36",
+          "hi": "36"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "This number matches the total number of major telecom operational circles into which India is geographically organized.",
+        "hi": "यह संख्या भारत के उन प्रमुख दूरसंचार सर्किलों की कुल संख्या से मेल खाती है जिनमें देश को भौगोलिक रूप से बांटा गया है।"
+      },
+      "explanation": {
+        "en": "India is divided into 22 Licensed Service Areas (LSAs), roughly corresponding to states or clusters of states/UTs.",
+        "hi": "दूरसंचार प्रबंधन और निगरानी हेतु पूरे देश को 22 लाइसेंस सेवा क्षेत्रों (LSAs) में बांटा गया है।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Circles / LSAs in India = 22 LSAs",
+        "hi": "दूरसंचार प्रबंधन और निगरानी हेतु पूरे देश को 22 लाइसेंस सेवा क्षेत्रों (LSAs) में बांटा गया है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: TRAI Role, Page 10] Which independent statutory body regulates telecom tariffs and Quality of Service (QoS) in India?",
+        "hi": "[विषय: TRAI की भूमिका, पृष्ठ 10] भारत में दूरसंचार टैरिफ और सेवा की गुणवत्ता (QoS) का नियमन कौन सी स्वतंत्र वैधानिक संस्था करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "TDSAT",
+          "hi": "TDSAT"
+        },
+        "b": {
+          "en": "TRAI",
+          "hi": "TRAI"
+        },
+        "c": {
+          "en": "TEC",
+          "hi": "TEC"
+        },
+        "d": {
+          "en": "WPC",
+          "hi": "WPC"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Distinguish between the policy maker (DoT), the dispute appellate body (TDSAT), and the autonomous tariff & service regulator.",
+        "hi": "नीति निर्माता (DoT), विवाद अपीलीय निकाय (TDSAT) और स्वायत्त टैरिफ व सेवा नियामक के बीच अंतर को पहचानें।"
+      },
+      "explanation": {
+        "en": "The Telecom Regulatory Authority of India (TRAI), set up under the TRAI Act 1997, regulates tariffs and monitors Quality of Service.",
+        "hi": "भारतीय दूरसंचार नियामक प्राधिकरण (TRAI) टैरिफ तय करने और सेवा गुणवत्ता (QoS) की निगरानी करने वाली स्वतंत्र संस्था है।"
+      },
+      "key_takeaway": {
+        "en": "Tariff & QoS Regulator = TRAI",
+        "hi": "भारतीय दूरसंचार नियामक प्राधिकरण (TRAI) टैरिफ तय करने और सेवा गुणवत्ता (QoS) की निगरानी करने वाली स्वतंत्र संस्था है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: TDSAT Role, Page 10] Which appellate tribunal adjudicates disputes between licensors, licensees, operators, and consumers in India?",
+        "hi": "[विषय: TDSAT की भूमिका, पृष्ठ 10] भारत में लाइसेंसदाता, सेवा प्रदाताओं और उपभोक्ताओं के बीच विवादों का निपटारा कौन सा अपीलीय अधिकरण करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Central Administrative Tribunal",
+          "hi": "केंद्रीय प्रशासनिक अधिकरण"
+        },
+        "b": {
+          "en": "NCLAT",
+          "hi": "NCLAT"
+        },
+        "c": {
+          "en": "TDSAT",
+          "hi": "TDSAT"
+        },
+        "d": {
+          "en": "Consumer Disputes Redressal Commission",
+          "hi": "उपभोक्ता विवाद निवारण आयोग"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the specialized judicial tribunal whose acronym includes 'Disputes Settlement and Appellate'.",
+        "hi": "उस विशेष न्यायिक न्यायाधिकरण को देखें जिसके संक्षिप्त नाम में 'विवाद समाधान और अपीलीय' शामिल है।"
+      },
+      "explanation": {
+        "en": "The Telecom Disputes Settlement and Appellate Tribunal (TDSAT) resolves disputes and hears appeals under the TRAI Act.",
+        "hi": "दूरसंचार विवाद समाधान और अपीलीय अधिकरण (TDSAT) दूरसंचार क्षेत्र के विवादों को सुलझाता है।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Disputes & Appeals = TDSAT",
+        "hi": "दूरसंचार विवाद समाधान और अपीलीय अधिकरण (TDSAT) दूरसंचार क्षेत्र के विवादों को सुलझाता है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Broadcasting Jurisdiction, Page 10] Which ministry is responsible for issuing television broadcasting licences in India?",
+        "hi": "[विषय: प्रसारण क्षेत्राधिकार, पृष्ठ 10] भारत में टेलीविजन प्रसारण (TV Broadcasting) लाइसेंस जारी करने के लिए कौन सा मंत्रालय जिम्मेदार है?"
+      },
+      "options": {
+        "a": {
+          "en": "Ministry of Information and Broadcasting (MIB)",
+          "hi": "सूचना और प्रसारण मंत्रालय"
+        },
+        "b": {
+          "en": "Ministry of Communications (DoT)",
+          "hi": "संचार मंत्रालय"
+        },
+        "c": {
+          "en": "Ministry of Electronics and Information Technology (MeitY)",
+          "hi": "इलेक्ट्रॉनिकी और आईटी मंत्रालय"
+        },
+        "d": {
+          "en": "Ministry of Home Affairs",
+          "hi": "गृह मंत्रालय"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "While telecom licenses belong to the Ministry of Communications, content and television broadcast carriage fall under a distinct media ministry.",
+        "hi": "जबकि दूरसंचार लाइसेंस संचार मंत्रालय के अधीन हैं, टीवी प्रसारण और मीडिया सामग्री एक अलग मंत्रालय के तहत आती है।"
+      },
+      "explanation": {
+        "en": "While DoT licenses telecommunications, TV broadcasting channels are licensed by the Ministry of Information and Broadcasting (MIB).",
+        "hi": "दूरसंचार लाइसेंस DoT देता है, लेकिन टीवी प्रसारण लाइसेंस सूचना और प्रसारण मंत्रालय (MIB) द्वारा दिए जाते हैं।"
+      },
+      "key_takeaway": {
+        "en": "TV Broadcasting Licences = Ministry of I&B (Not DoT)",
+        "hi": "दूरसंचार लाइसेंस DoT देता है, लेकिन टीवी प्रसारण लाइसेंस सूचना और प्रसारण मंत्रालय (MIB) द्वारा दिए जाते हैं।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: World Telecom Day, Page 10] On which date is World Telecommunication and Information Society Day celebrated globally every year?",
+        "hi": "[विषय: विश्व दूरसंचार दिवस, पृष्ठ 10] विश्व दूरसंचार और सूचना समाज दिवस प्रतिवर्ष दुनिया भर में किस तारीख को मनाया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "15 August",
+          "hi": "15 अगस्त"
+        },
+        "b": {
+          "en": "1 October",
+          "hi": "1 अक्टूबर"
+        },
+        "c": {
+          "en": "24 October",
+          "hi": "24 अक्टूबर"
+        },
+        "d": {
+          "en": "17 May",
+          "hi": "17 मई"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "This international day commemorates the signing of the first International Telegraph Convention in Paris on May 17, 1865.",
+        "hi": "यह अंतरराष्ट्रीय दिवस 17 मई 1865 को पेरिस में पहले अंतरराष्ट्रीय टेलीग्राफ सम्मेलन पर हस्ताक्षर की याद में मनाया जाता है।"
+      },
+      "explanation": {
+        "en": "World Telecommunication and Information Society Day is observed every year on 17 May, commemorating the foundation of the ITU in 1865.",
+        "hi": "विश्व दूरसंचार दिवस हर साल 17 मई को मनाया जाता है, क्योंकि इसी दिन 1865 में ITU की स्थापना हुई थी।"
+      },
+      "key_takeaway": {
+        "en": "World Telecom Day = 17 May",
+        "hi": "विश्व दूरसंचार दिवस हर साल 17 मई को मनाया जाता है, क्योंकि इसी दिन 1865 में ITU की स्थापना हुई थी।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: BSNL MTNL Merger, Page 10] Since 1 January 2025, which entity operates MTNL's telecom service operations in Delhi and Mumbai?",
+        "hi": "[विषय: BSNL-MTNL परिचालन, पृष्ठ 10] 1 जनवरी 2025 से दिल्ली और मुंबई में MTNL के दूरसंचार सेवा संचालन का प्रबंधन कौन कर रहा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Reliance Jio",
+          "hi": "Reliance Jio"
+        },
+        "b": {
+          "en": "Bharti Airtel",
+          "hi": "Bharti Airtel"
+        },
+        "c": {
+          "en": "BSNL",
+          "hi": "BSNL"
+        },
+        "d": {
+          "en": "Vodafone Idea",
+          "hi": "Vodafone Idea"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Identify the nationwide public sector telecom provider that absorbed operational management of MTNL's network in Delhi and Mumbai.",
+        "hi": "उस देशव्यापी सार्वजनिक क्षेत्र के दूरसंचार प्रदाता की पहचान करें जिसने दिल्ली और मुंबई में एमटीएनएल के नेटवर्क संचालन का प्रबंधन संभाला।"
+      },
+      "explanation": {
+        "en": "Since 1 January 2025, BSNL has taken over the operation of MTNL's telecom services in Delhi and Mumbai.",
+        "hi": "1 जनवरी 2025 से MTNL की दिल्ली और मुंबई में सेवाएं BSNL द्वारा संचालित की जा रही हैं।"
+      },
+      "key_takeaway": {
+        "en": "MTNL Operations run by = BSNL (from 1 Jan 2025)",
+        "hi": "1 जनवरी 2025 से MTNL की दिल्ली और मुंबई में सेवाएं BSNL द्वारा संचालित की जा रही हैं।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Cellular Handover, Page 10] What is the technical term for the seamless transfer of an ongoing call as a user moves from one cell tower to another?",
+        "hi": "[विषय: सेलुलर हैंडओवर, पृष्ठ 10] उपयोगकर्ता के एक सेल टावर से दूसरे में जाने पर चालू कॉल के निर्बाध ट्रांसफर को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Handover (Hand-off)",
+          "hi": "हैंडओवर"
+        },
+        "b": {
+          "en": "Roaming",
+          "hi": "रोमिंग"
+        },
+        "c": {
+          "en": "Call drop",
+          "hi": "कॉल ड्रॉप"
+        },
+        "d": {
+          "en": "Cell Broadcast",
+          "hi": "सेल ब्रॉडकास्ट"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of passing a baton seamlessly from one runner to another in a relay race without dropping it.",
+        "hi": "रिले रेस में बिना गिराए एक धावक से दूसरे धावक को रिले बैटन सौंपने (हैंडओवर) के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "Handover (or hand-off) automatically passes an ongoing call from one base station/cell to another without terminating the connection.",
+        "hi": "हैंडओवर (Handover) वह प्रक्रिया है जो एक टावर से दूसरे टावर की ओर बढ़ते हुए कॉल को बिना कटे ट्रांसफर कर देती है।"
+      },
+      "key_takeaway": {
+        "en": "Transfer Call Between Cells = Handover",
+        "hi": "हैंडओवर (Handover) वह प्रक्रिया है जो एक टावर से दूसरे टावर की ओर बढ़ते हुए कॉल को बिना कटे ट्रांसफर कर देती है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Signal Measurement, Page 10] In what standard logarithmic unit is cellular radio signal strength measured on mobile devices?",
+        "hi": "[विषय: सिग्नल मापन, पृष्ठ 10] मोबाइल उपकरणों पर सेलुलर रेडियो सिग्नल की तीव्रता किस मानक लघुगणकीय इकाई में मापी जाती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Megahertz (MHz)",
+          "hi": "Megahertz (MHz)"
+        },
+        "b": {
+          "en": "Decibel-milliwatts (dBm)",
+          "hi": "Decibel-milliwatts (dBm)"
+        },
+        "c": {
+          "en": "Kilowatt-hour (kWh)",
+          "hi": "Kilowatt-hour (kWh)"
+        },
+        "d": {
+          "en": "Gigabits per second (Gbps)",
+          "hi": "Gigabits per second (Gbps)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "The unit expresses the power ratio in decibels (dB) referenced strictly to one milliwatt (mW) of radio power.",
+        "hi": "यह इकाई रेडियो शक्ति के एक मिलीवाट (mW) के संदर्भ में डेसिबल (dB) में शक्ति अनुपात को दर्शाती है।"
+      },
+      "explanation": {
+        "en": "Cellular signal strength is measured in dBm (decibel-milliwatts), typically ranging from around -50 dBm (excellent) to -115 dBm (poor/dead zone).",
+        "hi": "मोबाइल सिग्नल की शक्ति dBm (डेसिबल-मिलीवाट) में मापी जाती है।"
+      },
+      "key_takeaway": {
+        "en": "Signal Strength Unit = dBm (decibel-milliwatts)",
+        "hi": "मोबाइल सिग्नल की शक्ति dBm (डेसिबल-मिलीवाट) में मापी जाती है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Signal Attenuation, Page 10] Which building materials cause the most severe attenuation and weakening of indoor cellular radio signals?",
+        "hi": "[विषय: सिग्नल अवरोध, पृष्ठ 10] कौन सी निर्माण सामग्री इनडोर सेलुलर रेडियो सिग्नल में सबसे गंभीर रुकावट और गिरावट पैदा करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Reinforced concrete and metallic-coated glass",
+          "hi": "प्रबलित कंक्रीट (RCC) और धातु-लेपित कांच"
+        },
+        "b": {
+          "en": "Thin window curtains",
+          "hi": "पतले पर्दे"
+        },
+        "c": {
+          "en": "Dry wooden doors",
+          "hi": "लकड़ी के सूखे दरवाजे"
+        },
+        "d": {
+          "en": "Cardboard partitions",
+          "hi": "गत्ते के विभाजन"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Consider dense structural elements containing internal steel rebars and metallic film coatings that act like partial Faraday cages.",
+        "hi": "स्टील रीबार्स और धातु की परत वाले कांच जैसे घने निर्माण तत्वों पर विचार करें जो आंशिक फैराडे केज की तरह काम करते हैं।"
+      },
+      "explanation": {
+        "en": "Reinforced concrete, dense metallic beams, and metal-coated window glass absorb and reflect radio waves heavily, creating indoor weak zones.",
+        "hi": "कंक्रीट (RCC), लोहे की छड़ें और धातु-लेपित खिड़की के कांच रेडियो तरंगों को सबसे ज्यादा रोकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Worst Signal Blockers = Reinforced Concrete & Metal-Coated Glass",
+        "hi": "कंक्रीट (RCC), लोहे की छड़ें और धातु-लेपित खिड़की के कांच रेडियो तरंगों को सबसे ज्यादा रोकते हैं।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Battery & Signal, Page 10] Why does a mobile phone battery drain significantly faster when in a basement or lift with weak signal?",
+        "hi": "[विषय: बैटरी और सिग्नल, पृष्ठ 10] कमजोर सिग्नल वाले बेसमेंट या लिफ्ट में मोबाइल फोन की बैटरी काफी तेजी से क्यों खत्म होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because the phone turns on its cooling fan",
+          "hi": "क्योंकि फोन पंखा चालू कर देता है"
+        },
+        "b": {
+          "en": "Because the phone transmits at higher RF power and continuously scans for towers",
+          "hi": "क्योंकि फोन अधिकतम शक्ति पर सिग्नल भेजता है और टावर खोजता रहता है"
+        },
+        "c": {
+          "en": "Because gravity increases in basements",
+          "hi": "क्योंकि बेसमेंट में गुरुत्वाकर्षण बढ़ जाता है"
+        },
+        "d": {
+          "en": "Because the screen brightness doubles automatically",
+          "hi": "क्योंकि स्क्रीन की चमक दोगुनी हो जाती है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "When radio signals weaken, the phone's internal power amplifier automatically steps up its radio frequency output power to maintain connection.",
+        "hi": "जब सिग्नल कमजोर होता है, तो फोन का आंतरिक पावर एम्पलीफायर कनेक्शन बनाए रखने के लिए अपनी ट्रांसमिशन पावर बढ़ा देता है।"
+      },
+      "explanation": {
+        "en": "When signal drops, the handset's power control algorithm increases RF transmitter output power to maximum and searches frequencies constantly, draining battery.",
+        "hi": "कमजोर सिग्नल में फोन टावर से जुड़ने के लिए अपनी ट्रांसमीटर शक्ति को अधिकतम कर देता है और लगातार स्कैन करता है, जिससे बैटरी तेजी से घटती है।"
+      },
+      "key_takeaway": {
+        "en": "Fast Battery Drain in Basements = Handset boosts RF power to search towers",
+        "hi": "कमजोर सिग्नल में फोन टावर से जुड़ने के लिए अपनी ट्रांसमीटर शक्ति को अधिकतम कर देता है और लगातार स्कैन करता है, जिससे बैटरी तेजी से घटती है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: Illegal Boosters, Page 10] Why are unauthorized personal mobile signal boosters illegal in India?",
+        "hi": "[विषय: अवैध सिग्नल बूस्टर, पृष्ठ 10] भारत में अनधिकृत व्यक्तिगत मोबाइल सिग्नल बूस्टर लगाना गैरकानूनी क्यों है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because they transmit rogue signals on licensed frequencies and degrade network quality for others",
+          "hi": "क्योंकि वे लाइसेंस प्राप्त फ्रीक्वेंसी पर शोर फैलाते हैं और दूसरों के नेटवर्क को बिगाड़ते हैं"
+        },
+        "b": {
+          "en": "Because they use too much domestic electricity",
+          "hi": "क्योंकि वे बहुत अधिक बिजली खर्च करते हैं"
+        },
+        "c": {
+          "en": "Because they reduce broadband speed across the entire state",
+          "hi": "क्योंकि वे पूरे राज्य का इंटरनेट धीमा कर देते हैं"
+        },
+        "d": {
+          "en": "Because they alter the user's phone number",
+          "hi": "क्योंकि वे फोन नंबर बदल देते हैं"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Unregulated repeaters blast noise into the shared cellular uplink, creating severe radio pollution that knocks off legal nearby cell sites.",
+        "hi": "अनियमित बूस्टर सेलुलर अपलिंक में भारी शोर पैदा करते हैं, जिससे आस-पास के वैध टावरों पर कॉल ड्रॉप और नेटवर्क ठप हो जाता है।"
+      },
+      "explanation": {
+        "en": "Illegal boosters transmit uncoordinated radio noise across operator frequency bands, causing interference and call drops for nearby residents.",
+        "hi": "अनधिकृत बूस्टर ऑपरेटरों की फ्रीक्वेंसी पर अनियंत्रित सिग्नल फेंकते हैं, जिससे आसपास के सभी मोबाइल यूजर्स के नेटवर्क में गंभीर बाधा आती है।"
+      },
+      "key_takeaway": {
+        "en": "Illegal Signal Boosters = Cause severe frequency interference & call drops",
+        "hi": "अनधिकृत बूस्टर ऑपरेटरों की फ्रीक्वेंसी पर अनियंत्रित सिग्नल फेंकते हैं, जिससे आसपास के सभी मोबाइल यूजर्स के नेटवर्क में गंभीर बाधा आती है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: QoS Metrics, Page 10] What does the telecom Quality of Service metric 'CSSR' stand for?",
+        "hi": "[विषय: सेवा गुणवत्ता (QoS), पृष्ठ 10] दूरसंचार सेवा गुणवत्ता (QoS) मीट्रिक में 'CSSR' का पूर्ण रूप क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Customer Service Satisfaction Rate",
+          "hi": "Customer Service Satisfaction Rate"
+        },
+        "b": {
+          "en": "Core Switching System Resilience",
+          "hi": "Core Switching System Resilience"
+        },
+        "c": {
+          "en": "Cellular Signal Strength Ratio",
+          "hi": "Cellular Signal Strength Ratio"
+        },
+        "d": {
+          "en": "Call Setup Success Rate",
+          "hi": "Call Setup Success Rate"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the metric evaluating the percentage of attempted calls that successfully connect to the destination terminal.",
+        "hi": "उस मीट्रिक को देखें जो गंतव्य तक सफलतापूर्वक कनेक्ट होने वाली कॉल के प्रतिशत का मूल्यांकन करता है।"
+      },
+      "explanation": {
+        "en": "Call Setup Success Rate (CSSR) is the percentage of call attempts that successfully connect to the destination network.",
+        "hi": "कॉल सेटअप सक्सेस रेट (CSSR) यह दर्शाता है कि किए गए कॉल प्रयासों में से कितने प्रतिशत सफलतापूर्वक कनेक्ट हुए।"
+      },
+      "key_takeaway": {
+        "en": "CSSR = Call Setup Success Rate",
+        "hi": "कॉल सेटअप सक्सेस रेट (CSSR) यह दर्शाता है कि किए गए कॉल प्रयासों में से कितने प्रतिशत सफलतापूर्वक कनेक्ट हुए।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Tele-density, Page 10] What does 'Tele-density' measure in the telecommunications sector?",
+        "hi": "[विषय: टेली-घनत्व, पृष्ठ 10] दूरसंचार क्षेत्र में 'टेली-घनत्व' (Tele-density) क्या मापता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Total number of mobile towers in an area",
+          "hi": "किसी क्षेत्र में कुल टावरों की संख्या"
+        },
+        "b": {
+          "en": "Number of telecom engineers per district",
+          "hi": "प्रति जिला इंजीनियरों की संख्या"
+        },
+        "c": {
+          "en": "Average broadband download speed in a circle",
+          "hi": "औसत डाउनलोड गति"
+        },
+        "d": {
+          "en": "Number of telephone connections per 100 individuals",
+          "hi": "प्रति 100 व्यक्तियों पर टेलीफोन कनेक्शनों की संख्या"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Similar to population density, this metric normalizes the total number of active telephone subscriptions against every 100 residents.",
+        "hi": "जनसंख्या घनत्व की तरह, यह मीट्रिक प्रत्येक 100 नागरिकों पर सक्रिय टेलीफोन कनेक्शनों की संख्या को मापता है।"
+      },
+      "explanation": {
+        "en": "Tele-density is defined as the number of telephone connections per 100 population in a given geographic region.",
+        "hi": "टेली-घनत्व (Tele-density) किसी क्षेत्र में प्रति 100 व्यक्तियों पर उपलब्ध टेलीफोन कनेक्शनों की संख्या को दर्शाता है।"
+      },
+      "key_takeaway": {
+        "en": "Tele-density = Phone connections per 100 people",
+        "hi": "टेली-घनत्व (Tele-density) किसी क्षेत्र में प्रति 100 व्यक्तियों पर उपलब्ध टेलीफोन कनेक्शनों की संख्या को दर्शाता है।"
+      }
+    }
+  ]
+}

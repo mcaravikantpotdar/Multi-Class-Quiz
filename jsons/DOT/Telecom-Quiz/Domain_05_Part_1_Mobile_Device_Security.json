@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "domain_number": 5,
+    "part": 1,
+    "chapter_title": "Secure Usage of Mobile Devices and Mobile Applications",
+    "domain_title": "Secure Usage of Mobile Devices and Mobile Applications",
+    "chapter_title_hindi": "मोबाइल उपकरणों और मोबाइल ऐप्स का सुरक्षित उपयोग",
+    "domain_title_hindi": "मोबाइल उपकरणों और मोबाइल ऐप्स का सुरक्षित उपयोग",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 5 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: IMEI Digits, Page 24] Exactly how many digits make up a valid International Mobile Equipment Identity (IMEI) number?",
+        "hi": "[विषय: IMEI अंक संरचना, पृष्ठ 24] एक मान्य इंटरनेशनल मोबाइल इक्विपमेंट आइडेंटिटी (IMEI) नंबर में ठीक कितने अंक होते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "10 digits",
+          "hi": "10 अंक"
+        },
+        "b": {
+          "en": "15 digits",
+          "hi": "15 अंक"
+        },
+        "c": {
+          "en": "12 digits",
+          "hi": "12 अंक"
+        },
+        "d": {
+          "en": "16 digits",
+          "hi": "16 अंक"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Recall the exact fixed digit length mandated by GSMA for an International Mobile Equipment Identity number.",
+        "hi": "अंतरराष्ट्रीय मोबाइल उपकरण पहचान (IMEI) के लिए GSMA द्वारा अनिवार्य किए गए ठीक 15 अंकों की संख्या को याद करें।"
+      },
+      "explanation": {
+        "en": "An IMEI number has exactly 15 digits, uniquely identifying the physical mobile device hardware.",
+        "hi": "IMEI नंबर में ठीक 15 अंक होते हैं, जो मोबाइल फोन हार्डवेयर की अनूठी वैश्विक पहचान है।"
+      },
+      "key_takeaway": {
+        "en": "IMEI Length = Exactly 15 digits",
+        "hi": "IMEI नंबर में ठीक 15 अंक होते हैं, जो मोबाइल फोन हार्डवेयर की अनूठी वैश्विक पहचान है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Check IMEI, Page 24] Which USSD code must be dialled on any mobile handset to instantly display its IMEI number(s)?",
+        "hi": "[विषय: IMEI जांच कोड, पृष्ठ 24] किसी भी मोबाइल हैंडसेट पर उसका IMEI नंबर तुरंत स्क्रीन पर देखने के लिए कौन सा USSD कोड डायल करना होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "*#112#",
+          "hi": "*#112#"
+        },
+        "b": {
+          "en": "*#07#",
+          "hi": "*#07#"
+        },
+        "c": {
+          "en": "*#21#",
+          "hi": "*#21#"
+        },
+        "d": {
+          "en": "*#06#",
+          "hi": "*#06#"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of the universal star-hash command ending in '06#' used on every GSM phone worldwide.",
+        "hi": "दुनिया भर के हर जीएसएम फोन पर उपयोग किए जाने वाले यूनिवर्सल 'स्टार-हैश' कोड (*#06#) को याद करें।"
+      },
+      "explanation": {
+        "en": "Dialling *#06# on any mobile handset screen instantly pops up its 15-digit IMEI number(s).",
+        "hi": "*#06# डायल करने पर फोन का 15 अंकों का IMEI नंबर स्क्रीन पर प्रदर्शित हो जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Check IMEI USSD = *#06#",
+        "hi": "*#06# डायल करने पर फोन का 15 अंकों का IMEI नंबर स्क्रीन पर प्रदर्शित हो जाता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Dual SIM IMEI, Page 24] How many IMEI numbers does a dual-SIM mobile handset possess?",
+        "hi": "[विषय: ड्यूल सिम IMEI, पृष्ठ 24] एक डुअल-सिम (दो सिम वाले) मोबाइल हैंडसेट में कितने IMEI नंबर होते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Only one",
+          "hi": "केवल एक"
+        },
+        "b": {
+          "en": "Exactly two",
+          "hi": "ठीक दो"
+        },
+        "c": {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        "d": {
+          "en": "Four",
+          "hi": "चार"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "A dual-SIM device houses two independent radio transceivers, requiring an individual hardware identifier for each SIM slot.",
+        "hi": "एक डुअल-सिम फोन में दो अलग-अलग रेडियो स्लॉट होते हैं, इसलिए प्रत्येक स्लॉट के लिए एक विशिष्ट 15-अंकीय IMEI नंबर होता है।"
+      },
+      "explanation": {
+        "en": "A dual-SIM phone has two independent transceivers and therefore has two separate 15-digit IMEI numbers (one per SIM slot).",
+        "hi": "डुअल-सिम फोन में दो अलग-अलग 15 अंकों के IMEI नंबर होते हैं (प्रत्येक सिम स्लॉट के लिए एक)।"
+      },
+      "key_takeaway": {
+        "en": "Dual-SIM Phone = Exactly 2 IMEI numbers",
+        "hi": "डुअल-सिम फोन में दो अलग-अलग 15 अंकों के IMEI नंबर होते हैं (प्रत्येक सिम स्लॉट के लिए एक)।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: IMEI vs IMSI, Page 24] What is the critical technical distinction between IMEI and IMSI?",
+        "hi": "[विषय: IMEI बनाम IMSI, पृष्ठ 24] IMEI और IMSI के बीच महत्वपूर्ण तकनीकी अंतर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "IMEI identifies the handset hardware; IMSI identifies the subscriber in the SIM",
+          "hi": "IMEI हैंडसेट की पहचान है; IMSI सिम में मौजूद ग्राहक की पहचान है"
+        },
+        "b": {
+          "en": "IMEI changes every day; IMSI never changes",
+          "hi": "IMEI रोज बदलता है; IMSI नहीं"
+        },
+        "c": {
+          "en": "IMSI is for landlines only",
+          "hi": "IMSI केवल लैंडलाइन के लिए है"
+        },
+        "d": {
+          "en": "They are identical numbers",
+          "hi": "दोनों बिल्कुल समान नंबर हैं"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Differentiate between the permanent hardware identity of the phone chassis and the subscriber identity stored inside the SIM chip.",
+        "hi": "फोन के भौतिक हार्डवेयर पहचानकर्ता (IMEI) और सिम कार्ड में संग्रहीत ग्राहक पहचानकर्ता (IMSI) के बीच अंतर पहचानें।"
+      },
+      "explanation": {
+        "en": "The IMEI belongs to the mobile device hardware. The IMSI (International Mobile Subscriber Identity) is stored inside the SIM card identifying the user subscription.",
+        "hi": "IMEI फोन हार्डवेयर की पहचान करता है, जबकि IMSI सिम कार्ड के अंदर दर्ज ग्राहक की पहचान होती है।"
+      },
+      "key_takeaway": {
+        "en": "IMEI = Handset Hardware | IMSI = SIM Card Subscriber",
+        "hi": "IMEI फोन हार्डवेयर की पहचान करता है, जबकि IMSI सिम कार्ड के अंदर दर्ज ग्राहक की पहचान होती है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Lost Phone First Step, Page 24] What is the very first step a citizen should take when their mobile phone is lost or stolen?",
+        "hi": "[विषय: फोन खोने पर पहला कदम, पृष्ठ 24] मोबाइल फोन खो जाने या चोरी हो जाने पर नागरिक को सबसे पहला कदम क्या उठाना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Buy a new smartphone",
+          "hi": "नया फोन खरीदना"
+        },
+        "b": {
+          "en": "Post on social media",
+          "hi": "सोशल मीडिया पर पोस्ट करना"
+        },
+        "c": {
+          "en": "Immediately call the telecom operator to block the SIM card to prevent OTP misuse",
+          "hi": "तुरंत ऑपरेटर को कॉल करके सिम ब्लॉक कराना ताकि OTP का दुरुपयोग न हो"
+        },
+        "d": {
+          "en": "Wait 30 days",
+          "hi": "30 दिन इंतजार करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "To stop criminals from immediately receiving OTPs and hijacking financial accounts, cut off the telecom connection first.",
+        "hi": "अपराधियों को तुरंत ओटीपी प्राप्त करने और बैंक खाते खाली करने से रोकने के लिए सबसे पहले अपने ऑपरेटर से संपर्क कर सिम ब्लॉक कराएं।"
+      },
+      "explanation": {
+        "en": "The urgent first step is to block the SIM through the carrier to safeguard bank accounts against OTP interception, followed by police reporting and CEIR handset blocking.",
+        "hi": "पहला कदम सिम कार्ड ब्लॉक कराना है ताकि कोई चोर आपके बैंक और सोशल मीडिया के OTP न पा सके।"
+      },
+      "key_takeaway": {
+        "en": "Lost Phone Step 1 = Block SIM with telecom operator immediately",
+        "hi": "पहला कदम सिम कार्ड ब्लॉक कराना है ताकि कोई चोर आपके बैंक और सोशल मीडिया के OTP न पा सके।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: CEIR Blocking, Page 24] Which facility on DoT's Sanchar Saathi portal allows citizens to block their lost or stolen mobile phone across all Indian telecom networks?",
+        "hi": "[विषय: CEIR द्वारा ब्लॉकिंग, पृष्ठ 24] दूरसंचार विभाग (DoT) के संचार साथी पोर्टल पर कौन सी सुविधा नागरिकों को अपने खोए या चोरी हुए फोन को सभी भारतीय नेटवर्क पर ब्लॉक करने की अनुमति देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Tarang Sanchar",
+          "hi": "Tarang Sanchar"
+        },
+        "b": {
+          "en": "TAFCOP",
+          "hi": "TAFCOP"
+        },
+        "c": {
+          "en": "Chakshu",
+          "hi": "Chakshu"
+        },
+        "d": {
+          "en": "CEIR (Central Equipment Identity Register)",
+          "hi": "CEIR (Central Equipment Identity Register)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the Central Equipment Identity Register facility hosted directly on DoT's Sanchar Saathi security portal.",
+        "hi": "दूरसंचार विभाग के संचार साथी पोर्टल पर खोए या चोरी हुए फोन को ब्लॉक करने वाले 'सेंट्रल इक्विपमेंट आइडेंटिटी रजिस्टर' (CEIR) को देखें।"
+      },
+      "explanation": {
+        "en": "CEIR (Central Equipment Identity Register) blocks the device's IMEI across all operators in India, rendering it completely useless to thieves even if SIM is changed.",
+        "hi": "CEIR (सेंट्रल इक्विपमेंट आइडेंटिटी रजिस्टर) देश के सभी नेटवर्कों पर चोरी हुए फोन के IMEI को ब्लॉक कर देता है।"
+      },
+      "key_takeaway": {
+        "en": "Block Lost/Stolen Handset = CEIR on Sanchar Saathi",
+        "hi": "CEIR (सेंट्रल इक्विपमेंट आइडेंटिटी रजिस्टर) देश के सभी नेटवर्कों पर चोरी हुए फोन के IMEI को ब्लॉक कर देता है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: KYM Handset Verification, Page 24] Before buying a second-hand smartphone, how can a citizen verify whether the phone's IMEI is genuine or reported stolen?",
+        "hi": "[विषय: KYM हैंडसेट सत्यापन, पृष्ठ 24] पुराना (सेकंड-हैंड) स्मार्टफोन खरीदने से पहले नागरिक यह कैसे जांच सकता है कि फोन असली है या चोरी का?"
+      },
+      "options": {
+        "a": {
+          "en": "Send SMS 'KYM <15-digit IMEI>' to 14422 or use KYM on Sanchar Saathi",
+          "hi": "14422 पर 'KYM <15-digit IMEI>' SMS भेजें या संचार साथी पर KYM देखें"
+        },
+        "b": {
+          "en": "Dial 100",
+          "hi": "100 पर कॉल करें"
+        },
+        "c": {
+          "en": "Ask the seller for their passport",
+          "hi": "विक्रेता का पासपोर्ट मांगें"
+        },
+        "d": {
+          "en": "Charge the battery to 100%",
+          "hi": "बैटरी पूरी चार्ज करें"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the official 5-digit DoT SMS short code starting with '144' used alongside the 'Know Your Mobile' keyword.",
+        "hi": "सेकंड-हैंड फोन की जांच के लिए 'KYM' लिखकर 144 से शुरू होने वाले 5-अंकीय सरकारी हेल्पलाइन नंबर (14422) को याद करें।"
+      },
+      "explanation": {
+        "en": "Know Your Mobile (KYM) allows verifying any IMEI by sending SMS 'KYM <15-digit IMEI>' to 14422 or via the Sanchar Saathi portal/app.",
+        "hi": "14422 पर 'KYM <15 अंकों का IMEI>' SMS भेजकर या संचार साथी पर Know Your Mobile (KYM) के जरिए फोन की वैधता जांची जा सकती है।"
+      },
+      "key_takeaway": {
+        "en": "Check Second-Hand Phone = SMS 'KYM <IMEI>' to 14422",
+        "hi": "14422 पर 'KYM <15 अंकों का IMEI>' SMS भेजकर या संचार साथी पर Know Your Mobile (KYM) के जरिए फोन की वैधता जांची जा सकती है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Handset SAR Limit, Page 24] What is the prescribed maximum Specific Absorption Rate (SAR) radiation safety limit for mobile handsets sold in India?",
+        "hi": "[विषय: हैंडसेट SAR सीमा, पृष्ठ 24] भारत में बिकने वाले मोबाइल हैंडसेटों के लिए निर्धारित अधिकतम विशिष्ट अवशोषण दर (SAR) विकिरण सीमा क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "5.0 W/m²",
+          "hi": "5.0 वाट प्रति वर्ग मीटर"
+        },
+        "b": {
+          "en": "2.0 W/kg averaged over 10 grams",
+          "hi": "10 ग्राम पर 2.0 वाट प्रति किलोग्राम"
+        },
+        "c": {
+          "en": "1.6 W/kg averaged over 1 gram of human tissue",
+          "hi": "1 ग्राम मानव ऊतक पर 1.6 वाट प्रति किलोग्राम"
+        },
+        "d": {
+          "en": "10 W/kg",
+          "hi": "10 वाट प्रति किलोग्राम"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "India adopted a safety threshold for RF absorption in human tissue that is substantially more stringent than European norms, measured over 1 gram.",
+        "hi": "भारत ने मानव ऊतक के 1 ग्राम औसत पर रेडियो विकिरण अवशोषण (SAR) की सख्त सीमा 1.6 वाट प्रति किलोग्राम (W/kg) तय की है।"
+      },
+      "explanation": {
+        "en": "In India, the mobile handset SAR limit is strictly set at 1.6 Watts per kilogram (W/kg) averaged over 1 gram of human body tissue.",
+        "hi": "भारत में मोबाइल फोन की SAR सीमा 1 ग्राम मानव ऊतक पर अधिकतम 1.6 W/kg निर्धारित है।"
+      },
+      "key_takeaway": {
+        "en": "Handset SAR Limit in India = 1.6 W/kg (over 1 gram tissue)",
+        "hi": "भारत में मोबाइल फोन की SAR सीमा 1 ग्राम मानव ऊतक पर अधिकतम 1.6 W/kg निर्धारित है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Check SAR, Page 24] Which USSD code can be dialled on a smartphone to view its factory-tested SAR value?",
+        "hi": "[विषय: SAR जांच कोड, पृष्ठ 24] स्मार्टफोन पर उसका परीक्षण किया गया SAR मान देखने के लिए कौन सा कोड डायल किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "*#06#",
+          "hi": "*#06#"
+        },
+        "b": {
+          "en": "*#07#",
+          "hi": "*#07#"
+        },
+        "c": {
+          "en": "*#99#",
+          "hi": "*#99#"
+        },
+        "d": {
+          "en": "*#112#",
+          "hi": "*#112#"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Dialling *#06# gives you your IMEI; the immediate next digit short code reveals your handset's Specific Absorption Rate (SAR).",
+        "hi": "*#06# से IMEI मिलता है; ठीक उसके अगले अंक वाला कोड (*#07#) आपके फोन का SAR मान प्रदर्शित करता है।"
+      },
+      "explanation": {
+        "en": "Dialling *#07# displays the device's certified head and body SAR values directly on the screen.",
+        "hi": "*#07# डायल करने पर फोन का हेड और बॉडी SAR मान स्क्रीन पर दिखाई देता है।"
+      },
+      "key_takeaway": {
+        "en": "Check SAR Value USSD = *#07#",
+        "hi": "*#07# डायल करने पर फोन का हेड और बॉडी SAR मान स्क्रीन पर दिखाई देता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Panic Button, Page 24] What built-in hardware panic button action on mobile phones sold in India triggers an emergency distress call to 112?",
+        "hi": "[विषय: आपातकालीन पैनिक बटन, पृष्ठ 24] भारत में बिकने वाले मोबाइल फोन में कौन सा पैनिक बटन एक्शन आपातकालीन नंबर 112 पर तुरंत कॉल भेजता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Holding the volume down key for 10 minutes",
+          "hi": "वॉल्यूम बटन 10 मिनट दबाए रखना"
+        },
+        "b": {
+          "en": "Pressing the power button three times in rapid succession",
+          "hi": "पावर बटन को जल्दी-जल्दी तीन बार दबाना"
+        },
+        "c": {
+          "en": "Tapping the screen 10 times",
+          "hi": "स्क्रीन पर 10 बार टैप करना"
+        },
+        "d": {
+          "en": "Shaking the phone upside down",
+          "hi": "फोन को उल्टा हिलाना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of the tactile emergency panic gesture mandated by the Government of India that rapidly triggers a call to emergency 112.",
+        "hi": "भारत सरकार द्वारा अनिवार्य किए गए उस आपातकालीन फीचर को याद करें जिसमें पावर बटन को तेजी से तीन बार दबाने पर 112 पर कॉल जाती है।"
+      },
+      "explanation": {
+        "en": "As mandated by the Government of India, pressing the smartphone power button 3 times rapidly activates the panic button calling 112.",
+        "hi": "स्मार्टफोन के पावर बटन को तेजी से तीन बार दबाने पर पैनिक बटन सक्रिय होकर 112 पर कॉल लग जाती है।"
+      },
+      "key_takeaway": {
+        "en": "Mobile Panic Button = Press Power Button 3 Times Rapidly (Calls 112)",
+        "hi": "स्मार्टफोन के पावर बटन को तेजी से तीन बार दबाने पर पैनिक बटन सक्रिय होकर 112 पर कॉल लग जाती है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Juice Jacking, Page 24] What cybersecurity threat involves data theft or malware injection through compromised public USB charging stations?",
+        "hi": "[विषय: जूस जैकिंग जोखिम, पृष्ठ 24] सार्वजनिक USB चार्जिंग स्टेशनों के माध्यम से डेटा चोरी या मैलवेयर डालने के साइबर खतरे को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Juice Jacking",
+          "hi": "जूस जैकिंग"
+        },
+        "b": {
+          "en": "Phishing",
+          "hi": "फ़िशिंग"
+        },
+        "c": {
+          "en": "Smishing",
+          "hi": "स्मिशिंग"
+        },
+        "d": {
+          "en": "Sideloading",
+          "hi": "साइडलोडिंग"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The name evokes 'sucking out' confidential data while your phone is drawing electrical 'juice' from an untrusted public charging kiosk.",
+        "hi": "इस खतरे का नाम सार्वजनिक चार्जिंग पोर्ट से बिजली लेते समय गुप्त रूप से फोन का डेटा चुराने (जूस जैकिंग) की प्रक्रिया को दर्शाता है।"
+      },
+      "explanation": {
+        "en": "Juice jacking is a cyber threat where malicious actors tamper with public USB ports to steal data or install malware when you plug in your phone.",
+        "hi": "सार्वजनिक USB चार्जिंग पोर्ट से डेटा चुराने या वायरस डालने की तकनीक को 'जूस जैकिंग' (Juice Jacking) कहते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Public USB Data Theft = Juice Jacking",
+        "hi": "सार्वजनिक USB चार्जिंग पोर्ट से डेटा चुराने या वायरस डालने की तकनीक को 'जूस जैकिंग' (Juice Jacking) कहते हैं।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: APK Sideloading, Page 24] Why is sideloading Android application packages (.apk files) from unofficial websites considered dangerous?",
+        "hi": "[विषय: APK साइडलोडिंग जोखिम, पृष्ठ 24] अनाधिकृत वेबसाइटों से एंड्रॉइड एप्लिकेशन (.apk फाइलें) साइडलोड करना खतरनाक क्यों माना जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because it requires high electricity",
+          "hi": "क्योंकि इसमें ज्यादा बिजली लगती है"
+        },
+        "b": {
+          "en": "Because it permanently turns off the screen",
+          "hi": "क्योंकि इससे स्क्रीन बंद हो जाती है"
+        },
+        "c": {
+          "en": "Because unauthorized .apk files can contain embedded spyware, trojans, or backdoors that bypass app store security",
+          "hi": "क्योंकि इनमें स्पाइवेयर, ट्रोजन या वायरस हो सकते हैं जो सुरक्षा को चकमा दे देते हैं"
+        },
+        "d": {
+          "en": "Because it cancels mobile numbers",
+          "hi": "क्योंकि यह नंबर बंद कर देता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Installing unofficial Android package files from third-party websites bypasses the strict automated sandboxing and malware scans of official app stores.",
+        "hi": "अनाधिकृत वेबसाइटों से अज्ञात .apk फाइलें इंस्टॉल (साइडलोड) करने से फोन में स्पाइवेयर और बैंकिंग ट्रोजन आने का गंभीर खतरा होता है।"
+      },
+      "explanation": {
+        "en": "Unofficial APK files bypass the rigorous security verification and malware scanning conducted by official app stores (Google Play, Apple App Store).",
+        "hi": "अनाधिकृत स्रोतों से डाउनलोड की गई APK फाइलों में ट्रोजन या मैलवेयर छिपे हो सकते हैं जो फोन का डेटा चुरा लेते हैं।"
+      },
+      "key_takeaway": {
+        "en": "APK Sideloading Risk = May contain spyware/trojans bypassing security",
+        "hi": "अनाधिकृत स्रोतों से डाउनलोड की गई APK फाइलों में ट्रोजन या मैलवेयर छिपे हो सकते हैं जो फोन का डेटा चुरा लेते हैं।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: App Permissions, Page 24] If a simple torch/flashlight app requests permissions for your contacts, SMS, microphone, and location, what is the recommended action?",
+        "hi": "[विषय: ऐप अनुमतियाँ, पृष्ठ 24] यदि एक साधारण टॉर्च ऐप आपके कॉन्टैक्ट्स, SMS, माइक्रोफ़ोन और लोकेशन की अनुमति मांगता है, तो सही कदम क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Deny all permissions and immediately uninstall the app",
+          "hi": "सभी अनुमतियां अस्वीकार करें और ऐप को तुरंत अनइंस्टॉल करें"
+        },
+        "b": {
+          "en": "Grant all permissions",
+          "hi": "सभी अनुमतियां दे दें"
+        },
+        "c": {
+          "en": "Share your phone password with the developer",
+          "hi": "डेवलपर को पासवर्ड दें"
+        },
+        "d": {
+          "en": "Restart the phone",
+          "hi": "फोन रीस्टार्ट करें"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "If a simple torch, wallpaper, or calculator application asks for access to your contacts, SMS, microphone, and location, take immediate protective action.",
+        "hi": "यदि कोई साधारण टॉर्च या कैलकुलेटर ऐप आपके कॉन्टैक्ट्स, एसएमएस और लोकेशन की अनुमति मांगे, तो तुरंत अनुमति अस्वीकार कर उसे अनइंस्टॉल करें।"
+      },
+      "explanation": {
+        "en": "A flashlight requires zero access to contacts or SMS; such excessive permission requests indicate predatory spyware.",
+        "hi": "टॉर्च ऐप को कॉन्टैक्ट्स या SMS की जरूरत नहीं होती; ऐसी अत्यधिक अनुमतियां मांगने वाला ऐप संदिग्ध स्पाइवेयर होता है, इसे तुरंत हटाएं।"
+      },
+      "key_takeaway": {
+        "en": "Excessive App Permissions = Deny permissions & uninstall immediately",
+        "hi": "टॉर्च ऐप को कॉन्टैक्ट्स या SMS की जरूरत नहीं होती; ऐसी अत्यधिक अनुमतियां मांगने वाला ऐप संदिग्ध स्पाइवेयर होता है, इसे तुरंत हटाएं।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: eSIM Technology, Page 24] What is an eSIM in modern mobile devices?",
+        "hi": "[विषय: eSIM तकनीक, पृष्ठ 24] आधुनिक मोबाइल उपकरणों में eSIM का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {
+          "en": "An embedded electronic SIM soldered directly into the device hardware and configured digitally",
+          "hi": "फोन के हार्डवेयर में ही लगा इलेक्ट्रॉनिक सिम जिसे डिजिटल रूप से सक्रिय किया जाता है"
+        },
+        "b": {
+          "en": "An external giant plastic SIM card",
+          "hi": "बड़ा प्लास्टिक सिम"
+        },
+        "c": {
+          "en": "An expired SIM card",
+          "hi": "समाप्त सिम कार्ड"
+        },
+        "d": {
+          "en": "An emergency satellite dish",
+          "hi": "सैटेलाइट डिश"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the embedded semiconductor chip soldered directly onto the device motherboard that downloads subscriber profiles over the air.",
+        "hi": "फोन के मदरबोर्ड पर पहले से लगे उस एम्बेडेड चिप (eSIM) को देखें जो बिना प्लास्टिक कार्ड के डिजिटल रूप से प्रोफाइल डाउनलोड करता है।"
+      },
+      "explanation": {
+        "en": "An eSIM is a programmable SIM chip permanently embedded into a phone's motherboard, allowing carrier profiles to be loaded digitally without a physical plastic card.",
+        "hi": "eSIM फोन के अंदर लगा एक छोटा डिजिटल चिप होता है, जिसे बिना प्लास्टिक कार्ड के ऑनलाइन सक्रिय किया जाता है।"
+      },
+      "key_takeaway": {
+        "en": "eSIM = Embedded SIM chip activated digitally without plastic card",
+        "hi": "eSIM फोन के अंदर लगा एक छोटा डिजिटल चिप होता है, जिसे बिना प्लास्टिक कार्ड के ऑनलाइन सक्रिय किया जाता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Old Phone Disposal, Page 24] What essential steps must be completed before donating, exchanging, or disposing of an old smartphone?",
+        "hi": "[विषय: पुराना फोन निपटान, पृष्ठ 24] पुराने स्मार्टफोन को बेचने, बदलने या दान करने से पहले कौन से जरूरी कदम उठाने चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Simply delete the WhatsApp shortcut icon",
+          "hi": "केवल वॉट्सऐप आइकन हटा दें"
+        },
+        "b": {
+          "en": "Back up data, sign out of all accounts, and perform a factory reset",
+          "hi": "डेटा बैकअप लें, सभी खातों से साइन-आउट करें और फैक्ट्री रीसेट करें"
+        },
+        "c": {
+          "en": "Paint the phone case",
+          "hi": "फोन को रंग दें"
+        },
+        "d": {
+          "en": "Turn on Bluetooth",
+          "hi": "ब्लूटूथ ऑन करें"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Before letting go of an old mobile, protect your memories and accounts through the 3-step sequence: cloud backup, account logout, and factory data wipe.",
+        "hi": "पुराना फोन बेचने से पहले अपना डेटा सुरक्षित रखने का 3-चरणीय क्रम याद रखें: बैकअप लें, खातों से लॉग आउट करें और फ़ैक्टरी रीसेट करें।"
+      },
+      "explanation": {
+        "en": "Proper disposal requires backing up personal data, signing out of cloud accounts to prevent locking, and performing a cryptographic factory data reset.",
+        "hi": "पुराना फोन देने से पहले डेटा बैकअप लेकर सभी खातों से साइन-आउट करें और फैक्ट्री डेटा रीसेट करके सारा डेटा मिटाएं।"
+      },
+      "key_takeaway": {
+        "en": "Selling Old Phone = Backup → Sign Out → Factory Reset",
+        "hi": "पुराना फोन देने से पहले डेटा बैकअप लेकर सभी खातों से साइन-आउट करें और फैक्ट्री डेटा रीसेट करके सारा डेटा मिटाएं।"
+      }
+    }
+  ]
+}

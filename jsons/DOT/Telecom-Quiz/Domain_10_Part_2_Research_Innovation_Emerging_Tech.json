@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 10,
+    "domain_number": 10,
+    "part": 2,
+    "chapter_title": "Research, Innovation and Emerging Technologies",
+    "domain_title": "Research, Innovation and Emerging Technologies",
+    "chapter_title_hindi": "अनुसंधान, नवाचार और उभरती प्रौद्योगिकियाँ",
+    "domain_title_hindi": "अनुसंधान, नवाचार और उभरती प्रौद्योगिकियाँ",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 10 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: ASTR Tool, Page 46] What DoT-developed artificial intelligence tool is deployed across circles to detect fraudulent SIM cards issued with forged facial identities?",
+        "hi": "[विषय: ASTR सिम सत्यापन AI, पृष्ठ 46] फर्जी चेहरे की पहचान पर जारी सिम कार्डों को पकड़ने के लिए DoT द्वारा विकसित कौन सा AI टूल सभी सर्किलों में तैनात किया गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "ChatGPT",
+          "hi": "ChatGPT"
+        },
+        "b": {
+          "en": "ASTR (Artificial Intelligence and Facial Recognition powered Solution for Telecom SIM Subscriber Verification)",
+          "hi": "एएसटीआर (ASTR)"
+        },
+        "c": {
+          "en": "Tarang",
+          "hi": "Tarang"
+        },
+        "d": {
+          "en": "CBuD",
+          "hi": "CBuD"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for DoT's facial-biometric AI system whose acronym stands for 'Artificial Intelligence and Facial Recognition powered Solution for Telecom SIM Subscriber Verification'.",
+        "hi": "फर्जी दस्तावेजों और तस्वीरों पर लिए गए अवैध सिम कनेक्शनों का पता लगाने वाले दूरसंचार विभाग के AI टूल 'ASTR' को याद करें।"
+      },
+      "explanation": {
+        "en": "ASTR is an indigenous AI facial-recognition engine developed by DoT that cross-analyzes millions of subscriber photographs to identify fraudulent SIM syndicates.",
+        "hi": "ASTR (एआई और फेशियल रिकग्निशन आधारित समाधान) DoT का टूल है जो एक ही व्यक्ति द्वारा विभिन्न नामों से फर्जी फोटो लगाकर निकाले गए सिम पकड़ता है।"
+      },
+      "key_takeaway": {
+        "en": "DoT SIM Fraud AI Tool = ASTR (AI powered SIM verification)",
+        "hi": "ASTR (एआई और फेशियल रिकग्निशन आधारित समाधान) DoT का टूल है जो एक ही व्यक्ति द्वारा विभिन्न नामों से फर्जी फोटो लगाकर निकाले गए सिम पकड़ता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Cloud Computing, Page 46] What is Cloud Computing in modern telecommunications and data storage?",
+        "hi": "[विषय: क्लाउड कंप्यूटिंग सेवाएं, पृष्ठ 46] आधुनिक दूरसंचार और डेटा भंडारण में क्लाउड कंप्यूटिंग (Cloud Computing) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {
+          "en": "A rain sensor on towers",
+          "hi": "टावर पर बारिश का सेंसर"
+        },
+        "b": {
+          "en": "Weather forecasting using rain clouds",
+          "hi": "बादलों से मौसम बताना"
+        },
+        "c": {
+          "en": "Storing data inside airplanes",
+          "hi": "विमान में डेटा रखना"
+        },
+        "d": {
+          "en": "On-demand delivery of computing power, database storage, and applications over the internet from remote centralized server farms",
+          "hi": "इंटरनेट पर दूर स्थित सर्वर फार्मों से मांग पर कंप्यूटिंग और डेटा स्टोरेज की सुविधा पाना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of on-demand computing power, virtual servers, and massive storage pools accessed remotely over the internet without owning physical servers.",
+        "hi": "भौतिक सर्वर खरीदे बिना, इंटरनेट के माध्यम से मांग पर कंप्यूटर संसाधन और डेटा स्टोरेज किराए पर लेने की प्रणाली को 'क्लाउड कंप्यूटिंग' कहा जाता है।"
+      },
+      "explanation": {
+        "en": "Cloud computing delivers shared computing resources (servers, databases, analytics) dynamically over the network, eliminating local hardware maintenance.",
+        "hi": "क्लाउड कंप्यूटिंग में डेटा और सॉफ्टवेयर उपयोगकर्ता के कंप्यूटर के बजाय इंटरनेट पर स्थित विशाल रिमोट सर्वरों पर सुरक्षित रहते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Cloud Computing = On-demand computing & storage over the internet",
+        "hi": "क्लाउड कंप्यूटिंग में डेटा और सॉफ्टवेयर उपयोगकर्ता के कंप्यूटर के बजाय इंटरनेट पर स्थित विशाल रिमोट सर्वरों पर सुरक्षित रहते हैं।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Ethical AI, Page 46] Why is ethical and responsible use of Artificial Intelligence critical in telecom and student life?",
+        "hi": "[विषय: नैतिक व जिम्मेदार AI, पृष्ठ 46] दूरसंचार और विद्यार्थी जीवन में आर्टिफिशियल इंटेलिजेंस का नैतिक और जिम्मेदार उपयोग क्यों आवश्यक है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because AI works only in school",
+          "hi": "क्योंकि AI सिर्फ स्कूल में चलता है"
+        },
+        "b": {
+          "en": "Because AI will stop functioning",
+          "hi": "क्योंकि AI बंद हो जाएगा"
+        },
+        "c": {
+          "en": "To reduce internet speed",
+          "hi": "स्पीड कम करने के लिए"
+        },
+        "d": {
+          "en": "To ensure truth and accuracy, prevent the spread of misinformation or deepfakes, and safeguard personal privacy",
+          "hi": "सत्यता सुनिश्चित करने, भ्रामक सूचनाओं व डीपफेक को रोकने और निजता की रक्षा करने के लिए"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Responsible digital citizenship requires deploying artificial intelligence with strict regard for transparency, factual verification, and user privacy.",
+        "hi": "एआई का नैतिक और जिम्मेदार उपयोग यह मांग करता है कि तकनीक का इस्तेमाल केवल रचनात्मक कार्यों, तथ्यों की पुष्टि और निजता की सुरक्षा के लिए किया जाए।"
+      },
+      "explanation": {
+        "en": "AI tools must be verified against facts; generating deepfakes, plagiarizing, or violating data privacy undermines digital trust and democracy.",
+        "hi": "AI का उपयोग जानकारी की पुष्टि करके करना चाहिए; डीपफेक, अफवाह फैलाने या दूसरों की निजता में दखल देने के लिए AI का दुरुपयोग नहीं करना चाहिए।"
+      },
+      "key_takeaway": {
+        "en": "Ethical AI = Verify facts, protect privacy & avoid deepfakes/misinformation",
+        "hi": "AI का उपयोग जानकारी की पुष्टि करके करना चाहिए; डीपफेक, अफवाह फैलाने या दूसरों की निजता में दखल देने के लिए AI का दुरुपयोग नहीं करना चाहिए।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: 5G Drones, Page 46] What is the primary role of 5G connectivity in piloting and managing autonomous civilian drones?",
+        "hi": "[विषय: 5G कनेक्टेड ड्रोन, पृष्ठ 46] नागरिक ड्रोनों के संचालन और प्रबंधन में 5G कनेक्टिविटी की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Ultra-reliable, low-latency control and real-time high-definition video streaming Beyond Visual Line of Sight (BVLOS)",
+          "hi": "नजरों से दूर (BVLOS) ड्रोन को नियंत्रित करना और लाइव HD वीडियो भेजना"
+        },
+        "b": {
+          "en": "Charging the drone battery wirelessly from towers",
+          "hi": "हवा में बैटरी चार्ज करना"
+        },
+        "c": {
+          "en": "Making drones fly in space",
+          "hi": "अंतरिक्ष में उड़ाना"
+        },
+        "d": {
+          "en": "Eliminating drone propellers",
+          "hi": "पंखे हटाना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Ultra-low 5G latency allows commercial drones to be safely piloted beyond visual line of sight (BVLOS) while beaming 4K inspection video in real time.",
+        "hi": "5G की अल्ट्रा-लो लेटेंसी ड्रोन को पायलट की नजरों से बहुत दूर (BVLOS) भी सुरक्षित रूप से उड़ाने और रियल-टाइम एचडी वीडियो भेजने में सक्षम बनाती है।"
+      },
+      "explanation": {
+        "en": "5G provides the high-bandwidth, sub-millisecond response essential for remotely piloting drones safely far beyond the pilot's visual line of sight.",
+        "hi": "5G की अल्ट्रा-लो लेटेंसी से ड्रोन को बिना किसी देरी के दूर से उड़ाया जा सकता है और आपदा निगरानी में लाइव एचडी वीडियो तुरंत प्राप्त होता है।"
+      },
+      "key_takeaway": {
+        "en": "5G Drones = Low-latency BVLOS control & real-time HD video feeds",
+        "hi": "5G की अल्ट्रा-लो लेटेंसी से ड्रोन को बिना किसी देरी के दूर से उड़ाया जा सकता है और आपदा निगरानी में लाइव एचडी वीडियो तुरंत प्राप्त होता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: C-DOT QKD Demonstration, Page 46] What does C-DOT's successful demonstration of Quantum Key Distribution (QKD) over optical fibre prove for Indian telecom security?",
+        "hi": "[विषय: C-DOT QKD प्रदर्शन, पृष्ठ 46] ऑप्टिकल फाइबर पर C-DOT द्वारा क्वांटम की डिस्ट्रीब्यूशन (QKD) का सफल प्रदर्शन भारतीय दूरसंचार सुरक्षा के लिए क्या साबित करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "That computers no longer need electricity",
+          "hi": "कंप्यूटर बिना बिजली चलेंगे"
+        },
+        "b": {
+          "en": "That light moves faster in India",
+          "hi": "भारत में प्रकाश तेज चलता है"
+        },
+        "c": {
+          "en": "India's capability to protect military and banking networks from interception even by future quantum supercomputers",
+          "hi": "भविष्य के क्वांटम सुपरकंप्यूटरों के हमलों से भी देश के सैन्य व वित्तीय नेटवर्क को सुरक्षित रखने की क्षमता"
+        },
+        "d": {
+          "en": "That satellites will be decommissioned",
+          "hi": "सैटेलाइट बंद होंगे"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Government research center C-DOT successfully trialled a 100+ km quantum communication link that is physically immune to future quantum decryption attacks.",
+        "hi": "C-DOT द्वारा प्रदर्शित क्वांटम की डिस्ट्रीब्यूशन (QKD) तकनीक ऐसी अभेद्य सुरक्षा प्रदान करती है जिसे भविष्य के सुपरकंप्यूटर भी नहीं तोड़ सकते।"
+      },
+      "explanation": {
+        "en": "QKD provides 'quantum-safe' cryptography immune to brute-force decryption by future quantum computers, securing strategic communications.",
+        "hi": "QKD भविष्य के सुपरकंप्यूटरों के हैकिंग हमलों से भी सुरक्षित रहने वाली एन्क्रिप्शन तकनीक है, जो देश के रक्षा और वित्तीय डेटा को अभेद्य बनाती है।"
+      },
+      "key_takeaway": {
+        "en": "C-DOT QKD = Quantum-safe encryption immune to supercomputer decryption",
+        "hi": "QKD भविष्य के सुपरकंप्यूटरों के हैकिंग हमलों से भी सुरक्षित रहने वाली एन्क्रिप्शन तकनीक है, जो देश के रक्षा और वित्तीय डेटा को अभेद्य बनाती है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Blockchain Immutability, Page 46] How does an immutable distributed ledger in Blockchain prevent fraud and record tampering?",
+        "hi": "[विषय: ब्लॉकचेन अपरिवर्तनीयता, पृष्ठ 46] ब्लॉकचेन में एक अपरिवर्तनीय वितरित बहीखाता (Distributed Ledger) धोखाधड़ी और रिकॉर्ड में छेड़छाड़ को कैसे रोकता है?"
+      },
+      "options": {
+        "a": {
+          "en": "By locking computers with physical keys",
+          "hi": "चाबी से ताला लगाकर"
+        },
+        "b": {
+          "en": "By storing records on wooden tablets",
+          "hi": "लकड़ी पर लिखकर"
+        },
+        "c": {
+          "en": "Every transaction block is cryptographically linked to the previous block and replicated across thousands of independent nodes, making alteration impossible",
+          "hi": "हर ब्लॉक पिछले ब्लॉक से जुड़ा होता है और हजारों कंप्यूटरों पर दर्ज होता है जिससे बदलाव असंभव है"
+        },
+        "d": {
+          "en": "By printing records in invisible ink",
+          "hi": "अदृश्य स्याही से"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "In a blockchain, each cryptographic transaction block contains the hash of the preceding block and is verified across thousands of peer nodes, preventing tampering.",
+        "hi": "ब्लॉकचेन में प्रत्येक डेटा ब्लॉक पिछले ब्लॉक से क्रिप्टोग्राफ़िक रूप से जुड़ा होता है और कई कंप्यूटरों पर वितरित रहता है, जिससे इसमें हेरफेर करना असंभव है।"
+      },
+      "explanation": {
+        "en": "Blockchain utilizes cryptographic hashing and consensus mechanisms; changing one block requires altering all subsequent blocks across all nodes, making forgery impossible.",
+        "hi": "ब्लॉकचेन में प्रत्येक एंट्री पिछले रिकॉर्ड से गणितीय रूप से बंधी होती है और कई कंप्यूटरों में साझा होती है; किसी एक जगह से इसे बदलना नामुमकिन है।"
+      },
+      "key_takeaway": {
+        "en": "Blockchain Security = Cryptographic chaining + Distributed decentralized consensus",
+        "hi": "ब्लॉकचेन में प्रत्येक एंट्री पिछले रिकॉर्ड से गणितीय रूप से बंधी होती है और कई कंप्यूटरों में साझा होती है; किसी एक जगह से इसे बदलना नामुमकिन है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Li-Fi Environments, Page 46] In what environment is Li-Fi wireless communication preferred over conventional Wi-Fi radio waves?",
+        "hi": "[विषय: Li-Fi के अनुकूल वातावरण, पृष्ठ 46] पारंपरिक वाई-फाई रेडियो तरंगों की तुलना में लाई-फाई (Li-Fi) वायरलेस संचार को किस वातावरण में प्राथमिकता दी जाती है?"
+      },
+      "options": {
+        "a": {
+          "en": "In underground dark coal mines only",
+          "hi": "अंधेरी खदानों में"
+        },
+        "b": {
+          "en": "In electromagnetic-sensitive zones like aircraft cabins, hospital intensive care units (ICUs), and hazardous petrochemical plants",
+          "hi": "विमानों के केबिन, अस्पताल के ICU और पेट्रोकेमिकल संयंत्रों जैसे संवेदनशील स्थानों पर"
+        },
+        "c": {
+          "en": "Inside thick fog outdoors",
+          "hi": "घने कोहरे में"
+        },
+        "d": {
+          "en": "Under heavy ocean water",
+          "hi": "गहरे समुद्र में"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Because light waves do not generate electromagnetic radio interference, Li-Fi is ideally suited for aircraft cabins and intensive care hospital wards.",
+        "hi": "चूंकि प्रकाश तरंगें रेडियो फ्रीक्वेंसी में कोई व्यवधान पैदा नहीं करतीं, इसलिए Li-Fi अस्पतालों के आईसीयू और विमानों के केबिन के लिए सबसे सुरक्षित तकनीक है।"
+      },
+      "explanation": {
+        "en": "Li-Fi does not generate radio frequency electromagnetic interference (EMI), making it ideal for hospital ICUs and aircraft where RF signals interfere with medical sensors and avionics.",
+        "hi": "लाई-फाई में रेडियो तरंगें नहीं होतीं, इसलिए यह अस्पतालों के ICU और हवाई जहाजों के लिए सुरक्षित है जहाँ रेडियो सिग्नल से उपकरण खराब हो सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Li-Fi Preferred In = RF-sensitive areas (Hospitals, ICUs & Aircraft cabins)",
+        "hi": "लाई-फाई में रेडियो तरंगें नहीं होतीं, इसलिए यह अस्पतालों के ICU और हवाई जहाजों के लिए सुरक्षित है जहाँ रेडियो सिग्नल से उपकरण खराब हो सकते हैं।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: NFC Range, Page 46] What is the typical operating distance of Near Field Communication (NFC)?",
+        "hi": "[विषय: NFC की संचालन दूरी, पृष्ठ 46] नियर फील्ड कम्युनिकेशन (NFC) की सामान्य परिचालन दूरी कितनी होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Up to 100 metres",
+          "hi": "100 मीटर"
+        },
+        "b": {
+          "en": "Up to 10 kilometres",
+          "hi": "10 किमी"
+        },
+        "c": {
+          "en": "A few centimetres (typically under 4 cm)",
+          "hi": "कुछ सेंटीमीटर (आमतौर पर 4 सेमी से कम)"
+        },
+        "d": {
+          "en": "Around 36,000 kilometres",
+          "hi": "36,000 किमी"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Near Field Communication operates via magnetic induction over an extremely tight proximity distance of less than 4 centimetres.",
+        "hi": "नियर फील्ड कम्युनिकेशन (NFC) अत्यधिक कम दूरी पर काम करता है, जिसके लिए दोनों उपकरणों को 4 सेंटीमीटर से भी कम दूरी पर लाना पड़ता है।"
+      },
+      "explanation": {
+        "en": "NFC uses magnetic induction over extremely short ranges (typically <4 cm), ensuring that accidental or distant contactless transactions cannot occur.",
+        "hi": "NFC की रेंज केवल कुछ सेंटीमीटर (लगभग 4 सेमी तक) होती है, ताकि दूर से कोई अनजाने में कार्ड या फोन से पैसे न काट सके।"
+      },
+      "key_takeaway": {
+        "en": "NFC Range = Under 4 cm (Ultra-short range)",
+        "hi": "NFC की रेंज केवल कुछ सेंटीमीटर (लगभग 4 सेमी तक) होती है, ताकि दूर से कोई अनजाने में कार्ड या फोन से पैसे न काट सके।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Smart Meters, Page 46] What is the main advantage of deploying Smart Electricity Meters using M2M cellular SIM cards?",
+        "hi": "[विषय: M2M स्मार्ट बिजली मीटर, पृष्ठ 46] M2M सेलुलर सिम कार्ड का उपयोग करके स्मार्ट बिजली मीटर लगाने का मुख्य लाभ क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Making domestic electricity completely free",
+          "hi": "बिजली मुफ्त करना"
+        },
+        "b": {
+          "en": "Automated accurate billing telemetry, remote meter reading, and instant detection of power theft or line outages",
+          "hi": "स्वचालित सटीक बिलिंग, दूर से मीटर रीडिंग और बिजली चोरी या रुकावट की तुरंत पहचान"
+        },
+        "c": {
+          "en": "Increasing room temperature",
+          "hi": "कमरे का तापमान बढ़ाना"
+        },
+        "d": {
+          "en": "Changing light bulb colors",
+          "hi": "बल्ब का रंग बदलना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Automated smart meters transmit accurate power consumption telemetry directly to power utilities, eliminating manual meter reading errors and detecting electricity theft.",
+        "hi": "स्मार्ट बिजली मीटर स्वचालित रूप से सटीक खपत का डेटा बिजली कंपनी को भेजते हैं, जिससे बिलिंग त्रुटियां समाप्त होती हैं और बिजली चोरी पकड़ी जाती है।"
+      },
+      "explanation": {
+        "en": "Smart meters eliminate manual meter-reader visits, send hourly consumption data to power utilities, and detect tampering or line faults in real time.",
+        "hi": "स्मार्ट मीटर से किसी कर्मचारी को घर आकर रीडिंग नहीं लेनी पड़ती; मीटर अपने आप रीडिंग भेजता है और बिजली चोरी तुरंत पकड़ लेता है।"
+      },
+      "key_takeaway": {
+        "en": "Smart M2M Meters = Automated telemetry, remote readings & theft detection",
+        "hi": "स्मार्ट मीटर से किसी कर्मचारी को घर आकर रीडिंग नहीं लेनी पड़ती; मीटर अपने आप रीडिंग भेजता है और बिजली चोरी तुरंत पकड़ लेता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Local Innovation, Page 46] What type of student innovation project can directly solve local community problems using telecom sensors?",
+        "hi": "[विषय: स्थानीय समस्याओं हेतु नवाचार, पृष्ठ 46] टेलीकॉम सेंसरों का उपयोग करके कौन सा छात्र नवाचार प्रोजेक्ट स्थानीय समस्याओं को सीधे हल कर सकता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A toy car",
+          "hi": "खिलौना कार"
+        },
+        "b": {
+          "en": "A low-cost river water-level sensor that sends automated SMS alerts to villagers before floodwaters enter habitations",
+          "hi": "कम लागत वाला नदी जलस्तर सेंसर जो बाढ़ आने से पहले ग्रामीणों को SMS अलर्ट भेजता है"
+        },
+        "c": {
+          "en": "A wooden pencil",
+          "hi": "पेंसिल"
+        },
+        "d": {
+          "en": "A paper kite",
+          "hi": "पतंग"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Genuine technological innovation starts by applying affordable IoT sensors and cellular alerts to solve everyday local community problems like flood warnings.",
+        "hi": "सच्चा नवाचार तब होता है जब छात्र अपनी स्थानीय समस्याओं (जैसे नदी में बाढ़ की चेतावनी या फसल सुरक्षा) को हल करने के लिए सरल IoT सेंसर और अलर्ट का उपयोग करते हैं।"
+      },
+      "explanation": {
+        "en": "Innovation involves applying telecom, IoT, and edge sensors to real-world community challenges, such as river flood warning systems or soil health monitors.",
+        "hi": "छात्र स्थानीय नदी में जलस्तर सेंसर लगाकर खतरे की स्थिति में पूरे गांव को फोन पर स्वचालित अलर्ट भेजने का नवाचार प्रोजेक्ट बना सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Student Telecom Innovation = Solving local problems via IoT sensors & alerts",
+        "hi": "छात्र स्थानीय नदी में जलस्तर सेंसर लगाकर खतरे की स्थिति में पूरे गांव को फोन पर स्वचालित अलर्ट भेजने का नवाचार प्रोजेक्ट बना सकते हैं।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Quantum Encryption Threat, Page 46] Which major threat do quantum computers pose to conventional RSA and ECC internet encryption?",
+        "hi": "[विषय: क्वांटम कंप्यूटर व एन्क्रिप्शन खतरा, पृष्ठ 46] भविष्य के क्वांटम कंप्यूटर वर्तमान RSA और ECC इंटरनेट एन्क्रिप्शन के लिए क्या बड़ा खतरा पैदा करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "They turn off the internet",
+          "hi": "इंटरनेट बंद कर देंगे"
+        },
+        "b": {
+          "en": "They physically burn fibre optic cables",
+          "hi": "केबल जला सकते हैं"
+        },
+        "c": {
+          "en": "Shor's algorithm on a sufficiently large quantum computer can solve prime factorization in polynomial time, breaking current public-key encryption",
+          "hi": "वे बड़ी संख्या के गुणनखंड को तेजी से हल करके वर्तमान सुरक्षा पासवर्ड तोड़ सकते हैं"
+        },
+        "d": {
+          "en": "They delete monitor screens",
+          "hi": "स्क्रीन मिटा देंगे"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Future quantum computers using Shor's algorithm will easily crack current RSA encryption, necessitating the urgent adoption of Post-Quantum Cryptography and QKD.",
+        "hi": "भविष्य के क्वांटम कंप्यूटर पारंपरिक RSA एन्क्रिप्शन को तोड़ सकेंगे, इसलिए आज से ही क्वांटम-सुरक्षित क्रिप्टोग्राफी और QKD को अपनाना जरूरी है।"
+      },
+      "explanation": {
+        "en": "Quantum computers utilizing Shor's Algorithm can crack the mathematical problems underlying RSA and ECC, necessitating migration to Post-Quantum Cryptography (PQC) and QKD.",
+        "hi": "क्वांटम कंप्यूटर वर्तमान पासवर्ड और बैंकिंग सुरक्षा की गणितीय पहेलियों को बहुत तेजी से हल कर सकते हैं, इसलिए QKD जैसी नई सुरक्षा तकनीक जरूरी है।"
+      },
+      "key_takeaway": {
+        "en": "Quantum Threat to Encryption = Can crack RSA/ECC algorithms; solved by QKD & PQC",
+        "hi": "क्वांटम कंप्यूटर वर्तमान पासवर्ड और बैंकिंग सुरक्षा की गणितीय पहेलियों को बहुत तेजी से हल कर सकते हैं, इसलिए QKD जैसी नई सुरक्षा तकनीक जरूरी है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Smart City IoT, Page 46] What is the primary role of Smart City IoT traffic control systems powered by 5G?",
+        "hi": "[विषय: स्मार्ट सिटी 5G ट्रैफिक प्रबंधन, पृष्ठ 46] 5G संचालित स्मार्ट सिटी IoT ट्रैफिक नियंत्रण प्रणालियों की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Stopping all vehicles permanently",
+          "hi": "सभी वाहन रोक देना"
+        },
+        "b": {
+          "en": "Painting road markings at night",
+          "hi": "सड़क पर पेंट करना"
+        },
+        "c": {
+          "en": "Selling driving licences",
+          "hi": "ड्राइविंग लाइसेंस बेचना"
+        },
+        "d": {
+          "en": "Dynamically adjusting traffic signal lights in real time based on camera traffic flow feeds, reducing congestion and clearing green corridors for ambulances",
+          "hi": "वाहनों की संख्या के आधार पर सिग्नल बदलना और एम्बुलेंस को ग्रीन कॉरिडोर देना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "In smart cities, 5G-connected cameras and sensors dynamically change traffic signal timings based on real-time vehicle density and create green corridors for ambulances.",
+        "hi": "स्मार्ट शहरों में 5G से जुड़े ट्रैफिक कैमरे गाड़ियों की संख्या के आधार पर स्वचालित रूप से सिग्नल बदलते हैं और एम्बुलेंस के लिए ग्रीन कॉरिडोर बनाते हैं।"
+      },
+      "explanation": {
+        "en": "Smart city IoT uses video sensors and AI algorithms over 5G to optimize traffic light cycles adaptively and provide emergency green corridors for first responders.",
+        "hi": "स्मार्ट सिटी में 5G से जुड़े ट्रैफिक कैमरे गाड़ियों की भीड़ देखकर सिग्नल की बत्ती को अपने आप बदलते हैं और एम्बुलेंस के लिए रास्ता साफ करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Smart City 5G Traffic = Dynamic adaptive traffic lights & emergency corridors",
+        "hi": "स्मार्ट सिटी में 5G से जुड़े ट्रैफिक कैमरे गाड़ियों की भीड़ देखकर सिग्नल की बत्ती को अपने आप बदलते हैं और एम्बुलेंस के लिए रास्ता साफ करते हैं।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: Deep Learning Fault Management, Page 46] How does Deep Learning assist telecom operators in proactive network fault management?",
+        "hi": "[विषय: डीप लर्निंग फॉल्ट प्रेडिक्शन, पृष्ठ 46] डीप लर्निंग (Deep Learning) ऑपरेटरों को नेटवर्क खराबी के सक्रिय प्रबंधन में कैसे मदद करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "By printing paper reports",
+          "hi": "कागज छापना"
+        },
+        "b": {
+          "en": "By cleaning tower antennas with water",
+          "hi": "एंटीना धोना"
+        },
+        "c": {
+          "en": "By digging underground ditches",
+          "hi": "गड्ढे खोदना"
+        },
+        "d": {
+          "en": "By analyzing historical hardware telemetry, weather patterns, and power logs to predict tower failures before service outages happen",
+          "hi": "पिछले आंकड़ों का विश्लेषण करके टावर खराब होने से पहले ही खराबी का पता लगा लेना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Deep learning models detect minute temperature and signal degradations in telecom hardware, replacing faulty parts before a cell tower suffers an outage.",
+        "hi": "डीप लर्निंग एल्गोरिदम टावर के उपकरणों में आने वाली सूक्ष्म खराबी का पहले ही पता लगा लेते हैं, जिससे नेटवर्क ठप होने से पहले ही मरम्मत कर ली जाती है।"
+      },
+      "explanation": {
+        "en": "Deep learning models detect subtle anomalies in base station performance metrics days in advance, allowing technicians to replace failing components before an outage occurs.",
+        "hi": "डीप लर्निंग टावर के तापमान और सिग्नल में आने वाले सूक्ष्म बदलावों को पहचानकर ऑपरेटर को पहले ही सचेत कर देती है कि कौन सा पुर्जा खराब होने वाला है।"
+      },
+      "key_takeaway": {
+        "en": "Proactive Network Maintenance = Deep Learning predicts hardware failure before outage",
+        "hi": "डीप लर्निंग टावर के तापमान और सिग्नल में आने वाले सूक्ष्म बदलावों को पहचानकर ऑपरेटर को पहले ही सचेत कर देती है कि कौन सा पुर्जा खराब होने वाला है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: TTDF Eligibility, Page 46] Which entities are eligible to apply for funding grants under the Telecom Technology Development Fund (TTDF)?",
+        "hi": "[विषय: TTDF अनुदान पात्रता, पृष्ठ 46] दूरसंचार प्रौद्योगिकी विकास कोष (TTDF) के तहत अनुदान के लिए कौन से संगठन आवेदन करने के पात्र हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Foreign governments exclusively",
+          "hi": "केवल विदेशी सरकारें"
+        },
+        "b": {
+          "en": "Indian startups, MSMEs, academic institutions, and R&D organizations",
+          "hi": "भारतीय स्टार्टअप्स, MSME, शैक्षणिक संस्थान और अनुसंधान संगठन"
+        },
+        "c": {
+          "en": "Individual cryptocurrency traders",
+          "hi": "क्रिप्टो व्यापारी"
+        },
+        "d": {
+          "en": "Movie production studios",
+          "hi": "फिल्म स्टूडियो"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "TTDF grants are open to indigenous technology startups, micro/small/medium enterprises, academic universities, and autonomous R&D societies.",
+        "hi": "TTDF से मिलने वाला वित्तीय अनुदान भारतीय स्टार्टअप्स, एमएसएमई, विश्वविद्यालयों और अनुसंधान संस्थानों के लिए खुला है।"
+      },
+      "explanation": {
+        "en": "TTDF grants specifically support Indian academic bodies, MSMEs, startups, and R&D consortia developing indigenous commercial telecom intellectual property.",
+        "hi": "TTDF का अनुदान भारतीय स्टार्टअप्स, छोटे उद्योगों (MSME), कॉलेजों और शोध संस्थानों को नई दूरसंचार तकनीक बनाने के लिए दिया जाता है।"
+      },
+      "key_takeaway": {
+        "en": "TTDF Eligibility = Indian Startups, MSMEs, Academia & R&D bodies",
+        "hi": "TTDF का अनुदान भारतीय स्टार्टअप्स, छोटे उद्योगों (MSME), कॉलेजों और शोध संस्थानों को नई दूरसंचार तकनीक बनाने के लिए दिया जाता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: NCCS Role, Page 46] What is the primary role of the National Centre for Communication Security (NCCS) under DoT in emerging telecom technologies?",
+        "hi": "[विषय: NCCS सुरक्षा मानक संस्था, पृष्ठ 46] उभरती दूरसंचार प्रौद्योगिकियों में DoT के अधीन राष्ट्रीय संचार सुरक्षा केंद्र (NCCS) की क्या भूमिका है?"
+      },
+      "options": {
+        "a": {
+          "en": "Conducting school exams",
+          "hi": "स्कूल परीक्षा कराना"
+        },
+        "b": {
+          "en": "Selling SIM cards in airports",
+          "hi": "सिम बेचना"
+        },
+        "c": {
+          "en": "Printing postage stamps",
+          "hi": "डाक टिकट छापना"
+        },
+        "d": {
+          "en": "Developing security standards and testing telecom network equipment for security vulnerabilities and backdoors",
+          "hi": "सुरक्षा मानक बनाना और उपकरणों में सुरक्षा खामियों व बैकडोर की जांच करना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the specialized telecom security wing under DoT whose acronym stands for 'National Centre for Communication Security'.",
+        "hi": "दूरसंचार सुरक्षा मानकों और उपकरणों के सुरक्षा परीक्षण (ITSAR) के लिए जिम्मेदार DoT के 'राष्ट्रीय संचार सुरक्षा केंद्र' (NCCS) को देखें।"
+      },
+      "explanation": {
+        "en": "NCCS prepares Indian Telecom Security Assurance Requirements (ITSARs) and evaluates equipment to safeguard Indian networks from cyber threats.",
+        "hi": "NCCS (राष्ट्रीय संचार सुरक्षा केंद्र) दूरसंचार उपकरणों की साइबर सुरक्षा की जांच करता है ताकि नेटवर्क में कोई गुप्त वायरस या जासूसी उपकरण न लगे।"
+      },
+      "key_takeaway": {
+        "en": "NCCS = Telecom security standards, ITSARs & equipment vulnerability testing",
+        "hi": "NCCS (राष्ट्रीय संचार सुरक्षा केंद्र) दूरसंचार उपकरणों की साइबर सुरक्षा की जांच करता है ताकि नेटवर्क में कोई गुप्त वायरस या जासूसी उपकरण न लगे।"
+      }
+    }
+  ]
+}

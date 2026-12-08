@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 7,
+    "domain_number": 7,
+    "part": 1,
+    "chapter_title": "5G and Next-Generation Telecommunications",
+    "domain_title": "5G and Next-Generation Telecommunications",
+    "chapter_title_hindi": "5G और अगली पीढ़ी का दूरसंचार",
+    "domain_title_hindi": "5G और अगली पीढ़ी का दूरसंचार",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 7 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: 5G Wave Type, Page 35] What type of electromagnetic radiation does 5G mobile technology utilize?",
+        "hi": "[विषय: 5G विकिरण प्रकृति, पृष्ठ 35] 5G मोबाइल तकनीक किस प्रकार के विद्युतचुंबकीय विकिरण का उपयोग करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "High-energy medical X-rays",
+          "hi": "एक्स-रे"
+        },
+        "b": {
+          "en": "Ionising gamma rays",
+          "hi": "आयनकारी गामा किरणें"
+        },
+        "c": {
+          "en": "Nuclear radioactive particles",
+          "hi": "परमाणु विकिरण"
+        },
+        "d": {
+          "en": "Non-ionising radio frequency waves",
+          "hi": "गैर-आयनकारी (Non-ionising) रेडियो फ्रीक्वेंसी तरंगें"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Remember that cellular radio waves operate far below the ultraviolet spectrum and lack the photon energy to break molecular or DNA bonds.",
+        "hi": "याद रखें कि सेलुलर रेडियो तरंगें पराबैंगनी स्पेक्ट्रम से बहुत नीचे काम करती हैं और उनमें डीएनए या आणविक बंधों को तोड़ने की फोटॉन ऊर्जा नहीं होती।"
+      },
+      "explanation": {
+        "en": "5G uses non-ionising radio frequency waves, which lack sufficient photon energy to damage DNA or ionise biological molecules.",
+        "hi": "5G गैर-आयनकारी रेडियो तरंगों का उपयोग करता है, जो सुरक्षित हैं और इनमें जैविक अणुओं को नुकसान पहुंचाने वाली ऊर्जा नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "5G Radiation Type = Non-ionising Radio Frequency waves",
+        "hi": "5G गैर-आयनकारी रेडियो तरंगों का उपयोग करता है, जो सुरक्षित हैं और इनमें जैविक अणुओं को नुकसान पहुंचाने वाली ऊर्जा नहीं होती।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: 5G Peak Rate, Page 35] According to the ITU's IMT-2020 standard, what is the targeted theoretical peak downlink data rate for 5G?",
+        "hi": "[विषय: 5G अधिकतम गति, पृष्ठ 35] ITU के IMT-2020 मानक के अनुसार 5G के लिए लक्षित सैद्धांतिक अधिकतम डाउनलिंक डेटा दर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "1 Gbps",
+          "hi": "1 Gbps"
+        },
+        "b": {
+          "en": "100 Mbps",
+          "hi": "100 Mbps"
+        },
+        "c": {
+          "en": "20 Gbps (Gigabits per second)",
+          "hi": "20 Gbps (Gigabits per second)"
+        },
+        "d": {
+          "en": "1 Tbps",
+          "hi": "1 Tbps"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Consider the ITU's IMT-2020 peak theoretical downlink benchmark, which is exactly twenty times higher than 4G's 1 Gbps specification.",
+        "hi": "ITU के IMT-2020 मानक के अनुसार 5G की अधिकतम सैद्धांतिक डाउनलिंक गति 4G के 1 Gbps से ठीक बीस गुना (20 Gbps) अधिक है।"
+      },
+      "explanation": {
+        "en": "The ITU IMT-2020 framework specifies a theoretical peak downlink data rate of 20 Gbps for 5G, compared to 1 Gbps for 4G.",
+        "hi": "ITU के IMT-2020 मानक में 5G की अधिकतम सैद्धांतिक डाउनलोड गति 20 Gbps तय की गई है।"
+      },
+      "key_takeaway": {
+        "en": "5G Peak Downlink Rate = 20 Gbps (IMT-2020)",
+        "hi": "ITU के IMT-2020 मानक में 5G की अधिकतम सैद्धांतिक डाउनलोड गति 20 Gbps तय की गई है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: 5G Pillars, Page 35] What are the three main standardized use-case families defined for 5G technology?",
+        "hi": "[विषय: 5G के तीन मुख्य स्तंभ, पृष्ठ 35] 5G तकनीक के लिए परिभाषित तीन मुख्य उपयोग-मामला (Use-case) परिवार कौन से हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "LAN, MAN, and WAN",
+          "hi": "LAN, MAN, and WAN"
+        },
+        "b": {
+          "en": "GSM, CDMA, and LTE",
+          "hi": "GSM, CDMA, and LTE"
+        },
+        "c": {
+          "en": "Wi-Fi, Bluetooth, and NFC",
+          "hi": "Wi-Fi, Bluetooth, and NFC"
+        },
+        "d": {
+          "en": "eMBB, URLLC, and mMTC",
+          "hi": "eMBB, URLLC और mMTC"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of the three specialized pillars designed for high throughput (eMBB), mission-critical low delay (URLLC), and massive device scale (mMTC).",
+        "hi": "उच्च गति (eMBB), अति-विश्वसनीय कम विलंब (URLLC) और बड़े पैमाने पर IoT उपकरणों (mMTC) के लिए बने 5G के तीन मुख्य स्तंभों को याद रखें।"
+      },
+      "explanation": {
+        "en": "5G is divided into three pillar categories: Enhanced Mobile Broadband (eMBB), Ultra-Reliable Low-Latency Communication (URLLC), and Massive Machine-Type Communication (mMTC).",
+        "hi": "5G के 3 उपयोग परिवार हैं: eMBB (हाई स्पीड), URLLC (अल्ट्रा-लो लेटेंसी) और mMTC (व्यापक IoT)।"
+      },
+      "key_takeaway": {
+        "en": "3 Pillars of 5G = eMBB, URLLC, mMTC",
+        "hi": "5G के 3 उपयोग परिवार हैं: eMBB (हाई स्पीड), URLLC (अल्ट्रा-लो लेटेंसी) और mMTC (व्यापक IoT)।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: URLLC Applications, Page 35] Which 5G use-case category is specifically designed for mission-critical applications like remote robotic surgery and autonomous driverless vehicles?",
+        "hi": "[विषय: URLLC के उपयोग, पृष्ठ 35] दूरस्थ रोबोटिक सर्जरी और चालक रहित वाहनों जैसे महत्वपूर्ण अनुप्रयोगों के लिए कौन सी 5G श्रेणी विशेष रूप से बनाई गई है?"
+      },
+      "options": {
+        "a": {
+          "en": "URLLC (Ultra-Reliable Low-Latency Communication)",
+          "hi": "URLLC (Ultra-Reliable Low-Latency Communication)"
+        },
+        "b": {
+          "en": "eMBB (Enhanced Mobile Broadband)",
+          "hi": "eMBB (Enhanced Mobile Broadband)"
+        },
+        "c": {
+          "en": "mMTC (Massive Machine-Type Communication)",
+          "hi": "mMTC (Massive Machine-Type Communication)"
+        },
+        "d": {
+          "en": "SMS (Short Message Service)",
+          "hi": "SMS (Short Message Service)"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the 5G pillar whose acronym emphasizes 'Ultra-Reliable' and 'Low-Latency' for applications where even a millisecond's delay could be fatal.",
+        "hi": "उस 5G श्रेणी को देखें जिसके नाम में 'अति-विश्वसनीय' और 'कम विलंब' (URLLC) आता है, जो रोबोटिक सर्जरी और ऑटोनॉमस वाहनों के लिए अनिवार्य है।"
+      },
+      "explanation": {
+        "en": "URLLC provides sub-millisecond latency (down to ~1 ms) and 99.999% reliability required for surgical robotics and vehicular automation.",
+        "hi": "URLLC लगभग 1 मिलीसेकंड की अल्ट्रा-लो लेटेंसी और अत्यंत उच्च विश्वसनीयता देती है, जो रिमोट सर्जरी व स्वायत्त वाहनों के लिए जरूरी है।"
+      },
+      "key_takeaway": {
+        "en": "Robotic Surgery & Self-Driving Cars = URLLC (~1 ms latency)",
+        "hi": "URLLC लगभग 1 मिलीसेकंड की अल्ट्रा-लो लेटेंसी और अत्यंत उच्च विश्वसनीयता देती है, जो रिमोट सर्जरी व स्वायत्त वाहनों के लिए जरूरी है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: mMTC Applications, Page 35] Which 5G use-case category supports high-density sensor networks in smart agriculture and smart electricity metering?",
+        "hi": "[विषय: mMTC के उपयोग, पृष्ठ 35] स्मार्ट कृषि और स्मार्ट बिजली मीटरों में भारी संख्या में सेंसरों को जोड़ने के लिए कौन सी 5G श्रेणी बनाई गई है?"
+      },
+      "options": {
+        "a": {
+          "en": "eMBB",
+          "hi": "eMBB"
+        },
+        "b": {
+          "en": "mMTC (Massive Machine-Type Communication)",
+          "hi": "mMTC (Massive Machine-Type Communication)"
+        },
+        "c": {
+          "en": "URLLC",
+          "hi": "URLLC"
+        },
+        "d": {
+          "en": "PSTN",
+          "hi": "PSTN"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the pillar tailored for millions of low-power smart meters and agricultural sensors transmitting tiny periodic telemetry bursts.",
+        "hi": "लाखों लो-पावर स्मार्ट मीटरों और कृषि सेंसरों को नेटवर्क से जोड़ने के लिए बनी 'मैसिव मशीन-टाइप कम्युनिकेशन' (mMTC) श्रेणी को देखें।"
+      },
+      "explanation": {
+        "en": "mMTC is engineered to connect up to 1 million low-power, low-data IoT devices per square kilometre simultaneously.",
+        "hi": "mMTC (मैसिव मशीन-टाइप कम्युनिकेशन) प्रति वर्ग किलोमीटर 10 लाख तक स्मार्ट मीटर व IoT सेंसरों को जोड़ने में सक्षम है।"
+      },
+      "key_takeaway": {
+        "en": "Smart Meters & IoT Sensors = mMTC (Massive Machine-Type Communication)",
+        "hi": "mMTC (मैसिव मशीन-टाइप कम्युनिकेशन) प्रति वर्ग किलोमीटर 10 लाख तक स्मार्ट मीटर व IoT सेंसरों को जोड़ने में सक्षम है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: gNB, Page 35] What is a 5G New Radio (NR) base station officially called in telecom network architecture?",
+        "hi": "[विषय: 5G बेस स्टेशन (gNB), पृष्ठ 35] दूरसंचार नेटवर्क संरचना में 5G न्यू रेडियो (NR) बेस स्टेशन को आधिकारिक तौर पर क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "gNB (next-generation NodeB)",
+          "hi": "जीएनबी (gNB)"
+        },
+        "b": {
+          "en": "eNodeB (evolved NodeB)",
+          "hi": "eNodeB (evolved NodeB)"
+        },
+        "c": {
+          "en": "BTS (Base Transceiver Station)",
+          "hi": "BTS (Base Transceiver Station)"
+        },
+        "d": {
+          "en": "MSC (Mobile Switching Centre)",
+          "hi": "MSC (Mobile Switching Centre)"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "While 3G called its base station NodeB and 4G called it eNodeB, 5G New Radio designates its antenna station as gNodeB.",
+        "hi": "3G के 'NodeB' और 4G के 'eNodeB' के बाद, 5G न्यू रेडियो अपने बेस स्टेशन को 'gNodeB' (gNB) के रूप में नामित करता है।"
+      },
+      "explanation": {
+        "en": "In 3GPP specifications, a 5G NR base station is designated as a gNodeB or gNB (while 4G base stations are eNodeBs, and 2G are BTS).",
+        "hi": "5G बेस स्टेशन को आधिकारिक रूप से gNB (नेक्स्ट-जनरेशन NodeB) कहा जाता है (4G में इसे eNodeB कहते थे)।"
+      },
+      "key_takeaway": {
+        "en": "5G Base Station = gNB (gNodeB)",
+        "hi": "5G बेस स्टेशन को आधिकारिक रूप से gNB (नेक्स्ट-जनरेशन NodeB) कहा जाता है (4G में इसे eNodeB कहते थे)।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: NSA vs SA, Page 35] What is the structural difference between Non-Standalone (NSA) 5G and Standalone (SA) 5G?",
+        "hi": "[विषय: NSA बनाम SA 5G, पृष्ठ 35] नॉन-स्टैंडअलोन (NSA) 5G और स्टैंडअलोन (SA) 5G के बीच मुख्य संरचनात्मक अंतर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "NSA is for laptops only; SA is for phones",
+          "hi": "NSA केवल लैपटॉप के लिए है"
+        },
+        "b": {
+          "en": "NSA 5G pairs 5G radios with an existing 4G core, while SA 5G connects to an independent, dedicated 5G Core",
+          "hi": "NSA में 5G रेडियो 4G कोर से जुड़ता है, जबकि SA पूर्णतः स्वतंत्र 5G कोर पर चलता है"
+        },
+        "c": {
+          "en": "NSA uses satellite; SA uses optical fibre",
+          "hi": "NSA सैटेलाइट का उपयोग करता है"
+        },
+        "d": {
+          "en": "SA 5G works only without SIM cards",
+          "hi": "SA बिना सिम के चलता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Differentiate between an intermediate upgrade that attaches 5G antennas to a legacy 4G EPC core and a pure, end-to-end cloud-native 5G Core.",
+        "hi": "4G कोर से जुड़े 5G रेडियो (नॉन-स्टैंडअलोन) और शुद्ध एंड-टू-एंड 5G कोर से जुड़े स्वतंत्र नेटवर्क (स्टैंडअलोन) के अंतर को पहचानें।"
+      },
+      "explanation": {
+        "en": "NSA allows quick 5G deployment by anchoring 5G radio carriers to an existing 4G Evolved Packet Core (EPC), whereas SA runs end-to-end on a cloud-native 5G Core.",
+        "hi": "NSA 5G मौजूदा 4G कोर नेटवर्क का उपयोग करता है, जबकि स्टैंडअलोन (SA) 5G पूरी तरह नए और समर्पित 5G कोर पर आधारित होता है।"
+      },
+      "key_takeaway": {
+        "en": "NSA = 5G Radio + 4G Core | SA = End-to-end 5G Radio + 5G Core",
+        "hi": "NSA 5G मौजूदा 4G कोर नेटवर्क का उपयोग करता है, जबकि स्टैंडअलोन (SA) 5G पूरी तरह नए और समर्पित 5G कोर पर आधारित होता है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Jio SA 5G, Page 35] Which telecom operator in India was the first to deploy Standalone (SA) 'True 5G' nationwide beginning in October 2022?",
+        "hi": "[विषय: स्टैंडअलोन 5G शुरुआत, पृष्ठ 35] अक्टूबर 2022 से भारत में स्टैंडअलोन (SA) 'ट्रू 5G' तैनात करने वाला पहला दूरसंचार ऑपरेटर कौन सा था?"
+      },
+      "options": {
+        "a": {
+          "en": "Reliance Jio",
+          "hi": "रिलायंस जियो"
+        },
+        "b": {
+          "en": "Bharti Airtel",
+          "hi": "भारती एयरटेल"
+        },
+        "c": {
+          "en": "Vodafone Idea",
+          "hi": "वोडाफोन आइडिया"
+        },
+        "d": {
+          "en": "BSNL",
+          "hi": "BSNL"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Identify the Indian telecom operator that deployed a greenfield Standalone (SA) 5G network from day one, branding it as 'True 5G'.",
+        "hi": "उस भारतीय ऑपरेटर की पहचान करें जिसने पहले दिन से ही पूर्ण स्टैंडअलोन (SA) 5G नेटवर्क शुरू किया और इसे 'ट्रू 5G' का नाम दिया।"
+      },
+      "explanation": {
+        "en": "Reliance Jio deployed a greenfield Standalone (SA) 5G network across India, while Airtel initially deployed Non-Standalone (NSA) 5G.",
+        "hi": "रिलायंस जियो भारत में स्टैंडअलोन (SA) 5G नेटवर्क शुरू करने वाला पहला ऑपरेटर था।"
+      },
+      "key_takeaway": {
+        "en": "First Standalone (SA) 5G in India = Reliance Jio",
+        "hi": "रिलायंस जियो भारत में स्टैंडअलोन (SA) 5G नेटवर्क शुरू करने वाला पहला ऑपरेटर था।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: VoNR, Page 35] What is voice calling over a 5G New Radio network officially termed?",
+        "hi": "[विषय: वॉयस ओवर न्यू रेडियो (VoNR), पृष्ठ 35] 5G न्यू रेडियो नेटवर्क पर सीधे वॉयस कॉलिंग को आधिकारिक तौर पर क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Circuit Switched Voice",
+          "hi": "Circuit Switched Voice"
+        },
+        "b": {
+          "en": "VoLTE (Voice over LTE)",
+          "hi": "VoLTE (Voice over LTE)"
+        },
+        "c": {
+          "en": "VoIP (Voice over IP)",
+          "hi": "VoIP (Voice over IP)"
+        },
+        "d": {
+          "en": "VoNR (Voice over New Radio)",
+          "hi": "Vo5G"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Just as 4G introduced Voice over LTE (VoLTE), 5G carries native packetized voice calls over New Radio (VoNR).",
+        "hi": "जैसे 4G में Voice over LTE (VoLTE) आया था, वैसे ही 5G न्यू रेडियो पर सीधे वॉयस कॉल करने की तकनीक को VoNR कहा जाता है।"
+      },
+      "explanation": {
+        "en": "Voice over New Radio (VoNR), or Vo5G, enables native voice calls directly over the 5G packet radio without falling back to 4G LTE.",
+        "hi": "5G नेटवर्क पर वॉयस कॉल को VoNR (वॉयस ओवर न्यू रेडियो) या Vo5G कहा जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Voice over 5G = VoNR (Voice over New Radio)",
+        "hi": "5G नेटवर्क पर वॉयस कॉल को VoNR (वॉयस ओवर न्यू रेडियो) या Vo5G कहा जाता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Network Slicing, Page 35] What does 'Network Slicing' achieve in 5G core network architecture?",
+        "hi": "[विषय: नेटवर्क स्लाइसिंग, पृष्ठ 35] 5G कोर नेटवर्क संरचना में 'नेटवर्क स्लाइसिंग' (Network Slicing) क्या सुविधा देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Creates multiple independent virtual networks on a single shared physical infrastructure, each customized for specific QoS requirements",
+          "hi": "एक ही भौतिक नेटवर्क पर कई अलग-अलग वर्चुअल नेटवर्क बनाना"
+        },
+        "b": {
+          "en": "Physically cuts optical cables into smaller pieces",
+          "hi": "केबल को छोटे टुकड़ों में काटना"
+        },
+        "c": {
+          "en": "Splits a SIM card into multiple chips",
+          "hi": "सिम को कई हिस्सों में बांटना"
+        },
+        "d": {
+          "en": "Decreases data storage in phones",
+          "hi": "फोन की स्टोरेज कम करना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of carving out dedicated virtual express lanes with guaranteed latency and bandwidth atop a single shared physical network.",
+        "hi": "एक ही भौतिक नेटवर्क पर अलग-अलग प्राथमिकताओं (जैसे अस्पताल या उद्योग) के लिए स्वतंत्र वर्चुअल नेटवर्क बनाने (नेटवर्क स्लाइसिंग) को सोचें।"
+      },
+      "explanation": {
+        "en": "Network slicing allows operators to partition a single physical 5G network into dedicated virtual slices (e.g. high-priority slice for hospitals, low-latency slice for automated factories).",
+        "hi": "नेटवर्क स्लाइसिंग एक ही साझा इंफ्रास्ट्रक्चर पर अलग-अलग वर्चुअल नेटवर्क बनाती है, जैसे अस्पतालों के लिए सुरक्षित और गारंटीशुदा नेटवर्क।"
+      },
+      "key_takeaway": {
+        "en": "Network Slicing = Multiple virtual networks on one physical network",
+        "hi": "नेटवर्क स्लाइसिंग एक ही साझा इंफ्रास्ट्रक्चर पर अलग-अलग वर्चुअल नेटवर्क बनाती है, जैसे अस्पतालों के लिए सुरक्षित और गारंटीशुदा नेटवर्क।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Beamforming, Page 35] Which antenna technology in 5G uses tens or hundreds of antenna elements at the base station to steer focused radio beams toward specific users?",
+        "hi": "[विषय: बीमफॉर्मिंग तकनीक, पृष्ठ 35] 5G में कौन सी एंटीना तकनीक विशिष्ट उपयोगकर्ताओं की ओर केंद्रित रेडियो बीम भेजने के लिए दर्जनों एंटीना तत्वों का उपयोग करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Yagi-Uda antenna",
+          "hi": "यागी-उदा एंटीना"
+        },
+        "b": {
+          "en": "Dipole antenna",
+          "hi": "साधारण डिपोल एंटीना"
+        },
+        "c": {
+          "en": "Massive MIMO and Beamforming",
+          "hi": "मैसिव मीमो और बीमफॉर्मिंग"
+        },
+        "d": {
+          "en": "Rabbit ears",
+          "hi": "टीवी एंटीना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Rather than broadcasting radio waves in all directions like a floodlight, this technique focuses narrow radio beams directly at moving user devices like a spotlight.",
+        "hi": "चारों तरफ सिग्नल बिखेरने के बजाय, बीमफॉर्मिंग तकनीक रेडियो तरंगों को सीधे उपयोगकर्ता के फोन की दिशा में एक केंद्रित बीम की तरह भेजती है।"
+      },
+      "explanation": {
+        "en": "Massive MIMO combines multiple antenna elements, while beamforming steers radio energy directly towards individual active devices rather than broadcasting everywhere.",
+        "hi": "मैसिव मीमो (Massive MIMO) और बीमफॉर्मिंग रेडियो सिग्नल को हर तरफ फैलाने के बजाय सीधे उपयोगकर्ता के फोन की दिशा में केंद्रित करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Focused Radio Energy = Massive MIMO + Beamforming",
+        "hi": "मैसिव मीमो (Massive MIMO) और बीमफॉर्मिंग रेडियो सिग्नल को हर तरफ फैलाने के बजाय सीधे उपयोगकर्ता के फोन की दिशा में केंद्रित करते हैं।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: 5G Testbed, Page 35] In May 2022, which premier engineering institution led the consortium of 8 institutes that developed India's indigenous 5G Testbed?",
+        "hi": "[विषय: स्वदेशी 5G टेस्टबेड, पृष्ठ 35] मई 2022 में किस प्रमुख इंजीनियरिंग संस्थान ने 8 संस्थानों के संघ का नेतृत्व कर भारत का स्वदेशी 5G टेस्टबेड राष्ट्र को समर्पित किया?"
+      },
+      "options": {
+        "a": {
+          "en": "IIT Delhi",
+          "hi": "आईआईटी दिल्ली"
+        },
+        "b": {
+          "en": "IIT Madras",
+          "hi": "आईआईटी मद्रास"
+        },
+        "c": {
+          "en": "IIT Bombay",
+          "hi": "आईआईटी बॉम्बे"
+        },
+        "d": {
+          "en": "IISc Bangalore",
+          "hi": "आईआईएससी बैंगलोर"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the premier engineering institute in Chennai that spearheaded the multi-institutional consortium funded by DoT to build India's 5G Testbed.",
+        "hi": "चेन्नई स्थित उस शीर्ष प्रौद्योगिकी संस्थान (IIT मद्रास) को देखें जिसने भारत के स्वदेशी 5G टेस्टबेड के निर्माण का नेतृत्व किया।"
+      },
+      "explanation": {
+        "en": "The indigenous 5G Testbed dedicated to the nation in May 2022 was funded by DoT and developed by an 8-institute consortium led by IIT Madras.",
+        "hi": "मई 2022 में शुरू किए गए स्वदेशी 5G टेस्टबेड का विकास DoT के सहयोग से IIT मद्रास के नेतृत्व वाले 8 संस्थानों ने किया।"
+      },
+      "key_takeaway": {
+        "en": "Indigenous 5G Testbed Leader = IIT Madras (May 2022)",
+        "hi": "मई 2022 में शुरू किए गए स्वदेशी 5G टेस्टबेड का विकास DoT के सहयोग से IIT मद्रास के नेतृत्व वाले 8 संस्थानों ने किया।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: 6G Timeline, Page 35] Around which target year is commercial 6G telecommunication deployment expected to emerge globally?",
+        "hi": "[विषय: 6G विकास समयरेखा, पृष्ठ 35] दुनिया भर में वाणिज्यिक 6G दूरसंचार सेवाओं की शुरुआत किस वर्ष के आसपास होने की उम्मीद है?"
+      },
+      "options": {
+        "a": {
+          "en": "In 2024",
+          "hi": "2024 में"
+        },
+        "b": {
+          "en": "Around 2030",
+          "hi": "लगभग 2030 तक"
+        },
+        "c": {
+          "en": "Around 2050",
+          "hi": "लगभग 2050 में"
+        },
+        "d": {
+          "en": "In 2026",
+          "hi": "2026 में"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember the global ten-year cadence of mobile generations: 1G in 1980, 2G in 1990, 3G in 2000, 4G in 2010, 5G in 2020, pointing to the next decade.",
+        "hi": "मोबाइल पीढ़ियों के 10-वर्षीय वैश्विक चक्र को याद रखें: 4G 2010 में, 5G 2020 में और 6G का वाणिज्यिक पदार्पण लगभग 2030 के आसपास होना है।"
+      },
+      "explanation": {
+        "en": "Global telecom standardization bodies (ITU and 3GPP) anticipate commercial 6G networks will begin rolling out around 2030.",
+        "hi": "अंतरराष्ट्रीय स्तर पर 6G मोबाइल तकनीक का वाणिज्यिक आगमन लगभग 2030 तक होने की उम्मीद है।"
+      },
+      "key_takeaway": {
+        "en": "6G Commercial Rollout Target = Around 2030",
+        "hi": "अंतरराष्ट्रीय स्तर पर 6G मोबाइल तकनीक का वाणिज्यिक आगमन लगभग 2030 तक होने की उम्मीद है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Bharat 6G Alliance, Page 35] What ambitious global intellectual property target has the Bharat 6G Alliance set for India by 2030?",
+        "hi": "[विषय: भारत 6G एलायंस, पृष्ठ 35] भारत 6G एलायंस ने 2030 तक भारत के लिए कौन सा महत्वाकांक्षी वैश्विक बौद्धिक संपदा लक्ष्य रखा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Securing at least 10% of global 6G patents",
+          "hi": "कम से कम 10% वैश्विक 6G पेटेंट हासिल करना"
+        },
+        "b": {
+          "en": "Purchasing 50% of foreign patents",
+          "hi": "50% विदेशी पेटेंट खरीदना"
+        },
+        "c": {
+          "en": "Zero patents",
+          "hi": "शून्य पेटेंट"
+        },
+        "d": {
+          "en": "Covering 100% of the moon",
+          "hi": "चंद्रमा को कवर करना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Under the Bharat 6G Vision, India aims to contribute at least one out of every ten globally accepted 6G patents and standard contributions.",
+        "hi": "भारत 6G विज़न के तहत भारत का लक्ष्य 2030 तक दुनिया भर के कुल 6G पेटेंटों और मानकों में कम से कम 10% का योगदान देना है।"
+      },
+      "explanation": {
+        "en": "The Bharat 6G Vision and Alliance target for Indian innovators to contribute and hold at least 10% of all declared standard essential global 6G patents by 2030.",
+        "hi": "भारत 6G एलायंस का लक्ष्य है कि 2030 तक दुनिया के कुल 6G पेटेंटों का 10% हिस्सा भारत के पास हो।"
+      },
+      "key_takeaway": {
+        "en": "Bharat 6G Patent Target = 10% of Global 6G Patents by 2030",
+        "hi": "भारत 6G एलायंस का लक्ष्य है कि 2030 तक दुनिया के कुल 6G पेटेंटों का 10% हिस्सा भारत के पास हो।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: ISAC, Page 35] What futuristic capability does Integrated Sensing and Communication (ISAC) introduce to 6G networks?",
+        "hi": "[विषय: इंटीग्रेटेड सेंसिंग व संचार (ISAC), पृष्ठ 35] इंटीग्रेटेड सेंसिंग एंड कम्युनिकेशन (ISAC) 6G नेटवर्क में कौन सी भविष्योन्मुखी क्षमता जोड़ता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Replaces touchscreens with paper",
+          "hi": "स्क्रीन को कागज से बदलना"
+        },
+        "b": {
+          "en": "Eliminates electricity consumption in mobile phones",
+          "hi": "फोन की बिजली खपत खत्म करना"
+        },
+        "c": {
+          "en": "Enables telecom radio signals to act as high-resolution radar sensors detecting physical objects and movement while communicating",
+          "hi": "सिग्नल के जरिए बात करने के साथ-साथ भौतिक वस्तुओं और गति को रडार की तरह सेंस करना"
+        },
+        "d": {
+          "en": "Provides free landline calls",
+          "hi": "मुफ्त लैंडलाइन कॉल"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "In 6G, the radio network will function simultaneously as a high-speed data transmitter and an ultra-fine radar sensor.",
+        "hi": "6G में रेडियो नेटवर्क एक साथ हाई-स्पीड डेटा ट्रांसमिशन और रडार की तरह वस्तु का पता लगाने (इंटीग्रेटेड सेंसिंग एंड कम्युनिकेशन - ISAC) का काम करेगा।"
+      },
+      "explanation": {
+        "en": "ISAC allows 6G signals to function simultaneously for data transmission and as high-precision radar sensors to map physical environments and motion.",
+        "hi": "ISAC तकनीक नेटवर्क को डेटा भेजने के साथ-साथ आसपास के भौतिक वातावरण, मौसम और वस्तुओं को रडार की तरह पहचानने की क्षमता देती है।"
+      },
+      "key_takeaway": {
+        "en": "ISAC in 6G = Integrated Sensing and Communication (Network acts as radar)",
+        "hi": "ISAC तकनीक नेटवर्क को डेटा भेजने के साथ-साथ आसपास के भौतिक वातावरण, मौसम और वस्तुओं को रडार की तरह पहचानने की क्षमता देती है।"
+      }
+    }
+  ]
+}

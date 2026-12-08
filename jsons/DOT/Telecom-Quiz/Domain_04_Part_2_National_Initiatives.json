@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "domain_number": 4,
+    "part": 2,
+    "chapter_title": "Important National Initiatives and Achievements",
+    "domain_title": "Important National Initiatives and Achievements",
+    "chapter_title_hindi": "महत्वपूर्ण राष्ट्रीय पहल और उपलब्धियाँ",
+    "domain_title_hindi": "महत्वपूर्ण राष्ट्रीय पहल और उपलब्धियाँ",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 4 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: SWAYAM Platform, Page 21] What does SWAYAM provide to learners across India?",
+        "hi": "[विषय: स्वयं प्लेटफॉर्म, पृष्ठ 21] स्वयं (SWAYAM) भारत भर के शिक्षार्थियों को क्या प्रदान करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Mobile SIM card registration",
+          "hi": "सिम कार्ड पंजीकरण"
+        },
+        "b": {
+          "en": "Free smartphones to every student",
+          "hi": "हर छात्र को मुफ्त फोन"
+        },
+        "c": {
+          "en": "Free high-quality online courses taught from school level up to post-graduation",
+          "hi": "स्कूल से स्नातकोत्तर स्तर तक के निःशुल्क ऑनलाइन पाठ्यक्रम"
+        },
+        "d": {
+          "en": "Cybercrime insurance",
+          "hi": "साइबर अपराध बीमा"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The acronym of this Ministry of Education platform stands for 'Study Webs of Active-Learning for Young Aspiring Minds'.",
+        "hi": "शिक्षा मंत्रालय के इस प्लेटफॉर्म का संक्षिप्त नाम युवाओं के सक्रिय अध्ययन के लिए बने वेब पोर्टल (SWAYAM) को दर्शाता है।"
+      },
+      "explanation": {
+        "en": "SWAYAM is an integrated MOOC platform initiated by the Government of India offering free online courses covering school through university levels.",
+        "hi": "स्वयं (SWAYAM) सरकार का मुफ्त ऑनलाइन लर्निंग (MOOC) प्लेटफॉर्म है जो स्कूली शिक्षा से लेकर कॉलेज स्तर के पाठ्यक्रम देता है।"
+      },
+      "key_takeaway": {
+        "en": "Free Online Courses Platform = SWAYAM",
+        "hi": "स्वयं (SWAYAM) सरकार का मुफ्त ऑनलाइन लर्निंग (MOOC) प्लेटफॉर्म है जो स्कूली शिक्षा से लेकर कॉलेज स्तर के पाठ्यक्रम देता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Fastest 5G Rollout, Page 21] What was the landmark speed achievement of India's 5G rollout between October 2022 and 2024?",
+        "hi": "[विषय: द्रुत 5G रोलआउट, पृष्ठ 21] अक्टूबर 2022 से 2024 के बीच भारत के 5G रोलआउट की ऐतिहासिक उपलब्धि क्या रही?"
+      },
+      "options": {
+        "a": {
+          "en": "It required completely foreign base stations",
+          "hi": "इसके लिए केवल विदेशी टावरों की जरूरत पड़ी"
+        },
+        "b": {
+          "en": "It only covered the 4 metro cities",
+          "hi": "केवल 4 महानगरों तक सीमित रहा"
+        },
+        "c": {
+          "en": "One of the fastest 5G rollouts in the world, covering almost all districts within 2 years",
+          "hi": "दुनिया के सबसे तेज 5G विस्तारों में से एक, 2 साल में लगभग सभी जिलों को कवर किया"
+        },
+        "d": {
+          "en": "It reached only 10% of users",
+          "hi": "केवल 10% यूजर्स तक पहुंचा"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Unlike gradual decade-long rollouts elsewhere, Indian operators covered nearly all 700+ administrative districts within roughly 24 months.",
+        "hi": "अन्य देशों के धीमे रोलआउट के विपरीत, भारतीय ऑपरेटरों ने लगभग 24 महीनों के भीतर देश के सभी 700+ प्रशासनिक जिलों में 5G पहुंचा दिया।"
+      },
+      "explanation": {
+        "en": "India recorded one of the fastest nationwide 5G deployments in world history, lighting up over 4.5 lakh 5G base stations across virtually all districts within 24 months.",
+        "hi": "भारत ने विश्व में सबसे तेज 5G रोलआउट का कीर्तिमान बनाया और दो वर्षों में लगभग सभी जिलों में 5G नेटवर्क पहुंचा दिया।"
+      },
+      "key_takeaway": {
+        "en": "India's 5G Rollout = One of the fastest in world history (all districts covered)",
+        "hi": "भारत ने विश्व में सबसे तेज 5G रोलआउट का कीर्तिमान बनाया और दो वर्षों में लगभग सभी जिलों में 5G नेटवर्क पहुंचा दिया।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: PM-WANI PDOA, Page 21] What is the primary role of a PDO Aggregator (PDOA) in the PM-WANI framework?",
+        "hi": "[विषय: PM-WANI PDOA, पृष्ठ 21] PM-WANI व्यवस्था में PDO एग्रीगेटर (PDOA) की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Aggregating multiple PDOs and managing authorization and accounting",
+          "hi": "कई PDOs को जोड़ना और उपयोगकर्ता प्राधिकरण व बिलिंग का प्रबंधन करना"
+        },
+        "b": {
+          "en": "Manufacturing optical fibre",
+          "hi": "फाइबर का निर्माण करना"
+        },
+        "c": {
+          "en": "Selling computer keyboards",
+          "hi": "कीबोर्ड बेचना"
+        },
+        "d": {
+          "en": "Providing satellite launches",
+          "hi": "रॉकेट लॉन्च करना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "In PM-WANI architecture, the 'Aggregator' performs the back-end user authentication, payment processing, and accounting for local retail kiosks.",
+        "hi": "पीएम-वाणी संरचना में 'एग्रीगेटर' (PDOA) स्थानीय दुकानों के लिए बैक-एंड यूजर प्रमाणीकरण और बिलिंग संभालता है।"
+      },
+      "explanation": {
+        "en": "PDOAs aggregate multiple small PDOs, handle user authentication, back-end accounting, and ensure compliance without burdening individual shopkeepers.",
+        "hi": "PDOA कई PDOs (दुकानों) को आपस में जोड़ता है और यूजर ऑथेंटिकेशन व बिलिंग का काम संभालता है।"
+      },
+      "key_takeaway": {
+        "en": "PM-WANI PDOA = Aggregates PDOs & handles user accounting",
+        "hi": "PDOA कई PDOs (दुकानों) को आपस में जोड़ता है और यूजर ऑथेंटिकेशन व बिलिंग का काम संभालता है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: UPI PIN Safety, Page 21] What security requirement applies when receiving money through a UPI QR code?",
+        "hi": "[विषय: UPI पिन सुरक्षा, पृष्ठ 21] UPI QR कोड के माध्यम से पैसे प्राप्त करते समय कौन सा सुरक्षा नियम लागू होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "You never enter your UPI PIN to receive money",
+          "hi": "पैसे प्राप्त करने के लिए आपको कभी भी UPI पिन दर्ज नहीं करना होता"
+        },
+        "b": {
+          "en": "You must share your ATM PIN",
+          "hi": "ATM पिन बताना जरूरी है"
+        },
+        "c": {
+          "en": "You must scan the sender's face",
+          "hi": "भेजने वाले का चेहरा स्कैन करना होता है"
+        },
+        "d": {
+          "en": "You must enter an OTP received by SMS",
+          "hi": "SMS से आया OTP डालना होता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Remember the fundamental financial security rule: authentic incoming UPI credits happen automatically without requiring your secret authorization PIN.",
+        "hi": "वित्तीय सुरक्षा के मूल नियम को याद रखें: पैसे प्राप्त करने के लिए कभी भी गुप्त यूपीआई पिन डालने की आवश्यकता नहीं होती।"
+      },
+      "explanation": {
+        "en": "UPI PIN is used ONLY to authorize outgoing payments (debit). You NEVER scan a QR code or enter a PIN to receive money.",
+        "hi": "पैसे प्राप्त करने के लिए कभी भी UPI पिन दर्ज नहीं करना पड़ता; पिन केवल पैसे भेजने के लिए होता है।"
+      },
+      "key_takeaway": {
+        "en": "UPI Golden Rule = NEVER enter PIN to receive money",
+        "hi": "पैसे प्राप्त करने के लिए कभी भी UPI पिन दर्ज नहीं करना पड़ता; पिन केवल पैसे भेजने के लिए होता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: DBT Scheme, Page 21] What does Direct Benefit Transfer (DBT) achieve by leveraging the JAM Trinity?",
+        "hi": "[विषय: प्रत्यक्ष लाभ अंतरण (DBT), पृष्ठ 21] JAM ट्रिनिटी का उपयोग करके प्रत्यक्ष लाभ अंतरण (DBT) क्या हासिल करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Paper coupon distribution",
+          "hi": "कागजी कूपन बांटना"
+        },
+        "b": {
+          "en": "Cash handover through postal workers",
+          "hi": "डाकियों द्वारा नकद देना"
+        },
+        "c": {
+          "en": "Direct transfer of government subsidies into beneficiaries' verified bank accounts without middlemen",
+          "hi": "बिना बिचौलियों के सरकारी सब्सिडी सीधे बैंक खाते में भेजना"
+        },
+        "d": {
+          "en": "Waiving all telephone charges",
+          "hi": "सभी फोन कॉल मुफ्त करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the welfare delivery mechanism that transfers financial subsidies directly from the treasury into citizen bank accounts.",
+        "hi": "उस कल्याणकारी योजना को देखें जो सरकारी सब्सिडी सीधे लाभार्थियों के बैंक खातों में बिना बिचौलियों के अंतरित करती है (DBT)।"
+      },
+      "explanation": {
+        "en": "DBT transfers welfare subsidies directly into Aadhaar-linked Jan Dhan bank accounts, eliminating ghost beneficiaries and leakages.",
+        "hi": "DBT के माध्यम से कल्याणकारी योजनाओं का पैसा बिना किसी बिचौलिए के सीधे लाभार्थी के बैंक खाते में पहुंचता है।"
+      },
+      "key_takeaway": {
+        "en": "DBT = Direct subsidy transfer into bank accounts, eliminating middlemen",
+        "hi": "DBT के माध्यम से कल्याणकारी योजनाओं का पैसा बिना किसी बिचौलिए के सीधे लाभार्थी के बैंक खाते में पहुंचता है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: BHIM App, Page 21] Which mobile app developed by NPCI is a dedicated, government-backed UPI payment application?",
+        "hi": "[विषय: भीम (BHIM) ऐप, पृष्ठ 21] NPCI द्वारा विकसित कौन सा मोबाइल ऐप एक समर्पित, सरकार-समर्थित UPI भुगतान ऐप है?"
+      },
+      "options": {
+        "a": {
+          "en": "BHIM (Bharat Interface for Money)",
+          "hi": "भीम (BHIM)"
+        },
+        "b": {
+          "en": "DigiLocker",
+          "hi": "डिजिलॉकर"
+        },
+        "c": {
+          "en": "UMANG",
+          "hi": "उमंग"
+        },
+        "d": {
+          "en": "AadhaarPay",
+          "hi": "आधारपे"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Named after the architect of the Indian Constitution, this official mobile payment app was launched by Prime Minister Modi in December 2016.",
+        "hi": "भारतीय संविधान के निर्माता के नाम पर आधारित, इस आधिकारिक मोबाइल भुगतान ऐप (BHIM) को दिसंबर 2016 में लॉन्च किया गया था।"
+      },
+      "explanation": {
+        "en": "BHIM (Bharat Interface for Money) is the official UPI payment app developed by NPCI, named after Dr. B. R. Ambedkar.",
+        "hi": "भीम (BHIM - Bharat Interface for Money) NPCI द्वारा विकसित आधिकारिक UPI भुगतान ऐप है।"
+      },
+      "key_takeaway": {
+        "en": "Official NPCI UPI App = BHIM",
+        "hi": "भीम (BHIM - Bharat Interface for Money) NPCI द्वारा विकसित आधिकारिक UPI भुगतान ऐप है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: QR Codes, Page 21] What type of barcode is used in UPI payments to encode merchant bank and payment information?",
+        "hi": "[विषय: QR कोड तकनीक, पृष्ठ 21] UPI भुगतान में व्यापारी के बैंक और भुगतान विवरण को एन्कोड करने के लिए किस प्रकार के बारकोड का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "1D Linear Barcode",
+          "hi": "1D लीनियर बारकोड"
+        },
+        "b": {
+          "en": "Magnetic Stripe",
+          "hi": "मैग्नेटिक स्ट्राइप"
+        },
+        "c": {
+          "en": "Postal ZIP Barcode",
+          "hi": "पोस्टल बारकोड"
+        },
+        "d": {
+          "en": "QR (Quick Response) Code",
+          "hi": "क्यूआर (Quick Response) कोड"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The matrix barcode's two-letter initials literally stand for its ability to deliver 'Quick Response' optical scanning.",
+        "hi": "इस टू-डायमेंशनल बारकोड के शुरुआती अक्षरों का अर्थ 'क्विक रिस्पांस' (Quick Response) यानी तीव्र प्रतिक्रिया है।"
+      },
+      "explanation": {
+        "en": "QR (Quick Response) codes are two-dimensional matrix barcodes that store UPI payment virtual payment addresses (VPAs) readable by smartphone cameras.",
+        "hi": "UPI में क्यूआर (Quick Response) कोड का उपयोग किया जाता है, जो टू-डायमेंशनल बारकोड होता है।"
+      },
+      "key_takeaway": {
+        "en": "UPI Code Type = QR (Quick Response) Code",
+        "hi": "UPI में क्यूआर (Quick Response) कोड का उपयोग किया जाता है, जो टू-डायमेंशनल बारकोड होता है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Broadband Milestones, Page 21] In what month and year did broadband internet connections alone cross 100 crore in India?",
+        "hi": "[विषय: ब्रॉडबैंड उपलब्धियाँ, पृष्ठ 21] भारत में अकेले ब्रॉडबैंड इंटरनेट कनेक्शन किस महीने और वर्ष में 100 करोड़ के आंकड़े को पार कर गए?"
+      },
+      "options": {
+        "a": {
+          "en": "June 2023",
+          "hi": "जून 2023"
+        },
+        "b": {
+          "en": "November 2025",
+          "hi": "नवंबर 2025"
+        },
+        "c": {
+          "en": "January 2024",
+          "hi": "जनवरी 2024"
+        },
+        "d": {
+          "en": "August 2022",
+          "hi": "अगस्त 2022"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Identify the milestone year in the mid-2020s when high-speed broadband connections (over 2 Mbps) officially touched the 100-crore mark.",
+        "hi": "2020 के दशक के उस वर्ष की पहचान करें जब हाई-स्पीड ब्रॉडबैंड कनेक्शनों की संख्या आधिकारिक तौर पर 100 करोड़ के पार पहुंच गई।"
+      },
+      "explanation": {
+        "en": "While total internet crossed 100 cr in June 2025, broadband connections alone officially breached 100 crore in November 2025.",
+        "hi": "अकेले ब्रॉडबैंड कनेक्शनों की संख्या नवंबर 2025 में 100 करोड़ के पार पहुंच गई।"
+      },
+      "key_takeaway": {
+        "en": "Broadband Crossed 100 Cr = November 2025",
+        "hi": "अकेले ब्रॉडबैंड कनेक्शनों की संख्या नवंबर 2025 में 100 करोड़ के पार पहुंच गई।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: PM-WANI App Provider, Page 21] What role does the 'App Provider' play in the PM-WANI public Wi-Fi architecture?",
+        "hi": "[विषय: PM-WANI ऐप प्रदाता, पृष्ठ 21] PM-WANI सार्वजनिक वाई-फाई संरचना में 'ऐप प्रदाता' (App Provider) की क्या भूमिका है?"
+      },
+      "options": {
+        "a": {
+          "en": "Provides electricity to the tea shop",
+          "hi": "चाय की दुकान को बिजली देना"
+        },
+        "b": {
+          "en": "Develops the mobile app that discovers nearby PM-WANI hotspots and authenticates users",
+          "hi": "वह ऐप बनाता है जो नजदीकी हॉटस्पॉट खोजता है और यूजर को लॉग-इन कराता है"
+        },
+        "c": {
+          "en": "Manufactures mobile SIM cards",
+          "hi": "सिम कार्ड बनाना"
+        },
+        "d": {
+          "en": "Operates the core satellite",
+          "hi": "सैटेलाइट का संचालन करना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of the front-facing software developer that builds consumer applications to discover nearby Wi-Fi nodes and register users.",
+        "hi": "उस सॉफ्टवेयर प्रदाता के बारे में सोचें जो आस-पास के वाई-फाई हॉटस्पॉट खोजने और उपयोगकर्ताओं को पंजीकृत करने के लिए मोबाइल ऐप बनाता है।"
+      },
+      "explanation": {
+        "en": "The App Provider develops user-facing software that identifies nearby PM-WANI hotspots and facilitates seamless login across various PDOs.",
+        "hi": "ऐप प्रदाता वह मोबाइल ऐप बनाता है जिसके जरिए नागरिक नजदीकी PM-WANI वाई-फाई खोजते हैं और कनेक्ट होते हैं।"
+      },
+      "key_takeaway": {
+        "en": "PM-WANI App Provider = Finds hotspots & logs users in",
+        "hi": "ऐप प्रदाता वह मोबाइल ऐप बनाता है जिसके जरिए नागरिक नजदीकी PM-WANI वाई-फाई खोजते हैं और कनेक्ट होते हैं।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Agri-Telecom, Page 21] How has mobile connectivity directly transformed agricultural commerce for Indian farmers?",
+        "hi": "[विषय: कृषि दूरसंचार, पृष्ठ 21] मोबाइल कनेक्टिविटी ने भारतीय किसानों के लिए कृषि व्यापार को सीधे कैसे बदल दिया है?"
+      },
+      "options": {
+        "a": {
+          "en": "By automating tractor driving without GPS",
+          "hi": "ट्रैक्टरों को बिना जीपीएस के चलाकर"
+        },
+        "b": {
+          "en": "By enabling real-time mandi price checks, weather forecasts, and direct buyer access on apps",
+          "hi": "मोबाइल ऐप पर वास्तविक समय में मंडी भाव, मौसम की जानकारी और खरीदारों से सीधा संपर्क देकर"
+        },
+        "c": {
+          "en": "By eliminating the need for irrigation",
+          "hi": "सिंचाई की जरूरत खत्म करके"
+        },
+        "d": {
+          "en": "By making seeds grow instantly",
+          "hi": "फसलों को तुरंत उगाकर"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Consider how real-time weather alerts, electronic mandi price discovery (e-NAM), and soil testing updates reach farmers on their mobile phones.",
+        "hi": "विचार करें कि कैसे मौसम की चेतावनी, ई-नाम पर मंडी के भाव और मृदा स्वास्थ्य कार्ड किसानों तक सीधे फोन पर पहुंचते हैं।"
+      },
+      "explanation": {
+        "en": "Farmers utilize mobile apps (like e-NAM) to check real-time commodity prices across mandis, receive weather forecasts, and sell crops directly.",
+        "hi": "मोबाइल कनेक्टिविटी से किसान घर बैठे मंडी भाव, मौसम पूर्वानुमान और ई-नाम पर सीधे खरीदार तलाश सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Telecom in Agriculture = Mandi prices, weather updates, e-NAM market access",
+        "hi": "मोबाइल कनेक्टिविटी से किसान घर बैठे मंडी भाव, मौसम पूर्वानुमान और ई-नाम पर सीधे खरीदार तलाश सकते हैं।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Mobile Production, Page 21] What major shift has India achieved in mobile handset trade over the last decade?",
+        "hi": "[विषय: मोबाइल फोन उत्पादन, पृष्ठ 21] पिछले एक दशक में भारत ने मोबाइल हैंडसेट व्यापार में क्या बड़ा बदलाव हासिल किया है?"
+      },
+      "options": {
+        "a": {
+          "en": "Only manufactures landline receivers",
+          "hi": "केवल लैंडलाइन फोन बनाता है"
+        },
+        "b": {
+          "en": "Stopped using mobile phones",
+          "hi": "फोन का उपयोग बंद कर दिया"
+        },
+        "c": {
+          "en": "Relies 100% on imported foreign phones",
+          "hi": "पूरी तरह विदेशी फोन पर निर्भर है"
+        },
+        "d": {
+          "en": "Transformed from a net importer into the world's 2nd-largest mobile phone manufacturer and a major exporter",
+          "hi": "आयातक देश से दुनिया का दूसरा सबसे बड़ा मोबाइल उत्पादक और प्रमुख निर्यातक बन गया"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "From importing nearly 80% of devices in 2014, India transformed under Make in India to become the world's second-largest phone manufacturer.",
+        "hi": "2014 में फोन आयात करने वाले देश से बदलकर, भारत मेक इन इंडिया के तहत दुनिया का दूसरा सबसे बड़ा मोबाइल उत्पादक बन गया है।"
+      },
+      "explanation": {
+        "en": "Backed by Make in India and PLI schemes, India transitioned from importing 78% of phones in 2014 to producing 99% locally and becoming the world's 2nd largest phone maker.",
+        "hi": "मेक इन इंडिया और PLI की मदद से भारत फोन आयातक से बदलकर विश्व का दूसरा सबसे बड़ा मोबाइल फोन निर्माता बन गया है।"
+      },
+      "key_takeaway": {
+        "en": "Mobile Handset Shift = Net importer to World's 2nd largest manufacturer",
+        "hi": "मेक इन इंडिया और PLI की मदद से भारत फोन आयातक से बदलकर विश्व का दूसरा सबसे बड़ा मोबाइल फोन निर्माता बन गया है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Digital India Ministry, Page 21] Which ministry coordinates the overall implementation of the Digital India programme?",
+        "hi": "[विषय: डिजिटल इंडिया नोडल मंत्रालय, पृष्ठ 21] डिजिटल इंडिया कार्यक्रम के समग्र कार्यान्वयन का समन्वय कौन सा मंत्रालय करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Ministry of External Affairs",
+          "hi": "विदेश मंत्रालय"
+        },
+        "b": {
+          "en": "Ministry of Home Affairs",
+          "hi": "गृह मंत्रालय"
+        },
+        "c": {
+          "en": "Ministry of Defense",
+          "hi": "रक्षा मंत्रालय"
+        },
+        "d": {
+          "en": "Ministry of Electronics and Information Technology (MeitY)",
+          "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "While DoT oversees physical telecom pipes, the overarching Digital India programme is coordinated by the Electronics and IT ministry.",
+        "hi": "दूरसंचार नेटवर्क DoT के अधीन है, लेकिन संपूर्ण डिजिटल इंडिया कार्यक्रम इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा समन्वित है।"
+      },
+      "explanation": {
+        "en": "MeitY coordinates Digital India across all departments, with DoT building core telecom connectivity and infrastructure.",
+        "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय (MeitY) डिजिटल इंडिया का मुख्य समन्वयकर्ता है।"
+      },
+      "key_takeaway": {
+        "en": "Digital India Coordinating Ministry = MeitY",
+        "hi": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय (MeitY) डिजिटल इंडिया का मुख्य समन्वयकर्ता है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: UMANG App, Page 21] What is the key benefit of the UMANG mobile application for Indian citizens?",
+        "hi": "[विषय: उमंग (UMANG) ऐप, पृष्ठ 21] भारतीय नागरिकों के लिए उमंग (UMANG) मोबाइल एप्लिकेशन का मुख्य लाभ क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Single unified platform providing access to hundreds of Central and State government services",
+          "hi": "केंद्र और राज्य सरकार की सैकड़ों सेवाओं तक एकल मंच से पहुंच"
+        },
+        "b": {
+          "en": "A dedicated social media video sharing app",
+          "hi": "सोशल मीडिया ऐप"
+        },
+        "c": {
+          "en": "A free movie streaming platform",
+          "hi": "मूवी स्ट्रीमिंग ऐप"
+        },
+        "d": {
+          "en": "A mobile gaming software",
+          "hi": "गेमिंग सॉफ्टवेयर"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the unified multi-service government application whose name translates to 'Unified Mobile Application for New-age Governance'.",
+        "hi": "केंद्र और राज्यों की सभी सरकारी सेवाओं को एक ही जगह उपलब्ध कराने वाले एकीकृत ऐप 'उमंग' (UMANG) को याद करें।"
+      },
+      "explanation": {
+        "en": "UMANG (Unified Mobile Application for New-age Governance) offers a single point of access to major central and state government e-services.",
+        "hi": "उमंग (UMANG) केंद्र और राज्य सरकार की सैकड़ों नागरिक सेवाओं को एक ही मोबाइल ऐप पर उपलब्ध कराता है।"
+      },
+      "key_takeaway": {
+        "en": "UMANG App = Single portal for all Central & State government e-services",
+        "hi": "उमंग (UMANG) केंद्र और राज्य सरकार की सैकड़ों नागरिक सेवाओं को एक ही मोबाइल ऐप पर उपलब्ध कराता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Telecom & GDP, Page 21] How does telecom expansion directly contribute to India's Gross Domestic Product (GDP)?",
+        "hi": "[विषय: दूरसंचार व आर्थिक विकास, पृष्ठ 21] दूरसंचार का विस्तार भारत के सकल घरेलू उत्पाद (GDP) में सीधे कैसे योगदान देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "By printing more paper currency",
+          "hi": "अधिक कागजी मुद्रा छापकर"
+        },
+        "b": {
+          "en": "By increasing postal stamps sales",
+          "hi": "डाक टिकट की बिक्री बढ़ाकर"
+        },
+        "c": {
+          "en": "By closing physical marketplaces",
+          "hi": "बाजारों को बंद करके"
+        },
+        "d": {
+          "en": "By driving digital payments, e-commerce, remote jobs, and productivity across all sectors",
+          "hi": "डिजिटल भुगतान, ई-कॉमर्स, ऑनलाइन रोजगार और सभी क्षेत्रों में उत्पादकता बढ़ाकर"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Telecom functions as a critical economic multiplier, where every 10% increase in mobile broadband penetration drives direct GDP growth.",
+        "hi": "दूरसंचार एक आर्थिक गुणक के रूप में कार्य करता है, जहाँ ब्रॉडबैंड की पहुंच में प्रत्येक 10% की वृद्धि जीडीपी को प्रत्यक्ष रूप से गति देती है।"
+      },
+      "explanation": {
+        "en": "Telecom is a multi-sector economic multiplier: high-speed connectivity powers digital commerce, logistics efficiency, remote work, and financial inclusion.",
+        "hi": "दूरसंचार डिजिटल भुगतान, ऑनलाइन व्यापार, ई-कॉमर्स और सभी उद्योगों की कार्यकुशलता बढ़ाकर जीडीपी में बड़ा योगदान देता है।"
+      },
+      "key_takeaway": {
+        "en": "Telecom & GDP = Multiplier effect via commerce, payments & productivity",
+        "hi": "दूरसंचार डिजिटल भुगतान, ऑनलाइन व्यापार, ई-कॉमर्स और सभी उद्योगों की कार्यकुशलता बढ़ाकर जीडीपी में बड़ा योगदान देता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: DigiLocker, Page 21] What is the primary role of DigiLocker under the Digital India umbrella?",
+        "hi": "[विषय: डिजिलॉकर सेवा, पृष्ठ 21] डिजिटल इंडिया के अंतर्गत डिजिलॉकर (DigiLocker) की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Providing citizens with a secure cloud repository for issuing and verifying digital certificates and documents",
+          "hi": "नागरिकों को डिजिटल प्रमाण पत्र और दस्तावेज जारी व सत्यापित करने के लिए सुरक्षित क्लाउड स्टोरेज देना"
+        },
+        "b": {
+          "en": "Selling digital gold",
+          "hi": "डिजिटल सोना बेचना"
+        },
+        "c": {
+          "en": "Locking stolen mobile phones",
+          "hi": "चोरी हुए फोन को लॉक करना"
+        },
+        "d": {
+          "en": "Recharging prepaid SIM cards",
+          "hi": "सिम कार्ड रिचार्ज करना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of the secure digital locker service that issues legal electronic driving licenses, marksheets, and identity cards under IT Act Rule 9A.",
+        "hi": "उस सुरक्षित डिजिटल वॉलेट के बारे में सोचें जो कानूनी रूप से मान्य ड्राइविंग लाइसेंस, अंकपत्र और दस्तावेज क्लाउड पर उपलब्ध कराता है।"
+      },
+      "explanation": {
+        "en": "DigiLocker is a digital document wallet that allows citizens to access authentic digital copies of Aadhaar, driving licences, and marksheets legally equivalent to originals.",
+        "hi": "डिजिलॉकर नागरिकों को अपने जरूरी दस्तावेज (मार्कशीट, ड्राइविंग लाइसेंस, आधार) डिजिटल रूप में सुरक्षित रखने और साझा करने की सुविधा देता है।"
+      },
+      "key_takeaway": {
+        "en": "DigiLocker = Verifiable cloud wallet for official digital documents",
+        "hi": "डिजिलॉकर नागरिकों को अपने जरूरी दस्तावेज (मार्कशीट, ड्राइविंग लाइसेंस, आधार) डिजिटल रूप में सुरक्षित रखने और साझा करने की सुविधा देता है।"
+      }
+    }
+  ]
+}

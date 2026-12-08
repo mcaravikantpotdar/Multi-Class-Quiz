@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "domain_number": 4,
+    "part": 1,
+    "chapter_title": "Important National Initiatives and Achievements",
+    "domain_title": "Important National Initiatives and Achievements",
+    "chapter_title_hindi": "महत्वपूर्ण राष्ट्रीय पहल और उपलब्धियाँ",
+    "domain_title_hindi": "महत्वपूर्ण राष्ट्रीय पहल और उपलब्धियाँ",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 4 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: UPI, Page 21] Which organization developed India's groundbreaking Unified Payments Interface (UPI)?",
+        "hi": "[विषय: UPI भुगतान, पृष्ठ 21] भारत की क्रांतिकारी यूनिफाइड पेमेंट्स इंटरफेस (UPI) प्रणाली को किस संगठन ने विकसित किया?"
+      },
+      "options": {
+        "a": {
+          "en": "Reserve Bank of India (RBI)",
+          "hi": "भारतीय रिजर्व बैंक"
+        },
+        "b": {
+          "en": "National Payments Corporation of India (NPCI)",
+          "hi": "भारतीय राष्ट्रीय भुगतान निगम"
+        },
+        "c": {
+          "en": "NITI Aayog",
+          "hi": "नीति आयोग"
+        },
+        "d": {
+          "en": "Department of Financial Services",
+          "hi": "वित्तीय सेवा विभाग"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the umbrella organization established by the Reserve Bank of India and Indian Banks' Association to operate retail digital payment systems.",
+        "hi": "खुदरा डिजिटल भुगतान प्रणालियों के संचालन के लिए भारतीय रिज़र्व बैंक और भारतीय बैंक संघ द्वारा स्थापित शीर्ष संगठन को देखें।"
+      },
+      "explanation": {
+        "en": "UPI was developed by the National Payments Corporation of India (NPCI), an umbrella organization for retail payments in India.",
+        "hi": "UPI को नेशनल पेमेंट्स कॉरपोरेशन ऑफ इंडिया (NPCI) द्वारा विकसित किया गया है।"
+      },
+      "key_takeaway": {
+        "en": "UPI Developer = NPCI (National Payments Corporation of India)",
+        "hi": "UPI को नेशनल पेमेंट्स कॉरपोरेशन ऑफ इंडिया (NPCI) द्वारा विकसित किया गया है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Offline UPI, Page 21] Which USSD short code allows basic feature phone users to perform UPI banking without an active internet connection?",
+        "hi": "[विषय: ऑफलाइन UPI, पृष्ठ 21] कौन सा USSD शॉर्ट कोड साधारण फीचर फोन उपयोगकर्ताओं को बिना इंटरनेट के UPI बैंकिंग करने की सुविधा देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "*100#",
+          "hi": "*100#"
+        },
+        "b": {
+          "en": "*121#",
+          "hi": "*121#"
+        },
+        "c": {
+          "en": "*#06#",
+          "hi": "*#06#"
+        },
+        "d": {
+          "en": "*99#",
+          "hi": "*99#"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Recall the iconic 3-character USSD short code beginning with an asterisk and ending with a hash, using the highest double-digit number.",
+        "hi": "तारांकन (*) से शुरू होने वाले और हैश (#) पर समाप्त होने वाले 3-वर्णों के प्रतिष्ठित USSD शॉर्ट कोड को याद करें, जिसमें सबसे बड़ा दो अंकों वाला नंबर आता है।"
+      },
+      "explanation": {
+        "en": "Dialling *99# accesses NUUP (National Unified USSD Platform), enabling mobile banking on any phone without internet.",
+        "hi": "*99# डायल करके साधारण कीपैड फोन पर बिना इंटरनेट के भी बैंक बैलेंस और UPI ट्रांसफर किया जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Offline UPI USSD Code = *99#",
+        "hi": "*99# डायल करके साधारण कीपैड फोन पर बिना इंटरनेट के भी बैंक बैलेंस और UPI ट्रांसफर किया जा सकता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: JAM Trinity, Page 21] What do the letters in India's famous governance triad 'JAM Trinity' stand for?",
+        "hi": "[विषय: JAM त्रिमूर्ति, पृष्ठ 21] भारत के प्रसिद्ध शासन त्रिकोण 'JAM ट्रिनिटी' के अक्षरों का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {
+          "en": "Jeevan, Awas, Mission",
+          "hi": "जीवन, आवास, मिशन"
+        },
+        "b": {
+          "en": "Jan Dhan, Aadhaar, Mobile",
+          "hi": "जन धन, आधार, मोबाइल"
+        },
+        "c": {
+          "en": "Judiciary, Administration, Ministry",
+          "hi": "न्यायपालिका, प्रशासन, मंत्रालय"
+        },
+        "d": {
+          "en": "Jal, Arogya, Mahila",
+          "hi": "जल, आरोग्य, महिला"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Identify the three governance pillars linking basic no-frills bank accounts, biometric digital identity, and wireless cellular devices.",
+        "hi": "बुनियादी बैंक खातों, बायोमेट्रिक डिजिटल पहचान और वायरलेस सेलुलर उपकरणों को जोड़ने वाले तीन प्रशासनिक स्तंभों की पहचान करें।"
+      },
+      "explanation": {
+        "en": "The JAM Trinity stands for Jan Dhan (bank accounts), Aadhaar (biometric identity), and Mobile (connectivity), the backbone of Direct Benefit Transfer (DBT).",
+        "hi": "JAM का अर्थ है जन धन, आधार और मोबाइल, जो प्रत्यक्ष लाभ अंतरण (DBT) की रीढ़ है।"
+      },
+      "key_takeaway": {
+        "en": "JAM Trinity = Jan Dhan, Aadhaar, Mobile",
+        "hi": "JAM का अर्थ है जन धन, आधार और मोबाइल, जो प्रत्यक्ष लाभ अंतरण (DBT) की रीढ़ है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: PM-WANI Approval, Page 21] In what year and month was the PM-WANI scheme approved by the Union Cabinet to proliferate public Wi-Fi hotspots?",
+        "hi": "[विषय: PM-WANI स्वीकृति, पृष्ठ 21] सार्वजनिक वाई-फाई हॉटस्पॉट के प्रसार के लिए केंद्रीय मंत्रिमंडल द्वारा PM-WANI योजना को किस वर्ष और महीने में मंजूरी दी गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "January 2022",
+          "hi": "जनवरी 2022"
+        },
+        "b": {
+          "en": "August 2015",
+          "hi": "अगस्त 2015"
+        },
+        "c": {
+          "en": "December 2020",
+          "hi": "दिसंबर 2020"
+        },
+        "d": {
+          "en": "March 2018",
+          "hi": "मार्च 2018"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "This public Wi-Fi initiative was approved by the Union Cabinet in the closing month of the pandemic year 2020.",
+        "hi": "इस सार्वजनिक वाई-फाई पहल को केंद्रीय मंत्रिमंडल ने महामारी वर्ष 2020 के अंतिम महीने में मंजूरी दी थी।"
+      },
+      "explanation": {
+        "en": "PM-WANI (Prime Minister Wi-Fi Access Network Interface) was approved by the Union Cabinet in December 2020.",
+        "hi": "PM-WANI योजना को केंद्रीय मंत्रिमंडल द्वारा दिसंबर 2020 में मंजूरी दी गई थी।"
+      },
+      "key_takeaway": {
+        "en": "PM-WANI Approved = December 2020",
+        "hi": "PM-WANI योजना को केंद्रीय मंत्रिमंडल द्वारा दिसंबर 2020 में मंजूरी दी गई थी।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: PM-WANI PDO, Page 21] Under PM-WANI, what is a local shopkeeper setting up a Wi-Fi hotspot called, and what license is required?",
+        "hi": "[विषय: PM-WANI PDO, पृष्ठ 21] PM-WANI के तहत वाई-फाई हॉटस्पॉट लगाने वाले स्थानीय दुकानदार को क्या कहा जाता है और उसे किस लाइसेंस की आवश्यकता होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Telecom Franchisee; State Government permit",
+          "hi": "फ्रेंचाइजी; राज्य परमिट"
+        },
+        "b": {
+          "en": "PDOA; Commercial ISP licence",
+          "hi": "PDOA; वाणिज्यिक ISP लाइसेंस"
+        },
+        "c": {
+          "en": "App Provider; Telecom Unified Licence",
+          "hi": "ऐप प्रदाता; यूनिफाइड लाइसेंस"
+        },
+        "d": {
+          "en": "PDO (Public Data Office); No licence and no fee required",
+          "hi": "PDO; किसी लाइसेंस या शुल्क की आवश्यकता नहीं"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The scheme was deliberately designed with zero entry barriers so neighborhood grocery shops, tea stalls, and small kiosks could participate freely.",
+        "hi": "इस योजना को जानबूझकर बिना किसी शुल्क या लाइसेंस के डिज़ाइन किया गया था ताकि पड़ोस के किराना स्टोर और चाय की दुकानें स्वतंत्र रूप से जुड़ सकें।"
+      },
+      "explanation": {
+        "en": "A Public Data Office (PDO) is a local shop or merchant who provides public Wi-Fi without needing any license or registration fee.",
+        "hi": "पब्लिक डेटा ऑफिस (PDO) एक स्थानीय दुकान होती है जिसे वाई-फाई देने के लिए न किसी लाइसेंस की जरूरत होती है और न ही किसी शुल्क की।"
+      },
+      "key_takeaway": {
+        "en": "PM-WANI PDO = Needs NO licence and NO fee",
+        "hi": "पब्लिक डेटा ऑफिस (PDO) एक स्थानीय दुकान होती है जिसे वाई-फाई देने के लिए न किसी लाइसेंस की जरूरत होती है और न ही किसी शुल्क की।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: PM-WANI Registry, Page 21] Which agency maintains the Central Registry of PDOs, PDOAs, and App Providers under PM-WANI?",
+        "hi": "[विषय: PM-WANI रजिस्ट्री, पृष्ठ 21] PM-WANI के तहत PDO, PDOA और ऐप प्रदाताओं की केंद्रीय रजिस्ट्री का रखरखाव कौन सी संस्था करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "C-DOT",
+          "hi": "C-DOT"
+        },
+        "b": {
+          "en": "TRAI",
+          "hi": "TRAI"
+        },
+        "c": {
+          "en": "BSNL",
+          "hi": "BSNL"
+        },
+        "d": {
+          "en": "NIC",
+          "hi": "NIC"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the government's premier telecom research center founded in 1984, which maintains the authoritative national register for PM-WANI.",
+        "hi": "1984 में स्थापित सरकार के प्रमुख दूरसंचार अनुसंधान केंद्र को देखें, जो पीएम-वाणी के आधिकारिक राष्ट्रीय रजिस्टर का रखरखाव करता है।"
+      },
+      "explanation": {
+        "en": "The Central Registry under PM-WANI, which maintains details of all App Providers, PDOAs, and PDOs, is developed and managed by C-DOT.",
+        "hi": "PM-WANI की केंद्रीय रजिस्ट्री का रखरखाव C-DOT (सेंटर फॉर डेवलपमेंट ऑफ टेलीमैटिक्स) द्वारा किया जाता है।"
+      },
+      "key_takeaway": {
+        "en": "PM-WANI Central Registry = Maintained by C-DOT",
+        "hi": "PM-WANI की केंद्रीय रजिस्ट्री का रखरखाव C-DOT (सेंटर फॉर डेवलपमेंट ऑफ टेलीमैटिक्स) द्वारा किया जाता है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: CBuD App, Page 21] What is the primary function of the Call Before u Dig (CBuD) mobile application launched by DoT?",
+        "hi": "[विषय: CBuD ऐप, पृष्ठ 21] दूरसंचार विभाग (DoT) द्वारा शुरू किए गए 'कॉल बिफोर यू डिग' (CBuD) मोबाइल ऐप का मुख्य कार्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Ordering mobile recharge",
+          "hi": "मोबाइल रिचार्ज करना"
+        },
+        "b": {
+          "en": "Alerting underground utility asset owners before excavation to prevent cable damage",
+          "hi": "खुदाई से पहले भूमिगत केबल व पाइपलाइन मालिकों को सूचित कर नुकसान से बचाना"
+        },
+        "c": {
+          "en": "Reporting cyber financial fraud",
+          "hi": "साइबर अपराध की रिपोर्ट करना"
+        },
+        "d": {
+          "en": "Measuring tower EMF radiation",
+          "hi": "टावर रेडिएशन मापना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "The app's name serves as an explicit instruction to infrastructure excavators: 'Call Before u Dig'.",
+        "hi": "इस ऐप का नाम खुदाई करने वालों के लिए एक स्पष्ट निर्देश है: 'खुदाई करने से पहले कॉल करें' (CBuD)।"
+      },
+      "explanation": {
+        "en": "CBuD connects excavators with utility agencies (telecom fibre, gas, power) so asset owners are alerted before digging starts, saving crores in cut cables.",
+        "hi": "CBuD ऐप खुदाई करने वालों को भूमिगत ऑप्टिकल फाइबर व उपयोगिता मालिकों से जोड़ता है ताकि केबल कटने से बचा जा सके।"
+      },
+      "key_takeaway": {
+        "en": "CBuD App = Prevents damage to underground utilities before excavation",
+        "hi": "CBuD ऐप खुदाई करने वालों को भूमिगत ऑप्टिकल फाइबर व उपयोगिता मालिकों से जोड़ता है ताकि केबल कटने से बचा जा सके।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Sanchar Mitra, Page 21] Which target group is engaged as ambassadors of telecom awareness and digital literacy under DoT's 'Sanchar Mitra' scheme?",
+        "hi": "[विषय: संचार मित्र योजना, पृष्ठ 21] दूरसंचार विभाग (DoT) की 'संचार मित्र' योजना के तहत दूरसंचार जागरूकता और डिजिटल साक्षरता के दूत के रूप में किसे जोड़ा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Municipal corporators",
+          "hi": "नगर निगम पार्षद"
+        },
+        "b": {
+          "en": "Bank branch managers",
+          "hi": "बैंक शाखा प्रबंधक"
+        },
+        "c": {
+          "en": "School and college students",
+          "hi": "स्कूल और कॉलेज के विद्यार्थी"
+        },
+        "d": {
+          "en": "Police constables",
+          "hi": "पुलिस सिपाही"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the student-led outreach initiative where young learners act as ambassadors or 'friends' of telecom to educate their communities.",
+        "hi": "उस छात्र-नेतृत्व वाली पहल के बारे में सोचें जहाँ युवा छात्र अपने समुदाय को जागरूक करने के लिए दूरसंचार 'मित्र' के रूप में कार्य करते हैं।"
+      },
+      "explanation": {
+        "en": "DoT's Sanchar Mitra initiative involves students to spread awareness on cyber safety, telecom security, and citizen-centric services in their communities.",
+        "hi": "संचार मित्र योजना के तहत विद्यार्थियों (छात्रों) को समाज में साइबर सुरक्षा और दूरसंचार जागरूकता फैलाने के लिए जोड़ा जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Sanchar Mitra = Involves students for telecom awareness",
+        "hi": "संचार मित्र योजना के तहत विद्यार्थियों (छात्रों) को समाज में साइबर सुरक्षा और दूरसंचार जागरूकता फैलाने के लिए जोड़ा जाता है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: SACHET Platform, Page 21] Which national disaster platform associated with NDMA provides location-specific emergency alerts on mobile phones during cyclones or floods?",
+        "hi": "[विषय: सचेत आपदा चेतावनी, पृष्ठ 21] NDMA से जुड़ा कौन सा राष्ट्रीय आपदा मंच चक्रवात या बाढ़ के दौरान मोबाइल फोन पर स्थान-विशिष्ट आपातकालीन अलर्ट भेजता है?"
+      },
+      "options": {
+        "a": {
+          "en": "DIKSHA",
+          "hi": "दीक्षा"
+        },
+        "b": {
+          "en": "UMANG",
+          "hi": "उमंग"
+        },
+        "c": {
+          "en": "SACHET",
+          "hi": "सचेत"
+        },
+        "d": {
+          "en": "SWAYAM",
+          "hi": "स्वयं"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The platform's name translates to 'alert' or 'vigilant', operating in close coordination with the National Disaster Management Authority.",
+        "hi": "इस प्लेटफॉर्म के नाम का अर्थ 'सतर्क' या 'सचेत' होना है, जो राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA) के साथ मिलकर काम करता है।"
+      },
+      "explanation": {
+        "en": "SACHET, operated in conjunction with the National Disaster Management Authority (NDMA), delivers localized geo-targeted alerts directly to citizens.",
+        "hi": "सचेत (SACHET) राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA) के साथ मिलकर आपदा के समय मोबाइल पर क्षेत्र-विशिष्ट चेतावनी भेजता है।"
+      },
+      "key_takeaway": {
+        "en": "Disaster Mobile Alerts = SACHET (with NDMA)",
+        "hi": "सचेत (SACHET) राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA) के साथ मिलकर आपदा के समय मोबाइल पर क्षेत्र-विशिष्ट चेतावनी भेजता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: 100 Crore Internet, Page 21] According to official TRAI data, in which year did total internet connections in India officially cross 100 crore (1 billion)?",
+        "hi": "[विषय: 100 करोड़ इंटरनेट पड़ाव, पृष्ठ 21] आधिकारिक TRAI आंकड़ों के अनुसार भारत में कुल इंटरनेट कनेक्शन किस वर्ष आधिकारिक तौर पर 100 करोड़ (1 अरब) के पार पहुंचे?"
+      },
+      "options": {
+        "a": {
+          "en": "2020",
+          "hi": "2020"
+        },
+        "b": {
+          "en": "2018",
+          "hi": "2018"
+        },
+        "c": {
+          "en": "2025",
+          "hi": "2025"
+        },
+        "d": {
+          "en": "2022",
+          "hi": "2022"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Recall the historic milestone year when combined mobile and fixed internet subscriptions in India officially crossed the 1 billion (100 crore) threshold.",
+        "hi": "उस ऐतिहासिक मील के पत्थर वाले वर्ष को याद करें जब भारत में कुल इंटरनेट कनेक्शन आधिकारिक तौर पर 1 बिलियन (100 करोड़) के पार पहुंचे।"
+      },
+      "explanation": {
+        "en": "Total internet connections in India surpassed 100 crore (1 billion) in 2025 (as per June 2025 TRAI reports; broadband alone crossed 100 cr in Nov 2025).",
+        "hi": "TRAI के आंकड़ों के अनुसार भारत में कुल इंटरनेट कनेक्शनों की संख्या 2025 में 100 करोड़ (1 अरब) के पार पहुंच गई।"
+      },
+      "key_takeaway": {
+        "en": "India 100 Crore Internet Connections = 2025",
+        "hi": "TRAI के आंकड़ों के अनुसार भारत में कुल इंटरनेट कनेक्शनों की संख्या 2025 में 100 करोड़ (1 अरब) के पार पहुंच गई।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Global Telecom Rank, Page 21] Where does India rank globally in terms of total number of telephone subscribers and internet users?",
+        "hi": "[विषय: वैश्विक दूरसंचार रैंक, पृष्ठ 21] टेलीफोन ग्राहकों और इंटरनेट उपयोगकर्ताओं की कुल संख्या के मामले में भारत विश्व में किस स्थान पर है?"
+      },
+      "options": {
+        "a": {
+          "en": "First in the world",
+          "hi": "विश्व में प्रथम"
+        },
+        "b": {
+          "en": "Second in the world (after China)",
+          "hi": "विश्व में दूसरा (चीन के बाद)"
+        },
+        "c": {
+          "en": "Fifth in the world",
+          "hi": "विश्व में पांचवां"
+        },
+        "d": {
+          "en": "Tenth in the world",
+          "hi": "विश्व में दसवां"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "India is the second-most populous telecom subscriber ecosystem in the entire world, trailing only China.",
+        "hi": "भारत पूरी दुनिया में चीन के बाद दूसरा सबसे बड़ा दूरसंचार ग्राहक और इंटरनेट बाजार है।"
+      },
+      "explanation": {
+        "en": "India is the second-largest telecom market and has the second-largest number of internet users in the world, after China.",
+        "hi": "भारत टेलीफोन ग्राहकों और इंटरनेट उपयोगकर्ताओं दोनों के मामले में चीन के बाद दुनिया का दूसरा सबसे बड़ा देश है।"
+      },
+      "key_takeaway": {
+        "en": "India's Global Telecom Rank = 2nd Largest Market (after China)",
+        "hi": "भारत टेलीफोन ग्राहकों और इंटरनेट उपयोगकर्ताओं दोनों के मामले में चीन के बाद दुनिया का दूसरा सबसे बड़ा देश है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: India Stack, Page 21] What is the collective name for India's open digital public infrastructure comprising Aadhaar, UPI, and DigiLocker?",
+        "hi": "[विषय: इंडिया स्टैक, पृष्ठ 21] आधार, UPI और डिजिलॉकर जैसे साझा डिजिटल घटकों वाले भारत के ओपन डिजिटल पब्लिक इंफ्रास्ट्रक्चर का सामूहिक नाम क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Bharat Cloud",
+          "hi": "भारत क्लाउड"
+        },
+        "b": {
+          "en": "Digital Net",
+          "hi": "डिजिटल नेट"
+        },
+        "c": {
+          "en": "India Stack",
+          "hi": "इंडिया स्टैक"
+        },
+        "d": {
+          "en": "National Cyber Grid",
+          "hi": "नेशनल साइबर ग्रिड"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the unified collective digital architecture that stacks identity (Aadhaar), payments (UPI), and document issuance (DigiLocker) on open APIs.",
+        "hi": "ओपन एपीआई पर पहचान (आधार), भुगतान (यूपीआई) और दस्तावेज (डिजिलॉकर) को एक साथ जोड़ने वाले एकीकृत डिजिटल आर्किटेक्चर (इंडिया स्टैक) के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "India Stack is the moniker for the unified digital public infrastructure encompassing identity (Aadhaar), payments (UPI), and verifiable documents (DigiLocker).",
+        "hi": "आधार, यूपीआई और डिजिलॉकर जैसे डिजिटल सार्वजनिक बुनियादी ढांचे को सामूहिक रूप से 'इंडिया स्टैक' (India Stack) कहा जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Aadhaar + UPI + DigiLocker = India Stack",
+        "hi": "आधार, यूपीआई और डिजिलॉकर जैसे डिजिटल सार्वजनिक बुनियादी ढांचे को सामूहिक रूप से 'इंडिया स्टैक' (India Stack) कहा जाता है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: IMC Event, Page 21] Which annual flagship event is India's largest telecom forum showcasing innovations in 5G, 6G, and AI?",
+        "hi": "[विषय: इंडिया मोबाइल कांग्रेस, पृष्ठ 21] 5G, 6G और AI नवाचारों को प्रदर्शित करने वाला भारत का सबसे बड़ा वार्षिक दूरसंचार मंच कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Vibrant India Summit",
+          "hi": "वाइब्रेंट इंडिया"
+        },
+        "b": {
+          "en": "DefExpo",
+          "hi": "डेफएक्सपो"
+        },
+        "c": {
+          "en": "Auto Expo",
+          "hi": "ऑटो एक्सपो"
+        },
+        "d": {
+          "en": "India Mobile Congress (IMC)",
+          "hi": "इंडिया मोबाइल कांग्रेस"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the marquee annual telecom conference co-organized by DoT and COAI, serving as South Asia's largest technology expo.",
+        "hi": "दूरसंचार विभाग और COAI द्वारा संयुक्त रूप से आयोजित होने वाले वार्षिक प्रमुख दूरसंचार सम्मेलन (IMC) को देखें।"
+      },
+      "explanation": {
+        "en": "The India Mobile Congress (IMC), co-hosted by DoT and COAI, is the premier annual telecom and emerging technology event in Asia.",
+        "hi": "इंडिया मोबाइल कांग्रेस (IMC) भारत का वार्षिक प्रमुख दूरसंचार आयोजन है।"
+      },
+      "key_takeaway": {
+        "en": "Flagship Telecom Event = India Mobile Congress (IMC)",
+        "hi": "इंडिया मोबाइल कांग्रेस (IMC) भारत का वार्षिक प्रमुख दूरसंचार आयोजन है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: e-Sanjeevani, Page 21] Which government telemedicine initiative enables patients in rural areas to consult specialist doctors remotely over video?",
+        "hi": "[विषय: ई-संजीवनी टेलीमेडिसिन, पृष्ठ 21] कौन सी सरकारी टेलीमेडिसिन सेवा ग्रामीण मरीजों को वीडियो कॉल पर दूर बैठे विशेषज्ञ डॉक्टरों से परामर्श लेने की सुविधा देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Kisan Call Centre",
+          "hi": "किसान कॉल सेंटर"
+        },
+        "b": {
+          "en": "DIKSHA",
+          "hi": "दीक्षा"
+        },
+        "c": {
+          "en": "SWAYAM",
+          "hi": "स्वयं"
+        },
+        "d": {
+          "en": "e-Sanjeevani",
+          "hi": "ई-संजीवनी"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Named after the mythical life-restoring herb, this government platform enables remote doctor consultations and electronic prescriptions.",
+        "hi": "पौराणिक संजीवनी बूटी के नाम पर आधारित इस सरकारी प्लेटफॉर्म को याद करें जो दूरदराज के मरीजों को ऑनलाइन डॉक्टर परामर्श उपलब्ध कराता है।"
+      },
+      "explanation": {
+        "en": "e-Sanjeevani is the national telemedicine service launched by the Ministry of Health and Family Welfare, bridging rural healthcare access.",
+        "hi": "ई-संजीवनी (e-Sanjeevani) सरकार की राष्ट्रीय टेलीमेडिसिन सेवा है जो सुदूर क्षेत्रों में वीडियो परामर्श उपलब्ध कराती है।"
+      },
+      "key_takeaway": {
+        "en": "National Telemedicine Platform = e-Sanjeevani",
+        "hi": "ई-संजीवनी (e-Sanjeevani) सरकार की राष्ट्रीय टेलीमेडिसिन सेवा है जो सुदूर क्षेत्रों में वीडियो परामर्श उपलब्ध कराती है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: DIKSHA Platform, Page 21] What is DIKSHA in the Indian digital educational ecosystem?",
+        "hi": "[विषय: दीक्षा डिजिटल शिक्षा, पृष्ठ 21] भारतीय डिजिटल शिक्षा पारिस्थितिकी तंत्र में दीक्षा (DIKSHA) क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "NCERT's national school education platform with QR-coded textbooks and digital content",
+          "hi": "NCERT का QR-कोड पाठ्यपुस्तकों वाला डिजिटल स्कूल शिक्षा मंच"
+        },
+        "b": {
+          "en": "A competitive quiz software",
+          "hi": "एक क्विज सॉफ्टवेयर"
+        },
+        "c": {
+          "en": "A telecom billing portal",
+          "hi": "टेलीकॉम बिलिंग पोर्टल"
+        },
+        "d": {
+          "en": "A mobile tower mapping tool",
+          "hi": "टावर मैपिंग टूल"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the national digital school platform managed by NCERT, whose portal name means 'enlightenment' or 'instruction'.",
+        "hi": "एनसीईआरटी द्वारा प्रबंधित राष्ट्रीय डिजिटल स्कूल प्लेटफॉर्म को देखें, जिसके नाम का अर्थ 'दीक्षा' (ज्ञान या निर्देश) है।"
+      },
+      "explanation": {
+        "en": "DIKSHA (Digital Infrastructure for Knowledge Sharing) is NCERT's national portal offering QR-coded textbooks and interactive educational material.",
+        "hi": "दीक्षा (DIKSHA) NCERT का राष्ट्रीय स्कूली शिक्षा मंच है जिसमें QR कोड वाली पाठ्यपुस्तकें और डिजिटल शिक्षण सामग्री है।"
+      },
+      "key_takeaway": {
+        "en": "NCERT Digital Platform = DIKSHA (QR-coded textbooks)",
+        "hi": "दीक्षा (DIKSHA) NCERT का राष्ट्रीय स्कूली शिक्षा मंच है जिसमें QR कोड वाली पाठ्यपुस्तकें और डिजिटल शिक्षण सामग्री है।"
+      }
+    }
+  ]
+}

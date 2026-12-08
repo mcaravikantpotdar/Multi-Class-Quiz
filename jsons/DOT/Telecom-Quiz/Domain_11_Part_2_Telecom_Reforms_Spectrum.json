@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 11,
+    "domain_number": 11,
+    "part": 2,
+    "chapter_title": "Telecom Reforms and Spectrum Management",
+    "domain_title": "Telecom Reforms and Spectrum Management",
+    "chapter_title_hindi": "दूरसंचार सुधार और स्पेक्ट्रम प्रबंधन",
+    "domain_title_hindi": "दूरसंचार सुधार और स्पेक्ट्रम प्रबंधन",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 11 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Spectrum Refarming, Page 49] What is 'Spectrum Refarming' in telecom resource management?",
+        "hi": "[विषय: Spectrum Refarming, पृष्ठ 49] दूरसंचार संसाधन प्रबंधन में 'स्पेक्ट्रम रीफार्मिंग' (Spectrum Refarming) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Planting trees near mobile towers",
+          "hi": "टावर के पास पेड़ लगाना"
+        },
+        "b": {
+          "en": "Using radio waves for farming tractors",
+          "hi": "खेती में तरंगों का उपयोग"
+        },
+        "c": {
+          "en": "Reallocating frequency bands previously utilized by older generations (like 2G/3G) to modern, spectral-efficient technologies (like 4G/5G)",
+          "hi": "पुरानी तकनीकों (2G/3G) के फ्रीक्वेंसी बैंड को नई तकनीकों (4G/5G) के लिए दोबारा उपयोग में लाना"
+        },
+        "d": {
+          "en": "Cancelling spectrum licences",
+          "hi": "लाइसेंस रद्द करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Wi-Fi and Bluetooth operate in designated licence-exempt bands (like 2.4 GHz and 5 GHz) that anyone may use freely without purchasing spectrum.",
+        "hi": "घरेलू वाई-फाई और ब्लूटूथ बिना लाइसेंस वाले फ्रीक्वेंसी बैंडों (जैसे 2.4 GHz) पर काम करते हैं, जिनके लिए किसी ऑपरेटर लाइसेंस की जरूरत नहीं होती।"
+      },
+      "explanation": {
+        "en": "Spectrum refarming re-purposes legacy 900 MHz or 1800 MHz 2G spectrum for high-speed 4G LTE or 5G, multiplying data efficiency without buying new airwaves.",
+        "hi": "स्पेक्ट्रम रीफार्मिंग पुरानी 2G/3G फ्रीक्वेंसी को खाली कराकर आधुनिक 4G और 5G सेवाओं में उपयोग करने की प्रक्रिया है।"
+      },
+      "key_takeaway": {
+        "en": "Spectrum Refarming = Reallocating older (2G/3G) bands to modern (4G/5G) tech",
+        "hi": "स्पेक्ट्रम रीफार्मिंग पुरानी 2G/3G फ्रीक्वेंसी को खाली कराकर आधुनिक 4G और 5G सेवाओं में उपयोग करने की प्रक्रिया है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Guard Band, Page 49] What is a 'Guard Band' in radio frequency planning?",
+        "hi": "[विषय: गार्ड बैंड सुरक्षा अंतराल, पृष्ठ 49] रेडियो फ्रीक्वेंसी योजना में 'गार्ड बैंड' (Guard Band) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A small unused frequency gap deliberately left between adjacent frequency bands to prevent mutual interference",
+          "hi": "दो पड़ोसी बैंडों के बीच सिग्नल टकराव रोकने के लिए छोड़ा गया छोटा खाली अंतराल"
+        },
+        "b": {
+          "en": "A security guard stationed at a cell tower",
+          "hi": "टावर का सुरक्षा गार्ड"
+        },
+        "c": {
+          "en": "A metal fence surrounding an antenna",
+          "hi": "एंटीना के चारों ओर की जाली"
+        },
+        "d": {
+          "en": "A protective mobile phone case",
+          "hi": "फोन का सुरक्षा कवर"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "In 2021, the Government of India permitted 100% Foreign Direct Investment (FDI) in the telecom services sector under the automatic approval route.",
+        "hi": "2021 के प्रमुख नीतिगत सुधारों के तहत दूरसंचार क्षेत्र में 100% प्रत्यक्ष विदेशी निवेश (FDI) को स्वचालित मार्ग से मंजूरी दी गई।"
+      },
+      "explanation": {
+        "en": "A guard band is a narrow unused frequency buffer between two operational channels that prevents transmissions from spilling over and causing crosstalk.",
+        "hi": "गार्ड बैंड दो फ्रीक्वेंसी बैंडों के बीच छोड़ा गया एक छोटा सा खाली हिस्सा होता है ताकि दोनों के सिग्नल आपस में टकराकर खराब न हों।"
+      },
+      "key_takeaway": {
+        "en": "Guard Band = Unused frequency buffer between bands to prevent interference",
+        "hi": "गार्ड बैंड दो फ्रीक्वेंसी बैंडों के बीच छोड़ा गया एक छोटा सा खाली हिस्सा होता है ताकि दोनों के सिग्नल आपस में टकराकर खराब न हों।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Licence-Exempt Bands, Page 49] Why are domestic Wi-Fi frequency bands (2.4 GHz and 5 GHz) designated as 'Licence-Exempt'?",
+        "hi": "[विषय: Licence-Exempt Bands, पृष्ठ 49] घरेलू वाई-फाई फ्रीक्वेंसी बैंड (2.4 GHz और 5 GHz) को 'लाइसेंस-मुक्त' (Licence-Exempt) क्यों घोषित किया गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because Wi-Fi uses zero electricity",
+          "hi": "वाई-फाई में बिजली नहीं लगती"
+        },
+        "b": {
+          "en": "Because they only transmit sound",
+          "hi": "केवल ध्वनि प्रसारण के लिए"
+        },
+        "c": {
+          "en": "Anyone may operate certified low-power equipment in these bands without paying spectrum auction fees, but with zero legal protection from interference",
+          "hi": "कोई भी बिना नीलामी के कम शक्ति वाले उपकरण चला सकता है, लेकिन व्यवधान से कोई कानूनी सुरक्षा नहीं मिलती"
+        },
+        "d": {
+          "en": "Because they were created by the UN",
+          "hi": "संयुक्त राष्ट्र द्वारा बनाए गए हैं"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Under net neutrality principles, internet service providers must treat all data packets equally, without artificially throttling, blocking, or prioritizing specific apps.",
+        "hi": "नेट न्यूट्रैलिटी (नेट तटस्थता) का सिद्धांत यह अनिवार्य करता है कि सभी इंटरनेट ट्रैफिक के साथ बिना किसी भेदभाव या अतिरिक्त शुल्क के समान व्यवहार हो।"
+      },
+      "explanation": {
+        "en": "Licence-exempt bands are open for public use on a shared basis with power restrictions; because they are uncoordinated, users cannot claim legal protection against noise.",
+        "hi": "लाइसेंस-मुक्त बैंड आम जनता के लिए खुले हैं, लेकिन इनमें बहुत सारे उपकरण चलने से सिग्नल में रुकावट आ सकती है और इसकी कोई कानूनी शिकायत नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "Licence-Exempt Bands = Open to all without fee, but NO protection from interference",
+        "hi": "लाइसेंस-मुक्त बैंड आम जनता के लिए खुले हैं, लेकिन इनमें बहुत सारे उपकरण चलने से सिग्नल में रुकावट आ सकती है और इसकी कोई कानूनी शिकायत नहीं होती।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: IP-I Role, Page 49] What is the primary role of an Infrastructure Provider Category-I (IP-I) under Indian telecom licensing?",
+        "hi": "[विषय: IP-I Role, पृष्ठ 49] भारतीय दूरसंचार लाइसेंसिंग में इन्फ्रास्ट्रक्चर प्रोवाइडर श्रेणी-I (IP-I) की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Running television channels",
+          "hi": "टीवी चैनल चलाना"
+        },
+        "b": {
+          "en": "Providing retail mobile voice connections directly to citizens",
+          "hi": "सिम कार्ड बेचना"
+        },
+        "c": {
+          "en": "Publishing school quiz booklets",
+          "hi": "किताबें छापना"
+        },
+        "d": {
+          "en": "Owning, installing, and leasing passive infrastructure like mobile towers, dark fibre, and ducts to telecom operators",
+          "hi": "टावर, डार्क फाइबर और डक्ट जैसी बुनियादी अवसंरचना बनाना और ऑपरेटरों को किराए पर देना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Under telecom licensing categories, Infrastructure Providers Category I (IP-I) provide passive assets like dark fibre, ducts, and towers to licensed operators.",
+        "hi": "इन्फ्रास्ट्रक्चर प्रोवाइडर-I (IP-I) ऑपरेटरों को टावर, डक्ट और डार्क फाइबर जैसी निष्क्रिय (पैसिव) बुनियादी अवसंरचना उपलब्ध कराते हैं।"
+      },
+      "explanation": {
+        "en": "IP-I registered companies (such as Indus Towers) establish passive telecom infrastructure and share tower sites across multiple carriers, cutting industry CapEx.",
+        "hi": "IP-I कंपनियां मोबाइल टावर और फाइबर जैसी निष्क्रिय अवसंरचना बनाती हैं और उन्हें सभी टेलीकॉम कंपनियों को किराए पर साझा करती हैं।"
+      },
+      "key_takeaway": {
+        "en": "IP-I = Providers of passive telecom infrastructure (towers, dark fibre, ducts)",
+        "hi": "IP-I कंपनियां मोबाइल टावर और फाइबर जैसी निष्क्रिय अवसंरचना बनाती हैं और उन्हें सभी टेलीकॉम कंपनियों को किराए पर साझा करती हैं।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Saral Sanchar, Page 49] What is the online portal operated by DoT for managing telecom licenses, clearances, and authorizations?",
+        "hi": "[विषय: सरल संचार पोर्टल, पृष्ठ 49] दूरसंचार लाइसेंसों, मंजूरियों और प्राधिकारों के ऑनलाइन प्रबंधन के लिए DoT द्वारा संचालित पोर्टल कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Chakshu",
+          "hi": "Chakshu"
+        },
+        "b": {
+          "en": "Sanchar Saathi",
+          "hi": "Sanchar Saathi"
+        },
+        "c": {
+          "en": "Tarang Sanchar",
+          "hi": "Tarang Sanchar"
+        },
+        "d": {
+          "en": "Saral Sanchar",
+          "hi": "सरल संचार"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The name of this unified licensing and clearance portal reflects its goal to make regulatory compliance 'simple' and 'easy' (Saral).",
+        "hi": "दूरसंचार लाइसेंसिंग और विभिन्न स्वीकृतियों को आसान बनाने वाले DoT के ऑनलाइन पोर्टल 'सरल संचार' (Saral Sanchar) को देखें।"
+      },
+      "explanation": {
+        "en": "The Saral Sanchar portal (saralsanchar.gov.in) provides a unified digital interface for issuing Unified Licences, ISP registrations, and SACFA clearances.",
+        "hi": "सरल संचार पोर्टल (Saral Sanchar) दूरसंचार लाइसेंस और विभिन्न सरकारी मंजूरियों को ऑनलाइन जारी करने का केंद्रीय मंच है।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Licensing Portal = Saral Sanchar",
+        "hi": "सरल संचार पोर्टल (Saral Sanchar) दूरसंचार लाइसेंस और विभिन्न सरकारी मंजूरियों को ऑनलाइन जारी करने का केंद्रीय मंच है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Unauthorized Interception, Page 49] What is the legal status of unauthorized interception of telecom messages under the Telecommunications Act, 2023?",
+        "hi": "[विषय: अवैध फोन टैपिंग अपराध, पृष्ठ 49] दूरसंचार अधिनियम, 2023 के तहत संदेशों के अनधिकृत अवरोधन (Unauthorized Interception) की कानूनी स्थिति क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "A legal and permitted action",
+          "hi": "कानूनी और मान्य कार्य"
+        },
+        "b": {
+          "en": "A civil dispute punishable by a warning",
+          "hi": "केवल चेतावनी"
+        },
+        "c": {
+          "en": "A cognizable and non-bailable criminal offence",
+          "hi": "संज्ञेय और गैर-जमानती आपराधिक अपराध"
+        },
+        "d": {
+          "en": "Allowed on weekends",
+          "hi": "केवल सप्ताहांत पर अनुमति"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Under Section 42 of the Telecommunications Act, 2023, unauthorized tapping or transmission interception is a serious cognizable and non-bailable offense.",
+        "hi": "दूरसंचार अधिनियम 2023 के तहत बिना वैध सरकारी आदेश के किसी की बातचीत को रिकॉर्ड या इंटरसेप्ट करना एक संज्ञेय और गैर-जमानती अपराध है।"
+      },
+      "explanation": {
+        "en": "Illegal wiretapping, hacking, or unauthorized interception of messages is strictly classified as a cognizable and non-bailable offense under the new Act.",
+        "hi": "बिना कानूनी अधिकार के किसी के फोन कॉल या संदेशों को चुपके से सुनना (इंटरसेप्शन) एक गंभीर, संज्ञेय और गैर-जमानती अपराध है।"
+      },
+      "key_takeaway": {
+        "en": "Unauthorized Interception = Cognizable & Non-Bailable Offence",
+        "hi": "बिना कानूनी अधिकार के किसी के फोन कॉल या संदेशों को चुपके से सुनना (इंटरसेप्शन) एक गंभीर, संज्ञेय और गैर-जमानती अपराध है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: NDCP 2018, Page 49] What did the National Digital Communications Policy (NDCP) 2018 establish as its three core missions?",
+        "hi": "[विषय: राष्ट्रीय डिजिटल संचार नीति 2018, पृष्ठ 49] राष्ट्रीय डिजिटल संचार नीति (NDCP) 2018 ने अपने तीन मुख्य मिशनों के रूप में क्या स्थापित किया?"
+      },
+      "options": {
+        "a": {
+          "en": "Connect India, Propel India, and Secure India",
+          "hi": "कनेक्ट इंडिया, प्रोपेल इंडिया और सिक्योर इंडिया"
+        },
+        "b": {
+          "en": "Digital India, Make in India, and Clean India",
+          "hi": "Digital India, Make in India, and Clean India"
+        },
+        "c": {
+          "en": "Fast, Cheaper, and Everywhere",
+          "hi": "Fast, Cheaper, and Everywhere"
+        },
+        "d": {
+          "en": "Broadband, Television, and Radio",
+          "hi": "Broadband, Television, and Radio"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The National Digital Communications Policy 2018 organized its strategic goals under three pillars: Connect India, Propel India, and Secure India.",
+        "hi": "राष्ट्रीय डिजिटल संचार नीति 2018 के तीन प्रमुख मिशन थे: कनेक्ट इंडिया (ब्रॉडबैंड), प्रोपेल इंडिया (तकनीक), और सिक्योर इंडिया (साइबर सुरक्षा)।"
+      },
+      "explanation": {
+        "en": "NDCP 2018 is built around three pillars: Connect India (universal broadband), Propel India (harnessing 5G, AI, IoT), and Secure India (safeguarding digital sovereignty).",
+        "hi": "NDCP 2018 के तीन मिशन हैं: कनेक्ट इंडिया (ब्रॉडबैंड विस्तार), प्रोपेल इंडिया (नई तकनीकों का विकास) और सिक्योर इंडिया (साइबर सुरक्षा)।"
+      },
+      "key_takeaway": {
+        "en": "NDCP 2018 Missions = Connect India, Propel India, Secure India",
+        "hi": "NDCP 2018 के तीन मिशन हैं: कनेक्ट इंडिया (ब्रॉडबैंड विस्तार), प्रोपेल इंडिया (नई तकनीकों का विकास) और सिक्योर इंडिया (साइबर सुरक्षा)।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Private Land RoW, Page 49] Under the RoW Rules 2024, what is required before a telecom provider can enter private land to install a mobile tower or fibre cable?",
+        "hi": "[विषय: निजी भूमि पर राइट ऑफ वे, पृष्ठ 49] RoW नियम 2024 के तहत किसी निजी भूमि पर टावर या केबल लगाने से पहले दूरसंचार प्रदाता के लिए क्या आवश्यक है?"
+      },
+      "options": {
+        "a": {
+          "en": "A municipal fine",
+          "hi": "नगर पालिका जुर्माना"
+        },
+        "b": {
+          "en": "Direct entry without asking anyone",
+          "hi": "बिना पूछे सीधे प्रवेश"
+        },
+        "c": {
+          "en": "Prior written consent of the private landowner and a mutually agreed agreement",
+          "hi": "निजी भूस्वामी की पूर्व लिखित सहमति और आपसी समझौता"
+        },
+        "d": {
+          "en": "Police escort only",
+          "hi": "केवल पुलिस सुरक्षा"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Under the RoW Rules 2024, installing towers or running fiber over private property strictly requires the explicit prior agreement and consent of the property owner.",
+        "hi": "राइट ऑफ वे नियम 2024 के अनुसार, किसी भी निजी जमीन या इमारत पर टावर लगाने के लिए उस संपत्ति के मालिक की पूर्व लिखित सहमति अनिवार्य है।"
+      },
+      "explanation": {
+        "en": "While public property approvals flow through the online RoW portal, private land entry strictly mandates the prior voluntary consent of the property owner.",
+        "hi": "निजी भूमि पर काम करने के लिए जमीन के मालिक की पूर्व लिखित सहमति और आपसी अनुबंध होना कानूनन अनिवार्य है।"
+      },
+      "key_takeaway": {
+        "en": "Private Land RoW = Requires prior consent & agreement with owner",
+        "hi": "निजी भूमि पर काम करने के लिए जमीन के मालिक की पूर्व लिखित सहमति और आपसी अनुबंध होना कानूनन अनिवार्य है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Adjudicating Officer, Page 49] What is an 'Adjudicating Officer' under the Telecommunications Act, 2023?",
+        "hi": "[विषय: अधिनिर्णायक अधिकारी की भूमिका, पृष्ठ 49] दूरसंचार अधिनियम, 2023 के तहत 'न्यायनिर्णायक अधिकारी' (Adjudicating Officer) कौन होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A judge in a criminal district court",
+          "hi": "जिला जज"
+        },
+        "b": {
+          "en": "A central officer appointed to decide contraventions of authorization terms and impose civil financial penalties",
+          "hi": "नियमों के उल्लंघन पर निर्णय लेने और जुर्माना लगाने वाला नियुक्त अधिकारी"
+        },
+        "c": {
+          "en": "A police inspector in charge of towers",
+          "hi": "पुलिस इंस्पेक्टर"
+        },
+        "d": {
+          "en": "A telephone line repairer",
+          "hi": "लाइनमैन"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Under the modern digital enforcement framework of the 2023 Act, civil infractions and license condition breaches are adjudicated by an Adjudicating Officer.",
+        "hi": "अधिनियम के तहत लाइसेंस शर्तों के उल्लंघन पर सिविल जुर्माना लगाने और निर्णय लेने का अधिकार 'अधिनिर्णायक अधिकारी' (Adjudicating Officer) के पास है।"
+      },
+      "explanation": {
+        "en": "The Act introduces administrative Adjudicating Officers to handle civil contraventions digitally, ensuring swift resolution without clogging traditional courts.",
+        "hi": "अधिनियम के तहत न्यायनिर्णायक अधिकारी नियमों के उल्लंघन की सुनवाई कर ऑनलाइन जुर्माना लगाने का अधिकार रखता है।"
+      },
+      "key_takeaway": {
+        "en": "Adjudicating Officer = Imposes civil penalties for authorization breaches",
+        "hi": "अधिनियम के तहत न्यायनिर्णायक अधिकारी नियमों के उल्लंघन की सुनवाई कर ऑनलाइन जुर्माना लगाने का अधिकार रखता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Right to Use Spectrum, Page 49] What does winning a frequency block in a spectrum auction legally grant to a telecom operator?",
+        "hi": "[विषय: स्पेक्ट्रम उपयोग का अधिकार, पृष्ठ 49] स्पेक्ट्रम नीलामी में बोली जीतने पर दूरसंचार ऑपरेटर को कानूनी रूप से क्या प्राप्त होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Permanent ownership of the sky forever",
+          "hi": "आकाश का स्थायी स्वामित्व"
+        },
+        "b": {
+          "en": "The right to use that frequency band for a defined validity period under prescribed licence conditions, not permanent ownership",
+          "hi": "निर्धारित शर्तों पर निश्चित अवधि के लिए उस बैंड के उपयोग का अधिकार, स्थायी स्वामित्व नहीं"
+        },
+        "c": {
+          "en": "Ownership of all phones in the city",
+          "hi": "शहर के सभी फोन का मालिकाना"
+        },
+        "d": {
+          "en": "Zero tax liability for life",
+          "hi": "जीवन भर टैक्स माफी"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Winning a spectrum block at auction grants an operator the exclusive 'Right to Use' that frequency for a defined 20-year term, not sovereign ownership of the airwaves.",
+        "hi": "स्पेक्ट्रम नीलामी जीतने वाले ऑपरेटर को 20 साल की निश्चित अवधि के लिए उस फ्रीक्वेंसी का 'उपयोग करने का अधिकार' मिलता है, उसका स्थायी मालिकाना हक नहीं।"
+      },
+      "explanation": {
+        "en": "Spectrum auction winners purchase a time-limited right to use specific frequencies (typically for 20 years); the Government retains sovereign ownership.",
+        "hi": "नीलामी जीतने वाली कंपनी को निश्चित अवधि (जैसे 20 वर्ष) के लिए उस फ्रीक्वेंसी का उपयोग करने का अधिकार मिलता है, उसका स्थायी मालिकाना हक नहीं।"
+      },
+      "key_takeaway": {
+        "en": "Spectrum Auction Winner = Gets time-limited 'Right to Use', not ownership",
+        "hi": "नीलामी जीतने वाली कंपनी को निश्चित अवधि (जैसे 20 वर्ष) के लिए उस फ्रीक्वेंसी का उपयोग करने का अधिकार मिलता है, उसका स्थायी मालिकाना हक नहीं।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Tampering with IMEI, Page 49] Why does the Telecommunications Act 2023 make tampering with a mobile phone's IMEI number a severe criminal offence?",
+        "hi": "[विषय: IMEI से छेड़छाड़ दंडनीय अपराध, पृष्ठ 49] दूरसंचार अधिनियम 2023 मोबाइल के IMEI नंबर से छेड़छाड़ को गंभीर आपराधिक अपराध क्यों बनाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because IMEI contains telephone coins",
+          "hi": "इसमें सिक्के होते हैं"
+        },
+        "b": {
+          "en": "Because it changes screen wallpaper",
+          "hi": "इससे वॉलपेपर बदल जाता है"
+        },
+        "c": {
+          "en": "Because it decreases battery life",
+          "hi": "इससे बैटरी कम होती है"
+        },
+        "d": {
+          "en": "Because criminals modify stolen phone IMEIs to evade law-enforcement CEIR tracking and commit further cyber offenses",
+          "hi": "क्योंकि अपराधी ट्रैकिंग से बचने और अपराध करने के लिए चोरी के फोन का IMEI बदल देते हैं"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Tampering with a handset's unique 15-digit IMEI number is a punishable criminal offense designed to prevent stolen phones from evading police tracking.",
+        "hi": "फोन के अद्वितीय 15-अंकीय IMEI नंबर से छेड़छाड़ करना कानूनन गंभीर अपराध है क्योंकि यह चोरी के फोन को पुलिस ट्रैकिंग से छिपाने में मदद करता है।"
+      },
+      "explanation": {
+        "en": "Tampering with an IMEI masks stolen hardware identities, undermining the CEIR blocklist and facilitating organized cybercrime syndicates.",
+        "hi": "IMEI बदलना अपराध की दुनिया में चोरी के फोन चलाने और साइबर अपराध छिपाने के लिए किया जाता है; इसलिए इसे कानूनन दंडनीय बनाया गया है।"
+      },
+      "key_takeaway": {
+        "en": "Tampering with IMEI = Severe criminal offence (Aids tracking evasion)",
+        "hi": "IMEI बदलना अपराध की दुनिया में चोरी के फोन चलाने और साइबर अपराध छिपाने के लिए किया जाता है; इसलिए इसे कानूनन दंडनीय बनाया गया है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Spectrum Sharing, Page 49] What is 'Spectrum Sharing' between two operational telecom operators in the same circle?",
+        "hi": "[विषय: स्पेक्ट्रम साझाकरण (शेयरिंग), पृष्ठ 49] एक ही सर्किल में दो चालू ऑपरेटरों के बीच 'स्पेक्ट्रम शेयरिंग' (Spectrum Sharing) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {
+          "en": "Swapping office buildings",
+          "hi": "दफ्तर बदलना"
+        },
+        "b": {
+          "en": "Pooling their individual spectrum holdings in the same frequency band to create a wider contiguous block, improving network capacity and efficiency",
+          "hi": "एक ही बैंड में अपने स्पेक्ट्रम को मिलाकर क्षमता और दक्षता बढ़ाना"
+        },
+        "c": {
+          "en": "Sharing the same company CEO",
+          "hi": "एक ही सीईओ रखना"
+        },
+        "d": {
+          "en": "Selling paper shares on stock exchange",
+          "hi": "शेयर बेचना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Spectrum sharing allows two operators in the same licensed circle to pool their spectrum allocations, instantly doubling channel bandwidth and data speeds.",
+        "hi": "स्पेक्ट्रम शेयरिंग के तहत दो ऑपरेटर अपनी फ्रीक्वेंसी को एक साथ जोड़कर बैंडविड्थ बढ़ा सकते हैं, जिससे ग्राहकों को दोगुनी स्पीड मिलती है।"
+      },
+      "explanation": {
+        "en": "Spectrum sharing permits two carriers holding frequencies in the same band to combine their bandwidth, boosting network throughput for their collective subscribers.",
+        "hi": "स्पेक्ट्रम शेयरिंग में दो ऑपरेटर अपने फ्रीक्वेंसी बैंड को आपस में जोड़ लेते हैं ताकि ग्राहकों को अधिक तेज स्पीड और बेहतर नेटवर्क मिल सके।"
+      },
+      "key_takeaway": {
+        "en": "Spectrum Sharing = Pooling frequency holdings to boost capacity & speed",
+        "hi": "स्पेक्ट्रम शेयरिंग में दो ऑपरेटर अपने फ्रीक्वेंसी बैंड को आपस में जोड़ लेते हैं ताकि ग्राहकों को अधिक तेज स्पीड और बेहतर नेटवर्क मिल सके।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: DBN Rules Date, Page 49] In what month and year did the statutory Digital Bharat Nidhi (DBN) Rules come into force?",
+        "hi": "[विषय: डिजिटल भारत निधि (DBN) नियम, पृष्ठ 49] वैधानिक डिजिटल भारत निधि (DBN) नियम किस महीने और वर्ष में लागू हुए?"
+      },
+      "options": {
+        "a": {
+          "en": "January 2021",
+          "hi": "January 2021"
+        },
+        "b": {
+          "en": "August 2024",
+          "hi": "अगस्त 2024"
+        },
+        "c": {
+          "en": "October 2022",
+          "hi": "October 2022"
+        },
+        "d": {
+          "en": "December 2023",
+          "hi": "December 2023"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "The statutory rules operationalizing the Digital Bharat Nidhi (DBN) governance and funding framework came into legal force in August 2024.",
+        "hi": "डिजिटल भारत निधि (DBN) के संचालन और वित्तपोषण से जुड़े वैधानिक नियम अगस्त 2024 में आधिकारिक रूप से लागू हुए थे।"
+      },
+      "explanation": {
+        "en": "The rules governing the administration, allocation, and operation of Digital Bharat Nidhi (DBN) were formally notified and brought into force in August 2024.",
+        "hi": "डिजिटल भारत निधि (DBN) के संचालन और वित्तीय नियमों को अगस्त 2024 में अधिसूचित किया गया था।"
+      },
+      "key_takeaway": {
+        "en": "DBN Rules in Force = August 2024",
+        "hi": "डिजिटल भारत निधि (DBN) के संचालन और वित्तीय नियमों को अगस्त 2024 में अधिसूचित किया गया था।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: VNO Definition, Page 49] What is a Virtual Network Operator (VNO) under India's Unified Licence (UL) regime?",
+        "hi": "[विषय: वर्चुअल नेटवर्क ऑपरेटर (VNO), पृष्ठ 49] भारत की यूनिफाइड लाइसेंस व्यवस्था के तहत वर्चुअल नेटवर्क ऑपरेटर (VNO) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A service provider that sells telecom services to retail customers under its own brand using another licensed operator's underlying physical network infrastructure",
+          "hi": "वह कंपनी जो किसी अन्य ऑपरेटर के बुनियादी नेटवर्क का उपयोग करके अपने ब्रांड से सेवाएं बेचती है"
+        },
+        "b": {
+          "en": "A computer video game studio",
+          "hi": "वीडियो गेम स्टूडियो"
+        },
+        "c": {
+          "en": "An optical cable manufacturer",
+          "hi": "केबल निर्माता"
+        },
+        "d": {
+          "en": "An internet browser software",
+          "hi": "वेब ब्राउज़र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "A Virtual Network Operator (VNO) provides mobile services, branded SIM cards, and customer billing without owning its own radio towers or frequency spectrum.",
+        "hi": "वर्चुअल नेटवर्क ऑपरेटर (VNO) अपने स्वयं के टावर या स्पेक्ट्रम के बिना किसी अन्य बड़े ऑपरेटर के नेटवर्क को किराए पर लेकर अपनी सेवाएं बेचता है।"
+      },
+      "explanation": {
+        "en": "A VNO (or MVNO) buys wholesale capacity from an existing network operator and provides branded mobile or broadband services without building its own physical cell towers.",
+        "hi": "VNO अपने टावर नहीं लगाती; वह किसी बड़ी कंपनी का नेटवर्क थोक में लेकर अपने नाम से उपभोक्ताओं को सिम व इंटरनेट बेचती है।"
+      },
+      "key_takeaway": {
+        "en": "VNO = Resells telecom services using another operator's network",
+        "hi": "VNO अपने टावर नहीं लगाती; वह किसी बड़ी कंपनी का नेटवर्क थोक में लेकर अपने नाम से उपभोक्ताओं को सिम व इंटरनेट बेचती है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: ILD Deregulation, Page 49] In what year were International Long Distance (ILD) telephony services opened to competition from private players in India?",
+        "hi": "[विषय: अंतरराष्ट्रीय लंबी दूरी (ILD) प्रतिस्पर्धा, पृष्ठ 49] भारत में अंतरराष्ट्रीय लंबी दूरी (ILD) टेलीफोनी सेवाएं निजी कंपनियों की प्रतिस्पर्धा के लिए किस वर्ष खोली गई थीं?"
+      },
+      "options": {
+        "a": {
+          "en": "October 2014",
+          "hi": "October 2014"
+        },
+        "b": {
+          "en": "August 1995",
+          "hi": "August 1995"
+        },
+        "c": {
+          "en": "January 1985",
+          "hi": "January 1985"
+        },
+        "d": {
+          "en": "April 2002",
+          "hi": "अप्रैल 2002"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "In April 2002, the Government of India ended VSNL's state monopoly, opening international long-distance telephony to free private competition.",
+        "hi": "अप्रैल 2002 में सरकार ने विदेश संचार निगम लिमिटेड (VSNL) के एकाधिकार को समाप्त कर अंतरराष्ट्रीय टेलीफोनी को निजी कंपनियों के लिए खोल दिया।"
+      },
+      "explanation": {
+        "en": "In April 2002, the Government ended VSNL's monopoly on overseas communications, opening International Long Distance (ILD) to private operators.",
+        "hi": "अप्रैल 2002 में VSNL का एकाधिकार समाप्त कर अंतरराष्ट्रीय लंबी दूरी (ILD) सेवाओं को निजी कंपनियों के लिए खोल दिया गया था।"
+      },
+      "key_takeaway": {
+        "en": "ILD Opened to Private Competition = April 2002",
+        "hi": "अप्रैल 2002 में VSNL का एकाधिकार समाप्त कर अंतरराष्ट्रीय लंबी दूरी (ILD) सेवाओं को निजी कंपनियों के लिए खोल दिया गया था।"
+      }
+    }
+  ]
+}

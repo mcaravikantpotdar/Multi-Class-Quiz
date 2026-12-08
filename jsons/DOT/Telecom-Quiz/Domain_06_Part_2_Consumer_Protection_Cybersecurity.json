@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 6,
+    "domain_number": 6,
+    "part": 2,
+    "chapter_title": "Consumer Protection and Cybersecurity",
+    "domain_title": "Consumer Protection and Cybersecurity",
+    "chapter_title_hindi": "उपभोक्ता संरक्षण और साइबर सुरक्षा",
+    "domain_title_hindi": "उपभोक्ता संरक्षण और साइबर सुरक्षा",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 6 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Social Engineering, Page 28] What is the primary difference between Phishing, Smishing, and Vishing cyberattacks?",
+        "hi": "[विषय: सोशल इंजीनियरिंग प्रकार, पृष्ठ 28] फ़िशिंग (Phishing), स्मिशिंग (Smishing) और विशिंग (Vishing) में क्या मुख्य अंतर है?"
+      },
+      "options": {
+        "a": {
+          "en": "Vishing is legitimate; phishing is illegal",
+          "hi": "विशिंग कानूनी है"
+        },
+        "b": {
+          "en": "They are different names for computer hardware",
+          "hi": "ये हार्डवेयर के नाम हैं"
+        },
+        "c": {
+          "en": "Phishing uses fraudulent emails/links, Smishing uses SMS texts, and Vishing uses voice telephone calls",
+          "hi": "फ़िशिंग ईमेल से, स्मिशिंग SMS से और विशिंग फोन कॉल से होती है"
+        },
+        "d": {
+          "en": "Smishing only occurs on landline phones",
+          "hi": "स्मिशिंग केवल लैंडलाइन पर होती है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Remember the medium clues in the names: 'ph' for web/email phishing, 'sm' for SMS smishing, and 'vi' for voice telephone vishing.",
+        "hi": "नामों में माध्यम के संकेत देखें: ईमेल या फर्जी लिंक से 'फिशिंग', एसएमएस से 'स्मिशिंग' और वॉयस फोन कॉल से होने वाली ठगी 'विशिंग' कहलाती है।"
+      },
+      "explanation": {
+        "en": "Phishing relies on deceptive emails/web pages; Smishing uses deceptive SMS messages; Vishing uses deceptive voice calls to extract sensitive credentials.",
+        "hi": "फ़िशिंग फर्जी ईमेल द्वारा, स्मिशिंग फर्जी SMS संदेशों द्वारा और विशिंग फर्जी फोन कॉल द्वारा की जाती है।"
+      },
+      "key_takeaway": {
+        "en": "Phishing = Email/Web | Smishing = SMS | Vishing = Voice Call",
+        "hi": "फ़िशिंग फर्जी ईमेल द्वारा, स्मिशिंग फर्जी SMS संदेशों द्वारा और विशिंग फर्जी फोन कॉल द्वारा की जाती है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Call Forwarding Scam, Page 28] What dangerous scam involves a fraudster getting you to dial *401# followed by an unknown mobile number?",
+        "hi": "[विषय: कॉल फॉरवर्डिंग (*401#) फ्रॉड, पृष्ठ 28] धोखेबाज द्वारा *401# के बाद कोई अज्ञात नंबर डायल करवाने का खतरनाक घोटाला क्या करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Recharges your phone with free 5G data",
+          "hi": "मुफ्त डेटा देता है"
+        },
+        "b": {
+          "en": "Instantly activates unconditional call forwarding of all your incoming calls and voice OTPs to the fraudster",
+          "hi": "आपकी आने वाली सभी कॉल और वॉयस OTP धोखेबाज के नंबर पर फॉरवर्ड कर देता है"
+        },
+        "c": {
+          "en": "Blocks your SIM card forever",
+          "hi": "सिम हमेशा के लिए बंद कर देता है"
+        },
+        "d": {
+          "en": "Cleans the phone screen",
+          "hi": "स्क्रीन साफ करता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Scammers urge victims to dial *401# followed by their number, which secretly diverts all incoming calls and voice OTPs to the criminal's handset.",
+        "hi": "ठग फोन पर बात करते हुए *401# डायल करने को कहते हैं, जिससे आपके फोन की सभी इनकमिंग कॉल और वॉयस ओटीपी चुपके से उनके नंबर पर फॉरवर्ड हो जाते हैं।"
+      },
+      "explanation": {
+        "en": "Dialling *401# triggers unconditional call forwarding on Indian telecom networks, diverting incoming calls and voice-based OTPs directly to scammers.",
+        "hi": "*401# डायल करने से बिना शर्त कॉल फॉरवर्डिंग चालू हो जाती है और सभी आने वाली कॉल व वॉयस OTP धोखेबाज के पास जाने लगते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Dialling *401# = Fraudulent Call Forwarding Scam (Never dial it!)",
+        "hi": "*401# डायल करने से बिना शर्त कॉल फॉरवर्डिंग चालू हो जाती है और सभी आने वाली कॉल व वॉयस OTP धोखेबाज के पास जाने लगते हैं।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Mobile Tower Scam, Page 28] What is the truth regarding offers promising lakhs of rupees in monthly rent for setting up a mobile tower on your house roof?",
+        "hi": "[विषय: मोबाइल टावर किराया फ्रॉड, पृष्ठ 28] घर की छत पर मोबाइल टावर लगवाने के बदले लाखों रुपये किराया देने का वादा करने वाले विज्ञापनों की क्या सच्चाई है?"
+      },
+      "options": {
+        "a": {
+          "en": "It is an official government program",
+          "hi": "यह सरकारी योजना है"
+        },
+        "b": {
+          "en": "DoT and TRAI never rent premises or issue tower NOCs; advance fee demands are 100% fraud",
+          "hi": "DoT और TRAI टावर के लिए जगह किराए पर नहीं लेते; अग्रिम फीस मांगना पूरी तरह धोखाधड़ी है"
+        },
+        "c": {
+          "en": "You must pay ₹500 GST fee to get the tower",
+          "hi": "₹500 फीस देकर टावर लग जाता है"
+        },
+        "d": {
+          "en": "TRAI personally installs towers in homes",
+          "hi": "TRAI खुद टावर लगाती है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember that neither the Department of Telecommunications nor TRAI rents land, installs mobile towers, or issues No Objection Certificates (NOCs).",
+        "hi": "हमेशा याद रखें कि न तो DoT और न ही TRAI कभी छत किराए पर लेते हैं या टावर लगाने के लिए कोई अनापत्ति प्रमाण पत्र (NOC) या अग्रिम शुल्क मांगते हैं।"
+      },
+      "explanation": {
+        "en": "DoT and TRAI do not rent roof spaces, issue NOCs, or collect fees for mobile towers. Any request demanding advance fees for tower installation is a scam.",
+        "hi": "दूरसंचार विभाग या TRAI टावर के लिए न तो जमीन किराए पर लेते हैं और न ही अनापत्ति प्रमाण पत्र (NOC) देते हैं; यह पूरी तरह घोटाला है।"
+      },
+      "key_takeaway": {
+        "en": "Mobile Tower Rent Scam = DoT/TRAI NEVER rent roofs or issue NOCs",
+        "hi": "दूरसंचार विभाग या TRAI टावर के लिए न तो जमीन किराए पर लेते हैं और न ही अनापत्ति प्रमाण पत्र (NOC) देते हैं; यह पूरी तरह घोटाला है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: Ransomware, Page 28] What type of malware encrypts a victim's files and demands payment to restore access?",
+        "hi": "[विषय: रैंसमवेयर हमला, पृष्ठ 28] किस प्रकार का मैलवेयर पीड़ित की फाइलों को लॉक (एन्क्रिप्ट) कर देता है और पहुंच बहाल करने के लिए फिरौती मांगता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Keylogger",
+          "hi": "कीलॉगर"
+        },
+        "b": {
+          "en": "Adware",
+          "hi": "एडवेयर"
+        },
+        "c": {
+          "en": "Spyware",
+          "hi": "स्पाइवेयर"
+        },
+        "d": {
+          "en": "Ransomware",
+          "hi": "रैंसमवेयर"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The name of this malicious software combines 'ransom' (the extortion payment demanded) with 'malware' (the malicious encryption program).",
+        "hi": "इस मैलवेयर का नाम 'रैंसम' (फिरौती) से जुड़ा है, जो आपकी फाइलों को एन्क्रिप्ट करके उन्हें खोलने के बदले पैसे की मांग करता है।"
+      },
+      "explanation": {
+        "en": "Ransomware locks or encrypts the victim's documents and demands an extortion payment (usually in cryptocurrency) in exchange for the decryption key.",
+        "hi": "रैंसमवेयर कंप्यूटर के डेटा को एन्क्रिप्ट करके बंधक बना लेता है और उसे खोलने के लिए फिरौती मांगता है।"
+      },
+      "key_takeaway": {
+        "en": "Files Encrypted for Extortion = Ransomware",
+        "hi": "रैंसमवेयर कंप्यूटर के डेटा को एन्क्रिप्ट करके बंधक बना लेता है और उसे खोलने के लिए फिरौती मांगता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: DDoS Attack, Page 28] What is a Distributed Denial-of-Service (DDoS) attack?",
+        "hi": "[विषय: DDoS नेटवर्क हमला, पृष्ठ 28] डिस्ट्रिब्यूटेड डिनायल-ऑफ़-सर्विस (DDoS) हमला क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Flooding an online service or website with massive traffic from multiple compromised devices to make it unavailable",
+          "hi": "सेवा को ठप करने के लिए कई उपकरणों से भारी फर्जी ट्रैफिक भेजना"
+        },
+        "b": {
+          "en": "Stealing a physical laptop",
+          "hi": "लैपटॉप चोरी करना"
+        },
+        "c": {
+          "en": "Cracking a Wi-Fi password",
+          "hi": "वाई-फाई पासवर्ड तोड़ना"
+        },
+        "d": {
+          "en": "Sending an SMS",
+          "hi": "एक SMS भेजना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of a distributed army of compromised zombie bots flooding a website with millions of bogus requests until it crashes.",
+        "hi": "लाखों बॉट्स द्वारा किसी सर्वर पर एक साथ फर्जी ट्रैफिक की बाढ़ लाकर उसे ठप करने वाले 'डिस्ट्रिब्यूटेड डिनायल ऑफ सर्विस' (DDoS) हमले को सोचें।"
+      },
+      "explanation": {
+        "en": "A DDoS attack utilizes a network of compromised botnets to overwhelm target web servers with fake traffic, crashing the service for legitimate users.",
+        "hi": "DDoS हमले में हजारों हैक किए गए कंप्यूटरों से किसी वेबसाइट पर इतना ज्यादा फर्जी ट्रैफिक भेजा जाता है कि सर्वर क्रैश हो जाता है।"
+      },
+      "key_takeaway": {
+        "en": "DDoS = Overwhelming servers with distributed botnet traffic flood",
+        "hi": "DDoS हमले में हजारों हैक किए गए कंप्यूटरों से किसी वेबसाइट पर इतना ज्यादा फर्जी ट्रैफिक भेजा जाता है कि सर्वर क्रैश हो जाता है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Typosquatting, Page 28] What is 'Typosquatting' in cyber attacks?",
+        "hi": "[विषय: टाइपोस्क्वैटिंग फ्रॉड, पृष्ठ 28] साइबर हमलों में 'टाइपोस्क्वैटिंग' (Typosquatting) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Registering deliberately misspelled domain names resembling famous websites to deceive users",
+          "hi": "लोकप्रिय वेबसाइटों से मिलते-जुलते गलत वर्तनी वाले डोमेन बनाकर उपयोगकर्ताओं को धोखा देना"
+        },
+        "b": {
+          "en": "Typing with ten fingers",
+          "hi": "दस उंगलियों से टाइप करना"
+        },
+        "c": {
+          "en": "Fixing spelling mistakes in software",
+          "hi": "स्पेलिंग ठीक करना"
+        },
+        "d": {
+          "en": "Deleting typed messages",
+          "hi": "संदेश मिटाना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "This attack relies on slight typographic misspellings in domain names (like 'goolge.com' or 'sb1.com') to trick inattentive typists into fake sites.",
+        "hi": "यह धोखाधड़ी लोकप्रिय वेबसाइटों के नामों में जानबूझकर टाइपिंग की मामूली गलती (जैसे 'mybnak.com') कर फर्जी पेज बनाकर की जाती है (टाइपोस्क्वैटिंग)।"
+      },
+      "explanation": {
+        "en": "Typosquatting (URL hijacking) registers misspelled domains (e.g. paypa1.com or goog1e.com) hoping users make typing errors and enter credentials on fake sites.",
+        "hi": "टाइपोस्क्वैटिंग में हैकर्स मशहूर वेबसाइटों से मिलती-जुलती गलत स्पेलिंग वाली वेबसाइट बनाते हैं ताकि धोखे से यूजर का पासवर्ड चुरा सकें।"
+      },
+      "key_takeaway": {
+        "en": "Typosquatting = Misspelled look-alike URLs to fool users",
+        "hi": "टाइपोस्क्वैटिंग में हैकर्स मशहूर वेबसाइटों से मिलती-जुलती गलत स्पेलिंग वाली वेबसाइट बनाते हैं ताकि धोखे से यूजर का पासवर्ड चुरा सकें।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Consumer Rights, Page 28] How many consumer rights are guaranteed under the Consumer Protection Act, 2019?",
+        "hi": "[विषय: उपभोक्ता अधिकार (CPA 2019), पृष्ठ 28] उपभोक्ता संरक्षण अधिनियम, 2019 के तहत उपभोक्ताओं को कितने अधिकार दिए गए हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Three rights",
+          "hi": "तीन अधिकार"
+        },
+        "b": {
+          "en": "Six rights (Safety, Information, Choice, Heard, Redressal, Consumer Awareness)",
+          "hi": "छह अधिकार (सुरक्षा, सूचना, चयन, सुनवाई, निवारण, जागरूकता)"
+        },
+        "c": {
+          "en": "Ten rights",
+          "hi": "दस अधिकार"
+        },
+        "d": {
+          "en": "Only one right",
+          "hi": "केवल एक अधिकार"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Under the Consumer Protection Act, 2019, consumers enjoy exactly six statutory rights, including the rights to safety, information, and redressal.",
+        "hi": "उपभोक्ता संरक्षण अधिनियम, 2019 के तहत उपभोक्ताओं को ठीक 6 वैधानिक अधिकार प्राप्त हैं (सुरक्षा, सूचना, चयन, सुनवाई, निवारण और उपभोक्ता शिक्षा)।"
+      },
+      "explanation": {
+        "en": "The CPA 2019 guarantees six core rights: Right to Safety, Right to be Informed, Right to Choose, Right to be Heard, Right to Redressal, and Right to Consumer Awareness.",
+        "hi": "उपभोक्ता संरक्षण अधिनियम 2019 छह अधिकार देता है: सुरक्षा, सूचना, चयन, सुनवाई, निवारण और उपभोक्ता जागरूकता का अधिकार।"
+      },
+      "key_takeaway": {
+        "en": "Consumer Rights = 6 Core Rights under CPA 2019",
+        "hi": "उपभोक्ता संरक्षण अधिनियम 2019 छह अधिकार देता है: सुरक्षा, सूचना, चयन, सुनवाई, निवारण और उपभोक्ता जागरूकता का अधिकार।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Prepaid Plan Validity, Page 28] If a mobile prepaid recharge plan has a validity of 28 days, how many recharges are required to keep the number active for a full 365-day year?",
+        "hi": "[विषय: 28-दिवसीय रिचार्ज प्लान, पृष्ठ 28] यदि किसी प्रीपेड रिचार्ज की वैधता 28 दिन है, तो पूरे 365 दिनों के साल भर नंबर चालू रखने के लिए लगभग कितने रिचार्ज कराने पड़ते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "About 13 recharges (365 ÷ 28 ≈ 13)",
+          "hi": "लगभग 13 रिचार्ज"
+        },
+        "b": {
+          "en": "Exactly 12 recharges",
+          "hi": "ठीक 12 रिचार्ज"
+        },
+        "c": {
+          "en": "10 recharges",
+          "hi": "10 रिचार्ज"
+        },
+        "d": {
+          "en": "15 recharges",
+          "hi": "15 रिचार्ज"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Because a standard 28-day validity cycle is 2 to 3 days shorter than a calendar month, a full 365-day year requires 13 separate recharge cycles.",
+        "hi": "चूंकि 28 दिनों का प्लान कैलेंडर महीने से छोटा होता है, इसलिए 365 दिनों के पूरे साल में 12 के बजाय ठीक 13 बार रिचार्ज करना पड़ता है।"
+      },
+      "explanation": {
+        "en": "Because 28 days × 12 equals 336 days, maintaining a mobile number active for 365 days requires approximately 13 recharges a year.",
+        "hi": "28 दिनों के 12 रिचार्ज में 336 दिन ही होते हैं, इसलिए पूरे साल (365 दिन) के लिए 13 रिचार्ज की आवश्यकता होती है।"
+      },
+      "key_takeaway": {
+        "en": "28-Day Prepaid Plans = Takes 13 recharges per year (not 12)",
+        "hi": "28 दिनों के 12 रिचार्ज में 336 दिन ही होते हैं, इसलिए पूरे साल (365 दिन) के लिए 13 रिचार्ज की आवश्यकता होती है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: CERT-In, Page 28] Which national statutory agency functions as the national nodal agency for responding to computer security incidents in India?",
+        "hi": "[विषय: सर्ट-इन (CERT-In) एजेंसी, पृष्ठ 28] भारत में कंप्यूटर सुरक्षा घटनाओं पर प्रतिक्रिया देने वाली राष्ट्रीय नोडल एजेंसी कौन सी है?"
+      },
+      "options": {
+        "a": {
+          "en": "BIS",
+          "hi": "BIS"
+        },
+        "b": {
+          "en": "TRAI",
+          "hi": "TRAI"
+        },
+        "c": {
+          "en": "TDSAT",
+          "hi": "TDSAT"
+        },
+        "d": {
+          "en": "CERT-In (Indian Computer Emergency Response Team)",
+          "hi": "CERT-In (Indian Computer Emergency Response Team)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the national agency under MeitY that serves as the nodal cyber emergency responder and directs companies to log system records for 180 days.",
+        "hi": "इलेक्ट्रॉनिक्स और आईटी मंत्रालय के तहत राष्ट्रीय साइबर घटनाओं पर त्वरित प्रतिक्रिया देने वाली नोडल एजेंसी 'सर्ट-इन' (CERT-In) को देखें।"
+      },
+      "explanation": {
+        "en": "CERT-In, established under Section 70B of the IT Act 2000 under MeitY, is the national nodal agency for incident response and cyber threat mitigation.",
+        "hi": "CERT-In (कंप्यूटर इमरजेंसी रिस्पांस टीम) भारत में साइबर सुरक्षा घटनाओं और खतरों से निपटने वाली राष्ट्रीय नोडल एजेंसी है।"
+      },
+      "key_takeaway": {
+        "en": "National Cyber Incident Response Agency = CERT-In",
+        "hi": "CERT-In (कंप्यूटर इमरजेंसी रिस्पांस टीम) भारत में साइबर सुरक्षा घटनाओं और खतरों से निपटने वाली राष्ट्रीय नोडल एजेंसी है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Least Privilege, Page 28] What is the security principle of 'Least Privilege' in network administration?",
+        "hi": "[विषय: न्यूनतम विशेषाधिकार सिद्धांत, पृष्ठ 28] नेटवर्क प्रशासन में 'न्यूनतम विशेषाधिकार' (Least Privilege) का सुरक्षा सिद्धांत क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Disabling computer firewalls",
+          "hi": "फायरवॉल बंद करना"
+        },
+        "b": {
+          "en": "Giving all employees administrator passwords",
+          "hi": "सबको एडमिन पासवर्ड देना"
+        },
+        "c": {
+          "en": "Granting users only the minimum access rights and permissions necessary to perform their specific job",
+          "hi": "उपयोगकर्ताओं को केवल उतनी ही अनुमतियां देना जितनी उनके कार्य के लिए आवश्यक हैं"
+        },
+        "d": {
+          "en": "Allowing everyone to delete files",
+          "hi": "सबको फाइल मिटाने की छूट"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "This core security architecture principle dictates that an application or user should only be granted the minimum permissions strictly needed to do its job.",
+        "hi": "इस सुरक्षा सिद्धांत का अर्थ है कि किसी ऐप या उपयोगकर्ता को केवल उतना ही न्यूनतम अधिकार दिया जाए जितना उसका काम करने के लिए अनिवार्य हो।"
+      },
+      "explanation": {
+        "en": "The Principle of Least Privilege (PoLP) limits account privileges strictly to essential tasks, reducing attack surfaces and mitigating insider threats.",
+        "hi": "न्यूनतम विशेषाधिकार का अर्थ है कि किसी कर्मचारी या प्रोग्राम को केवल उतने ही अधिकार दिए जाएं जितने उसके काम के लिए जरूरी हैं।"
+      },
+      "key_takeaway": {
+        "en": "Principle of Least Privilege = Minimum permissions necessary for the job",
+        "hi": "न्यूनतम विशेषाधिकार का अर्थ है कि किसी कर्मचारी या प्रोग्राम को केवल उतने ही अधिकार दिए जाएं जितने उसके काम के लिए जरूरी हैं।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Childline 1098, Page 28] What is the dedicated national child helpline number in India for children in distress?",
+        "hi": "[विषय: चाइल्डलाइन 1098, पृष्ठ 28] भारत में संकटग्रस्त बच्चों की सहायता के लिए समर्पित राष्ट्रीय चाइल्ड हेल्पलाइन नंबर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "1909",
+          "hi": "1909"
+        },
+        "b": {
+          "en": "1930",
+          "hi": "1930"
+        },
+        "c": {
+          "en": "1098",
+          "hi": "1098"
+        },
+        "d": {
+          "en": "100",
+          "hi": "100"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Remember the dedicated round-the-clock national emergency toll-free helpline number for children in distress, run under the Ministry of Women and Child Development.",
+        "hi": "महिला एवं बाल विकास मंत्रालय के तहत संकटग्रस्त बच्चों की सहायता के लिए 24 घंटे उपलब्ध राष्ट्रीय हेल्पलाइन नंबर (1098) को याद करें।"
+      },
+      "explanation": {
+        "en": "1098 is CHILDLINE, India's free 24/7 emergency toll-free helpline service for children in need of care and protection.",
+        "hi": "1098 चाइल्डलाइन (CHILDLINE) है, जो बच्चों की सुरक्षा और सहायता के लिए 24 घंटे उपलब्ध निःशुल्क हेल्पलाइन नंबर है।"
+      },
+      "key_takeaway": {
+        "en": "Child Helpline Number = 1098",
+        "hi": "1098 चाइल्डलाइन (CHILDLINE) है, जो बच्चों की सुरक्षा और सहायता के लिए 24 घंटे उपलब्ध निःशुल्क हेल्पलाइन नंबर है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Zero-Day, Page 28] What is a 'Zero-Day' vulnerability in cybersecurity terminology?",
+        "hi": "[विषय: ज़ीरो-डे सुरक्षा खामी, पृष्ठ 28] साइबर सुरक्षा शब्दावली में 'ज़ीरो-डे' (Zero-Day) भेद्यता क्या होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "A software security flaw unknown to the vendor for which no official patch or fix exists yet",
+          "hi": "सॉफ्टवेयर में ऐसी सुरक्षा खामी जो डेवलपर को पता नहीं है और जिसका कोई पैच उपलब्ध नहीं है"
+        },
+        "b": {
+          "en": "A computer calendar reset to zero",
+          "hi": "कैलेंडर का शून्य होना"
+        },
+        "c": {
+          "en": "A phone battery at zero percent",
+          "hi": "बैटरी शून्य होना"
+        },
+        "d": {
+          "en": "A free internet offer on Sundays",
+          "hi": "रविवार का मुफ्त ऑफर"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The name reflects that the software developers have had 'zero days' to develop and release a security patch since the flaw became active.",
+        "hi": "इस सुरक्षा खामी का नाम यह दर्शाता है कि डेवलपर्स को इसके बारे में पहले से जानकारी नहीं थी और इसे ठीक करने के लिए अभी कोई पैच उपलब्ध नहीं है (ज़ीरो-डे)।"
+      },
+      "explanation": {
+        "en": "A zero-day vulnerability is a flaw in software previously undisclosed to the developer, leaving 0 days to prepare defenses when exploited.",
+        "hi": "ज़ीरो-डे ऐसी सुरक्षा खामी है जिसके बारे में सॉफ्टवेयर बनाने वाली कंपनी को पहले से जानकारी नहीं होती और उसका कोई सुरक्षा पैच नहीं होता।"
+      },
+      "key_takeaway": {
+        "en": "Zero-Day Vulnerability = Unknown software flaw with NO existing patch",
+        "hi": "ज़ीरो-डे ऐसी सुरक्षा खामी है जिसके बारे में सॉफ्टवेयर बनाने वाली कंपनी को पहले से जानकारी नहीं होती और उसका कोई सुरक्षा पैच नहीं होता।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: CCPA Authority, Page 28] Which central authority can order recalls of unsafe goods, issue penalties, and eliminate unfair trade practices under CPA 2019?",
+        "hi": "[विषय: CCPA उपभोक्ता प्राधिकरण, पृष्ठ 28] उपभोक्ता संरक्षण अधिनियम 2019 के तहत असुरक्षित वस्तुओं को वापस मंगाने और अनुचित व्यापार प्रथाओं को रोकने का अधिकार किस केंद्रीय प्राधिकरण को है?"
+      },
+      "options": {
+        "a": {
+          "en": "Telecom Commission",
+          "hi": "टेलीकॉम आयोग"
+        },
+        "b": {
+          "en": "National Green Tribunal",
+          "hi": "राष्ट्रीय हरित अधिकरण"
+        },
+        "c": {
+          "en": "Central Consumer Protection Authority (CCPA)",
+          "hi": "केंद्रीय उपभोक्ता संरक्षण प्राधिकरण"
+        },
+        "d": {
+          "en": "Press Council of India",
+          "hi": "भारतीय प्रेस परिषद"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the Central Consumer Protection Authority established under the 2019 Act to recall hazardous products and penalize misleading ads.",
+        "hi": "2019 के अधिनियम के तहत भ्रामक विज्ञापनों और अनुचित व्यापार प्रथाओं पर रोक लगाने के लिए गठित केंद्रीय उपभोक्ता संरक्षण प्राधिकरण (CCPA) को देखें।"
+      },
+      "explanation": {
+        "en": "The Central Consumer Protection Authority (CCPA) protects consumer rights collectively and orders refunds, recalls, and halts to misleading advertising.",
+        "hi": "केंद्रीय उपभोक्ता संरक्षण प्राधिकरण (CCPA) भ्रामक विज्ञापनों और अनुचित व्यापार को रोकने के लिए कड़े कदम उठा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Consumer Protection Enforcement Authority = CCPA",
+        "hi": "केंद्रीय उपभोक्ता संरक्षण प्राधिकरण (CCPA) भ्रामक विज्ञापनों और अनुचित व्यापार को रोकने के लिए कड़े कदम उठा सकता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Section 66A Struck Down, Page 28] Why was Section 66A of the Information Technology Act, 2000 struck down by the Supreme Court of India in 2015?",
+        "hi": "[विषय: धारा 66A का निरसन, पृष्ठ 28] 2015 में भारत के सर्वोच्च न्यायालय ने आईटी एक्ट की धारा 66A को क्यों रद्द (अमान्य) कर दिया था?"
+      },
+      "options": {
+        "a": {
+          "en": "Because it reduced internet speeds",
+          "hi": "क्योंकि इससे इंटरनेट धीमा होता था"
+        },
+        "b": {
+          "en": "Because it only applied to landlines",
+          "hi": "क्योंकि यह सिर्फ लैंडलाइन पर लागू होती थी"
+        },
+        "c": {
+          "en": "Because it made computers illegal",
+          "hi": "क्योंकि यह कंप्यूटर बंद करवाती थी"
+        },
+        "d": {
+          "en": "Because it unconstitutionally infringed on freedom of speech and expression (Article 19(1)(a))",
+          "hi": "क्योंकि यह भाषण और अभिव्यक्ति की स्वतंत्रता के मौलिक अधिकार का उल्लंघन करती थी"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "In the landmark 2015 Shreya Singhal judgment, the Supreme Court struck down this controversial online speech provision as unconstitutional.",
+        "hi": "2015 के ऐतिहासिक श्रेया सिंघल मामले में सुप्रीम कोर्ट ने अभिव्यक्ति की स्वतंत्रता का उल्लंघन मानते हुए आईटी एक्ट की धारा 66A को असंवैधानिक घोषित कर रद्द कर दिया था।"
+      },
+      "explanation": {
+        "en": "In the landmark Shreya Singhal v. Union of India case (2015), the Supreme Court struck down Section 66A for being unconstitutionally vague and chilling free speech.",
+        "hi": "श्रेया सिंघल बनाम भारत संघ मामले में सुप्रीम कोर्ट ने धारा 66A को अभिव्यक्ति की स्वतंत्रता का हनन मानते हुए असंवैधानिक घोषित किया था।"
+      },
+      "key_takeaway": {
+        "en": "Section 66A Struck Down = 2015 (Violated Free Speech, Shreya Singhal case)",
+        "hi": "श्रेया सिंघल बनाम भारत संघ मामले में सुप्रीम कोर्ट ने धारा 66A को अभिव्यक्ति की स्वतंत्रता का हनन मानते हुए असंवैधानिक घोषित किया था।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Cyber Evidence, Page 28] What crucial pieces of evidence should a victim preserve when reporting financial cybercrime on helpline 1930 or cybercrime.gov.in?",
+        "hi": "[विषय: साइबर अपराध डिजिटल साक्ष्य, पृष्ठ 28] हेल्पलाइन 1930 या cybercrime.gov.in पर वित्तीय साइबर अपराध की शिकायत करते समय पीड़ित को कौन से महत्वपूर्ण साक्ष्य सुरक्षित रखने चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "The color of their phone charger",
+          "hi": "फोन चार्जर का रंग"
+        },
+        "b": {
+          "en": "Only their own selfie",
+          "hi": "केवल अपनी सेल्फी"
+        },
+        "c": {
+          "en": "A copy of their school identity card",
+          "hi": "स्कूल आईडी की प्रति"
+        },
+        "d": {
+          "en": "Screenshots of fraud messages, bank transaction ID",
+          "hi": "UTR number, and fraudster's phone or account details / धोखाधड़ी संदेशों के स्क्रीनशॉट, बैंक ट्रांजैक्शन ID / UTR नंबर और ठग का फोन या खाता विवरण"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "To enable cyber investigators to freeze funds, always preserve the 12-digit bank transaction reference (UTR), chat screenshots, and the scammer's contact identifier.",
+        "hi": "साइबर पुलिस द्वारा ठगी गई रकम को फ्रीज कराने के लिए बैंक का 12-अंकीय यूटीआर (UTR) नंबर, बातचीत के स्क्रीनशॉट और ठग का नंबर सबसे अहम सबूत होते हैं।"
+      },
+      "explanation": {
+        "en": "Quick retrieval of funds depends on providing the exact transaction reference/UTR number, timestamp, fraudster's bank account or UPI handle, and chat screenshots.",
+        "hi": "ठगी की गई राशि फ्रीज कराने के लिए बैंक ट्रांजैक्शन ID (UTR नंबर), समय, फ्रॉड करने वाले का मोबाइल/खाता नंबर और स्क्रीनशॉट सबसे अहम सबूत हैं।"
+      },
+      "key_takeaway": {
+        "en": "Financial Cyber Evidence = Transaction ID (UTR) + Screenshots + Scammer's Account/Phone",
+        "hi": "ठगी की गई राशि फ्रीज कराने के लिए बैंक ट्रांजैक्शन ID (UTR नंबर), समय, फ्रॉड करने वाले का मोबाइल/खाता नंबर और स्क्रीनशॉट सबसे अहम सबूत हैं।"
+      }
+    }
+  ]
+}

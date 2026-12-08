@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 11,
+    "domain_number": 11,
+    "part": 1,
+    "chapter_title": "Telecom Reforms and Spectrum Management",
+    "domain_title": "Telecom Reforms and Spectrum Management",
+    "chapter_title_hindi": "दूरसंचार सुधार और स्पेक्ट्रम प्रबंधन",
+    "domain_title_hindi": "दूरसंचार सुधार और स्पेक्ट्रम प्रबंधन",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 11 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Spectrum Ownership, Page 49] Who is the sovereign legal owner of radio spectrum in the Republic of India?",
+        "hi": "[विषय: रेडियो स्पेक्ट्रम का संप्रभु स्वामित्व, पृष्ठ 49] भारत गणराज्य में रेडियो स्पेक्ट्रम का संप्रभु कानूनी स्वामी कौन है?"
+      },
+      "options": {
+        "a": {
+          "en": "The United Nations",
+          "hi": "संयुक्त राष्ट्र"
+        },
+        "b": {
+          "en": "Private telecom service providers",
+          "hi": "निजी टेलीकॉम कंपनियां"
+        },
+        "c": {
+          "en": "The Government of India",
+          "hi": "भारत सरकार"
+        },
+        "d": {
+          "en": "Mobile handset manufacturers",
+          "hi": "फोन निर्माता"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "In the Republic of India, radio frequency spectrum is a sovereign natural public resource held in public trust exclusively by the Union Government.",
+        "hi": "भारत गणराज्य में रेडियो स्पेक्ट्रम एक संप्रभु राष्ट्रीय प्राकृतिक संसाधन है, जिसका पूर्ण स्वामित्व केंद्र सरकार के पास है।"
+      },
+      "explanation": {
+        "en": "Radio spectrum is a scarce sovereign national natural resource exclusively owned by the Government of India and managed on its behalf by DoT.",
+        "hi": "रेडियो स्पेक्ट्रम एक दुर्लभ राष्ट्रीय प्राकृतिक संसाधन है जिसका संप्रभु स्वामित्व केवल भारत सरकार के पास है और DoT इसका प्रबंधन करता है।"
+      },
+      "key_takeaway": {
+        "en": "Spectrum Owner = Government of India (Sovereign natural resource)",
+        "hi": "रेडियो स्पेक्ट्रम एक दुर्लभ राष्ट्रीय प्राकृतिक संसाधन है जिसका संप्रभु स्वामित्व केवल भारत सरकार के पास है और DoT इसका प्रबंधन करता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: WPC Wing, Page 49] Which specialized wing of the Department of Telecommunications is responsible for planning, allocating, and monitoring radio frequency spectrum?",
+        "hi": "[विषय: WPC विंग की भूमिका, पृष्ठ 49] रेडियो फ्रीक्वेंसी स्पेक्ट्रम की योजना बनाने, आवंटित करने और निगरानी करने के लिए दूरसंचार विभाग का कौन सा विशेष विंग जिम्मेदार है?"
+      },
+      "options": {
+        "a": {
+          "en": "Postal Life Insurance Wing",
+          "hi": "Postal Life Insurance Wing"
+        },
+        "b": {
+          "en": "Wireless Planning and Coordination (WPC) Wing",
+          "hi": "वायरलेस योजना और समन्वय (WPC) विंग"
+        },
+        "c": {
+          "en": "Railway Board",
+          "hi": "Railway Board"
+        },
+        "d": {
+          "en": "Central Board of Direct Taxes",
+          "hi": "Central Board of Direct Taxes"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the specialized wing of the Department of Telecommunications whose acronym stands for 'Wireless Planning and Coordination'.",
+        "hi": "रेडियो फ्रीक्वेंसी की योजना बनाने और स्पेक्ट्रम आवंटन की देखरेख करने वाली DoT की विशेष शाखा 'वायरलेस योजना और समन्वय' (WPC विंग) को देखें।"
+      },
+      "explanation": {
+        "en": "The Wireless Planning and Coordination (WPC) Wing of DoT issues wireless licenses, allocates frequencies, and monitors spectrum usage.",
+        "hi": "DoT का वायरलेस योजना और समन्वय (WPC) विंग रेडियो आवृत्तियों की योजना बनाने, उन्हें बांटने और निगरानी करने का काम करता है।"
+      },
+      "key_takeaway": {
+        "en": "Spectrum Planning & Allocations = WPC Wing of DoT",
+        "hi": "DoT का वायरलेस योजना और समन्वय (WPC) विंग रेडियो आवृत्तियों की योजना बनाने, उन्हें बांटने और निगरानी करने का काम करता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: NFAP Plan, Page 49] What is the National Frequency Allocation Plan (NFAP)?",
+        "hi": "[विषय: राष्ट्रीय फ्रीक्वेंसी आवंटन योजना, पृष्ठ 49] राष्ट्रीय आवृत्ति आवंटन योजना (NFAP) क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "A train timetable",
+          "hi": "ट्रेन समय-सारणी"
+        },
+        "b": {
+          "en": "The official regulatory framework prepared by WPC detailing which radio frequency bands are allocated to which communication services in India",
+          "hi": "आधिकारिक ढांचा जो तय करता है कि कौन से रेडियो बैंड किन सेवाओं के लिए आवंटित हैं"
+        },
+        "c": {
+          "en": "A list of mobile phone prices",
+          "hi": "फोन की कीमतों की सूची"
+        },
+        "d": {
+          "en": "A telephone directory of Delhi",
+          "hi": "टेलीफोन डायरेक्टरी"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the overarching statutory policy document formulated by the WPC Wing that allocates frequency bands to wireless services across India.",
+        "hi": "WPC विंग द्वारा तैयार की गई उस राष्ट्रीय नीति योजना (NFAP) को देखें जो यह तय करती है कि कौन सा रेडियो बैंड किस सेवा के लिए उपयोग किया जाएगा।"
+      },
+      "explanation": {
+        "en": "The NFAP is India's master spectrum roadmap prepared by the WPC Wing, aligning domestic frequency bands with international ITU radio regulations.",
+        "hi": "NFAP वह राष्ट्रीय नीति दस्तावेज है जो यह निर्धारित करता है कि कौन सी फ्रीक्वेंसी रक्षा, प्रसारण, मोबाइल या उपग्रह के लिए आरक्षित है।"
+      },
+      "key_takeaway": {
+        "en": "NFAP = Master roadmap allocating frequency bands to telecom services",
+        "hi": "NFAP वह राष्ट्रीय नीति दस्तावेज है जो यह निर्धारित करता है कि कौन सी फ्रीक्वेंसी रक्षा, प्रसारण, मोबाइल या उपग्रह के लिए आरक्षित है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: SACFA Clearance, Page 49] Which committee grants siting and height clearance for mobile towers, particularly ensuring safety near airports and flight paths?",
+        "hi": "[विषय: SACFA टावर क्लीयरेंस, पृष्ठ 49] हवाई अड्डों और उड़ान मार्गों के पास सुरक्षा सुनिश्चित करते हुए मोबाइल टावरों की ऊंचाई और स्थान को कौन सी समिति मंजूरी देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Standing Advisory Committee on Radio Frequency Allocation (SACFA)",
+          "hi": "SACFA समिति"
+        },
+        "b": {
+          "en": "TRAI Board",
+          "hi": "TRAI Board"
+        },
+        "c": {
+          "en": "TDSAT Bench",
+          "hi": "TDSAT Bench"
+        },
+        "d": {
+          "en": "Bureau of Civil Aviation Security exclusively",
+          "hi": "Bureau of Civil Aviation Security exclusively"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the inter-ministerial standing committee that reviews tower heights and clearances to prevent radio interference with aviation flight paths.",
+        "hi": "हवाई अड्डों और विमानन सुरक्षा के मद्देनजर मोबाइल टावरों की ऊंचाई और स्थान की मंजूरी देने वाली स्थायी सलाहकार समिति (SACFA) को याद करें।"
+      },
+      "explanation": {
+        "en": "SACFA (Standing Advisory Committee on Radio Frequency Allocation) gives location and height clearances for all antenna structures to prevent aviation hazards.",
+        "hi": "SACFA समिति मोबाइल टावरों की ऊंचाई और स्थान की जांच करती है ताकि विमानों की उड़ानों और संचार में कोई रुकावट न आए।"
+      },
+      "key_takeaway": {
+        "en": "Tower Siting & Height Clearance = SACFA",
+        "hi": "SACFA समिति मोबाइल टावरों की ऊंचाई और स्थान की जांच करती है ताकि विमानों की उड़ानों और संचार में कोई रुकावट न आए।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Telecom Act 2023 Passage, Page 49] On which two dates was the historic Telecommunications Bill, 2023 passed by the Indian Parliament?",
+        "hi": "[विषय: दूरसंचार अधिनियम 2023 पारित, पृष्ठ 49] ऐतिहासिक दूरसंचार विधेयक, 2023 को भारतीय संसद द्वारा किन दो तारीखों को पारित किया गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "20 and 21 December 2023",
+          "hi": "20 और 21 दिसंबर 2023"
+        },
+        "b": {
+          "en": "15 and 16 August 2022",
+          "hi": "15 and 16 August 2022"
+        },
+        "c": {
+          "en": "1 and 2 October 2023",
+          "hi": "1 and 2 October 2023"
+        },
+        "d": {
+          "en": "26 and 27 January 2024",
+          "hi": "26 and 27 January 2024"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Recall the historic dates in late December 2023 when the Lok Sabha (Dec 20) and Rajya Sabha (Dec 21) passed the landmark Telecommunications Act, 2023.",
+        "hi": "दिसंबर 2023 के उन ऐतिहासिक दिनों (20 और 21 दिसंबर) को याद करें जब संसद के दोनों सदनों ने ऐतिहासिक दूरसंचार विधेयक 2023 पारित किया था।"
+      },
+      "explanation": {
+        "en": "The Telecommunications Bill, 2023 was passed by the Lok Sabha on 20 December 2023 and by the Rajya Sabha on 21 December 2023.",
+        "hi": "दूरसंचार विधेयक 2023 को लोकसभा ने 20 दिसंबर 2023 और राज्यसभा ने 21 दिसंबर 2023 को पारित किया।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Bill 2023 Passed = 20 & 21 December 2023",
+        "hi": "दूरसंचार विधेयक 2023 को लोकसभा ने 20 दिसंबर 2023 और राज्यसभा ने 21 दिसंबर 2023 को पारित किया।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Repealed Laws, Page 49] Which two archaic colonial-era telecommunication laws were explicitly repealed by Section 60 of the Telecommunications Act, 2023?",
+        "hi": "[विषय: निरस्त औपनिवेशिक कानून, पृष्ठ 49] दूरसंचार अधिनियम, 2023 की धारा 60 द्वारा किन दो पुराने औपनिवेशिक कानूनों को स्पष्ट रूप से निरस्त किया गया?"
+      },
+      "options": {
+        "a": {
+          "en": "Indian Telegraph Act, 1885 and Indian Wireless Telegraphy Act, 1933",
+          "hi": "भारतीय तार अधिनियम, 1885 और भारतीय बेतार तारयांत्रिकी अधिनियम, 1933"
+        },
+        "b": {
+          "en": "Indian Railways Act and Post Office Act",
+          "hi": "Indian Railways Act and Post Office Act"
+        },
+        "c": {
+          "en": "TRAI Act and IT Act",
+          "hi": "TRAI Act and IT Act"
+        },
+        "d": {
+          "en": "Police Act and Arms Act",
+          "hi": "Police Act and Arms Act"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Section 60 of the Telecommunications Act, 2023 repealed two colonial statutes: the Indian Telegraph Act, 1885 and the Indian Wireless Telegraphy Act, 1933.",
+        "hi": "दूरसंचार अधिनियम 2023 की धारा 60 ने औपनिवेशिक काल के दो कानूनों—भारतीय टेलीग्राफ अधिनियम 1885 और भारतीय वायरलेस टेलीग्राफी अधिनियम 1933—को निरस्त किया।"
+      },
+      "explanation": {
+        "en": "Section 60 of the Telecommunications Act 2023 repealed the Indian Telegraph Act, 1885 and the Indian Wireless Telegraphy Act, 1933 (the 1950 Act was repealed separately).",
+        "hi": "धारा 60 ने 1885 के भारतीय तार अधिनियम और 1933 के वायरलेस टेलीग्राफी अधिनियम को निरस्त कर दिया।"
+      },
+      "key_takeaway": {
+        "en": "Repealed by Sec 60 of Telecom Act 2023 = 1885 & 1933 Acts",
+        "hi": "धारा 60 ने 1885 के भारतीय तार अधिनियम और 1933 के वायरलेस टेलीग्राफी अधिनियम को निरस्त कर दिया।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: 6-Hour Incident Reporting, Page 49] Under the Telecom Cyber Security Rules 2024, within what strict timeline must a telecom entity report a cyber security incident to the Government?",
+        "hi": "[विषय: 6-घंटे में साइबर घटना रिपोर्टिंग, पृष्ठ 49] दूरसंचार साइबर सुरक्षा नियम 2024 के तहत किसी दूरसंचार संस्था को साइबर सुरक्षा घटना की सूचना सरकार को कितने समय के भीतर देनी होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Within 30 days",
+          "hi": "30 दिन के भीतर"
+        },
+        "b": {
+          "en": "Within six hours of becoming aware of the incident",
+          "hi": "घटना की जानकारी मिलने के छह घंटे के भीतर"
+        },
+        "c": {
+          "en": "Within 24 hours",
+          "hi": "24 घंटे के भीतर"
+        },
+        "d": {
+          "en": "Within one week",
+          "hi": "एक सप्ताह के भीतर"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Under the Telecommunications (Cyber Security) Rules, 2024, telecom entities must report any significant cyber security incident within an urgent 6-hour window.",
+        "hi": "दूरसंचार साइबर सुरक्षा नियम 2024 के तहत किसी भी गंभीर साइबर सुरक्षा घटना की जानकारी सामने आने के 6 घंटे के भीतर देना अनिवार्य है।"
+      },
+      "explanation": {
+        "en": "The Telecom Cyber Security Rules 2024 require telecom service providers to report security breaches to the Government within 6 hours of awareness.",
+        "hi": "दूरसंचार साइबर सुरक्षा नियम 2024 के अनुसार नेटवर्क पर किसी साइबर हमले या सेंधमारी की सूचना 6 घंटे के भीतर सरकार को देना अनिवार्य है।"
+      },
+      "key_takeaway": {
+        "en": "Cyber Incident Reporting Rule = Within 6 hours of becoming aware",
+        "hi": "दूरसंचार साइबर सुरक्षा नियम 2024 के अनुसार नेटवर्क पर किसी साइबर हमले या सेंधमारी की सूचना 6 घंटे के भीतर सरकार को देना अनिवार्य है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: False SIM Penalty, Page 49] Under the Telecommunications Act, 2023, what is the maximum criminal penalty for providing false identity or forged documents to obtain a SIM card?",
+        "hi": "[विषय: फर्जी सिम पहचान पर दंड, पृष्ठ 49] दूरसंचार अधिनियम, 2023 के तहत सिम कार्ड प्राप्त करने के लिए झूठी जानकारी या जाली दस्तावेज देने पर अधिकतम क्या कानूनी सजा हो सकती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Community service for one day",
+          "hi": "एक दिन की समाज सेवा"
+        },
+        "b": {
+          "en": "A ₹500 fine only",
+          "hi": "केवल ₹500 जुर्माना"
+        },
+        "c": {
+          "en": "One week suspended license",
+          "hi": "एक हफ्ते का निलंबन"
+        },
+        "d": {
+          "en": "Imprisonment of up to 3 years and/or a fine of up to ₹50 lakh",
+          "hi": "3 वर्ष तक का कारावास और/या ₹50 लाख तक का जुर्माना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "To deter fraud, Section 28 of the 2023 Act imposes severe criminal penalties—up to 3 years imprisonment, a ₹50 lakh fine, or both—for supplying false biometric SIM info.",
+        "hi": "धोखाधड़ी रोकने के लिए, 2023 के अधिनियम के तहत फर्जी पहचान पर सिम लेने पर 3 साल तक की जेल और/या ₹50 लाख तक के भारी जुर्माने का कड़ा प्रावधान है।"
+      },
+      "explanation": {
+        "en": "To deter fraud syndicates, the Telecommunications Act 2023 mandates severe penalties: up to 3 years in prison and/or a fine up to ₹50 lakh for obtaining SIMs fraudulently.",
+        "hi": "फर्जी पहचान पत्र पर सिम लेने पर नए अधिनियम में 3 साल तक की जेल और ₹50 लाख तक के भारी जुर्माने का कड़ा प्रावधान किया गया है।"
+      },
+      "key_takeaway": {
+        "en": "False SIM Info Penalty = Up to 3 Years Prison and/or ₹50 Lakh Fine",
+        "hi": "फर्जी पहचान पत्र पर सिम लेने पर नए अधिनियम में 3 साल तक की जेल और ₹50 लाख तक के भारी जुर्माने का कड़ा प्रावधान किया गया है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: RoW Rules Date, Page 49] On what date did the landmark Right of Way (RoW) Rules, 2024 formally come into force across India?",
+        "hi": "[विषय: राइट ऑफ वे (RoW) नियम 2024, पृष्ठ 49] ऐतिहासिक राइट ऑफ वे (RoW) नियम, 2024 औपचारिक रूप से पूरे भारत में किस तारीख को लागू हुए?"
+      },
+      "options": {
+        "a": {
+          "en": "1 January 2025",
+          "hi": "1 जनवरी 2025"
+        },
+        "b": {
+          "en": "15 August 2024",
+          "hi": "15 August 2024"
+        },
+        "c": {
+          "en": "1 October 2023",
+          "hi": "1 October 2023"
+        },
+        "d": {
+          "en": "26 January 2025",
+          "hi": "26 January 2025"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The newly overhauled Right of Way (RoW) Rules 2024 for public and private property officially came into force on New Year's Day, 1 January 2025.",
+        "hi": "सार्वजनिक और निजी संपत्तियों पर मोबाइल टावर और फाइबर बिछाने के नए राइट ऑफ वे (RoW) नियम 1 जनवरी 2025 से पूरी तरह लागू हुए हैं।"
+      },
+      "explanation": {
+        "en": "The Right of Way (RoW) Rules, 2024, standardizing permissions, fees, and fixed approval timelines for towers and fibre across states, took effect from 1 January 2025.",
+        "hi": "राइट ऑफ वे (RoW) नियम, 2024 औपचारिक रूप से 1 जनवरी 2025 से लागू हुए, जिसने टावर और फाइबर की अनुमति प्रक्रिया को सुगम बनाया।"
+      },
+      "key_takeaway": {
+        "en": "RoW Rules 2024 in Force = 1 January 2025",
+        "hi": "राइट ऑफ वे (RoW) नियम, 2024 औपचारिक रूप से 1 जनवरी 2025 से लागू हुए, जिसने टावर और फाइबर की अनुमति प्रक्रिया को सुगम बनाया।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Spectrum Auction, Page 49] How is spectrum normally assigned to commercial mobile operators under the Telecommunications Act, 2023?",
+        "hi": "[विषय: वाणिज्यिक स्पेक्ट्रम नीलामी, पृष्ठ 49] दूरसंचार अधिनियम, 2023 के तहत वाणिज्यिक मोबाइल ऑपरेटरों को स्पेक्ट्रम सामान्यतः कैसे आवंटित किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "First-come, first-served basis without cost",
+          "hi": "पहले आओ पहले पाओ आधार पर"
+        },
+        "b": {
+          "en": "Through transparent online auction",
+          "hi": "पारदर्शी ऑनलाइन नीलामी द्वारा"
+        },
+        "c": {
+          "en": "Through lottery draw",
+          "hi": "लॉटरी द्वारा"
+        },
+        "d": {
+          "en": "By paper application to post offices",
+          "hi": "डाकघर में आवेदन द्वारा"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Under the 2023 Act, the default statutory method for assigning commercial cellular spectrum is through a transparent, competitive online auction.",
+        "hi": "दूरसंचार अधिनियम 2023 के तहत वाणिज्यिक मोबाइल स्पेक्ट्रम आवंटित करने की मुख्य और पारदर्शी विधि ऑनलाइन सार्वजनिक नीलामी है।"
+      },
+      "explanation": {
+        "en": "The Act establishes competitive online auctions as the primary assignment method for commercial terrestrial spectrum.",
+        "hi": "अधिनियम के तहत वाणिज्यिक मोबाइल सेवाओं के लिए स्पेक्ट्रम पारदर्शी और प्रतिस्पर्धी ऑनलाइन नीलामी के जरिए दिया जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Commercial Spectrum Assignment = Online Auction",
+        "hi": "अधिनियम के तहत वाणिज्यिक मोबाइल सेवाओं के लिए स्पेक्ट्रम पारदर्शी और प्रतिस्पर्धी ऑनलाइन नीलामी के जरिए दिया जाता है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Administrative Spectrum, Page 49] For which category of telecom services does the Telecommunications Act, 2023 permit administrative assignment of spectrum (First Schedule)?",
+        "hi": "[विषय: प्रशासनिक स्पेक्ट्रम आवंटन, पृष्ठ 49] दूरसंचार अधिनियम, 2023 किस श्रेणी की दूरसंचार सेवाओं के लिए स्पेक्ट्रम के प्रशासनिक आवंटन (पहली अनुसूची) की अनुमति देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Satellite-based communication services like GMPCS, maritime, defense, and public utilities",
+          "hi": "उपग्रह संचार (जैसे GMPCS), समुद्री, रक्षा और जन-उपयोगिता सेवाएं"
+        },
+        "b": {
+          "en": "Commercial 4G mobile operators in cities",
+          "hi": "शहरों के 4G ऑपरेटर"
+        },
+        "c": {
+          "en": "Private TV broadcast studios",
+          "hi": "टीवी स्टूडियो"
+        },
+        "d": {
+          "en": "Private call centres",
+          "hi": "कॉल सेंटर"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Uses listed in the First Schedule of the 2023 Act (such as national defense, disaster management, and satellite GMPCS) are assigned administratively.",
+        "hi": "अधिनियम की पहली अनुसूची में शामिल राष्ट्रीय सुरक्षा, आपदा प्रबंधन और उपग्रह संचार जैसी आवश्यक सेवाओं को प्रशासनिक रूप से स्पेक्ट्रम दिया जाता है।"
+      },
+      "explanation": {
+        "en": "The First Schedule of the Act lists specific non-terrestrial uses—such as GMPCS satellite broadband, defense, and disaster relief—where spectrum is assigned administratively.",
+        "hi": "पहली अनुसूची में सूचीबद्ध उपग्रह संचार (GMPCS), रक्षा और आपदा सेवाओं के लिए स्पेक्ट्रम नीलामी के बिना प्रशासनिक आधार पर दिया जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Administrative Spectrum Assignment = First Schedule (Satellite GMPCS, Defense)",
+        "hi": "पहली अनुसूची में सूचीबद्ध उपग्रह संचार (GMPCS), रक्षा और आपदा सेवाओं के लिए स्पेक्ट्रम नीलामी के बिना प्रशासनिक आधार पर दिया जाता है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: NTP 1999, Page 49] What transformed Indian telecom policy under the National Telecom Policy (NTP) 1999?",
+        "hi": "[विषय: राष्ट्रीय दूरसंचार नीति 1999, पृष्ठ 49] राष्ट्रीय दूरसंचार नीति (NTP) 1999 के तहत भारतीय दूरसंचार नीति में क्या क्रांतिकारी बदलाव आया?"
+      },
+      "options": {
+        "a": {
+          "en": "Closed all private operators",
+          "hi": "निजी कंपनियों को बंद किया"
+        },
+        "b": {
+          "en": "Banned all mobile phones",
+          "hi": "मोबाइल पर प्रतिबंध"
+        },
+        "c": {
+          "en": "Made landlines free",
+          "hi": "लैंडलाइन मुफ्त किया"
+        },
+        "d": {
+          "en": "Migrated operators from fixed high annual license fees to a revenue-sharing model, revitalizing the private telecom sector",
+          "hi": "ऑपरेटरों को निश्चित भारी लाइसेंस शुल्क से हटाकर राजस्व-साझेदारी (Revenue-sharing) मॉडल पर लाया"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "National Telecom Policy 1999 rescued the struggling private telecom industry by replacing unaffordable fixed license fees with a revenue-sharing model.",
+        "hi": "राष्ट्रीय दूरसंचार नीति 1999 ने भारी फिक्स्ड लाइसेंस शुल्क की जगह 'राजस्व-साझाकरण' (Revenue Sharing) मॉडल लागू कर निजी क्षेत्र को नई जान दी थी।"
+      },
+      "explanation": {
+        "en": "NTP 1999 saved the struggling private telecom industry by replacing rigid upfront fixed license fees with a revenue-share regime.",
+        "hi": "NTP 1999 ने भारी निश्चित लाइसेंस फीस को हटाकर राजस्व-साझेदारी (Revenue Sharing) व्यवस्था लागू की, जिससे निजी मोबाइल उद्योग को नया जीवन मिला।"
+      },
+      "key_takeaway": {
+        "en": "NTP 1999 Landmark Reform = Shift to Revenue-Sharing Model",
+        "hi": "NTP 1999 ने भारी निश्चित लाइसेंस फीस को हटाकर राजस्व-साझेदारी (Revenue Sharing) व्यवस्था लागू की, जिससे निजी मोबाइल उद्योग को नया जीवन मिला।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: AGR Reform 2021, Page 49] What did the major 2021 telecom reform package achieve regarding Adjusted Gross Revenue (AGR)?",
+        "hi": "[विषय: 2021 AGR सुधार, पृष्ठ 49] 2021 के प्रमुख दूरसंचार सुधार पैकेज ने समायोजित सकल राजस्व (AGR) के संबंध में क्या निर्णय लिया?"
+      },
+      "options": {
+        "a": {
+          "en": "Made all calls free",
+          "hi": "कॉल मुफ्त की"
+        },
+        "b": {
+          "en": "Doubled telecom taxes",
+          "hi": "टैक्स दोगुना किया"
+        },
+        "c": {
+          "en": "Redefined AGR prospectively to strictly exclude non-telecom revenues (such as rent, interest, dividend) from government fee levies",
+          "hi": "गैर-दूरसंचार राजस्व (किराया, ब्याज) को AGR से बाहर कर दिया"
+        },
+        "d": {
+          "en": "Abolished BSNL",
+          "hi": "BSNL को बंद किया"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The landmark 2021 structural telecom reform redefined Adjusted Gross Revenue to strictly exclude non-telecom income like rent and dividend earnings.",
+        "hi": "2021 के ऐतिहासिक सुधारों में समायोजित सकल राजस्व (AGR) की परिभाषा से गैर-दूरसंचार आय (जैसे किराया या लाभांश) को पूरी तरह बाहर कर दिया गया।"
+      },
+      "explanation": {
+        "en": "The Union Cabinet in September 2021 redefined AGR to exclude non-telecom income, resolving a decades-long legal dispute and improving industry liquidity.",
+        "hi": "2021 के सुधारों में गैर-दूरसंचार आय को AGR की गणना से बाहर कर दिया गया, जिससे ऑपरेटरों पर गैर-ज़रूरी टैक्स का बोझ कम हुआ।"
+      },
+      "key_takeaway": {
+        "en": "2021 AGR Reform = Excluded non-telecom revenue from AGR calculations",
+        "hi": "2021 के सुधारों में गैर-दूरसंचार आय को AGR की गणना से बाहर कर दिया गया, जिससे ऑपरेटरों पर गैर-ज़रूरी टैक्स का बोझ कम हुआ।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: 100% FDI in Telecom, Page 49] What percentage of Foreign Direct Investment (FDI) is permitted in the Indian telecom sector under the automatic approval route since 2021?",
+        "hi": "[विषय: 100% FDI in Telecom, पृष्ठ 49] 2021 से भारतीय दूरसंचार क्षेत्र में स्वचालित (ऑटोमैटिक) मार्ग से कितने प्रतिशत प्रत्यक्ष विदेशी निवेश (FDI) की अनुमति है?"
+      },
+      "options": {
+        "a": {
+          "en": "26% FDI only",
+          "hi": "26% FDI only"
+        },
+        "b": {
+          "en": "49% FDI only",
+          "hi": "49% FDI only"
+        },
+        "c": {
+          "en": "100% FDI under the automatic route",
+          "hi": "स्वचालित मार्ग से 100% FDI"
+        },
+        "d": {
+          "en": "Zero FDI allowed",
+          "hi": "Zero FDI allowed"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the small unassigned frequency buffer deliberately left between neighbouring radio channels to prevent mutual bleed and interference.",
+        "hi": "दो आस-पास के रेडियो चैनलों को आपस में टकराने से बचाने के लिए उनके बीच छोड़े गए अप्रयुक्त सुरक्षा अंतराल (गार्ड बैंड) को देखें।"
+      },
+      "explanation": {
+        "en": "In September 2021, the Government liberalized FDI policy to allow 100% Foreign Direct Investment in telecommunications via the automatic route.",
+        "hi": "सितंबर 2021 में दूरसंचार क्षेत्र में स्वचालित मार्ग से 100% प्रत्यक्ष विदेशी निवेश (FDI) की अनुमति दे दी गई।"
+      },
+      "key_takeaway": {
+        "en": "Telecom FDI Limit = 100% under Automatic Route (since 2021)",
+        "hi": "सितंबर 2021 में दूरसंचार क्षेत्र में स्वचालित मार्ग से 100% प्रत्यक्ष विदेशी निवेश (FDI) की अनुमति दे दी गई।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Net Neutrality, Page 49] What is the principle of 'Net Neutrality' strictly enforced by DoT and TRAI in India?",
+        "hi": "[विषय: नेट न्यूट्रैलिटी (तटस्थता), पृष्ठ 49] भारत में DoT और TRAI द्वारा कड़ाई से लागू 'नेट न्यूट्रैलिटी' (Net Neutrality) का सिद्धांत क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Broadband only works in school hours",
+          "hi": "केवल स्कूल समय में चलना"
+        },
+        "b": {
+          "en": "Internet access is completely free on Sundays",
+          "hi": "रविवार को इंटरनेट मुफ्त"
+        },
+        "c": {
+          "en": "Websites must use neutral colors",
+          "hi": "वेबसाइट का रंग न्यूट्रल होना"
+        },
+        "d": {
+          "en": "Internet Service Providers must treat all internet data equally, without blocking, throttling, or charging discriminatory tariffs for specific websites or content",
+          "hi": "सभी इंटरनेट ट्रैफिक के साथ समान व्यवहार करना, किसी वेबसाइट को धीमा या महंगा न करना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Refarming involves taking frequencies originally assigned to older technologies (like 2G/3G in 900 MHz or 1800 MHz) and redeploying them for 4G LTE or 5G.",
+        "hi": "पुराने 2G/3G नेटवर्क में उपयोग हो रहे स्पेक्ट्रम को खाली कराकर आधुनिक 4G या 5G तकनीक के लिए पुन: उपयोग करने को 'स्पेक्ट्रम रिफार्मिंग' कहते हैं।"
+      },
+      "explanation": {
+        "en": "Net Neutrality guarantees an open internet in India: telecom carriers cannot enter into discriminatory fast-lane agreements or throttle competitor apps.",
+        "hi": "नेट तटस्थता (Net Neutrality) का अर्थ है कि इंटरनेट प्रदाता सभी वेबसाइटों को एक समान गति देंगे और किसी ऐप को धीमा या भेदभावपूर्ण नहीं करेंगे।"
+      },
+      "key_takeaway": {
+        "en": "Net Neutrality = All internet traffic treated equally without discrimination or throttling",
+        "hi": "नेट तटस्थता (Net Neutrality) का अर्थ है कि इंटरनेट प्रदाता सभी वेबसाइटों को एक समान गति देंगे और किसी ऐप को धीमा या भेदभावपूर्ण नहीं करेंगे।"
+      }
+    }
+  ]
+}

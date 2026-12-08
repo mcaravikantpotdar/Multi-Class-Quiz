@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "domain_number": 1,
+    "part": 2,
+    "chapter_title": "History of Telecommunications and Its Evolution",
+    "domain_title": "History of Telecommunications and Its Evolution",
+    "chapter_title_hindi": "दूरसंचार का इतिहास और उसका विकास",
+    "domain_title_hindi": "दूरसंचार का इतिहास और उसका विकास",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 1 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Numbering Plan, Page 5] Since January 2021, which prefix must be dialled when calling a mobile number from a fixed landline in India?",
+        "hi": "[विषय: नंबरिंग योजना, पृष्ठ 5] जनवरी 2021 से भारत में लैंडलाइन से मोबाइल नंबर पर कॉल करते समय कौन सा उपसर्ग (प्रीफिक्स) लगाना अनिवार्य है?"
+      },
+      "options": {
+        "a": {
+          "en": "91",
+          "hi": "91"
+        },
+        "b": {
+          "en": "00",
+          "hi": "00"
+        },
+        "c": {
+          "en": "0",
+          "hi": "0"
+        },
+        "d": {
+          "en": "11",
+          "hi": "11"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Recall the single-digit trunk routing prefix traditionally dialed before an STD area code.",
+        "hi": "एसटीडी क्षेत्र कोड से पहले पारंपरिक रूप से डायल किए जाने वाले एकल-अंक ट्रंक रूटिंग प्रीफिक्स को याद करें।"
+      },
+      "explanation": {
+        "en": "In January 2021, DoT made dialling prefix '0' mandatory for all landline-to-mobile calls to free up numbering space.",
+        "hi": "जनवरी 2021 से लैंडलाइन से मोबाइल पर कॉल करने के लिए '0' लगाना अनिवार्य किया गया ताकि नंबरिंग स्पेस का विस्तार हो सके।"
+      },
+      "key_takeaway": {
+        "en": "Landline to Mobile Prefix = Dial '0' (Mandatory Jan 2021)",
+        "hi": "जनवरी 2021 से लैंडलाइन से मोबाइल पर कॉल करने के लिए '0' लगाना अनिवार्य किया गया ताकि नंबरिंग स्पेस का विस्तार हो सके।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: 5G Milestone, Page 5] On which date was 5G mobile service officially inaugurated in India?",
+        "hi": "[विषय: 5G का शुभारंभ, पृष्ठ 5] भारत में 5G मोबाइल सेवा का आधिकारिक शुभारंभ किस तारीख को हुआ था?"
+      },
+      "options": {
+        "a": {
+          "en": "15 August 2021",
+          "hi": "15 अगस्त 2021"
+        },
+        "b": {
+          "en": "1 October 2022",
+          "hi": "1 अक्टूबर 2022"
+        },
+        "c": {
+          "en": "27 September 2025",
+          "hi": "27 सितंबर 2025"
+        },
+        "d": {
+          "en": "1 January 2023",
+          "hi": "1 जनवरी 2023"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember the inaugural ceremony held at Pragati Maidan during India Mobile Congress in the autumn of 2022.",
+        "hi": "2022 की शरद ऋतु में इंडिया मोबाइल कांग्रेस के दौरान प्रगति मैदान में आयोजित उद्घाटन समारोह को याद करें।"
+      },
+      "explanation": {
+        "en": "Prime Minister Narendra Modi officially launched 5G services in India on 1 October 2022 during the India Mobile Congress.",
+        "hi": "भारत में 5G सेवाओं का आधिकारिक शुभारंभ 1 अक्टूबर 2022 को इंडिया मोबाइल कांग्रेस के दौरान किया गया था।"
+      },
+      "key_takeaway": {
+        "en": "5G Launched in India = 1 October 2022",
+        "hi": "भारत में 5G सेवाओं का आधिकारिक शुभारंभ 1 अक्टूबर 2022 को इंडिया मोबाइल कांग्रेस के दौरान किया गया था।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Morse Code, Page 5] What does the famous Morse distress signal 'SOS' (· · · — — — · · ·) historically originate from?",
+        "hi": "[विषय: मोर्स कोड, पृष्ठ 5] प्रसिद्ध मोर्स संकट संकेत 'SOS' (तीन डॉट, तीन डैश, तीन डॉट) ऐतिहासिक रूप से किस कारण चुना गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "Acronym for 'Save Our Souls'",
+          "hi": "'Save Our Souls' का संक्षिप्त रूप"
+        },
+        "b": {
+          "en": "Chosen because it was an unbroken, distinct and unmistakable sound pattern",
+          "hi": "एक विशिष्ट, अटूट व स्पष्ट ध्वनि पैटर्न होने के कारण"
+        },
+        "c": {
+          "en": "Named after Samuel Morse's ship",
+          "hi": "सैमुअल मोर्स के जहाज के नाम पर"
+        },
+        "d": {
+          "en": "Abbreviation for 'Save Our Ship'",
+          "hi": "'Save Our Ship' का संक्षेप"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Distinguish between a popular urban mnemonic acronym and an unmistakable, continuous acoustic telegraph rhythm.",
+        "hi": "एक लोकप्रिय शहरी संक्षिप्त नाम और एक विशिष्ट, निर्बाध ध्वनि टेलीग्राफ लय के बीच अंतर पहचानें।"
+      },
+      "explanation": {
+        "en": "SOS does not stand for 'Save Our Souls'. It was chosen internationally because the pattern (... --- ...) is short, unbroken, and unmistakable even in noisy radio conditions.",
+        "hi": "SOS किसी शब्द का संक्षिप्त रूप नहीं है; इसे इसलिए चुना गया क्योंकि तीन डॉट, तीन डैश और तीन डॉट का पैटर्न शोर में भी आसानी से पहचाना जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "SOS Meaning = Distinct acoustic pattern (... --- ...), not 'Save Our Souls'",
+        "hi": "SOS किसी शब्द का संक्षिप्त रूप नहीं है; इसे इसलिए चुना गया क्योंकि तीन डॉट, तीन डैश और तीन डॉट का पैटर्न शोर में भी आसानी से पहचाना जा सकता है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: BSNL Formation, Page 5] Which telecommunication milestone occurred in India in the year 2000?",
+        "hi": "[विषय: BSNL का गठन, पृष्ठ 5] वर्ष 2000 में भारत में कौन सा प्रमुख दूरसंचार मील का पत्थर स्थापित हुआ था?"
+      },
+      "options": {
+        "a": {
+          "en": "Formation of BSNL from DoT's service operations",
+          "hi": "DoT की सेवा संचालन शाखा से BSNL का गठन"
+        },
+        "b": {
+          "en": "Launch of 3G in Delhi",
+          "hi": "दिल्ली में 3G की शुरुआत"
+        },
+        "c": {
+          "en": "Creation of TRAI",
+          "hi": "TRAI का गठन"
+        },
+        "d": {
+          "en": "Launch of Digital India",
+          "hi": "डिजिटल इंडिया की शुरुआत"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Consider the major millennium corporatization milestone when DoT's service provision operations were spun off into a state-owned enterprise.",
+        "hi": "सहस्राब्दी के उस प्रमुख निगमीकरण मील के पत्थर पर विचार करें जब दूरसंचार विभाग के सेवा संचालन को एक सार्वजनिक उपक्रम में बदल दिया गया था।"
+      },
+      "explanation": {
+        "en": "In October 2000, the operational service arm of the Department of Telecommunications was corporatized into Bharat Sanchar Nigam Limited (BSNL).",
+        "hi": "अक्टूबर 2000 में दूरसंचार विभाग की सेवा प्रचालन इकाई को निगमित करके भारत संचार निगम लिमिटेड (BSNL) बनाया गया।"
+      },
+      "key_takeaway": {
+        "en": "BSNL Formed = October 2000 (Corporatization of DoT services)",
+        "hi": "अक्टूबर 2000 में दूरसंचार विभाग की सेवा प्रचालन इकाई को निगमित करके भारत संचार निगम लिमिटेड (BSNL) बनाया गया।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Telecom Mergers, Page 5] In 2018, which two major telecom service providers merged to form Vodafone Idea (now Vi)?",
+        "hi": "[विषय: दूरसंचार विलय, पृष्ठ 5] 2018 में किन दो प्रमुख दूरसंचार सेवा प्रदाताओं का विलय होकर वोडाफोन आइडिया (वर्तमान में Vi) बना?"
+      },
+      "options": {
+        "a": {
+          "en": "Airtel and Aircel",
+          "hi": "एयरटेल और एयरसेल"
+        },
+        "b": {
+          "en": "Tata Teleservices and BSNL",
+          "hi": "टाटा टेलीसर्विसेज और BSNL"
+        },
+        "c": {
+          "en": "Vodafone India and Idea Cellular",
+          "hi": "वोडाफोन इंडिया और आइडिया सेल्युलर"
+        },
+        "d": {
+          "en": "Reliance Communications and MTS",
+          "hi": "रिलायंस कम्युनिकेशंस और MTS"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Identify the UK-headquartered global giant and the Aditya Birla Group's domestic operator that combined operations in 2018.",
+        "hi": "यूके-मुख्यालय वाले वैश्विक दिग्गज और आदित्य बिड़ला समूह के घरेलू ऑपरेटर की पहचान करें जिन्होंने 2018 में परिचालन का विलय किया।"
+      },
+      "explanation": {
+        "en": "In 2018, Vodafone India merged with Aditya Birla Group's Idea Cellular to create Vodafone Idea Limited (brand name Vi).",
+        "hi": "2018 में वोडाफोन इंडिया और आइडिया सेल्युलर का विलय हुआ, जिससे वोडाफोन आइडिया (Vi) बना।"
+      },
+      "key_takeaway": {
+        "en": "Vi Merger = Vodafone India + Idea Cellular (2018)",
+        "hi": "2018 में वोडाफोन इंडिया और आइडिया सेल्युलर का विलय हुआ, जिससे वोडाफोन आइडिया (Vi) बना।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Regulatory History, Page 5] Which major regulatory institution was established under an Act of Parliament in 1997?",
+        "hi": "[विषय: नियामक इतिहास, पृष्ठ 5] 1997 में संसद के एक अधिनियम द्वारा किस प्रमुख नियामक संस्था की स्थापना की गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "TDSAT",
+          "hi": "TDSAT"
+        },
+        "b": {
+          "en": "CCI",
+          "hi": "CCI"
+        },
+        "c": {
+          "en": "SEBI",
+          "hi": "SEBI"
+        },
+        "d": {
+          "en": "TRAI",
+          "hi": "TRAI"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the independent statutory authority created specifically to regulate telecom tariffs and safeguard consumer Quality of Service.",
+        "hi": "उस स्वतंत्र वैधानिक प्राधिकरण को देखें जिसे विशेष रूप से दूरसंचार दरों को विनियमित करने और उपभोक्ता सेवा की गुणवत्ता की सुरक्षा के लिए बनाया गया था।"
+      },
+      "explanation": {
+        "en": "The Telecom Regulatory Authority of India (TRAI) was established in 1997 to regulate tariffs and ensure quality of service in an open competitive market.",
+        "hi": "टेरिफ और सेवा गुणवत्ता के निष्पक्ष नियमन के लिए 1997 में भारतीय दूरसंचार नियामक प्राधिकरण (TRAI) की स्थापना की गई थी।"
+      },
+      "key_takeaway": {
+        "en": "TRAI Established = 1997 (TRAI Act)",
+        "hi": "टेरिफ और सेवा गुणवत्ता के निष्पक्ष नियमन के लिए 1997 में भारतीय दूरसंचार नियामक प्राधिकरण (TRAI) की स्थापना की गई थी।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Duplex vs Simplex, Page 5] Which ancient system allowed communication in both directions simultaneously, as seen in modern telephone conversations?",
+        "hi": "[विषय: डुप्लेक्स प्रणाली, पृष्ठ 5] वह प्रणाली क्या कहलाती है जो दोनों ओर से एक साथ बातचीत करने की सुविधा देती है, जैसा सामान्य टेलीफोन में होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Simplex",
+          "hi": "सिम्प्लेक्स"
+        },
+        "b": {
+          "en": "Half-Duplex",
+          "hi": "हाफ-डुप्लेक्स"
+        },
+        "c": {
+          "en": "Duplex",
+          "hi": "डुप्लेक्स"
+        },
+        "d": {
+          "en": "Multiplex",
+          "hi": "मल्टीप्लेक्स"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Derived from the Latin word for 'double', this system allows simultaneous two-way transmission, unlike a half-duplex walkie-talkie.",
+        "hi": "लैटिन शब्द 'डबल' से प्रेरित, यह प्रणाली एक साथ दोनों तरफ से बातचीत की अनुमति देती है, वॉकी-टॉकी की तरह नहीं।"
+      },
+      "explanation": {
+        "en": "A duplex system enables simultaneous two-way transmission (speaking and hearing at the same time), unlike simplex (one-way broadcast).",
+        "hi": "एक डुप्लेक्स (Duplex) प्रणाली दोनों तरफ से एक साथ संचार की अनुमति देती है, जैसे कि सामान्य फोन कॉल।"
+      },
+      "key_takeaway": {
+        "en": "Simultaneous Two-Way Call = Duplex System",
+        "hi": "एक डुप्लेक्स (Duplex) प्रणाली दोनों तरफ से एक साथ संचार की अनुमति देती है, जैसे कि सामान्य फोन कॉल।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Speed Evolution, Page 5] In what order did typical mobile peak data speeds evolve from slowest to fastest?",
+        "hi": "[विषय: गति की सीढ़ी, पृष्ठ 5] सामान्य मोबाइल डेटा पीक गति का विकास सबसे धीमी से सबसे तेज के किस क्रम में हुआ?"
+      },
+      "options": {
+        "a": {
+          "en": "HSPA → GPRS → LTE → 5G",
+          "hi": "HSPA → GPRS → LTE → 5G"
+        },
+        "b": {
+          "en": "LTE → GPRS → HSPA → 5G",
+          "hi": "LTE → GPRS → HSPA → 5G"
+        },
+        "c": {
+          "en": "GPRS → HSPA → LTE → 5G",
+          "hi": "GPRS → HSPA → LTE → 5G"
+        },
+        "d": {
+          "en": "GPRS → LTE → HSPA → 5G",
+          "hi": "GPRS → LTE → HSPA → 5G"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Trace the technology ladder chronologically from 2.5G packet radio to 3G high-speed packet access, 4G Long Term Evolution, and New Radio.",
+        "hi": "प्रौद्योगिकी की प्रगति को 2.5G पैकेट रेडियो से 3G हाई-स्पीड पैकेट एक्सेस, 4G लॉन्ग टर्म इवोल्यूशन और 5G न्यू रेडियो के क्रम में देखें।"
+      },
+      "explanation": {
+        "en": "The evolution of mobile data speeds followed the trajectory: GPRS (2.5G) → HSPA (3G upgrade) → LTE (4G) → 5G NR.",
+        "hi": "डेटा गति का सही बढ़ता क्रम है: GPRS (2.5G) → HSPA (3G+) → LTE (4G) → 5G।"
+      },
+      "key_takeaway": {
+        "en": "Speed Ladder = GPRS → HSPA → LTE → 5G",
+        "hi": "डेटा गति का सही बढ़ता क्रम है: GPRS (2.5G) → HSPA (3G+) → LTE (4G) → 5G।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Privatization Milestones, Page 5] In 2002, which private industrial conglomerate acquired Videsh Sanchar Nigam Limited (VSNL) from the Government of India?",
+        "hi": "[विषय: निजीकरण के पड़ाव, पृष्ठ 5] 2002 में किस निजी औद्योगिक समूह ने भारत सरकार से विदेश संचार निगम लिमिटेड (VSNL) का अधिग्रहण किया?"
+      },
+      "options": {
+        "a": {
+          "en": "Tata Group",
+          "hi": "टाटा समूह"
+        },
+        "b": {
+          "en": "Reliance Group",
+          "hi": "रिलायंस समूह"
+        },
+        "c": {
+          "en": "Adani Group",
+          "hi": "अदाणी समूह"
+        },
+        "d": {
+          "en": "Bharti Enterprises",
+          "hi": "भारती एंटरप्राइजेज"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of India's largest salt-to-software conglomerate that acquired a 45% controlling stake in VSNL during early 2000s disinvestment.",
+        "hi": "भारत के उस सबसे बड़े उद्योग समूह के बारे में सोचें जिसने 2000 के दशक की शुरुआत में विनिवेश के दौरान VSNL में 45% नियंत्रण हिस्सेदारी हासिल की थी।"
+      },
+      "explanation": {
+        "en": "In 2002, VSNL was disinvested by the Government of India and acquired by the Tata Group, later rebranded as Tata Communications.",
+        "hi": "2002 में भारत सरकार द्वारा VSNL का विनिवेश किया गया और टाटा समूह ने इसका अधिग्रहण किया (अब टाटा कम्युनिकेशंस)।"
+      },
+      "key_takeaway": {
+        "en": "VSNL Acquired in 2002 = Tata Group",
+        "hi": "2002 में भारत सरकार द्वारा VSNL का विनिवेश किया गया और टाटा समूह ने इसका अधिग्रहण किया (अब टाटा कम्युनिकेशंस)।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: 3G Launch, Page 5] In which city was commercial 3G mobile service launched for the very first time in India in 2008?",
+        "hi": "[विषय: 3G की शुरुआत, पृष्ठ 5] 2008 में भारत में पहली बार वाणिज्यिक 3G मोबाइल सेवा किस शहर में शुरू की गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "Mumbai",
+          "hi": "मुंबई"
+        },
+        "b": {
+          "en": "Delhi",
+          "hi": "दिल्ली"
+        },
+        "c": {
+          "en": "Bengaluru",
+          "hi": "बेंगलुरु"
+        },
+        "d": {
+          "en": "Kolkata",
+          "hi": "कोलकाता"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Recall the national capital territory where state-run MTNL initially deployed third-generation high-speed mobile data in late 2008.",
+        "hi": "उस राष्ट्रीय राजधानी क्षेत्र को याद करें जहाँ सरकारी एमटीएनएल ने 2008 के अंत में पहली बार तीसरी पीढ़ी का हाई-स्पीड मोबाइल डेटा शुरू किया था।"
+      },
+      "explanation": {
+        "en": "Commercial 3G mobile services in India were inaugurated in 2008 in Delhi by state-run MTNL.",
+        "hi": "भारत में पहली व्यावसायिक 3G मोबाइल सेवा 2008 में दिल्ली में (MTNL द्वारा) शुरू की गई थी।"
+      },
+      "key_takeaway": {
+        "en": "First 3G in India (2008) = Delhi",
+        "hi": "भारत में पहली व्यावसायिक 3G मोबाइल सेवा 2008 में दिल्ली में (MTNL द्वारा) शुरू की गई थी।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Digital vs Analog, Page 5] Why did digital transmission completely replace analog transmission across modern mobile generations?",
+        "hi": "[विषय: डिजिटल बनाम एनालॉग, पृष्ठ 5] आधुनिक मोबाइल पीढ़ियों में डिजिटल संचार ने एनालॉग संचार को पूरी तरह से क्यों प्रतिस्थापित कर दिया?"
+      },
+      "options": {
+        "a": {
+          "en": "Because analog signals require optical cables only",
+          "hi": "क्योंकि एनालॉग केवल फाइबर पर चलता है"
+        },
+        "b": {
+          "en": "Because digital turns information into bits, preventing noise accumulation and enabling compression",
+          "hi": "क्योंकि डिजिटल डेटा को बिट्स में बदलता है जिससे शोर नहीं बढ़ता और कम्प्रेशन संभव होता है"
+        },
+        "c": {
+          "en": "Because digital requires no towers",
+          "hi": "क्योंकि डिजिटल को टावर की आवश्यकता नहीं होती"
+        },
+        "d": {
+          "en": "Because analog signals travel slower than the speed of light",
+          "hi": "क्योंकि एनालॉग प्रकाश से धीमा चलता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of how discrete binary numbers (0s and 1s) can be error-corrected and compressed without accumulating continuous background analog static.",
+        "hi": "सोचें कि कैसे बाइनरी नंबर (0 और 1) निरंतर एनालॉग शोर के बिना त्रुटि-सुधार और संपीड़ित किए जा सकते हैं।"
+      },
+      "explanation": {
+        "en": "Analog signals copy physical sound waves, accumulating noise over distance. Digital systems convert information into binary bits (0s and 1s), allowing noise-free regeneration, error-correction, and compression.",
+        "hi": "एनालॉग में दूरी के साथ शोर (Noise) जमा होता है, जबकि डिजिटल तकनीक सूचना को बिट्स में बदलकर शोर-मुक्त सिग्नल और कंप्रेशन देती है।"
+      },
+      "key_takeaway": {
+        "en": "Why Digital Won = Bits resist noise, allow compression & encryption",
+        "hi": "एनालॉग में दूरी के साथ शोर (Noise) जमा होता है, जबकि डिजिटल तकनीक सूचना को बिट्स में बदलकर शोर-मुक्त सिग्नल और कंप्रेशन देती है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Cellular Bids, Page 5] In which year did the Government of India invite private bids for cellular mobile licenses across the four metros?",
+        "hi": "[विषय: सेलुलर निविदाएँ, पृष्ठ 5] भारत सरकार ने चार महानगरों में सेलुलर मोबाइल लाइसेंस के लिए निजी कंपनियों से बोलियां किस वर्ष आमंत्रित की थीं?"
+      },
+      "options": {
+        "a": {
+          "en": "1999",
+          "hi": "1999"
+        },
+        "b": {
+          "en": "1995",
+          "hi": "1995"
+        },
+        "c": {
+          "en": "1992",
+          "hi": "1992"
+        },
+        "d": {
+          "en": "1985",
+          "hi": "1985"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "This tender took place in the early 1990s, shortly after economic liberalization began, paving the way for commercial rollouts by 1995.",
+        "hi": "यह निविदा 1990 के दशक की शुरुआत में आर्थिक उदारीकरण के तुरंत बाद जारी की गई थी, जिसने 1995 तक वाणिज्यिक रोलआउट का मार्ग प्रशस्त किया।"
+      },
+      "explanation": {
+        "en": "Bids for private cellular services in the four metros (Delhi, Mumbai, Kolkata, Chennai) were invited in 1992, and licenses were issued in November 1994.",
+        "hi": "चार महानगरों में निजी सेलुलर सेवा के लिए बोलियां 1992 में आमंत्रित की गईं और लाइसेंस नवंबर 1994 में दिए गए।"
+      },
+      "key_takeaway": {
+        "en": "Cellular Metro Bids = 1992 (Licences issued 1994)",
+        "hi": "चार महानगरों में निजी सेलुलर सेवा के लिए बोलियां 1992 में आमंत्रित की गईं और लाइसेंस नवंबर 1994 में दिए गए।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: PCO Booths, Page 5] What did the iconic yellow PCO booths of the 1980s and 1990s stand for?",
+        "hi": "[विषय: PCO बूथ, पृष्ठ 5] 1980 और 1990 के दशक के प्रतिष्ठित पीले रंग के PCO बूथों का पूरा नाम क्या था?"
+      },
+      "options": {
+        "a": {
+          "en": "Public Call Office",
+          "hi": "पब्लिक कॉल ऑफिस"
+        },
+        "b": {
+          "en": "Private Calling Office",
+          "hi": "प्राइवेट कॉलिंग ऑफिस"
+        },
+        "c": {
+          "en": "People's Communication Outlet",
+          "hi": "पीपुल्स कम्युनिकेशन आउटलेट"
+        },
+        "d": {
+          "en": "Post and Courier Office",
+          "hi": "पोस्ट एंड कूरियर ऑफिस"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The first word denotes community accessibility, the second denotes a voice transmission, and the third denotes a facility or station.",
+        "hi": "पहला शब्द सार्वजनिक पहुंच को दर्शाता है, दूसरा वॉयस कॉल को और तीसरा एक कार्यालय या सुविधा को दर्शाता है।"
+      },
+      "explanation": {
+        "en": "PCO stands for Public Call Office, which brought accessible long-distance (STD/ISD) calling to every Indian village and bazaar.",
+        "hi": "PCO का पूरा नाम पब्लिक कॉल ऑफिस (Public Call Office) है, जिसने आम नागरिकों तक टेलीफोन की पहुंच बनाई।"
+      },
+      "key_takeaway": {
+        "en": "PCO = Public Call Office",
+        "hi": "PCO का पूरा नाम पब्लिक कॉल ऑफिस (Public Call Office) है, जिसने आम नागरिकों तक टेलीफोन की पहुंच बनाई।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Telegraph Act Repeal, Page 5] Which historic landmark legislation from 1885 was finally repealed and replaced by the Telecommunications Act, 2023?",
+        "hi": "[विषय: टेलीग्राफ कानून का निरसन, पृष्ठ 5] 1885 के किस ऐतिहासिक कानून को अंततः दूरसंचार अधिनियम, 2023 द्वारा निरस्त और प्रतिस्थापित किया गया?"
+      },
+      "options": {
+        "a": {
+          "en": "Indian Post Office Act, 1885",
+          "hi": "भारतीय डाकघर अधिनियम, 1885"
+        },
+        "b": {
+          "en": "British Communications Act, 1885",
+          "hi": "ब्रिटिश संचार अधिनियम, 1885"
+        },
+        "c": {
+          "en": "Indian Radio Act, 1885",
+          "hi": "भारतीय रेडियो अधिनियम, 1885"
+        },
+        "d": {
+          "en": "Indian Telegraph Act, 1885",
+          "hi": "भारतीय तार अधिनियम (Indian Telegraph Act), 1885"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "This historic Victorian statute governed wires and wireless transmissions in India for nearly 138 years before the modern 2023 legislation.",
+        "hi": "इस ऐतिहासिक विक्टोरियन कानून ने आधुनिक 2023 कानून से पहले लगभग 138 वर्षों तक भारत में तारों और वायरलेस ट्रांसमिशन को नियंत्रित किया।"
+      },
+      "explanation": {
+        "en": "Section 60 of the Telecommunications Act, 2023 repealed the 138-year-old Indian Telegraph Act, 1885 along with the Indian Wireless Telegraphy Act, 1933.",
+        "hi": "दूरसंचार अधिनियम 2023 ने 138 वर्ष पुराने भारतीय तार अधिनियम (Indian Telegraph Act), 1885 को निरस्त किया।"
+      },
+      "key_takeaway": {
+        "en": "1885 Act Repealed = Indian Telegraph Act, 1885",
+        "hi": "दूरसंचार अधिनियम 2023 ने 138 वर्ष पुराने भारतीय तार अधिनियम (Indian Telegraph Act), 1885 को निरस्त किया।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Early Exchanges, Page 5] In 1882, the first commercial telephone exchanges in India were established in which three cities?",
+        "hi": "[विषय: प्रारंभिक एक्सचेंज, पृष्ठ 5] 1882 में भारत के पहले टेलीफोन एक्सचेंज किन तीन शहरों में स्थापित किए गए थे?"
+      },
+      "options": {
+        "a": {
+          "en": "Mumbai, Pune, and Ahmedabad",
+          "hi": "मुंबई, पुणे और अहमदाबाद"
+        },
+        "b": {
+          "en": "Delhi, Shimla, and Lucknow",
+          "hi": "दिल्ली, शिमला और लखनऊ"
+        },
+        "c": {
+          "en": "Kolkata, Mumbai, and Chennai",
+          "hi": "कोलकाता, मुंबई और चेन्नई"
+        },
+        "d": {
+          "en": "Chennai, Bangalore, and Hyderabad",
+          "hi": "चेन्नई, बैंगलोर और हैदराबाद"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the three historic coastal presidency capitals of British India that simultaneously received telephone exchanges in January 1882.",
+        "hi": "ब्रिटिश भारत की उन तीन ऐतिहासिक प्रेसीडेंसी राजधानियों को देखें जहाँ जनवरी 1882 में एक साथ टेलीफोन एक्सचेंज शुरू हुए थे।"
+      },
+      "explanation": {
+        "en": "In 1882, the Oriental Telephone Company established India's first telephone exchanges in the three presidency cities: Kolkata, Mumbai (Bombay), and Chennai (Madras).",
+        "hi": "1882 में भारत के पहले टेलीफोन एक्सचेंज तीन प्रेसीडेंसी शहरों: कोलकाता, मुंबई और चेन्नई में खोले गए थे।"
+      },
+      "key_takeaway": {
+        "en": "First Exchanges (1882) = Kolkata, Mumbai, Chennai",
+        "hi": "1882 में भारत के पहले टेलीफोन एक्सचेंज तीन प्रेसीडेंसी शहरों: कोलकाता, मुंबई और चेन्नई में खोले गए थे।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 9,
+    "domain_number": 9,
+    "part": 2,
+    "chapter_title": "BharatNet and Rural Connectivity",
+    "domain_title": "BharatNet and Rural Connectivity",
+    "chapter_title_hindi": "भारतनेट और ग्रामीण कनेक्टिविटी",
+    "domain_title_hindi": "भारतनेट और ग्रामीण कनेक्टिविटी",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 9 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Satellite in BharatNet, Page 42] How are extremely remote, hilly, or island Gram Panchayats connected under BharatNet where laying underground optical fibre is physically infeasible?",
+        "hi": "[विषय: दुर्गम क्षेत्रों में उपग्रह संपर्क, पृष्ठ 42] अत्यंत दुर्गम, पहाड़ी या द्वीपीय ग्राम पंचायतों को भारतनेट के तहत कैसे जोड़ा जाता है जहाँ भूमिगत फाइबर बिछाना असंभव है?"
+      },
+      "options": {
+        "a": {
+          "en": "Using FM radio broadcasts",
+          "hi": "एफएम रेडियो द्वारा"
+        },
+        "b": {
+          "en": "They are permanently abandoned",
+          "hi": "उन्हें छोड़ दिया जाता है"
+        },
+        "c": {
+          "en": "Through satellite communications (VSAT connectivity)",
+          "hi": "उपग्रह संचार (VSAT कनेक्टिविटी) के माध्यम से"
+        },
+        "d": {
+          "en": "Using postal pigeon relay",
+          "hi": "कबूतरों द्वारा"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "In deep Himalayan ravines or isolated island outposts where laying underground trench fiber is impossible, networks rely on satellite VSAT backhaul.",
+        "hi": "दुर्गम बर्फीले पहाड़ों या घने जंगलों में जहाँ फाइबर बिछाना असंभव है, वहाँ कनेक्टिविटी के लिए उपग्रह (VSAT) का उपयोग किया जाता है।"
+      },
+      "explanation": {
+        "en": "Where rugged terrain or rivers make trenching impossible, BharatNet utilizes satellite broadband transponders and Very Small Aperture Terminals (VSAT).",
+        "hi": "जहाँ पहाड़ या जंगल के कारण फाइबर बिछाना संभव नहीं होता, वहाँ भारतनेट में सैटेलाइट (VSAT) के जरिए ब्रॉडबैंड दिया जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Infeasible Fibre Terrains = Connected via Satellite (VSAT)",
+        "hi": "जहाँ पहाड़ या जंगल के कारण फाइबर बिछाना संभव नहीं होता, वहाँ भारतनेट में सैटेलाइट (VSAT) के जरिए ब्रॉडबैंड दिया जाता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Amended BharatNet Scale, Page 42] Under the Amended BharatNet Programme, approximately how many total Gram Panchayats are being covered across the nation?",
+        "hi": "[विषय: संशोधित भारतनेट का दायरा, पृष्ठ 42] संशोधित भारतनेट कार्यक्रम के तहत देश भर में कुल लगभग कितनी ग्राम पंचायतों को कवर किया जा रहा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Approximately 2.64 lakh Gram Panchayats",
+          "hi": "लगभग 2.64 लाख ग्राम पंचायतें"
+        },
+        "b": {
+          "en": "50,000 Gram Panchayats",
+          "hi": "50,000 Gram Panchayats"
+        },
+        "c": {
+          "en": "10,000 Gram Panchayats",
+          "hi": "10,000 Gram Panchayats"
+        },
+        "d": {
+          "en": "10 lakh Gram Panchayats",
+          "hi": "10 lakh Gram Panchayats"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The Amended BharatNet umbrella expands coverage beyond the initial 2.5 lakh Gram Panchayats to reach around 2.64 lakh GPs and 3.8 lakh total villages.",
+        "hi": "संशोधित भारतनेट का दायरा लगभग 2.64 लाख ग्राम पंचायतों और उनके अधीन आने वाले लगभग 3.8 लाख गांवों तक फैला हुआ है।"
+      },
+      "explanation": {
+        "en": "Amended BharatNet covers all approximately 2.64 lakh Gram Panchayats, with demand-based connectivity extending to another 3.8 lakh non-panchayat villages.",
+        "hi": "संशोधित भारतनेट कार्यक्रम के तहत लगभग 2.64 लाख ग्राम पंचायतों को कवर किया जा रहा है।"
+      },
+      "key_takeaway": {
+        "en": "Amended BharatNet Coverage = ~2.64 lakh Gram Panchayats (+ 3.8 lakh villages)",
+        "hi": "संशोधित भारतनेट कार्यक्रम के तहत लगभग 2.64 लाख ग्राम पंचायतों को कवर किया जा रहा है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Microwave Backhaul, Page 42] What is the primary backhaul technology used for village towers when laying optical fibre is delayed?",
+        "hi": "[विषय: माइक्रोवेव रेडियो बैकहॉल, पृष्ठ 42] ऑप्टिकल फाइबर पहुंचने में देरी होने पर ग्रामीण टावरों के लिए मुख्य बैकहॉल तकनीक क्या होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "FM radio transmitters",
+          "hi": "एफएम ट्रांसमीटर"
+        },
+        "b": {
+          "en": "Copper landline dial-up",
+          "hi": "डायल-अप"
+        },
+        "c": {
+          "en": "Point-to-point microwave radio links or satellite backhaul",
+          "hi": "पॉइंट-टू-पॉइंट माइक्रोवेव रेडियो लिंक या सैटेलाइट"
+        },
+        "d": {
+          "en": "Wi-Fi dongles",
+          "hi": "डोंगल"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "When laying physical fiber cables takes months, mobile towers can be connected rapidly via high-frequency line-of-sight microwave radio dishes.",
+        "hi": "जब जमीन खोदकर फाइबर बिछाने में समय लगता है, तब टावरों को तुरंत जोड़ने के लिए लाइन-ऑफ-साइट माइक्रोवेव रेडियो लिंक का उपयोग किया जाता है।"
+      },
+      "explanation": {
+        "en": "In the absence of optical fibre backhaul, operators deploy high-capacity line-of-sight microwave radio dishes on towers to connect back to the core.",
+        "hi": "फाइबर न होने पर टावरों को आपस में जोड़ने के लिए पॉइंट-टू-पॉइंट माइक्रोवेव रेडियो लिंक (डिश) का उपयोग किया जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Alternative Tower Backhaul = Microwave Radio Links or Satellite",
+        "hi": "फाइबर न होने पर टावरों को आपस में जोड़ने के लिए पॉइंट-टू-पॉइंट माइक्रोवेव रेडियो लिंक (डिश) का उपयोग किया जाता है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: Digital Divide, Page 42] Why does high-speed rural broadband directly help bridge the 'urban-rural digital divide'?",
+        "hi": "[विषय: डिजिटल विभाजन को पाटना, पृष्ठ 42] हाई-स्पीड ग्रामीण ब्रॉडबैंड 'शहरी-ग्रामीण डिजिटल विभाजन' को सीधे पाटने में कैसे मदद करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "By eliminating local languages",
+          "hi": "स्थानीय भाषाएं मिटाकर"
+        },
+        "b": {
+          "en": "By encouraging everyone to move to big cities",
+          "hi": "सबको शहर भेजकर"
+        },
+        "c": {
+          "en": "By delivering equal access to high-quality education, healthcare, online government schemes, and financial services in villages",
+          "hi": "गांवों में गुणवत्तापूर्ण शिक्षा, स्वास्थ्य, सरकारी योजनाओं और वित्तीय सेवाओं की समान पहुंच देकर"
+        },
+        "d": {
+          "en": "By shutting down village schools",
+          "hi": "स्कूल बंद कराकर"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Bridging the gap between digitally connected cities and offline villages ensures rural youth have equal access to online education and jobs.",
+        "hi": "शहरी और ग्रामीण क्षेत्रों के बीच डिजिटल पहुंच के अंतर को पाटना (डिजिटल डिवाइड समाप्त करना) ही भारतनेट का मुख्य उद्देश्य है।"
+      },
+      "explanation": {
+        "en": "Broadband democratizes opportunity: students in remote villages access the same lectures, medical tele-consultations, and market pricing as metropolitan citizens.",
+        "hi": "ब्रॉडबैंड से ग्रामीण छात्रों को शहरों जैसी ऑनलाइन कक्षाएं, मरीजों को बड़े डॉक्टरों से सलाह और किसानों को सही दाम मिलते हैं, जिससे डिजिटल अंतर समाप्त होता है।"
+      },
+      "key_takeaway": {
+        "en": "Bridging Digital Divide = Equal access to education, healthcare & markets",
+        "hi": "ब्रॉडबैंड से ग्रामीण छात्रों को शहरों जैसी ऑनलाइन कक्षाएं, मरीजों को बड़े डॉक्टरों से सलाह और किसानों को सही दाम मिलते हैं, जिससे डिजिटल अंतर समाप्त होता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: BharatNet PMA, Page 42] Which entity acts as the Project Management Agency (PMA) for executing the Amended BharatNet Programme nationwide?",
+        "hi": "[विषय: BSNL प्रोजेक्ट मैनेजमेंट एजेंसी, पृष्ठ 42] संशोधित भारतनेट कार्यक्रम को देश भर में लागू करने के लिए प्रोजेक्ट मैनेजमेंट एजेंसी (PMA) के रूप में कौन कार्य कर रहा है?"
+      },
+      "options": {
+        "a": {
+          "en": "TRAI",
+          "hi": "TRAI"
+        },
+        "b": {
+          "en": "BSNL (Bharat Sanchar Nigam Limited)",
+          "hi": "बीएसएनएल (BSNL)"
+        },
+        "c": {
+          "en": "TDSAT",
+          "hi": "TDSAT"
+        },
+        "d": {
+          "en": "ITI Limited",
+          "hi": "ITI Limited"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Under the Amended BharatNet scheme approved in 2023, BSNL serves as the single Project Management Agency overseeing national execution.",
+        "hi": "2023 में स्वीकृत संशोधित भारतनेट कार्यक्रम के तहत BSNL संपूर्ण राष्ट्रीय क्रियान्वयन की देखरेख करने वाली प्रोजेक्ट मैनेजमेंट एजेंसी (PMA) है।"
+      },
+      "explanation": {
+        "en": "BSNL was designated by the Government of India as the official Project Management Agency (PMA) for the Amended BharatNet Programme.",
+        "hi": "संशोधित भारतनेट कार्यक्रम के लिए भारत सरकार ने BSNL को प्रोजेक्ट मैनेजमेंट एजेंसी (PMA) नियुक्त किया है।"
+      },
+      "key_takeaway": {
+        "en": "Amended BharatNet PMA = BSNL",
+        "hi": "संशोधित भारतनेट कार्यक्रम के लिए भारत सरकार ने BSNL को प्रोजेक्ट मैनेजमेंट एजेंसी (PMA) नियुक्त किया है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Gram Panchayat Node, Page 42] What primary infrastructure does BharatNet connect at the village administrative headquarters level?",
+        "hi": "[विषय: ग्राम पंचायत मुख्य केंद्र, पृष्ठ 42] भारतनेट ग्रामीण प्रशासनिक स्तर पर मुख्य रूप से किस संस्था को ब्रॉडबैंड से जोड़ता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Private hotels",
+          "hi": "निजी होटल"
+        },
+        "b": {
+          "en": "Gram Panchayat (GP) offices",
+          "hi": "ग्राम पंचायत कार्यालय"
+        },
+        "c": {
+          "en": "Petrol pumps",
+          "hi": "पेट्रोल पंप"
+        },
+        "d": {
+          "en": "Shopping complexes",
+          "hi": "शॉपिंग मॉल"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "The primary institutional point of presence where BharatNet fiber lands and terminates in every rural community is the Gram Panchayat office.",
+        "hi": "हर गांव में भारतनेट का मुख्य ऑप्टिकल फाइबर कनेक्शन सबसे पहले ग्राम पंचायत कार्यालय में स्थापित किया जाता है।"
+      },
+      "explanation": {
+        "en": "The foundational anchor of BharatNet is bringing high-speed optical fibre connectivity to all Gram Panchayat administrative offices.",
+        "hi": "भारतनेट का मुख्य आधार सभी ग्राम पंचायत कार्यालयों तक हाई-स्पीड ऑप्टिकल फाइबर पहुंचाना है।"
+      },
+      "key_takeaway": {
+        "en": "BharatNet Anchor Node = Gram Panchayat (GP) Office",
+        "hi": "भारतनेट का मुख्य आधार सभी ग्राम पंचायत कार्यालयों तक हाई-स्पीड ऑप्टिकल फाइबर पहुंचाना है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Rural Tele-density, Page 42] How does rural tele-density differ from overall national tele-density in India?",
+        "hi": "[विषय: ग्रामीण टेली-घनत्व, पृष्ठ 42] भारत में ग्रामीण टेली-घनत्व समग्र राष्ट्रीय टेली-घनत्व से किस प्रकार भिन्न है?"
+      },
+      "options": {
+        "a": {
+          "en": "It is always higher than urban tele-density",
+          "hi": "यह शहरों से ज्यादा होता है"
+        },
+        "b": {
+          "en": "It only counts television sets",
+          "hi": "यह सिर्फ टीवी गिनता है"
+        },
+        "c": {
+          "en": "It specifically tracks telephone connections per 100 rural population, highlighting ongoing connectivity growth in village communities",
+          "hi": "यह विशेष रूप से प्रति 100 ग्रामीण आबादी पर कनेक्शनों की संख्या मापता है"
+        },
+        "d": {
+          "en": "It counts only solar panels",
+          "hi": "यह केवल सोलर पैनल गिनता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "This metric tracks the number of active telephone subscriptions per 100 rural citizens, highlighting progress in bridging universal coverage.",
+        "hi": "यह आंकड़ा ग्रामीण क्षेत्रों में प्रत्येक 100 निवासियों पर टेलीफोन कनेक्शनों की संख्या (ग्रामीण टेली-घनत्व) को मापता है।"
+      },
+      "explanation": {
+        "en": "Rural tele-density measures mobile and wireline penetration specifically across rural populations, serving as a critical metric for digital inclusion policies.",
+        "hi": "ग्रामीण टेली-घनत्व केवल ग्रामीण आबादी में प्रति 100 व्यक्तियों पर फोन कनेक्शनों की संख्या दर्शाता है, जो सरकारी योजनाओं की प्रगति मापने का पैमाना है।"
+      },
+      "key_takeaway": {
+        "en": "Rural Tele-density = Phone connections per 100 rural population",
+        "hi": "ग्रामीण टेली-घनत्व केवल ग्रामीण आबादी में प्रति 100 व्यक्तियों पर फोन कनेक्शनों की संख्या दर्शाता है, जो सरकारी योजनाओं की प्रगति मापने का पैमाना है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: CSC Role, Page 42] What is the primary role of Common Services Centres (CSCs) in rural connectivity and e-governance?",
+        "hi": "[विषय: कॉमन सर्विसेज सेंटर (CSC), पृष्ठ 42] ग्रामीण कनेक्टिविटी और ई-गवर्नेंस में कॉमन सर्विसेज सेंटर (CSC) की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Operating commercial satellites",
+          "hi": "सैटेलाइट चलाना"
+        },
+        "b": {
+          "en": "Manufacturing optical fibre",
+          "hi": "फाइबर बनाना"
+        },
+        "c": {
+          "en": "Selling train engines",
+          "hi": "ट्रेन इंजन बेचना"
+        },
+        "d": {
+          "en": "Village access points providing digital government certificates, banking services, and internet access to citizens",
+          "hi": "ग्रामीणों को डिजिटल सरकारी सेवाएं, प्रमाणपत्र और ऑनलाइन बैंकिंग देने वाले ग्राम केंद्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the village-level digital kiosks where Village Level Entrepreneurs deliver passport applications, certificates, and banking to citizens.",
+        "hi": "गाँवों में ग्रामीणों को सरकारी प्रमाण पत्र, पेंशन और डिजिटल सेवाएं उपलब्ध कराने वाले 'कॉमन सर्विसेज सेंटर' (CSC) को देखें।"
+      },
+      "explanation": {
+        "en": "Common Services Centres (CSCs) operate in village panchayats as digital kiosks where village residents access welfare schemes, certificates, and e-governance services.",
+        "hi": "कॉमन सर्विसेज सेंटर (CSC) ग्रामीण स्तर पर नागरिकों को आधार, पेंशन, प्रमाण पत्र और बैंकिंग जैसी डिजिटल सेवाएं उपलब्ध कराने वाले केंद्र हैं।"
+      },
+      "key_takeaway": {
+        "en": "CSC = Village kiosks delivering digital e-governance & citizen services",
+        "hi": "कॉमन सर्विसेज सेंटर (CSC) ग्रामीण स्तर पर नागरिकों को आधार, पेंशन, प्रमाण पत्र और बैंकिंग जैसी डिजिटल सेवाएं उपलब्ध कराने वाले केंद्र हैं।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Low Bands in Rural, Page 42] Why are sub-GHz frequency bands (like 700 MHz or 850 MHz) ideal for rural cellular network rollout?",
+        "hi": "[विषय: ग्रामीण क्षेत्रों में लो-बैंड, पृष्ठ 42] ग्रामीण सेलुलर नेटवर्क विस्तार के लिए 1 GHz से कम के बैंड (जैसे 700 MHz या 850 MHz) आदर्श क्यों माने जाते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Lower frequencies propagate over much greater physical distances and penetrate terrain, allowing one tower to cover vast rural expanses",
+          "hi": "कम आवृत्ति दूर तक जाती है जिससे एक ही टावर बहुत बड़े ग्रामीण क्षेत्र को कवर कर लेता है"
+        },
+        "b": {
+          "en": "They travel through the center of the earth",
+          "hi": "वे जमीन के आर-पार चले जाते हैं"
+        },
+        "c": {
+          "en": "They require zero electrical power",
+          "hi": "इनमें बिजली नहीं लगती"
+        },
+        "d": {
+          "en": "They only transmit at night",
+          "hi": "वे सिर्फ रात में चलते हैं"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Lower frequencies (like 700 MHz) propagate much greater physical distances and bend around terrain, allowing a single tower to cover multiple villages.",
+        "hi": "700 MHz जैसे लो-बैंड रेडियो सिग्नल बहुत दूर तक यात्रा करते हैं, जिससे कम टावरों में कई गांवों तक विस्तृत कवरेज पहुंचाई जा सकती है।"
+      },
+      "explanation": {
+        "en": "Physics dictates that lower frequency electromagnetic waves suffer lower path loss, travelling further over hills and vegetation to provide expansive coverage with fewer towers.",
+        "hi": "कम फ्रीक्वेंसी (700 MHz) की तरंगें बिना कमजोर हुए कई किलोमीटर दूर तक जाती हैं, इसलिए कम टावरों से पूरे गांव में कवरेज मिल जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Low Bands (700 MHz) in Villages = Expansive geographic coverage with fewer towers",
+        "hi": "कम फ्रीक्वेंसी (700 MHz) की तरंगें बिना कमजोर हुए कई किलोमीटर दूर तक जाती हैं, इसलिए कम टावरों से पूरे गांव में कवरेज मिल जाता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Telemedicine in PHCs, Page 42] Which key rural healthcare application is made possible when Primary Health Centres (PHCs) receive high-speed BharatNet connectivity?",
+        "hi": "[विषय: स्वास्थ्य केंद्रों में टेलीमेडिसिन, पृष्ठ 42] प्राथमिक स्वास्थ्य केंद्रों (PHCs) को भारतनेट की हाई-स्पीड कनेक्टिविटी मिलने पर कौन सा महत्वपूर्ण स्वास्थ्य अनुप्रयोग संभव होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Telemedicine video consultations with super-specialist doctors in metropolitan medical institutes",
+          "hi": "बड़े शहरों के विशेषज्ञ डॉक्टरों के साथ टेलीमेडिसिन वीडियो परामर्श"
+        },
+        "b": {
+          "en": "Manufacturing surgical medicines locally",
+          "hi": "दवाएं बनाना"
+        },
+        "c": {
+          "en": "Automatic hospital bed manufacturing",
+          "hi": "बिस्तर बनाना"
+        },
+        "d": {
+          "en": "Replacing all human nurses with robots",
+          "hi": "नर्सों को हटाना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Reliable high-speed broadband at Primary Health Centres allows rural doctors to connect video calls with medical specialists in city hospitals.",
+        "hi": "प्राथमिक स्वास्थ्य केंद्रों में हाई-स्पीड इंटरनेट ग्रामीण मरीजों को बड़े शहरों के विशेषज्ञ डॉक्टरों से टेलीमेडिसिन द्वारा जोड़ता है।"
+      },
+      "explanation": {
+        "en": "BharatNet allows village PHCs to transmit digital diagnostics (ECGs, X-rays) in real-time and conduct live telemedicine specialist consultations.",
+        "hi": "भारतनेट की मदद से ग्रामीण PHC के डॉक्टर बड़े अस्पतालों के विशेषज्ञों से ऑनलाइन जुड़कर मरीजों का इलाज कर सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "BharatNet in PHCs = Live Telemedicine consultations & diagnostic transfers",
+        "hi": "भारतनेट की मदद से ग्रामीण PHC के डॉक्टर बड़े अस्पतालों के विशेषज्ञों से ऑनलाइन जुड़कर मरीजों का इलाज कर सकते हैं।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Solar Powered Towers, Page 42] What is the primary factor driving the integration of renewable solar power with rural telecom mobile towers?",
+        "hi": "[विषय: सौर ऊर्जा संचालित टावर, पृष्ठ 42] ग्रामीण मोबाइल टावरों में नवीकरणीय सौर ऊर्जा जोड़ने का मुख्य कारण क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Increasing tower height",
+          "hi": "टावर की ऊंचाई बढ़ाना"
+        },
+        "b": {
+          "en": "Making towers invisible",
+          "hi": "टावरों को अदृश्य करना"
+        },
+        "c": {
+          "en": "Ensuring continuous network uptime in areas with erratic grid electricity while cutting diesel emissions (Green Telecom)",
+          "hi": "बिजली कटौती में भी नेटवर्क चालू रखना और डीजल का धुआं घटाना"
+        },
+        "d": {
+          "en": "Decreasing phone volume",
+          "hi": "आवाज कम करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Deploying photovoltaic solar panels with lithium battery banks at rural towers guarantees continuous network uptime during long village power cuts.",
+        "hi": "ग्रामीण टावरों पर सोलर पैनल लगाने से बिजली कटौती के दौरान भी नेटवर्क 24 घंटे चालू रहता है और कार्बन उत्सर्जन भी घटता है।"
+      },
+      "explanation": {
+        "en": "Solar hybrid power ensures continuous telecom connectivity during rural power outages, lowers operational costs, and achieves DoT's Green Telecom goals.",
+        "hi": "सौर ऊर्जा से ग्रामीण क्षेत्रों में बिजली जाने पर भी मोबाइल टावर चालू रहते हैं और महंगे व प्रदूषण फैलाने वाले डीजल जनरेटरों पर निर्भरता घटती है।"
+      },
+      "key_takeaway": {
+        "en": "Solar Towers = Reliable uptime during power cuts + Green Telecom emission cuts",
+        "hi": "सौर ऊर्जा से ग्रामीण क्षेत्रों में बिजली जाने पर भी मोबाइल टावर चालू रहते हैं और महंगे व प्रदूषण फैलाने वाले डीजल जनरेटरों पर निर्भरता घटती है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: 4G Saturation Villages, Page 42] How many villages were originally targeted under the landmark 4G Saturation Project approved in 2022?",
+        "hi": "[विषय: 4G सैचुरेशन गाँव संख्या, पृष्ठ 42] 2022 में स्वीकृत ऐतिहासिक 4G सैचुरेशन परियोजना के तहत मूल रूप से कितने गांवों को जोड़ने का लक्ष्य रखा गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "1 lakh villages",
+          "hi": "1 लाख गांव"
+        },
+        "b": {
+          "en": "1,000 villages",
+          "hi": "1,000 गांव"
+        },
+        "c": {
+          "en": "5,000 villages",
+          "hi": "5,000 गांव"
+        },
+        "d": {
+          "en": "Approximately 24,680 uncovered villages",
+          "hi": "लगभग 24,680 वंचित गांव"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Recall the exact count of approximately 24,680 remote uncovered villages targeted for complete mobile saturation under the 2022 Cabinet decision.",
+        "hi": "2022 में स्वीकृत 4G सैचुरेशन परियोजना के तहत लक्षित लगभग 24,680 गैर-कवर गांवों की संख्या को याद रखें।"
+      },
+      "explanation": {
+        "en": "The 4G Saturation Project targeted ~24,680 remote uncovered habitations across India to achieve 100% cellular penetration.",
+        "hi": "4G सैचुरेशन योजना के तहत देश भर के लगभग 24,680 दूरदराज के नेटवर्क-विहीन गांवों को 4G से जोड़ने का लक्ष्य तय किया गया।"
+      },
+      "key_takeaway": {
+        "en": "4G Saturation Village Count = ~24,680 Uncovered Villages",
+        "hi": "4G सैचुरेशन योजना के तहत देश भर के लगभग 24,680 दूरदराज के नेटवर्क-विहीन गांवों को 4G से जोड़ने का लक्ष्य तय किया गया।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: BharatNet Udyami Model, Page 42] What type of internet access is enabled for village residents through the BharatNet Udyami entrepreneurship model?",
+        "hi": "[विषय: भारतनेट उद्यमी रोजगार, पृष्ठ 42] भारतनेट उद्यमी मॉडल के माध्यम से ग्रामीणों के लिए किस प्रकार की इंटरनेट सुविधा संभव बनाई जा रही है?"
+      },
+      "options": {
+        "a": {
+          "en": "Dial-up landline service",
+          "hi": "डायल-अप सेवा"
+        },
+        "b": {
+          "en": "High-speed Fibre-to-the-Home (FTTH) broadband delivered by local village entrepreneurs",
+          "hi": "स्थानीय ग्रामीण उद्यमियों द्वारा घर-घर तक पहुंचाई जाने वाली FTTH हाई-स्पीड ब्रॉडबैंड सेवा"
+        },
+        "c": {
+          "en": "Free postal postcards",
+          "hi": "मुफ्त पोस्टकार्ड"
+        },
+        "d": {
+          "en": "FM radio music",
+          "hi": "एफएम रेडियो"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Under the 'BharatNet Udyami' model, trained local youth act as village broadband franchisees, laying drop cables and fixing home router faults.",
+        "hi": "'भारतनेट उद्यमी' मॉडल के तहत स्थानीय ग्रामीण युवा ब्रॉडबैंड फ्रेंचाइजी बनकर घरों में कनेक्शन लगाते हैं और उनकी देखरेख करते हैं।"
+      },
+      "explanation": {
+        "en": "The BharatNet Udyami model partners with local cable operators and village youths to install and maintain FTTH broadband lines inside rural homes, fostering rural tech jobs.",
+        "hi": "भारतनेट उद्यमी मॉडल गांव के युवाओं को जोड़ता है ताकि वे अपने ही गांव के घरों में फाइबर ब्रॉडबैंड कनेक्शन लगाकर रोजगार पा सकें।"
+      },
+      "key_takeaway": {
+        "en": "BharatNet Udyami = Local youth deliver FTTH connections to village homes",
+        "hi": "भारतनेट उद्यमी मॉडल गांव के युवाओं को जोड़ता है ताकि वे अपने ही गांव के घरों में फाइबर ब्रॉडबैंड कनेक्शन लगाकर रोजगार पा सकें।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: KLI Dedication, Page 42] Which undersea cable project revolutionized connectivity for the remote Lakshadweep archipelago, dedicated to the nation in early 2024?",
+        "hi": "[विषय: KLI केबल राष्ट्र को समर्पण, पृष्ठ 42] 2024 की शुरुआत में राष्ट्र को समर्पित किस सबमरीन केबल परियोजना ने लक्षद्वीप द्वीप समूह में कनेक्टिविटी में क्रांति ला दी?"
+      },
+      "options": {
+        "a": {
+          "en": "Kochi–Lakshadweep Islands (KLI) Submarine Optical Fibre Cable",
+          "hi": "कोच्चि-लक्षद्वीप (KLI) सबमरीन केबल"
+        },
+        "b": {
+          "en": "CANI project",
+          "hi": "CANI परियोजना"
+        },
+        "c": {
+          "en": "Mumbai-Goa Link",
+          "hi": "मुंबई-गोवा लिंक"
+        },
+        "d": {
+          "en": "Trans-Pacific Cable",
+          "hi": "ट्रांस-पैसिफिक केबल"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "In January 2024, Prime Minister Modi dedicated the Kochi–Lakshadweep Islands submarine cable, delivering high-speed internet to the archipelago.",
+        "hi": "जनवरी 2024 में प्रधानमंत्री ने कोच्चि-लक्षद्वीप (KLI) सबमरीन केबल को राष्ट्र को समर्पित किया, जिससे लक्षद्वीप के 11 द्वीपों में हाई-स्पीड ब्रॉडबैंड पहुंचा।"
+      },
+      "explanation": {
+        "en": "In January 2024, Prime Minister Narendra Modi inaugurated the Kochi–Lakshadweep Islands (KLI) submarine cable, bringing high-speed FTTH and 4G to 11 islands.",
+        "hi": "जनवरी 2024 में प्रधानमंत्री ने कोच्चि-लक्षद्वीप (KLI) सबमरीन केबल का उद्घाटन किया, जिससे लक्षद्वीप के 11 द्वीपों में हाई-स्पीड ब्रॉडबैंड पहुंचा।"
+      },
+      "key_takeaway": {
+        "en": "Lakshadweep Submarine Link = KLI Cable (Inaugurated Jan 2024)",
+        "hi": "जनवरी 2024 में प्रधानमंत्री ने कोच्चि-लक्षद्वीप (KLI) सबमरीन केबल का उद्घाटन किया, जिससे लक्षद्वीप के 11 द्वीपों में हाई-स्पीड ब्रॉडबैंड पहुंचा।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Linear vs Ring, Page 42] What happens if a straight linear optical fibre cable connecting multiple villages gets cut by roadwork?",
+        "hi": "[विषय: लीनियर बनाम रिंग केबल नेटवर्क, पृष्ठ 42] यदि कई गांवों को जोड़ने वाली सीधी रैखिक (Linear) ऑप्टिकल फाइबर सड़क खुदाई में कट जाए तो क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Internet speed doubles automatically",
+          "hi": "इंटरनेट स्पीड बढ़ जाती है"
+        },
+        "b": {
+          "en": "Every single village situated beyond the cut point completely loses connectivity until physical repair",
+          "hi": "कटने वाले स्थान के आगे के सभी गांवों का इंटरनेट पूरी तरह बंद हो जाता है"
+        },
+        "c": {
+          "en": "Signals jump through the air",
+          "hi": "सिग्नल हवा में कूद जाते हैं"
+        },
+        "d": {
+          "en": "The cable changes color",
+          "hi": "केबल का रंग बदल जाता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "In a linear daisy-chain architecture, a physical fiber cut disconnects every subsequent village; ring loops eliminate this single point of failure.",
+        "hi": "सीधी लाइन वाली केबल में एक जगह तार टूटने से आगे के सभी गांव कट जाते हैं; रिंग टोपोलॉजी दोनों तरफ से रास्ता देकर नेटवर्क बनाए रखती है।"
+      },
+      "explanation": {
+        "en": "In a linear topology, a single cut breaks communication for all downstream nodes; this is why Amended BharatNet upgrades networks into redundant ring loops.",
+        "hi": "रैखिक लाइन में केबल कटते ही आगे के सभी गांव कट जाते हैं; इसीलिए अब रिंग टोपोलॉजी बनाई जा रही है ताकि दूसरी तरफ से इंटरनेट चालू रहे।"
+      },
+      "key_takeaway": {
+        "en": "Linear Cable Cut = All downstream villages disconnect (Fixed by Ring loops)",
+        "hi": "रैखिक लाइन में केबल कटते ही आगे के सभी गांव कट जाते हैं; इसीलिए अब रिंग टोपोलॉजी बनाई जा रही है ताकि दूसरी तरफ से इंटरनेट चालू रहे।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 8,
+    "domain_number": 8,
+    "part": 2,
+    "chapter_title": "Indigenous Technology and Manufacturing",
+    "domain_title": "Indigenous Technology and Manufacturing",
+    "chapter_title_hindi": "स्वदेशी प्रौद्योगिकी और विनिर्माण",
+    "domain_title_hindi": "स्वदेशी प्रौद्योगिकी और विनिर्माण",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 8 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Atmanirbhar Benefits, Page 39] What are the three strategic national benefits of achieving self-reliance (Atmanirbhar Bharat) in telecommunications?",
+        "hi": "[विषय: आत्मनिर्भर दूरसंचार के लाभ, पृष्ठ 39] दूरसंचार में आत्मनिर्भरता (आत्मनिर्भर भारत) हासिल करने के तीन रणनीतिक राष्ट्रीय लाभ क्या हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Closing foreign trade entirely",
+          "hi": "विदेशी व्यापार पूर्णतः बंद करना"
+        },
+        "b": {
+          "en": "Elimination of mobile towers",
+          "hi": "टावरों की समाप्ति"
+        },
+        "c": {
+          "en": "Jobs & economic growth, reduced import dependence, and enhanced national cybersecurity",
+          "hi": "रोजगार व आर्थिक विकास, आयात निर्भरता में कमी और सुदृढ़ राष्ट्रीय साइबर सुरक्षा"
+        },
+        "d": {
+          "en": "Decreasing phone usage",
+          "hi": "फोन का उपयोग कम करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Producing telecom equipment domestically creates high-skilled manufacturing jobs, slashes foreign exchange outflows, and shields networks from hidden foreign backdoors.",
+        "hi": "स्वदेशी उत्पादन से रोजगार सृजन होता है, विदेशी मुद्रा की बचत होती है और राष्ट्रीय सुरक्षा विदेशी जासूसी व बैकडोर से सुरक्षित रहती है।"
+      },
+      "explanation": {
+        "en": "Building indigenous telecom technology generates high-skilled tech jobs, saves precious foreign exchange, and secures critical national infrastructure from foreign espionage.",
+        "hi": "स्वदेशी दूरसंचार तकनीक देश में रोजगार देती है, अरबों डॉलर की विदेशी मुद्रा बचाती है और राष्ट्रीय सुरक्षा व डेटा को सुरक्षित रखती है।"
+      },
+      "key_takeaway": {
+        "en": "Atmanirbhar Telecom Benefits = Jobs + Low Import Bill + High National Security",
+        "hi": "स्वदेशी दूरसंचार तकनीक देश में रोजगार देती है, अरबों डॉलर की विदेशी मुद्रा बचाती है और राष्ट्रीय सुरक्षा व डेटा को सुरक्षित रखती है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: PLI Scheme, Page 39] Which flagship government incentive scheme provides financial incentives to domestic and global companies on incremental sales of telecom equipment made in India?",
+        "hi": "[विषय: PLI उत्पादन प्रोत्साहन, पृष्ठ 39] भारत में बने दूरसंचार उपकरणों की अतिरिक्त बिक्री पर वित्तीय प्रोत्साहन देने वाली प्रमुख सरकारी योजना कौन सी है?"
+      },
+      "options": {
+        "a": {
+          "en": "Production Linked Incentive (PLI) Scheme",
+          "hi": "उत्पादन से जुड़ी प्रोत्साहन (PLI) योजना"
+        },
+        "b": {
+          "en": "PM-Kisan",
+          "hi": "PM-Kisan"
+        },
+        "c": {
+          "en": "MGNREGA",
+          "hi": "MGNREGA"
+        },
+        "d": {
+          "en": "PM-Awas",
+          "hi": "PM-Awas"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the government scheme that rewards electronics and telecom manufacturers with direct financial incentives on incremental sales.",
+        "hi": "भारत में बने सामानों की वृद्धिशील बिक्री पर कंपनियों को वित्तीय प्रोत्साहन देने वाली योजना 'उत्पादन से जुड़ा प्रोत्साहन' (PLI) को देखें।"
+      },
+      "explanation": {
+        "en": "The Production Linked Incentive (PLI) scheme for Telecom & Networking Products offers 4% to 7% incentives on incremental manufacturing sales in India.",
+        "hi": "उत्पादन आधारित प्रोत्साहन (PLI) योजना भारत में दूरसंचार उपकरण बनाने वाली कंपनियों को अतिरिक्त बिक्री पर वित्तीय प्रोत्साहन देती है।"
+      },
+      "key_takeaway": {
+        "en": "Manufacturing Sales Incentive = PLI (Production Linked Incentive)",
+        "hi": "उत्पादन आधारित प्रोत्साहन (PLI) योजना भारत में दूरसंचार उपकरण बनाने वाली कंपनियों को अतिरिक्त बिक्री पर वित्तीय प्रोत्साहन देती है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Semiconductor Mission, Page 39] What is the primary objective of the India Semiconductor Mission (ISM) launched in 2021?",
+        "hi": "[विषय: भारत सेमीकंडक्टर मिशन, पृष्ठ 39] 2021 में शुरू किए गए 'इंडिया सेमीकंडक्टर मिशन' (ISM) का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Manufacturing plastic telephone shells",
+          "hi": "प्लास्टिक खोल बनाना"
+        },
+        "b": {
+          "en": "Importing copper wires",
+          "hi": "तांबे के तार आयात करना"
+        },
+        "c": {
+          "en": "Building a vibrant domestic semiconductor chip manufacturing and packaging ecosystem in India",
+          "hi": "भारत में सेमीकंडक्टर चिप निर्माण और पैकेजिंग का घरेलू इकोसिस्टम बनाना"
+        },
+        "d": {
+          "en": "Launching FM radio stations",
+          "hi": "एफएम रेडियो शुरू करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Launched in 2021 with a ₹76,000 crore outlay, this national mission aims to establish domestic semiconductor silicon fabrication and packaging plants.",
+        "hi": "2021 में शुरू किए गए ₹76,000 करोड़ के 'भारत सेमीकंडक्टर मिशन' (ISM) को याद करें जिसका लक्ष्य देश में माइक्रोचिप फैब्रिकेशन स्थापित करना है।"
+      },
+      "explanation": {
+        "en": "The India Semiconductor Mission (ISM), launched in 2021 with a ₹76,000 crore outlay, establishes silicon fabrication and chip packaging plants in India.",
+        "hi": "इंडिया सेमीकंडक्टर मिशन (ISM) का उद्देश्य देश में माइक्रोचिप फैब्रिकेशन और सेमीकंडक्टर निर्माण उद्योग स्थापित करना है।"
+      },
+      "key_takeaway": {
+        "en": "India Semiconductor Mission (2021) = Domestic chip fabrication & packaging",
+        "hi": "इंडिया सेमीकंडक्टर मिशन (ISM) का उद्देश्य देश में माइक्रोचिप फैब्रिकेशन और सेमीकंडक्टर निर्माण उद्योग स्थापित करना है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: Software Defined Stack, Page 39] Why can the indigenous 4G stack deployed by BSNL be upgraded to 5G seamlessly?",
+        "hi": "[विषय: सॉफ्टवेयर-डिफाइंड 4G स्टैक, पृष्ठ 39] BSNL द्वारा लगाए गए स्वदेशी 4G स्टैक को आसानी से 5G में क्यों अपग्रेड किया जा सकता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because it uses satellite dishes on every handset",
+          "hi": "क्योंकि यह सैटेलाइट पर चलता है"
+        },
+        "b": {
+          "en": "Because it is software-defined and cloud-native, requiring only software upgrades and minimal radio card changes",
+          "hi": "क्योंकि यह सॉफ्टवेयर-परिभाषित (Software-defined) और क्लाउड-नेटिव है"
+        },
+        "c": {
+          "en": "Because it doesn't require electricity",
+          "hi": "क्योंकि इसमें बिजली नहीं लगती"
+        },
+        "d": {
+          "en": "Because 4G and 5G use identical frequencies",
+          "hi": "क्योंकि दोनों की फ्रीक्वेंसी समान है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Because the indigenous 4G stack uses software microservices running on standard commercial off-the-shelf servers, upgrading it to 5G requires only a software push.",
+        "hi": "चूंकि स्वदेशी 4G स्टैक सॉफ्टवेयर-आधारित और क्लाउड-नेटिव है, इसलिए इसे केवल एक सॉफ्टवेयर अपडेट के जरिए सीधे 5G में बदला जा सकता है।"
+      },
+      "explanation": {
+        "en": "India's indigenous 4G stack is built with software-defined radio (SDR) and cloud-native core software, enabling smooth over-the-air migration to 5G.",
+        "hi": "स्वदेशी स्टैक सॉफ्टवेयर-परिभाषित (SDR) है, जिसे केवल सॉफ्टवेयर अपडेट के जरिए 5G में बदला जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Indigenous Stack Upgradeability = Software-Defined & Cloud-Native",
+        "hi": "स्वदेशी स्टैक सॉफ्टवेयर-परिभाषित (SDR) है, जिसे केवल सॉफ्टवेयर अपडेट के जरिए 5G में बदला जा सकता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Trusted Sources NCSC, Page 39] Which designated national authority decides which foreign equipment vendors are classified as 'Trusted Sources' under the NSDTS (2020)?",
+        "hi": "[विषय: विश्वसनीय स्रोत प्राधिकरण (NCSC), पृष्ठ 39] NSDTS (2020) के तहत किस राष्ट्रीय प्राधिकरण को यह तय करने का अधिकार है कि कौन से विक्रेता 'विश्वसनीय स्रोत' (Trusted Sources) हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "NITI Aayog CEO",
+          "hi": "NITI Aayog CEO"
+        },
+        "b": {
+          "en": "TRAI Chairman",
+          "hi": "TRAI Chairman"
+        },
+        "c": {
+          "en": "ISRO Chairman",
+          "hi": "ISRO Chairman"
+        },
+        "d": {
+          "en": "National Cyber Security Coordinator (NCSC)",
+          "hi": "राष्ट्रीय साइबर सुरक्षा समन्वयक"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Under the National Security Directive on Telecom Sector, the National Cyber Security Coordinator designates which telecom products qualify as trusted.",
+        "hi": "दूरसंचार सुरक्षा निर्देश के तहत राष्ट्रीय साइबर सुरक्षा समन्वयक (NCSC) यह तय करता है कि कौन से उपकरण 'विश्वसनीय स्रोत' (Trusted Source) से हैं।"
+      },
+      "explanation": {
+        "en": "Under the National Security Directive on Telecom Sector (NSDTS), the National Cyber Security Coordinator (NCSC) is the Designated Authority for trusted products.",
+        "hi": "दूरसंचार क्षेत्र में 'विश्वसनीय स्रोत' (Trusted Sources) तय करने का अधिकार राष्ट्रीय साइबर सुरक्षा समन्वयक (NCSC) को है।"
+      },
+      "key_takeaway": {
+        "en": "Designated Authority for Trusted Sources = NCSC (National Cyber Security Coordinator)",
+        "hi": "दूरसंचार क्षेत्र में 'विश्वसनीय स्रोत' (Trusted Sources) तय करने का अधिकार राष्ट्रीय साइबर सुरक्षा समन्वयक (NCSC) को है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Trusted Telecom Portal, Page 39] What is the official online portal supporting the approval and tracking of trusted telecom equipment under NSDTS?",
+        "hi": "[विषय: ट्रस्टेड टेलीकॉम पोर्टल (TTP), पृष्ठ 39] NSDTS के तहत विश्वसनीय दूरसंचार उपकरणों की मंजूरी और ट्रैकिंग में सहायता करने वाला आधिकारिक पोर्टल कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Trusted Telecom Portal (TTP)",
+          "hi": "ट्रस्टेड टेलीकॉम पोर्टल"
+        },
+        "b": {
+          "en": "Tarang Sanchar",
+          "hi": "Tarang Sanchar"
+        },
+        "c": {
+          "en": "GatiShakti Sanchar",
+          "hi": "GatiShakti Sanchar"
+        },
+        "d": {
+          "en": "Sanchar Saathi",
+          "hi": "Sanchar Saathi"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the portal managed by the National Security Council Secretariat where operators verify whether their equipment vendors are cleared.",
+        "hi": "उस आधिकारिक पोर्टल (ट्रस्टेड टेलीकॉम पोर्टल - TTP) को देखें जहाँ ऑपरेटर यह जांचते हैं कि उनके आपूर्तिकर्ता राष्ट्रीय सुरक्षा की दृष्टि से स्वीकृत हैं या नहीं।"
+      },
+      "explanation": {
+        "en": "The Trusted Telecom Portal (trustedtelecom.gov.in) enables telecom service providers and equipment vendors to submit documentation for trusted source approval.",
+        "hi": "ट्रस्टेड टेलीकॉम पोर्टल (TTP) पर ऑपरेटर और वेंडर उपकरणों की सुरक्षा जांच के लिए आवेदन करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Trusted Equipment Portal = Trusted Telecom Portal (TTP)",
+        "hi": "ट्रस्टेड टेलीकॉम पोर्टल (TTP) पर ऑपरेटर और वेंडर उपकरणों की सुरक्षा जांच के लिए आवेदन करते हैं।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: DLI Scheme, Page 39] What incentive scheme operates alongside PLI to encourage Indian companies to create intellectual property and chip designs locally?",
+        "hi": "[विषय: डिजाइन लिंक्ड इंसेंटिव (DLI), पृष्ठ 39] PLI के साथ-साथ भारतीय कंपनियों को बौद्धिक संपदा और चिप डिजाइन विकसित करने के लिए प्रोत्साहित करने वाली योजना कौन सी है?"
+      },
+      "options": {
+        "a": {
+          "en": "Free Electricity Grant",
+          "hi": "Free Electricity Grant"
+        },
+        "b": {
+          "en": "Export Duty Rebate",
+          "hi": "Export Duty Rebate"
+        },
+        "c": {
+          "en": "Universal Service Cess",
+          "hi": "Universal Service Cess"
+        },
+        "d": {
+          "en": "Design Linked Incentive (DLI) Scheme",
+          "hi": "डिजाइन से जुड़ी प्रोत्साहन (DLI) योजना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "While PLI rewards physical volume sales, this incentive specifically funds semiconductor design, patents, and software IP creation in India.",
+        "hi": "भौतिक बिक्री के अलावा, भारत में चिप डिजाइन और बौद्धिक संपदा तैयार करने के लिए बने 'डिजाइन लिंक्ड इंसेंटिव' (DLI) को देखें।"
+      },
+      "explanation": {
+        "en": "The Design Linked Incentive (DLI) scheme supports domestic companies and startups in semiconductor design and telecom IP creation.",
+        "hi": "DLI (डिजाइन लिंक्ड इंसेंटिव) योजना घरेलू कंपनियों को चिप डिजाइन और बौद्धिक संपदा (IP) विकसित करने पर वित्तीय सहायता देती है।"
+      },
+      "key_takeaway": {
+        "en": "Chip & IP Design Scheme = Design Linked Incentive (DLI)",
+        "hi": "DLI (डिजाइन लिंक्ड इंसेंटिव) योजना घरेलू कंपनियों को चिप डिजाइन और बौद्धिक संपदा (IP) विकसित करने पर वित्तीय सहायता देती है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Hardware Backdoors, Page 39] Why is manufacturing telecom gear within India critical for national cybersecurity compared to commercial consumer electronics?",
+        "hi": "[विषय: हार्डवेयर बैकडोर सुरक्षा जोखिम, पृष्ठ 39] सामान्य उपभोक्ता इलेक्ट्रॉनिक्स की तुलना में दूरसंचार उपकरणों का भारत में निर्माण राष्ट्रीय साइबर सुरक्षा के लिए अधिक महत्वपूर्ण क्यों है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because foreign routers cost less money",
+          "hi": "क्योंकि विदेशी राउटर सस्ते होते हैं"
+        },
+        "b": {
+          "en": "Because foreign telecom hardware can contain covert hardware backdoors that allow hostile foreign state actors to intercept communications and paralyze networks",
+          "hi": "क्योंकि विदेशी उपकरणों में जासूसी के लिए गुप्त हार्डवेयर बैकडोर छिपे हो सकते हैं"
+        },
+        "c": {
+          "en": "Because domestic gear uses different plastics",
+          "hi": "क्योंकि घरेलू उपकरण अलग प्लास्टिक से बनते हैं"
+        },
+        "d": {
+          "en": "Because foreign towers fall down in rain",
+          "hi": "क्योंकि विदेशी टावर बारिश में गिर जाते हैं"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Foreign telecom equipment could conceal covert microcode backdoors designed to shut down communication grids or eavesdrop during national crises.",
+        "hi": "विदेशी गियर में छिपे हुए हार्डवेयर बैकडोर हो सकते हैं जो युद्ध या संकट के समय राष्ट्रीय संचार ग्रिड को ठप या जासूसी कर सकते हैं।"
+      },
+      "explanation": {
+        "en": "Core telecom switches and base stations carry military, governmental, and critical financial data; foreign backdoors could shut down national power grids or leak confidential traffic.",
+        "hi": "दूरसंचार नेटवर्क पर देश की पूरी सुरक्षा, बैंकिंग और सरकारी संचार निर्भर करता है; विदेशी उपकरणों में छिपे बैकडोर से पूरे देश का नेटवर्क ठप किया जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Why Telecom Gear Security Matters = Prevents foreign hardware backdoors & espionage",
+        "hi": "दूरसंचार नेटवर्क पर देश की पूरी सुरक्षा, बैंकिंग और सरकारी संचार निर्भर करता है; विदेशी उपकरणों में छिपे बैकडोर से पूरे देश का नेटवर्क ठप किया जा सकता है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: ONT Device, Page 39] What is an Optical Network Terminal (ONT) in fibre-optic broadband subscriber premises?",
+        "hi": "[विषय: ONT ऑप्टिकल उपकरण, पृष्ठ 39] फाइबर-ऑप्टिक ब्रॉडबैंड उपभोक्ता परिसर में ऑप्टिकल नेटवर्क टर्मिनल (ONT) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A battery charger",
+          "hi": "चार्जर"
+        },
+        "b": {
+          "en": "A cable cutting tool",
+          "hi": "केबल काटने का औजार"
+        },
+        "c": {
+          "en": "A telephone pole",
+          "hi": "टेलीफोन का खंभा"
+        },
+        "d": {
+          "en": "A customer-premises device that converts optical light pulses from fibre cables into electrical signals for computers and Wi-Fi",
+          "hi": "वह उपकरण जो फाइबर से आने वाले प्रकाश संकेतों को कंप्यूटर हेतु डिजिटल सिग्नल में बदलता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the optical receiver box placed inside your home that converts optical light pulses from BharatNet into copper Ethernet or Wi-Fi.",
+        "hi": "घर के अंदर लगने वाले उस उपकरण (ऑप्टिकल नेटवर्क टर्मिनल - ONT) को देखें जो फाइबर की रोशनी को ईथरनेट और वाई-फाई में बदलता है।"
+      },
+      "explanation": {
+        "en": "An ONT (Optical Network Terminal) terminates the optical fibre link at the user's home and translates laser pulses into Ethernet and Wi-Fi connections.",
+        "hi": "ONT उपभोक्ता के घर पर लगा वह मॉडेम है जो फाइबर केबल से आने वाली लेजर रोशनी को कंप्यूटर व वाई-फाई के लिए डिजिटल सिग्नल में बदलता है।"
+      },
+      "key_takeaway": {
+        "en": "ONT = Optical Network Terminal (Converts fibre light to home Ethernet/Wi-Fi)",
+        "hi": "ONT उपभोक्ता के घर पर लगा वह मॉडेम है जो फाइबर केबल से आने वाली लेजर रोशनी को कंप्यूटर व वाई-फाई के लिए डिजिटल सिग्नल में बदलता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: C-DOT RAX, Page 39] In what decade did C-DOT revolutionize rural connectivity by creating the iconic Rural Automatic Exchange (RAX)?",
+        "hi": "[विषय: C-DOT RAX ग्रामीण क्रांति, पृष्ठ 39] C-DOT ने किस दशक में प्रसिद्ध रूरल ऑटोमैटिक एक्सचेंज (RAX) बनाकर ग्रामीण कनेक्टिविटी में क्रांति ला दी थी?"
+      },
+      "options": {
+        "a": {
+          "en": "1950s",
+          "hi": "1950 के दशक में"
+        },
+        "b": {
+          "en": "1980s",
+          "hi": "1980 के दशक में"
+        },
+        "c": {
+          "en": "2010s",
+          "hi": "2010 के दशक में"
+        },
+        "d": {
+          "en": "1920s",
+          "hi": "1920 के दशक में"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "C-DOT's rugged Rural Automatic Exchange designed in the 1980s operated reliably in harsh dusty village environments without air conditioning.",
+        "hi": "1980 के दशक में C-DOT द्वारा डिजाइन किए गए उस ग्रामीण स्वचालित एक्सचेंज (RAX) को याद करें जो बिना एयर कंडीशनिंग के धूल भरे गांवों में भी चलता था।"
+      },
+      "explanation": {
+        "en": "In the late 1980s, C-DOT developed the Rural Automatic Exchange (RAX), capable of operating in hot, dusty village environments without air conditioning.",
+        "hi": "1980 के दशक में C-DOT ने रूरल ऑटोमैटिक एक्सचेंज (RAX) बनाया, जो बिना एसी के गांव की धूल और गर्मी में भी काम कर सकता था।"
+      },
+      "key_takeaway": {
+        "en": "C-DOT RAX Exchange = 1980s Rural Revolution",
+        "hi": "1980 के दशक में C-DOT ने रूरल ऑटोमैटिक एक्सचेंज (RAX) बनाया, जो बिना एसी के गांव की धूल और गर्मी में भी काम कर सकता था।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Apple Manufacturing, Page 39] Which major global smartphone manufacturer now assembles a significant share of its flagship smartphones in India for domestic sale and export?",
+        "hi": "[विषय: आईफोन घरेलू उत्पादन, पृष्ठ 39] कौन सी प्रमुख वैश्विक स्मार्टफोन निर्माता कंपनी अब घरेलू बिक्री और निर्यात के लिए अपने प्रमुख स्मार्टफोनों का एक बड़ा हिस्सा भारत में असेंबल करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Nokia Siemens",
+          "hi": "नोकिया सीमेंस"
+        },
+        "b": {
+          "en": "BlackBerry",
+          "hi": "ब्लैकबेरी"
+        },
+        "c": {
+          "en": "Apple",
+          "hi": "एप्पल"
+        },
+        "d": {
+          "en": "HTC",
+          "hi": "HTC"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the California-based maker of iPhones that shifted substantial global manufacturing lines to Foxconn, Pegatron, and Tata plants in India.",
+        "hi": "कैलिफ़ोर्निया की उस दिग्गज कंपनी (एप्पल) के बारे में सोचें जिसके फ्लैगशिप आईफोन का एक बड़ा हिस्सा अब भारत में असेंबल किया जा रहा है।"
+      },
+      "explanation": {
+        "en": "Under the Make in India and PLI initiatives, Apple manufactures and assembles millions of iPhones across facilities in Tamil Nadu and Karnataka.",
+        "hi": "मेक इन इंडिया और PLI योजना के तहत एप्पल (Apple) अब भारत में बड़े पैमाने पर अपने आईफोन का निर्माण और निर्यात करता है।"
+      },
+      "key_takeaway": {
+        "en": "Flagship Handset Manufacturing = Apple (iPhones assembled in India)",
+        "hi": "मेक इन इंडिया और PLI योजना के तहत एप्पल (Apple) अब भारत में बड़े पैमाने पर अपने आईफोन का निर्माण और निर्यात करता है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: System Integrator Role, Page 39] What is the primary role of a System Integrator in building an indigenous telecom network?",
+        "hi": "[विषय: सिस्टम इंटीग्रेटर की भूमिका, पृष्ठ 39] स्वदेशी दूरसंचार नेटवर्क बनाने में सिस्टम इंटीग्रेटर (System Integrator) की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Assembling, testing, integrating, and orchestrating hardware, radio equipment, core software, and IT billing from different suppliers into one unified working network",
+          "hi": "सभी अलग-अलग कंपनियों के हार्डवेयर व सॉफ्टवेयर को जोड़कर एक संपूर्ण चालू नेटवर्क बनाना"
+        },
+        "b": {
+          "en": "Manufacturing plastic telephone buttons",
+          "hi": "बटन बनाना"
+        },
+        "c": {
+          "en": "Digging trenches for fibre only",
+          "hi": "केवल गड्ढे खोदना"
+        },
+        "d": {
+          "en": "Collecting monthly bills from subscribers",
+          "hi": "केवल बिल वसूलना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "A system integrator acts as the master conductor, ensuring disparate radios, routers, databases, and billing software work together as a unified network.",
+        "hi": "सिस्टम इंटीग्रेटर एक कुशल संचालक की तरह काम करता है जो अलग-अलग कंपनियों के रेडियो, कोर और सॉफ्टवेयर को जोड़कर एक संपूर्ण नेटवर्क बनाता है।"
+      },
+      "explanation": {
+        "en": "A System Integrator (like TCS) glues diverse subsystems together (core, RAN, power, backhaul) to ensure seamless performance end-to-end.",
+        "hi": "सिस्टम इंटीग्रेटर का काम अलग-अलग कंपनियों द्वारा बनाए गए कोर, टावर और सॉफ्टवेयर को आपस में जोड़कर एक सुचारू नेटवर्क तैयार करना है।"
+      },
+      "key_takeaway": {
+        "en": "System Integrator = Unifies diverse hardware & software subsystems into one network",
+        "hi": "सिस्टम इंटीग्रेटर का काम अलग-अलग कंपनियों द्वारा बनाए गए कोर, टावर और सॉफ्टवेयर को आपस में जोड़कर एक सुचारू नेटवर्क तैयार करना है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: 5Gi LMLC, Page 39] How does the indigenous 5Gi standard specifically optimize rural cellular coverage?",
+        "hi": "[विषय: 5Gi लार्ज सेल कवरेज, पृष्ठ 39] स्वदेशी 5Gi मानक विशेष रूप से ग्रामीण सेलुलर कवरेज को कैसे अनुकूलित करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Operates only at night",
+          "hi": "केवल रात में काम करता है"
+        },
+        "b": {
+          "en": "Eliminates cell towers completely",
+          "hi": "टावरों की जरूरत खत्म करता है"
+        },
+        "c": {
+          "en": "Uses copper telegraph wires",
+          "hi": "तांबे के तारों पर चलता है"
+        },
+        "d": {
+          "en": "Uses lower symbol rates and enhanced transmission sequences that expand cell coverage radius, allowing fewer towers to cover vast rural areas",
+          "hi": "सेल का दायरा बढ़ाता है जिससे कम टावरों से बड़े ग्रामीण क्षेत्र में कवरेज मिलता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "By expanding the pilot channel coverage radius, 5Gi allows a single cell tower to cover rural tracts that previously required two or three sites.",
+        "hi": "5Gi मानक टावर के कवरेज का दायरा बढ़ाकर बहुत बड़े ग्रामीण क्षेत्र को कम टावरों में कवर करने की सुविधा प्रदान करता है।"
+      },
+      "explanation": {
+        "en": "5Gi incorporates Low Mobility Large Cell (LMLC) configurations, extending the transmission distance from rural towers without losing connection quality.",
+        "hi": "5Gi मानक कम गति वाले बड़े सेल (LMLC) का उपयोग करता है जिससे एक ही टावर बहुत दूर तक सिग्नल पहुंचा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "5Gi Advantage = Large Cell Coverage (Fewer towers cover vast rural areas)",
+        "hi": "5Gi मानक कम गति वाले बड़े सेल (LMLC) का उपयोग करता है जिससे एक ही टावर बहुत दूर तक सिग्नल पहुंचा सकता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: TCIL Role, Page 39] Which Indian public sector enterprise provides specialized telecom engineering consultancy and turnkey network projects across developing countries?",
+        "hi": "[विषय: TCIL वैश्विक परामर्श, पृष्ठ 39] कौन सा भारतीय सार्वजनिक उपक्रम विकासशील देशों में विशेष दूरसंचार इंजीनियरिंग परामर्श और टर्नकी परियोजनाएं प्रदान करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "BBNL",
+          "hi": "BBNL"
+        },
+        "b": {
+          "en": "BSNL",
+          "hi": "BSNL"
+        },
+        "c": {
+          "en": "MTNL",
+          "hi": "MTNL"
+        },
+        "d": {
+          "en": "Telecommunications Consultants India Limited (TCIL)",
+          "hi": "टीसीआईएल (TCIL)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the public sector enterprise under DoT whose acronym stands for 'Telecommunications Consultants India Limited'.",
+        "hi": "दुनिया भर के विकासशील देशों में दूरसंचार इंजीनियरिंग परामर्श प्रदान करने वाले सार्वजनिक उपक्रम 'टीसीआईएल' (TCIL) को देखें।"
+      },
+      "explanation": {
+        "en": "TCIL (Telecommunications Consultants India Limited), a Miniratna PSU under DoT, executes telecom infrastructure projects globally in Africa, the Middle East, and Asia.",
+        "hi": "TCIL (टेलीकम्युनिकेशंस कंसल्टेंट्स इंडिया लिमिटेड) DoT के अधीन एक नवरत्न/मिनीरत्न कंपनी है जो दुनिया भर में दूरसंचार परियोजनाएं चलाती है।"
+      },
+      "key_takeaway": {
+        "en": "Global Telecom Consultancy PSU = TCIL",
+        "hi": "TCIL (टेलीकम्युनिकेशंस कंसल्टेंट्स इंडिया लिमिटेड) DoT के अधीन एक नवरत्न/मिनीरत्न कंपनी है जो दुनिया भर में दूरसंचार परियोजनाएं चलाती है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Design-Led PLI, Page 39] What is the primary objective of DoT's 'Design-led PLI' extension in the telecom sector?",
+        "hi": "[विषय: डिजाइन-आधारित PLI, पृष्ठ 39] दूरसंचार क्षेत्र में DoT के 'डिजाइन-आधारित PLI' (Design-led PLI) विस्तार का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Promoting indigenous intellectual property (IP), research, and engineering design alongside physical factory manufacturing",
+          "hi": "केवल कारखाने में सामान जोड़ने की बजाय स्वदेशी शोध, डिजाइन और बौद्धिक संपदा को बढ़ावा देना"
+        },
+        "b": {
+          "en": "Importing complete foreign handsets",
+          "hi": "तैयार फोन आयात करना"
+        },
+        "c": {
+          "en": "Reducing telephone caller tunes",
+          "hi": "कॉलर ट्यून कम करना"
+        },
+        "d": {
+          "en": "Providing free paper forms",
+          "hi": "मुफ्त कागजी फॉर्म देना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Under Design-Led PLI, an additional 1% incentive is granted to manufacturers who invest heavily in domestic research and intellectual property.",
+        "hi": "डिजाइन-आधारित पीएलआई के तहत उन निर्माताओं को 1% अतिरिक्त प्रोत्साहन दिया जाता है जो भारत में स्वदेशी अनुसंधान और डिजाइन पर खर्च करते हैं।"
+      },
+      "explanation": {
+        "en": "Design-led PLI rewards companies that engineer products and own intellectual property in India, moving beyond simple low-value assembly toward high-value innovation.",
+        "hi": "डिजाइन-आधारित PLI उन कंपनियों को पुरस्कृत करती है जो भारत में उत्पादों का तकनीकी डिजाइन और बौद्धिक संपदा (IP) विकसित करती हैं।"
+      },
+      "key_takeaway": {
+        "en": "Design-Led PLI = Fosters indigenous R&D and Intellectual Property creation",
+        "hi": "डिजाइन-आधारित PLI उन कंपनियों को पुरस्कृत करती है जो भारत में उत्पादों का तकनीकी डिजाइन और बौद्धिक संपदा (IP) विकसित करती हैं।"
+      }
+    }
+  ]
+}

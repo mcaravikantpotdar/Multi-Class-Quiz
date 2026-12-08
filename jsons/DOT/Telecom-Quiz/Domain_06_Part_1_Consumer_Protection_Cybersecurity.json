@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 6,
+    "domain_number": 6,
+    "part": 1,
+    "chapter_title": "Consumer Protection and Cybersecurity",
+    "domain_title": "Consumer Protection and Cybersecurity",
+    "chapter_title_hindi": "उपभोक्ता संरक्षण और साइबर सुरक्षा",
+    "domain_title_hindi": "उपभोक्ता संरक्षण और साइबर सुरक्षा",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 6 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Helpline 1930, Page 28] What is the dedicated national cybercrime helpline number to immediately report financial fraud in India?",
+        "hi": "[विषय: 1930 साइबर हेल्पलाइन, पृष्ठ 28] भारत में ऑनलाइन वित्तीय धोखाधड़ी की तुरंत रिपोर्ट करने के लिए समर्पित राष्ट्रीय साइबर अपराध हेल्पलाइन नंबर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "112",
+          "hi": "112"
+        },
+        "b": {
+          "en": "1909",
+          "hi": "1909"
+        },
+        "c": {
+          "en": "1900",
+          "hi": "1900"
+        },
+        "d": {
+          "en": "1930",
+          "hi": "1930"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Remember the dedicated 4-digit national helpline operating 24/7 under MHA's I4C to freeze stolen funds within the critical golden hour.",
+        "hi": "ऑनलाइन वित्तीय धोखाधड़ी के तुरंत बाद गोल्डन ऑवर में पैसे रोकने के लिए गृह मंत्रालय के 4-अंकीय राष्ट्रीय हेल्पलाइन नंबर (1930) को याद करें।"
+      },
+      "explanation": {
+        "en": "National Cybercrime Helpline 1930 (earlier 155260), operated under I4C (MHA), enables citizens to quickly freeze defrauded funds.",
+        "hi": "ऑनलाइन वित्तीय धोखाधड़ी होने पर तुरंत 1930 पर कॉल करके ठगे गए पैसों को फ्रीज कराया जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Financial Cyber Fraud Helpline = 1930 (I4C, MHA)",
+        "hi": "ऑनलाइन वित्तीय धोखाधड़ी होने पर तुरंत 1930 पर कॉल करके ठगे गए पैसों को फ्रीज कराया जा सकता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Chakshu Portal, Page 28] Which facility on DoT's Sanchar Saathi portal allows citizens to report suspected fraudulent calls or SMS within 30 days?",
+        "hi": "[विषय: चक्षु धोखाधड़ी रिपोर्टिंग, पृष्ठ 28] दूरसंचार विभाग (DoT) के संचार साथी पोर्टल पर कौन सी सुविधा नागरिकों को 30 दिनों के भीतर संदिग्ध धोखाधड़ी कॉल या SMS की रिपोर्ट करने देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Tarang Sanchar",
+          "hi": "Tarang Sanchar"
+        },
+        "b": {
+          "en": "TAFCOP",
+          "hi": "TAFCOP"
+        },
+        "c": {
+          "en": "CEIR",
+          "hi": "CEIR"
+        },
+        "d": {
+          "en": "Chakshu",
+          "hi": "चक्षु"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Derived from the Sanskrit word for 'eye', this Sanchar Saathi facility allows citizens to report suspected scam calls and spam messages within 30 days.",
+        "hi": "संस्कृत में 'नेत्र' या 'दृष्टि' के अर्थ वाले इस पोर्टल (चक्षु) को याद करें, जहाँ 30 दिनों के भीतर संदिग्ध फ्रॉड कॉल या मैसेज की सूचना दी जा सकती है।"
+      },
+      "explanation": {
+        "en": "Chakshu on Sanchar Saathi allows citizens to report suspected fraud communications (lottery, fake job offers, digital arrest threats) within 30 days of receiving them.",
+        "hi": "संचार साथी का चक्षु (Chakshu) पोर्टल संदिग्ध धोखाधड़ी कॉल या संदेश आने के 30 दिनों के भीतर शिकायत दर्ज करने की सुविधा देता है।"
+      },
+      "key_takeaway": {
+        "en": "Report Suspected Fraud within 30 Days = Chakshu (Sanchar Saathi)",
+        "hi": "संचार साथी का चक्षु (Chakshu) पोर्टल संदिग्ध धोखाधड़ी कॉल या संदेश आने के 30 दिनों के भीतर शिकायत दर्ज करने की सुविधा देता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: TAFCOP Portal, Page 28] Which facility on Sanchar Saathi helps a citizen find out how many active mobile connections are registered in their name?",
+        "hi": "[विषय: टाफकॉप (TAFCOP) सुविधा, पृष्ठ 28] संचार साथी की कौन सी सुविधा नागरिक को यह पता लगाने में मदद करती है कि उसके नाम पर कितने मोबाइल कनेक्शन सक्रिय हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Chakshu",
+          "hi": "Chakshu"
+        },
+        "b": {
+          "en": "CEIR",
+          "hi": "CEIR"
+        },
+        "c": {
+          "en": "TAFCOP",
+          "hi": "TAFCOP"
+        },
+        "d": {
+          "en": "KYM",
+          "hi": "KYM"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the citizen service whose acronym stands for 'Telecom Analytics for Fraud management and Consumer Protection'.",
+        "hi": "संचार साथी पर आपके नाम पर पंजीकृत सभी मोबाइल नंबरों की जांच करने वाली सुविधा 'टाफकॉप' (TAFCOP) को याद करें।"
+      },
+      "explanation": {
+        "en": "TAFCOP (Telecom Analytics for Fraud management and Consumer Protection) allows citizens to check all mobile connections issued against their identity document.",
+        "hi": "TAFCOP पोर्टल पर जाकर नागरिक अपने आधार या आईडी पर जारी सभी चालू मोबाइल सिमों की सूची देख सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Check SIMs in Your Name = TAFCOP (Sanchar Saathi)",
+        "hi": "TAFCOP पोर्टल पर जाकर नागरिक अपने आधार या आईडी पर जारी सभी चालू मोबाइल सिमों की सूची देख सकते हैं।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: SIM Limits, Page 28] What is the maximum number of mobile connections an individual subscriber can legally hold across all operators in most of India?",
+        "hi": "[विषय: सिम कार्ड सीमाएं, पृष्ठ 28] भारत के अधिकांश हिस्सों में एक व्यक्तिगत उपभोक्ता सभी ऑपरेटरों को मिलाकर कानूनी रूप से अधिकतम कितने मोबाइल कनेक्शन रख सकता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Unlimited connections",
+          "hi": "असीमित कनेक्शन"
+        },
+        "b": {
+          "en": "Up to 2 connections",
+          "hi": "केवल 2 कनेक्शन"
+        },
+        "c": {
+          "en": "Up to 9 connections (6 in J&K, Assam, and North East)",
+          "hi": "अधिकतम 9 कनेक्शन (जम्मू-कश्मीर, असम और पूर्वोत्तर में 6)"
+        },
+        "d": {
+          "en": "Up to 20 connections",
+          "hi": "20 कनेक्शन"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Remember the general ceiling of 9 mobile connections per individual across India, which is reduced to 6 in sensitive border and northeastern regions.",
+        "hi": "पूरे भारत में एक व्यक्ति के नाम पर अधिकतम 9 सिम की सामान्य सीमा और जम्मू-कश्मीर व पूर्वोत्तर राज्यों में 6 सिम की विशेष सीमा को याद रखें।"
+      },
+      "explanation": {
+        "en": "Under DoT regulations, an individual can hold a maximum of 9 mobile connections across all operators (capped at 6 for J&K, Assam, and North East LSAs).",
+        "hi": "DoT के नियमों के अनुसार एक नागरिक अधिकतम 9 सिम रख सकता है (जम्मू-कश्मीर, असम और पूर्वोत्तर राज्यों में अधिकतम 6)।"
+      },
+      "key_takeaway": {
+        "en": "SIM Limits = Max 9 overall (Max 6 in J&K, Assam, NE)",
+        "hi": "DoT के नियमों के अनुसार एक नागरिक अधिकतम 9 सिम रख सकता है (जम्मू-कश्मीर, असम और पूर्वोत्तर राज्यों में अधिकतम 6)।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Digital Arrest Scam, Page 28] What is the truth regarding 'Digital Arrest' claims made by callers posing as police or CBI over video calls?",
+        "hi": "[विषय: डिजिटल अरेस्ट घोटाला, पृष्ठ 28] वीडियो कॉल पर खुद को पुलिस या CBI बताकर 'डिजिटल अरेस्ट' (Digital Arrest) करने का दावा करने वालों की क्या सच्चाई है?"
+      },
+      "options": {
+        "a": {
+          "en": "It is conducted only on Sundays",
+          "hi": "यह केवल रविवार को होता है"
+        },
+        "b": {
+          "en": "It is a legal procedure under the IT Act",
+          "hi": "यह आईटी एक्ट का कानूनी नियम है"
+        },
+        "c": {
+          "en": "Digital arrest has zero legal recognition in Indian law and is ALWAYS a 100% fraudulent scam",
+          "hi": "भारतीय कानून में डिजिटल अरेस्ट का कोई प्रावधान नहीं है और यह पूरी तरह फर्जी धोखाधड़ी है"
+        },
+        "d": {
+          "en": "It requires paying a digital bail fee on UPI",
+          "hi": "इसके लिए यूपीआई पर जमानत देनी होती है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Keep in mind that Indian law enforcement, CBI, and courts NEVER conduct arrests, formal trials, or demand security deposits over video calls.",
+        "hi": "यह बात हमेशा याद रखें कि कोई भी पुलिस या सरकारी एजेंसी वीडियो कॉल पर किसी को गिरफ्तार नहीं करती; डिजिटल अरेस्ट पूरी तरह से एक फर्जी घोटाला है।"
+      },
+      "explanation": {
+        "en": "There is NO concept of 'digital arrest' in Indian law. Police, CBI, ED, and customs never conduct arrests or demand money over Skype or WhatsApp video calls.",
+        "hi": "भारतीय कानून में 'डिजिटल अरेस्ट' जैसी कोई चीज नहीं है; यह साइबर अपराधियों का पूरी तरह नकली घोटाला है।"
+      },
+      "key_takeaway": {
+        "en": "Digital Arrest = 100% FAKE SCAM (Zero legal validity)",
+        "hi": "भारतीय कानून में 'डिजिटल अरेस्ट' जैसी कोई चीज नहीं है; यह साइबर अपराधियों का पूरी तरह नकली घोटाला है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Spoofed Call Helplines, Page 28] What toll-free numbers are provided to report incoming international calls maliciously displaying an Indian (+91) caller ID?",
+        "hi": "[विषय: स्पूफ़ कॉल रिपोर्टिंग, पृष्ठ 28] भारतीय (+91) कॉलर आईडी दिखाकर आने वाली अंतरराष्ट्रीय धोखाधड़ी कॉल की रिपोर्ट करने के लिए कौन से नंबर दिए गए हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "112 or 1098",
+          "hi": "112 or 1098"
+        },
+        "b": {
+          "en": "100 or 101",
+          "hi": "100 or 101"
+        },
+        "c": {
+          "en": "1909 or 1900",
+          "hi": "1909 or 1900"
+        },
+        "d": {
+          "en": "1963 or 1800-110-420",
+          "hi": "1963 या 1800-110-420"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for DoT's 4-digit helpline starting with '196' specifically set up to track international calls displaying fake Indian caller IDs.",
+        "hi": "विदेश से आने वाली कॉल पर +91 नंबर दिखने की शिकायत करने के लिए DoT के 4-अंकीय हेल्पलाइन नंबर (1963) को याद करें।"
+      },
+      "explanation": {
+        "en": "DoT has provided short code 1963 and toll-free number 1800-110-420 to report spoofed international calls displaying local +91 numbers.",
+        "hi": "विदेश से आने वाली कॉल पर +91 दिखने (स्पूफिंग) की शिकायत के लिए 1963 और 1800-110-420 नंबर जारी किए गए हैं।"
+      },
+      "key_takeaway": {
+        "en": "Report Spoofed +91 Calls = 1963 or 1800-110-420",
+        "hi": "विदेश से आने वाली कॉल पर +91 दिखने (स्पूफिंग) की शिकायत के लिए 1963 और 1800-110-420 नंबर जारी किए गए हैं।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: DND Helpline, Page 28] To which number should an SMS be sent to register or modify preferences for Do Not Disturb (DND)?",
+        "hi": "[विषय: DND हेल्पलाइन (1909), पृष्ठ 28] डू नॉट डिस्टर्ब (DND) पंजीकरण या प्राथमिकताओं में बदलाव के लिए किस नंबर पर SMS भेजा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "1909",
+          "hi": "1909"
+        },
+        "b": {
+          "en": "1900",
+          "hi": "1900"
+        },
+        "c": {
+          "en": "1930",
+          "hi": "1930"
+        },
+        "d": {
+          "en": "14422",
+          "hi": "14422"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Recall the historic short code 1909 managed by TRAI for registering telemarketing preferences and lodging unsolicited spam complaints.",
+        "hi": "अवांछित प्रचार कॉल और एसएमएस को रोकने (DND) तथा शिकायत दर्ज करने के लिए TRAI के 1909 नंबर को याद करें।"
+      },
+      "explanation": {
+        "en": "Subscribers can register for DND (National Consumer Preference Register) by sending an SMS or calling 1909.",
+        "hi": "अवांछित विज्ञापनों और कॉल को रोकने के लिए 1909 पर SMS या कॉल करके DND सेवा सक्रिय की जाती है।"
+      },
+      "key_takeaway": {
+        "en": "DND Registration Number = 1909",
+        "hi": "अवांछित विज्ञापनों और कॉल को रोकने के लिए 1909 पर SMS या कॉल करके DND सेवा सक्रिय की जाती है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: 140 Series, Page 28] Which dedicated number series must registered telemarketers strictly use in India for commercial promotional calls?",
+        "hi": "[विषय: 140 नंबर सीरीज, पृष्ठ 28] पंजीकृत टेलीमार्केटरों को भारत में प्रचार कॉलों के लिए अनिवार्य रूप से किस नंबर श्रृंखला का उपयोग करना होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "190 series",
+          "hi": "190 श्रृंखला"
+        },
+        "b": {
+          "en": "140 series",
+          "hi": "140 नंबर श्रृंखला"
+        },
+        "c": {
+          "en": "112 series",
+          "hi": "112 श्रृंखला"
+        },
+        "d": {
+          "en": "100 series",
+          "hi": "100 श्रृंखला"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "By regulatory mandate, commercial telemarketers must originate all promotional sales calls from a dedicated 3-digit prefix series.",
+        "hi": "नियामक नियमों के अनुसार, सभी पंजीकृत टेलीमार्केटर्स को केवल 140 से शुरू होने वाली विशेष नंबर सीरीज से ही प्रचार कॉल करने की अनुमति है।"
+      },
+      "explanation": {
+        "en": "TRAI regulations mandate that all commercial promotional voice calls must originate from the 140 number series.",
+        "hi": "पंजीकृत कंपनियों द्वारा प्रचार (मार्केटिंग) कॉल केवल 140 से शुरू होने वाली नंबर श्रृंखला से ही की जा सकती हैं।"
+      },
+      "key_takeaway": {
+        "en": "Promotional Calls Series = 140 Series",
+        "hi": "पंजीकृत कंपनियों द्वारा प्रचार (मार्केटिंग) कॉल केवल 140 से शुरू होने वाली नंबर श्रृंखला से ही की जा सकती हैं।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: SMS Header Suffixes, Page 28] Under TRAI rules, what does the suffix letter '-T' at the end of a commercial SMS header signify?",
+        "hi": "[विषय: एसएमएस हेडर प्रत्यय, पृष्ठ 28] TRAI के नियमों के तहत कमर्शियल SMS हेडर के अंत में आने वाला '-T' प्रत्यय क्या दर्शाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Telemarketing promotion",
+          "hi": "प्रचार संदेश"
+        },
+        "b": {
+          "en": "Transactional message (e.g. bank OTP, debit alert)",
+          "hi": "लेन-देन (Transactional) संदेश जैसे बैंक अलर्ट"
+        },
+        "c": {
+          "en": "Trial version",
+          "hi": "ट्रायल संदेश"
+        },
+        "d": {
+          "en": "Temporary error",
+          "hi": "अस्थायी त्रुटि"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Commercial SMS headers end in a specific category letter: -P for Promotional, -T for Transactional, -S for Service, and -G for Government.",
+        "hi": "एसएमएस हेडर के अंतिम अक्षर को पहचानें: -P प्रचार के लिए, -T बैंक लेनदेन के लिए, -S सेवा संदेशों के लिए और -G सरकारी सूचनाओं के लिए होता है।"
+      },
+      "explanation": {
+        "en": "Commercial SMS headers end with distinct category letters: -P for Promotional, -S for Service, -T for Transactional (bank alerts/OTPs), and -G for Government.",
+        "hi": "SMS हेडर के अंत में: -T = लेन-देन (Transactional), -P = प्रचार, -S = सेवा और -G = सरकारी संदेश होता है।"
+      },
+      "key_takeaway": {
+        "en": "SMS Header Suffixes = -T Transactional | -P Promotional | -S Service | -G Govt",
+        "hi": "SMS हेडर के अंत में: -T = लेन-देन (Transactional), -P = प्रचार, -S = सेवा और -G = सरकारी संदेश होता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: SIM Swap Porting Freeze, Page 28] What is the mandatory cooling-off period during which mobile number porting (MNP) is strictly prohibited following a SIM swap/replacement?",
+        "hi": "[विषय: सिम स्वैप पोर्टिंग रोक, पृष्ठ 28] सिम बदलने (SIM Swap) के बाद मोबाइल नंबर पोर्टिंग (MNP) पर कितने दिनों का अनिवार्य कूलिंग-ऑफ प्रतिबंध लागू रहता है?"
+      },
+      "options": {
+        "a": {
+          "en": "30 days",
+          "hi": "30 दिन"
+        },
+        "b": {
+          "en": "7 days",
+          "hi": "7 दिन"
+        },
+        "c": {
+          "en": "90 days",
+          "hi": "90 दिन"
+        },
+        "d": {
+          "en": "24 hours",
+          "hi": "24 घंटे"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "To defeat fraudsters who swap a stolen SIM and immediately port it away to another carrier, TRAI imposed a strict 7-day cooling-off freeze.",
+        "hi": "सिम स्वैप धोखाधड़ी को रोकने के लिए नया सिम जारी होने के बाद किसी दूसरे ऑपरेटर में नंबर पोर्ट करने पर 7 दिनों का कड़ा प्रतिबंध रहता है।"
+      },
+      "explanation": {
+        "en": "To prevent fraudsters from stealing a SIM and immediately porting it away, TRAI mandates a strict 7-day porting freeze following any SIM swap.",
+        "hi": "सिम स्वैप धोखाधड़ी रोकने के लिए सिम बदलने के बाद 7 दिनों तक नंबर को किसी दूसरी कंपनी में पोर्ट नहीं किया जा सकता।"
+      },
+      "key_takeaway": {
+        "en": "No Porting After SIM Swap = 7 Days Freeze",
+        "hi": "सिम स्वैप धोखाधड़ी रोकने के लिए सिम बदलने के बाद 7 दिनों तक नंबर को किसी दूसरी कंपनी में पोर्ट नहीं किया जा सकता।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Number Quarantine, Page 28] For how many days must a permanently disconnected mobile number be kept in quarantine before it can be re-allocated to a new customer?",
+        "hi": "[विषय: नंबर क्वारंटाइन अवधि, पृष्ठ 28] स्थायी रूप से कटे हुए मोबाइल नंबर को किसी नए ग्राहक को देने से पहले कम से कम कितने दिनों तक रोके (क्वारंटाइन) रखा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "At least 90 days",
+          "hi": "कम से कम 90 दिन"
+        },
+        "b": {
+          "en": "At least 7 days",
+          "hi": "कम से कम 7 दिन"
+        },
+        "c": {
+          "en": "At least 365 days",
+          "hi": "कम से कम 365 दिन"
+        },
+        "d": {
+          "en": "Immediately on the next day",
+          "hi": "अगले ही दिन"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "A permanently surrendered or disconnected mobile number must undergo a mandatory 3-month quarantine before being recycled to a new customer.",
+        "hi": "सुरक्षा कारणों से, किसी स्थायी रूप से बंद नंबर को किसी नए ग्राहक को जारी करने से पहले कम से कम 90 दिनों (3 महीने) का कूलिंग पीरियड जरूरी है।"
+      },
+      "explanation": {
+        "en": "DoT mandates that disconnected mobile numbers must undergo a quarantine period of at least 90 days before reassignment to prevent identity confusion.",
+        "hi": "पुराना बंद नंबर कम से कम 90 दिनों के बाद ही किसी नए ग्राहक को आवंटित किया जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Disconnected Number Reissue = After at least 90 days",
+        "hi": "पुराना बंद नंबर कम से कम 90 दिनों के बाद ही किसी नए ग्राहक को आवंटित किया जा सकता है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Section 66C, Page 28] Which section of the Information Technology Act, 2000 prescribes criminal punishment for identity theft, such as fraudulent use of electronic signatures or passwords?",
+        "hi": "[विषय: धारा 66C (पहचान चोरी), पृष्ठ 28] सूचना प्रौद्योगिकी अधिनियम, 2000 की कौन सी धारा पहचान की चोरी (जैसे पासवर्ड का धोखाधड़ी से उपयोग) के लिए दंड निर्धारित करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Section 43A",
+          "hi": "धारा 43A"
+        },
+        "b": {
+          "en": "Section 66A",
+          "hi": "धारा 66A"
+        },
+        "c": {
+          "en": "Section 66C",
+          "hi": "धारा 66C"
+        },
+        "d": {
+          "en": "Section 124A",
+          "hi": "धारा 124A"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the specific sub-section of Section 66 of the Information Technology Act, 2000 that punishes digital identity theft and credential compromise.",
+        "hi": "सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 66 के उस विशिष्ट उप-भाग (66C) को देखें जो पहचान की चोरी और पासवर्ड चोरी के लिए दंड का प्रावधान करता है।"
+      },
+      "explanation": {
+        "en": "Section 66C of the IT Act penalizes identity theft (fraudulent use of electronic signature, password, or unique identification).",
+        "hi": "आईटी एक्ट की धारा 66C पहचान की चोरी (पासवर्ड या डिजिटल हस्ताक्षर के अनधिकृत उपयोग) पर सजा देती है।"
+      },
+      "key_takeaway": {
+        "en": "Identity Theft Punishment = Section 66C of IT Act, 2000",
+        "hi": "आईटी एक्ट की धारा 66C पहचान की चोरी (पासवर्ड या डिजिटल हस्ताक्षर के अनधिकृत उपयोग) पर सजा देती है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: Section 66D, Page 28] Which section of the Information Technology Act, 2000 punishes cheating by personation using a computer resource or fake online profile?",
+        "hi": "[विषय: धारा 66D (प्रतिरूपण ठगी), पृष्ठ 28] कंप्यूटर या फर्जी ऑनलाइन प्रोफाइल बनाकर रूप धारण कर धोखाधड़ी करने पर आईटी एक्ट की कौन सी धारा के तहत सजा होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Section 66D",
+          "hi": "धारा 66D"
+        },
+        "b": {
+          "en": "Section 66C",
+          "hi": "धारा 66C"
+        },
+        "c": {
+          "en": "Section 66E",
+          "hi": "धारा 66E"
+        },
+        "d": {
+          "en": "Section 69",
+          "hi": "धारा 69"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the subsequent section of the IT Act (66D) that explicitly penalizes cheating by personation using a computer resource or fake profile.",
+        "hi": "आईटी एक्ट की धारा 66D को याद करें जो कंप्यूटर का उपयोग करके किसी अन्य व्यक्ति का रूप धारण कर धोखाधड़ी करने (चीटिंग बाय पर्सोनेशन) पर सजा देती है।"
+      },
+      "explanation": {
+        "en": "Section 66D punishes cheating by personation using a computer resource with imprisonment up to 3 years and a fine.",
+        "hi": "धारा 66D कंप्यूटर के जरिए किसी अन्य व्यक्ति का रूप धारण कर ठगी करने पर 3 साल तक की जेल का प्रावधान करती है।"
+      },
+      "key_takeaway": {
+        "en": "Cheating by Personation = Section 66D of IT Act",
+        "hi": "धारा 66D कंप्यूटर के जरिए किसी अन्य व्यक्ति का रूप धारण कर ठगी करने पर 3 साल तक की जेल का प्रावधान करती है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Data Principal, Page 28] Under the Digital Personal Data Protection (DPDP) Act, 2023, what is the individual whose personal data is collected called?",
+        "hi": "[विषय: डेटा प्रिंसिपल (नागरिक), पृष्ठ 28] डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम, 2023 के तहत जिस व्यक्ति का व्यक्तिगत डेटा एकत्र किया जाता है, उसे क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Data Fiduciary",
+          "hi": "डेटा फिड्यूशरी"
+        },
+        "b": {
+          "en": "Data Principal",
+          "hi": "डेटा प्रिंसिपल"
+        },
+        "c": {
+          "en": "Data Processor",
+          "hi": "डेटा प्रोसेसर"
+        },
+        "d": {
+          "en": "Data Auditor",
+          "hi": "डेटा ऑडिटर"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Under India's Digital Personal Data Protection Act, 2023, the citizen whose personal data is being processed is termed the 'Principal'.",
+        "hi": "डीपीडीपी अधिनियम, 2023 के तहत जिस जीवित व्यक्ति का डेटा एकत्र और संसाधित किया जाता है, उसे 'डेटा प्रिंसिपल' कहा जाता है।"
+      },
+      "explanation": {
+        "en": "Under the DPDP Act 2023, the citizen whose personal data is collected is the 'Data Principal', while the entity determining purpose of processing is the 'Data Fiduciary'.",
+        "hi": "DPDP एक्ट 2023 के तहत नागरिक, जिसका डेटा लिया जाता है, उसे 'डेटा प्रिंसिपल' (Data Principal) कहा जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Individual whose data is collected = Data Principal (DPDP Act)",
+        "hi": "DPDP एक्ट 2023 के तहत नागरिक, जिसका डेटा लिया जाता है, उसे 'डेटा प्रिंसिपल' (Data Principal) कहा जाता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Children Data Protection, Page 28] Under the DPDP Act 2023, what strict requirement applies before processing personal data of children below 18 years?",
+        "hi": "[विषय: बच्चों के डेटा की सुरक्षा, पृष्ठ 28] DPDP एक्ट 2023 के तहत 18 वर्ष से कम उम्र के बच्चों के डेटा को प्रोसेस करने से पहले क्या अनिवार्य शर्त है?"
+      },
+      "options": {
+        "a": {
+          "en": "Consent from the school principal only",
+          "hi": "केवल स्कूल प्रिंसिपल की सहमति"
+        },
+        "b": {
+          "en": "Payment of a child data fee",
+          "hi": "डेटा शुल्क का भुगतान"
+        },
+        "c": {
+          "en": "No parental consent required",
+          "hi": "सहमति की आवश्यकता नहीं"
+        },
+        "d": {
+          "en": "Verifiable consent of parent or lawful guardian, with zero tracking or targeted advertising",
+          "hi": "माता-पिता या अभिभावक की सत्यापन योग्य सहमति और ट्रैकिंग या विज्ञापनों पर पूर्ण प्रतिबंध"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "When handling data belonging to minors under 18, internet platforms must secure verifiable parental consent and are prohibited from tracking or targeting ads.",
+        "hi": "18 वर्ष से कम उम्र के बच्चों का डेटा प्रोसेस करने के लिए माता-पिता की सहमति अनिवार्य है और बच्चों के व्यवहार को ट्रैक करने वाले विज्ञापनों पर रोक है।"
+      },
+      "explanation": {
+        "en": "Platforms must obtain verifiable parental/guardian consent before processing children's data and are strictly barred from behavioural tracking or targeted ads.",
+        "hi": "बच्चों के डेटा के लिए माता-पिता की स्पष्ट सहमति अनिवार्य है और बच्चों को लक्षित विज्ञापन दिखाना प्रतिबंधित है।"
+      },
+      "key_takeaway": {
+        "en": "Children's Data under DPDP = Verifiable parental consent + No tracking",
+        "hi": "बच्चों के डेटा के लिए माता-पिता की स्पष्ट सहमति अनिवार्य है और बच्चों को लक्षित विज्ञापन दिखाना प्रतिबंधित है।"
+      }
+    }
+  ]
+}

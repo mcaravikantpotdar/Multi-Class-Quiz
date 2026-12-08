@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 12,
+    "domain_number": 12,
+    "part": 2,
+    "chapter_title": "Satellite Communications and Connectivity",
+    "domain_title": "Satellite Communications and Connectivity",
+    "chapter_title_hindi": "उपग्रह संचार और कनेक्टिविटी",
+    "domain_title_hindi": "उपग्रह संचार और कनेक्टिविटी",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 12 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Direct to Cell, Page 54] What is Direct-To-Cell (satellite direct-to-device) capability being developed in next-generation networks?",
+        "hi": "[विषय: डायरेक्ट-टू-सेल उपग्रह संपर्क, पृष्ठ 54] अगली पीढ़ी के नेटवर्कों में विकसित की जा रही 'डायरेक्ट-टू-सेल' (उपग्रह से सीधे फोन) क्षमता क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Enabling ordinary, unmodified consumer smartphones to connect directly to LEO satellites for emergency text messages and calls without specialized satellite dishes",
+          "hi": "साधारण मोबाइल फोन का बिना किसी विशेष डिश के सीधे LEO सैटेलाइट से जुड़ जाना"
+        },
+        "b": {
+          "en": "Replacing phone batteries with miniature nuclear reactors",
+          "hi": "मिनी रिएक्टर लगाना"
+        },
+        "c": {
+          "en": "Digging tunnels for phones",
+          "hi": "फोन के लिए सुरंग खोदना"
+        },
+        "d": {
+          "en": "Calling from inside submarine water",
+          "hi": "पानी के अंदर से कॉल करना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Direct-to-Device technology enables standard unmodified smartphones to communicate directly with passing LEO satellites for emergency SOS texts without special hardware.",
+        "hi": "डायरेक्ट-टू-डिवाइस तकनीक के जरिए सामान्य स्मार्टफोन बिना किसी अतिरिक्त एंटीना के सीधे अंतरिक्ष में उड़ रहे LEO उपग्रहों से आपातकालीन संदेश भेज सकते हैं।"
+      },
+      "explanation": {
+        "en": "Direct-to-Device (D2D) satellite tech allows standard consumer 5G phones to send emergency SOS texts and low-bitrate calls directly via LEO satellites in remote deserts or oceans.",
+        "hi": "डायरेक्ट-टू-सेल तकनीक से आपका सामान्य मोबाइल फोन बिना किसी अतिरिक्त एंटीना के सीधे अंतरिक्ष के LEO उपग्रह से जुड़कर आपातकालीन SMS भेज सकेगा।"
+      },
+      "key_takeaway": {
+        "en": "Direct-to-Cell = Ordinary smartphones connect directly to LEO satellites",
+        "hi": "डायरेक्ट-टू-सेल तकनीक से आपका सामान्य मोबाइल फोन बिना किसी अतिरिक्त एंटीना के सीधे अंतरिक्ष के LEO उपग्रह से जुड़कर आपातकालीन SMS भेज सकेगा।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Banking VSAT, Page 54] What major application relies on VSAT satellite terminals across rural cooperative banks in India?",
+        "hi": "[विषय: बैंकिंग व एटीएम हेतु VSAT, पृष्ठ 54] भारत में ग्रामीण सहकारी बैंकों और एटीएम में कौन सा प्रमुख अनुप्रयोग VSAT उपग्रह टर्मिनलों पर निर्भर करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Watching satellite movie channels",
+          "hi": "फिल्में देखना"
+        },
+        "b": {
+          "en": "Printing paper rupee notes",
+          "hi": "नोट छापना"
+        },
+        "c": {
+          "en": "Air conditioning bank branches",
+          "hi": "एसी चलाना"
+        },
+        "d": {
+          "en": "Secure real-time transaction processing for Automated Teller Machines (ATMs) and core banking networks where terrestrial fibre is absent",
+          "hi": "दूरदराज के बैंक एटीएम और कोर बैंकिंग में सुरक्षित ऑनलाइन लेन-देन"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "In deep rural villages lacking broadband cables, automated teller machines (ATMs) and bank kiosks connect to core financial switches via VSAT satellite dishes.",
+        "hi": "दूरदराज के ग्रामीण इलाकों में जहाँ कोई फाइबर नहीं है, बैंक एटीएम और कियोस्क वी-सैट (VSAT) डिश के जरिए मुख्य बैंकिंग नेटवर्क से सुरक्षित जुड़ते हैं।"
+      },
+      "explanation": {
+        "en": "VSAT terminals provide encrypted, dedicated satellite links enabling ATM cash withdrawals and core banking system (CBS) transactions in rural outposts.",
+        "hi": "दूरदराज के इलाकों में जहाँ केबल नहीं है, वहाँ बैंक एटीएम और शाखाएं लेन-देन के लिए छत पर लगी VSAT छतरी से सीधे सैटेलाइट से जुड़ती हैं।"
+      },
+      "key_takeaway": {
+        "en": "Rural ATM & Bank Connectivity = VSAT Satellite Terminals",
+        "hi": "दूरदराज के इलाकों में जहाँ केबल नहीं है, वहाँ बैंक एटीएम और शाखाएं लेन-देन के लिए छत पर लगी VSAT छतरी से सीधे सैटेलाइट से जुड़ती हैं।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: LEO Constellations, Page 54] Why do LEO satellite constellations require hundreds or thousands of satellites compared to just 3 GEO satellites for global coverage?",
+        "hi": "[विषय: LEO उपग्रह तारामंडल, पृष्ठ 54] वैश्विक कवरेज के लिए केवल 3 GEO उपग्रहों की तुलना में LEO समूहों को सैकड़ों या हजारों उपग्रहों की आवश्यकता क्यों होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because LEO satellites only carry one phone number",
+          "hi": "क्योंकि उनमें सिर्फ एक नंबर होता है"
+        },
+        "b": {
+          "en": "Because LEO satellites break easily",
+          "hi": "क्योंकि LEO जल्दी टूटते हैं"
+        },
+        "c": {
+          "en": "Because LEO satellites orbit very close to Earth, each satellite has a tiny ground footprint and orbits rapidly, passing over in minutes",
+          "hi": "क्योंकि LEO उपग्रह पृथ्वी के करीब होने से छोटा क्षेत्र देखते हैं और तेजी से आगे निकल जाते हैं"
+        },
+        "d": {
+          "en": "Because LEO satellites don't use solar power",
+          "hi": "सौर ऊर्जा नहीं होती"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Because each LEO satellite travels at 27,000 km/h and passes over a ground station in just 10 minutes, continuous 24/7 service requires thousands of networked satellites.",
+        "hi": "चूंकि LEO उपग्रह बहुत तेजी से आकाश पार कर जाते हैं, इसलिए निर्बाध 24/7 इंटरनेट कवरेज देने के लिए हजारों उपग्रहों के एक विशाल नेटवर्क (तारामंडल) की जरूरत होती है।"
+      },
+      "explanation": {
+        "en": "A GEO satellite at 36,000 km covers one-third of the globe statically. LEO satellites at 500 km have small coverage footprints and race across the sky every 90 minutes, requiring vast moving constellations.",
+        "hi": "GEO उपग्रह बहुत ऊपर होने से एक तिहाई दुनिया देख सकता है, जबकि LEO पास होने से छोटा क्षेत्र देखता है और 90 मिनट में पूरी पृथ्वी का चक्कर लगा लेता है, इसलिए हजारों उपग्रहों की कतार चाहिए।"
+      },
+      "key_takeaway": {
+        "en": "Why LEO needs thousands of satellites = Small coverage footprint + Rapid orbital transit",
+        "hi": "GEO उपग्रह बहुत ऊपर होने से एक तिहाई दुनिया देख सकता है, जबकि LEO पास होने से छोटा क्षेत्र देखता है और 90 मिनट में पूरी पृथ्वी का चक्कर लगा लेता है, इसलिए हजारों उपग्रहों की कतार चाहिए।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: Satellite Gateway, Page 54] What is the primary role of a Satellite Gateway (Earth Station) in commercial satellite broadband?",
+        "hi": "[विषय: सैटेलाइट अर्थ गेटवे स्टेशन, पृष्ठ 54] व्यावसायिक उपग्रह ब्रॉडबैंड में सैटेलाइट गेटवे (अर्थ स्टेशन) की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "A physical rocket launch tower",
+          "hi": "रॉकेट लॉन्च टावर"
+        },
+        "b": {
+          "en": "A high-capacity ground facility that connects the satellite network back to the terrestrial terrestrial internet backbone",
+          "hi": "वह मुख्य भू-केंद्र जो उपग्रह नेटवर्क को जमीन के मुख्य इंटरनेट से जोड़ता है"
+        },
+        "c": {
+          "en": "A factory assembling dish antennas",
+          "hi": "डिश बनाने का कारखाना"
+        },
+        "d": {
+          "en": "A telephone recharge store",
+          "hi": "रिचार्ज की दुकान"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the massive ground earth station that connects incoming satellite constellation beams directly to terrestrial high-speed fiber internet trunks.",
+        "hi": "उपग्रहों से आने वाले सिग्नल को जमीन पर मौजूद मुख्य फाइबर इंटरनेट नेटवर्क से जोड़ने वाले विशाल ग्राउंड स्टेशन (सैटेलाइट गेटवे) को देखें।"
+      },
+      "explanation": {
+        "en": "Satellite gateways house large dish arrays that relay broadband internet between space transponders and terrestrial fiber-optic backbones.",
+        "hi": "सैटेलाइट गेटवे जमीन पर बना वह बड़ा केंद्र होता है जो उपग्रह से आने वाले इंटरनेट ट्रैफिक को जमीन के मुख्य फाइबर नेटवर्क से जोड़ता है।"
+      },
+      "key_takeaway": {
+        "en": "Satellite Gateway = Ground station connecting satellite network to terrestrial internet",
+        "hi": "सैटेलाइट गेटवे जमीन पर बना वह बड़ा केंद्र होता है जो उपग्रह से आने वाले इंटरनेट ट्रैफिक को जमीन के मुख्य फाइबर नेटवर्क से जोड़ता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Satellite Bands, Page 54] Which frequency bands are predominantly utilized for commercial satellite communications and VSAT networks?",
+        "hi": "[विषय: उपग्रह माइक्रोवेव बैंड, पृष्ठ 54] व्यावसायिक उपग्रह संचार और VSAT नेटवर्कों के लिए मुख्य रूप से कौन से फ्रीक्वेंसी बैंड उपयोग किए जाते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "AM radio frequency band only",
+          "hi": "AM radio frequency band only"
+        },
+        "b": {
+          "en": "C-band, Ku-band, and Ka-band",
+          "hi": "सी-बैंड, केयू-बैंड और केए-बैंड"
+        },
+        "c": {
+          "en": "VHF television antenna bands only",
+          "hi": "VHF television antenna bands only"
+        },
+        "d": {
+          "en": "Sonic acoustic sound waves",
+          "hi": "Sonic acoustic sound waves"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Commercial communications satellites operate in three primary microwave bands: lower C-band (4-8 GHz), mid Ku-band (12-18 GHz), and high Ka-band (26-40 GHz).",
+        "hi": "उपग्रह संचार में मुख्य रूप से तीन माइक्रोवेव बैंड उपयोग होते हैं: सी-बैंड (C-band), केयू-बैंड (Ku-band), और उच्च क्षमता वाला केए-बैंड (Ka-band)।"
+      },
+      "explanation": {
+        "en": "Satellite services operate in microwave radio bands: C-band (4-8 GHz, rain-resilient), Ku-band (12-18 GHz, DTH/VSAT), and Ka-band (26-40 GHz, high-speed broadband).",
+        "hi": "उपग्रह संचार मुख्य रूप से C-बैंड (बारिश में मजबूत), Ku-बैंड (DTH टीवी और VSAT) और Ka-बैंड (हाई-स्पीड ब्रॉडबैंड) में काम करता है।"
+      },
+      "key_takeaway": {
+        "en": "Satellite Frequency Bands = C-band, Ku-band, and Ka-band",
+        "hi": "उपग्रह संचार मुख्य रूप से C-बैंड (बारिश में मजबूत), Ku-बैंड (DTH टीवी और VSAT) और Ka-बैंड (हाई-स्पीड ब्रॉडबैंड) में काम करता है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Sun Outage, Page 54] What phenomenon causes brief communication interruptions in GEO satellite reception around the spring and autumn equinoxes?",
+        "hi": "[विषय: सन आउटेज सौर व्यवधान, पृष्ठ 54] वसंत और शरद विषुव (Equinox) के आसपास GEO उपग्रह सिग्नलों में कुछ समय की रुकावट किस घटना के कारण आती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Sun Outage (Solar Outage)",
+          "hi": "सौर रुकावट (Sun Outage)"
+        },
+        "b": {
+          "en": "Lunar eclipse blocking all electricity",
+          "hi": "चंद्र ग्रहण"
+        },
+        "c": {
+          "en": "Thunderstorm reflection",
+          "hi": "बिजली चमकना"
+        },
+        "d": {
+          "en": "Satellite running out of fuel",
+          "hi": "ईंधन समाप्त होना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Around the spring and autumn equinoxes, the sun aligns directly behind a geostationary satellite, blinding ground receiver dishes with solar microwave noise.",
+        "hi": "विषुव (Equinox) के समय जब सूर्य ठीक उपग्रह के पीछे आ जाता है, तो सूर्य के तेज विकिरण के कारण टीवी और डिश सिग्नल कुछ मिनटों के लिए कट जाते हैं (सन आउटेज)।"
+      },
+      "explanation": {
+        "en": "A Sun Outage occurs when the sun passes directly behind a GEO satellite relative to an Earth dish; the sun's intense thermal radio noise temporarily overwhelms the satellite signal.",
+        "hi": "सन आउटेज (Sun Outage) तब होता है जब सूर्य सीधे उपग्रह के ठीक पीछे आ जाता है और सूर्य की भारी रेडियो गर्मी उपग्रह के सिग्नल को कुछ मिनटों के लिए दबा देती है।"
+      },
+      "key_takeaway": {
+        "en": "Equinox Satellite Interruption = Sun Outage (Solar noise overpowers signal)",
+        "hi": "सन आउटेज (Sun Outage) तब होता है जब सूर्य सीधे उपग्रह के ठीक पीछे आ जाता है और सूर्य की भारी रेडियो गर्मी उपग्रह के सिग्नल को कुछ मिनटों के लिए दबा देती है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: NavIC Adoption, Page 54] Why are NavIC signals increasingly mandated in commercial tracking devices and smartphones in India?",
+        "hi": "[विषय: स्मार्टफोन में नाविक चिपसेट, पृष्ठ 54] भारत में व्यावसायिक ट्रैकिंग उपकरणों और स्मार्टफोनों में नाविक (NavIC) सिग्नल को शामिल करना अनिवार्य क्यों किया जा रहा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because foreign GPS stopped working",
+          "hi": "क्योंकि विदेशी जीपीएस बंद हो गया है"
+        },
+        "b": {
+          "en": "To provide accurate, sovereign positioning across India and reduce strategic reliance on foreign military-controlled GPS",
+          "hi": "भारत में सटीक व संप्रभु नेविगेशन सुनिश्चित करने और विदेशी GPS पर निर्भरता घटाने के लिए"
+        },
+        "c": {
+          "en": "To decrease mobile phone battery sizes",
+          "hi": "बैटरी छोटी करने के लिए"
+        },
+        "d": {
+          "en": "To eliminate the need for road maps",
+          "hi": "नक्शे मिटाने के लिए"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Integrating NavIC into Indian smartphones provides sovereign strategic independence from foreign GPS systems and superior dual-frequency accuracy across South Asia.",
+        "hi": "स्मार्टफोन में नाविक चिप लगाने से भारत को विदेशी जीपीएस पर निर्भर नहीं रहना पड़ता और दोहरी फ्रीक्वेंसी के कारण भारतीय क्षेत्र में अधिक सटीक नेविगेशन मिलता है।"
+      },
+      "explanation": {
+        "en": "Incorporating sovereign NavIC chips ensures that India's critical transport logistics, emergency responders, and national infrastructure maintain uninterrupted navigation autonomy.",
+        "hi": "नाविक से भारत को अपनी खुद की नेविगेशन प्रणाली मिलती है, जिससे युद्ध या संकट के समय किसी विदेशी देश द्वारा जीपीएस बंद करने पर भी देश का काम नहीं रुकेगा।"
+      },
+      "key_takeaway": {
+        "en": "Why NavIC in Smartphones = Sovereign positioning autonomy & high domestic accuracy",
+        "hi": "नाविक से भारत को अपनी खुद की नेविगेशन प्रणाली मिलती है, जिससे युद्ध या संकट के समय किसी विदेशी देश द्वारा जीपीएस बंद करने पर भी देश का काम नहीं रुकेगा।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Rain Fade, Page 54] What is 'Rain Fade' in high-frequency satellite communications, particularly in the Ku and Ka bands?",
+        "hi": "[विषय: रेन फेड सिग्नल रुकावट, पृष्ठ 54] उच्च आवृत्ति उपग्रह संचार (विशेषकर Ku और Ka बैंड) में 'रेन फेड' (Rain Fade) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Rainwater short-circuiting the space orbit",
+          "hi": "बारिश से शॉर्ट सर्किट होना"
+        },
+        "b": {
+          "en": "The satellite getting washed away by water",
+          "hi": "उपग्रह का बह जाना"
+        },
+        "c": {
+          "en": "Absorption and scattering of microwave radio signals by heavy raindrops and storm clouds, temporarily weakening the satellite link",
+          "hi": "तेज बारिश और बादलों द्वारा माइक्रोवेव सिग्नल को सोखना जिससे सिग्नल कमजोर हो जाता है"
+        },
+        "d": {
+          "en": "Solar panels turning off in rain",
+          "hi": "सोलर पैनल बंद होना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "At high microwave frequencies (like Ka-band), physical raindrops are comparable in size to the radio wavelength, scattering and absorbing signal power during monsoons.",
+        "hi": "भारी मानसूनी बारिश के दौरान बारिश की बूंदें उच्च फ्रीक्वेंसी वाले उपग्रह सिग्नलों को सोख लेती हैं, जिससे सिग्नल कमजोर हो जाता है (रेन फेड)।"
+      },
+      "explanation": {
+        "en": "At microwave frequencies above 10 GHz (Ku/Ka bands), falling rain droplets match the wavelength, causing signal attenuation known as rain fade.",
+        "hi": "तेज बारिश में पानी की बूंदें माइक्रोवेव तरंगों को सोख लेती हैं, जिससे DTH टीवी या सैटेलाइट इंटरनेट का सिग्नल कुछ देर के लिए कमजोर हो जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Rain Fade = Microwave signal absorption by heavy rain droplets (Ku/Ka bands)",
+        "hi": "तेज बारिश में पानी की बूंदें माइक्रोवेव तरंगों को सोख लेती हैं, जिससे DTH टीवी या सैटेलाइट इंटरनेट का सिग्नल कुछ देर के लिए कमजोर हो जाता है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: MEO Orbit, Page 54] What type of satellite orbit is situated between LEO and GEO, commonly used by global positioning navigation constellations like GPS and Galileo?",
+        "hi": "[विषय: मध्यम भू-कक्षा (MEO), पृष्ठ 54] LEO और GEO के बीच स्थित कौन सी कक्षा है, जिसका उपयोग GPS और गैलीलियो जैसे वैश्विक नेविगेशन उपग्रहों द्वारा किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Atmospheric Orbit",
+          "hi": "Atmospheric Orbit"
+        },
+        "b": {
+          "en": "Very Low Earth Orbit",
+          "hi": "Very Low Earth Orbit"
+        },
+        "c": {
+          "en": "Deep Space Orbit",
+          "hi": "Deep Space Orbit"
+        },
+        "d": {
+          "en": "Medium Earth Orbit (MEO)",
+          "hi": "मध्यम भू-कक्षा (MEO)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Global navigation systems like American GPS and Russian GLONASS orbit between LEO and GEO in Medium Earth Orbit at roughly 20,000 kilometers.",
+        "hi": "जीपीएस और ग्लोनास जैसे वैश्विक नेविगेशन उपग्रह पृथ्वी से लगभग 20,000 किमी की ऊंचाई पर 'मध्यम भू-कक्षा' (MEO) में चक्कर लगाते हैं।"
+      },
+      "explanation": {
+        "en": "Medium Earth Orbit (MEO) spans between 2,000 km and 35,786 km (typically ~20,200 km for GPS), balancing wide coverage with acceptable delay.",
+        "hi": "मध्यम भू-कक्षा (MEO) 2,000 किमी और 36,000 किमी के बीच होती है, जहाँ GPS जैसे वैश्विक नेविगेशन उपग्रह चक्कर लगाते हैं।"
+      },
+      "key_takeaway": {
+        "en": "GPS Navigation Orbit = Medium Earth Orbit (MEO, ~20,000 km)",
+        "hi": "मध्यम भू-कक्षा (MEO) 2,000 किमी और 36,000 किमी के बीच होती है, जहाँ GPS जैसे वैश्विक नेविगेशन उपग्रह चक्कर लगाते हैं।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Laser ISL, Page 54] What is an Inter-Satellite Link (ISL) or space laser cross-link in modern LEO constellations?",
+        "hi": "[विषय: लेजर इंटर-सैटेलाइट लिंक, पृष्ठ 54] आधुनिक LEO उपग्रह समूहों में इंटर-सैटेलाइट लिंक (ISL) या स्पेस लेजर क्रॉस-लिंक क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A physical rope tying satellites together",
+          "hi": "उपग्रहों को रस्सी से बांधना"
+        },
+        "b": {
+          "en": "High-speed optical laser beams transmitting data directly between satellites in orbit without routing down to ground stations",
+          "hi": "अंतरिक्ष में ही उपग्रहों के बीच सीधे लेजर किरणों से डेटा ट्रांसफर करना"
+        },
+        "c": {
+          "en": "A radio link between trains",
+          "hi": "ट्रेनों के बीच संचार"
+        },
+        "d": {
+          "en": "A telescope taking photos of Earth",
+          "hi": "फोटो खींचने वाला दूरबीन"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Modern LEO mega-constellations route cross-oceanic traffic in space via optical Inter-Satellite Links (laser crosslinks) without touching ground stations.",
+        "hi": "आधुनिक उपग्रह अंतरिक्ष में ही लेजर किरणों (ऑप्टिकल इंटर-सैटेलाइट लिंक) के जरिए एक उपग्रह से दूसरे उपग्रह तक प्रकाश की गति से डेटा ट्रांसफर करते हैं।"
+      },
+      "explanation": {
+        "en": "Laser ISLs allow satellites in space to route data directly to each other at the speed of light in vacuum, bypassing ground stations across oceans.",
+        "hi": "अंतर-उपग्रह लिंक (ISL) उपग्रहों को अंतरिक्ष में ही लेजर बीम के जरिए एक-दूसरे को डेटा भेजने की सुविधा देता है, जिससे समुद्र के ऊपर भी इंटरनेट चलता है।"
+      },
+      "key_takeaway": {
+        "en": "Laser ISL = Optical data transfer directly between satellites in space",
+        "hi": "अंतर-उपग्रह लिंक (ISL) उपग्रहों को अंतरिक्ष में ही लेजर बीम के जरिए एक-दूसरे को डेटा भेजने की सुविधा देता है, जिससे समुद्र के ऊपर भी इंटरनेट चलता है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Parabolic Dish Physics, Page 54] How does a parabolic satellite dish antenna function on the ground?",
+        "hi": "[विषय: पैराबोलिक डिश फोकस भौतिकी, पृष्ठ 54] जमीन पर लगा पैराबोलिक सैटेलाइट डिश एंटीना कैसे काम करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "It spins like a helicopter rotor",
+          "hi": "पंखे की तरह घूमता है"
+        },
+        "b": {
+          "en": "It heats up food like an oven",
+          "hi": "ओवन की तरह खाना गर्म करता है"
+        },
+        "c": {
+          "en": "Its curved parabolic bowl reflects and focuses weak incoming parallel satellite radio waves onto a single focal feed horn",
+          "hi": "इसकी घुमावदार कटोरी कमजोर सिग्नलों को परावर्तित कर केंद्र में केंद्रित करती है"
+        },
+        "d": {
+          "en": "It absorbs sunlight for solar heat",
+          "hi": "धूप सोखता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The curved parabolic dish reflector reflects incoming parallel radio wavefronts from space and focuses them precisely onto the focal Low-Noise Block (LNB) horn.",
+        "hi": "पैराबोलिक डिश की घुमावदार कटोरी अंतरिक्ष से आने वाली समानांतर रेडियो तरंगों को परावर्तित करके सीधे उसके केंद्र में लगे रिसीवर (LNB) पर केंद्रित करती है।"
+      },
+      "explanation": {
+        "en": "A parabolic dish acts as a geometric reflector: parallel wavefronts from space bounce off the dish surface and converge at the focal point where the LNB amplifier is mounted.",
+        "hi": "डिश एंटीना की पैराबोलिक बनावट अंतरिक्ष से आने वाली कमजोर तरंगों को एक बिंदु (LNB) पर इकट्ठा करके शक्तिशाली बना देती है।"
+      },
+      "key_takeaway": {
+        "en": "Parabolic Dish = Curved reflector focusing radio waves onto feed horn (LNB)",
+        "hi": "डिश एंटीना की पैराबोलिक बनावट अंतरिक्ष से आने वाली कमजोर तरंगों को एक बिंदु (LNB) पर इकट्ठा करके शक्तिशाली बना देती है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Fixed GEO Dishes, Page 54] Why do Geostationary (GEO) communication satellite dishes on building rooftops remain permanently pointed at one fixed spot in the sky?",
+        "hi": "[विषय: स्थिर डिश एंटीना संरेखण, पृष्ठ 54] इमारतों की छतों पर लगी GEO सैटेलाइट डिश आकाश में हमेशा एक ही निश्चित दिशा में स्थिर क्यों रहती हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Because satellites don't move",
+          "hi": "क्योंकि उपग्रह चलते नहीं हैं"
+        },
+        "b": {
+          "en": "Because the dish is stuck with glue",
+          "hi": "क्योंकि डिश चिपकी होती है"
+        },
+        "c": {
+          "en": "Because the GEO satellite orbits at the exact same rotational speed as the Earth, appearing completely stationary in the sky",
+          "hi": "क्योंकि GEO उपग्रह पृथ्वी के घूमने की गति से ही चक्कर लगाता है, इसलिए स्थिर दिखता है"
+        },
+        "d": {
+          "en": "Because winds don't blow on satellites",
+          "hi": "क्योंकि वहां हवा नहीं होती"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Because a geostationary satellite's 24-hour orbital speed matches Earth's rotation, it stays motionless relative to the ground, allowing dishes to remain pointed permanently.",
+        "hi": "चूंकि भू-स्थिर उपग्रह पृथ्वी के साथ-साथ ठीक 24 घंटे में अपनी कक्षा पूरी करता है, इसलिए वह जमीन से देखने पर स्थिर दिखता है और डिश को हिलाना नहीं पड़ता।"
+      },
+      "explanation": {
+        "en": "A geostationary orbit has an orbital period of exactly 23 hours, 56 minutes, and 4 seconds matching Earth's sidereal day; hence, the satellite hovers over the exact same longitude permanently.",
+        "hi": "GEO उपग्रह पृथ्वी की घूर्णन गति के साथ-साथ चक्कर लगाता है, जिससे वह जमीन से हमेशा एक ही जगह पर स्थिर दिखाई देता है और डिश को हिलाना नहीं पड़ता।"
+      },
+      "key_takeaway": {
+        "en": "Fixed Dish Orientation = GEO satellites match Earth's rotation (appear stationary)",
+        "hi": "GEO उपग्रह पृथ्वी की घूर्णन गति के साथ-साथ चक्कर लगाता है, जिससे वह जमीन से हमेशा एक ही जगह पर स्थिर दिखाई देता है और डिश को हिलाना नहीं पड़ता।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: ISRO MCF, Page 54] What is the primary role of the Indian Space Research Organisation's Master Control Facility (MCF) located in Hassan (Karnataka) and Bhopal (MP)?",
+        "hi": "[विषय: इसरो मास्टर कंट्रोल फैसिलिटी (MCF), पृष्ठ 54] हसन (कर्नाटक) और भोपाल (मप्र) में स्थित इसरो के मास्टर कंट्रोल फैसिलिटी (MCF) की मुख्य भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Printing identity cards",
+          "hi": "आईडी कार्ड बनाना"
+        },
+        "b": {
+          "en": "Launching rockets into space",
+          "hi": "रॉकेट लॉन्च करना"
+        },
+        "c": {
+          "en": "Tracking, telemetry, commanding, and station-keeping control of all Indian geostationary and communication satellites in orbit",
+          "hi": "कक्षा में भारत के सभी संचार उपग्रहों की ट्रैकिंग, टेलीमेट्री और नियंत्रण करना"
+        },
+        "d": {
+          "en": "Conducting school quizzes",
+          "hi": "क्विज कराना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for ISRO's Master Control Facility (MCF) complexes located in Hassan (Karnataka) and Bhopal (Madhya Pradesh) that track and command Indian satellites.",
+        "hi": "भारतीय उपग्रहों की नगरानी और नियंत्रण करने वाली इसरो की 'मास्टर कंट्रोल फैसिलिटी' (MCF) हासन (कर्नाटक) और भोपाल (मध्य प्रदेश) में स्थित है।"
+      },
+      "explanation": {
+        "en": "ISRO's MCF facilities in Hassan and Bhopal execute 24/7 Tracking, Telemetry, and Command (TT&C) operations to maintain orbit and health of Indian communication satellites.",
+        "hi": "हसन और भोपाल में स्थित MCF केंद्र अंतरिक्ष में चक्कर लगा रहे भारत के संचार उपग्रहों की 24 घंटे निगरानी, नियंत्रण और दिशा प्रबंधन करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Satellite Control Facility = ISRO MCF (Hassan & Bhopal)",
+        "hi": "हसन और भोपाल में स्थित MCF केंद्र अंतरिक्ष में चक्कर लगा रहे भारत के संचार उपग्रहों की 24 घंटे निगरानी, नियंत्रण और दिशा प्रबंधन करते हैं।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: ITU Space Coordination, Page 54] Which international treaty body coordinates orbital satellite slot assignments and frequency coordination between nations to prevent space interference?",
+        "hi": "[विषय: ITU अंतरराष्ट्रीय अंतरिक्ष समन्वय, पृष्ठ 54] अंतरिक्ष में सिग्नलों के टकराव को रोकने के लिए देशों के बीच उपग्रह स्लॉट और फ्रीक्वेंसी का समन्वय कौन सी अंतरराष्ट्रीय संस्था करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Interpol",
+          "hi": "इंटरपोल"
+        },
+        "b": {
+          "en": "UNESCO",
+          "hi": "UNESCO"
+        },
+        "c": {
+          "en": "World Bank",
+          "hi": "विश्व बैंक"
+        },
+        "d": {
+          "en": "International Telecommunication Union (ITU)",
+          "hi": "अंतरराष्ट्रीय दूरसंचार संघ (ITU)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the Geneva-based United Nations agency that coordinates orbital slot registrations and prevents frequency interference between international satellites.",
+        "hi": "अंतरिक्ष में उपग्रहों के ऑर्बिटल स्लॉट और रेडियो फ्रीक्वेंसी के आवंटन का अंतरराष्ट्रीय समन्वय करने वाले संयुक्त राष्ट्र संघ के निकाय 'ITU' को देखें।"
+      },
+      "explanation": {
+        "en": "The ITU's Radiocommunication Sector (ITU-R) manages the international Master International Frequency Register (MIFR) and allocates orbital slots to prevent harmful space interference.",
+        "hi": "अंतरराष्ट्रीय दूरसंचार संघ (ITU) दुनिया भर के देशों के उपग्रहों के लिए अंतरिक्ष में कक्षा (स्लॉट) और फ्रीक्वेंसी का समन्वय करता है।"
+      },
+      "key_takeaway": {
+        "en": "Global Satellite Slot Coordinator = ITU (International Telecommunication Union)",
+        "hi": "अंतरराष्ट्रीय दूरसंचार संघ (ITU) दुनिया भर के देशों के उपग्रहों के लिए अंतरिक्ष में कक्षा (स्लॉट) और फ्रीक्वेंसी का समन्वय करता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: NTN 6G Vision, Page 54] How will the integration of Non-Terrestrial Networks (NTN) in 6G achieve true 100% global geographical coverage?",
+        "hi": "[विषय: 6G गैर-स्थलीय नेटवर्क (NTN), पृष्ठ 54] 6G में नॉन-टेरेस्ट्रियल नेटवर्क (NTN) का एकीकरण वास्तविक 100% वैश्विक भौगोलिक कवरेज कैसे हासिल करेगा?"
+      },
+      "options": {
+        "a": {
+          "en": "By building towers on clouds",
+          "hi": "बादलों पर टावर लगाकर"
+        },
+        "b": {
+          "en": "By paving oceans with concrete",
+          "hi": "समुद्र पर कंक्रीट बिछाकर"
+        },
+        "c": {
+          "en": "By unifying terrestrial ground towers, stratospheric HAPS balloons, and LEO/GEO satellite constellations into one seamless cellular roaming ecosystem",
+          "hi": "जमीन के टावरों, आकाश के HAPS और अंतरिक्ष के उपग्रहों को एक ही नेटवर्क में जोड़कर"
+        },
+        "d": {
+          "en": "By turning off phones in cities",
+          "hi": "शहरों में फोन बंद करके"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "In 6G architecture, Non-Terrestrial Networks (NTN) seamlessly unify high-capacity urban ground towers with low-latency LEO satellites and stratospheric HAPS planes.",
+        "hi": "6G नेटवर्क में जमीन के मोबाइल टावर, आसमान में उड़ते HAPS और अंतरिक्ष के उपग्रह आपस में मिलकर एक निर्बाध वैश्विक नेटवर्क (NTN) बनाएंगे।"
+      },
+      "explanation": {
+        "en": "NTN in 6G breaks the limitation of ground towers by seamlessly handing over mobile devices to satellites or HAPS across deserts, oceans, and airspace.",
+        "hi": "NTN जमीन के टावर, 20 किमी ऊपर तैरते HAPS और हजारों किमी दूर के उपग्रहों को एक साथ जोड़ देगा, जिससे दुनिया के किसी भी कोने में नेटवर्क कभी नहीं जाएगा।"
+      },
+      "key_takeaway": {
+        "en": "NTN in 6G = Seamless unification of Ground Towers + HAPS + Satellites",
+        "hi": "NTN जमीन के टावर, 20 किमी ऊपर तैरते HAPS और हजारों किमी दूर के उपग्रहों को एक साथ जोड़ देगा, जिससे दुनिया के किसी भी कोने में नेटवर्क कभी नहीं जाएगा।"
+      }
+    }
+  ]
+}

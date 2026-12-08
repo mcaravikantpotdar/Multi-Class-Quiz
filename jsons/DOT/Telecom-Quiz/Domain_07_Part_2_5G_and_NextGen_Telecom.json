@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 7,
+    "domain_number": 7,
+    "part": 2,
+    "chapter_title": "5G and Next-Generation Telecommunications",
+    "domain_title": "5G and Next-Generation Telecommunications",
+    "chapter_title_hindi": "5G और अगली पीढ़ी का दूरसंचार",
+    "domain_title_hindi": "5G और अगली पीढ़ी का दूरसंचार",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 7 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: mmWave Tradeoffs, Page 35] What is the primary trade-off of high-frequency millimetre-wave (mmWave) 5G spectrum (such as 26 GHz)?",
+        "hi": "[विषय: मिलीमीटर वेव (mmWave), पृष्ठ 35] उच्च आवृत्ति मिलीमीटर-वेव (mmWave) 5G स्पेक्ट्रम (जैसे 26 GHz) की मुख्य खूबी और सीमा क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Supports only 2G analog voice",
+          "hi": "सिर्फ 2G कॉल का समर्थन"
+        },
+        "b": {
+          "en": "Covers entire states with a single tower",
+          "hi": "एक टावर से पूरा राज्य कवर होना"
+        },
+        "c": {
+          "en": "Travels through solid mountains easily",
+          "hi": "पहाड़ों को आसानी से पार करना"
+        },
+        "d": {
+          "en": "Ultra-high bandwidth and speed, but very short propagation range and poor penetration through walls",
+          "hi": "अत्यधिक डेटा गति, लेकिन बहुत कम रेंज और दीवारों को भेदने में कमजोर"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "High-frequency millimetre waves carry immense gigabit data streams, but their microscopic wavelengths are blocked easily by walls and rain.",
+        "hi": "26 GHz जैसी मिलीमीटर तरंगें भारी डेटा गति प्रदान करती हैं, लेकिन उनकी छोटी तरंग दैर्ध्य दीवारों और बाधाओं को पार नहीं कर पाती।"
+      },
+      "explanation": {
+        "en": "mmWave frequencies provide massive data capacity (multi-Gbps), but their signals degrade over a few hundred metres and are easily blocked by walls and foliage.",
+        "hi": "मिलीमीटर वेव (26 GHz) में डेटा स्पीड बहुत तेज होती है, लेकिन इसकी रेंज छोटी होती है और यह दीवारों को पार नहीं कर पाती।"
+      },
+      "key_takeaway": {
+        "en": "mmWave 5G (26 GHz) = Gigantic speed, but short range & weak penetration",
+        "hi": "मिलीमीटर वेव (26 GHz) में डेटा स्पीड बहुत तेज होती है, लेकिन इसकी रेंज छोटी होती है और यह दीवारों को पार नहीं कर पाती।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Small Cells, Page 35] What is a 'Small Cell' in dense 5G network deployments?",
+        "hi": "[विषय: स्मॉल सेल अवसंरचना, पृष्ठ 35] सघन 5G नेटवर्क परिनियोजन में 'स्मॉल सेल' (Small Cell) क्या होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "A tiny SIM card",
+          "hi": "एक छोटा सिम कार्ड"
+        },
+        "b": {
+          "en": "A low-powered, compact cellular base station deployed densely to add local capacity in crowded stadiums, malls, or street corners",
+          "hi": "कम क्षमता वाला छोटा बेस स्टेशन जो भीड़भाड़ वाली जगहों पर क्षमता बढ़ाता है"
+        },
+        "c": {
+          "en": "A small telephone battery",
+          "hi": "फोन की छोटी बैटरी"
+        },
+        "d": {
+          "en": "A phone case",
+          "hi": "फोन का कवर"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of compact, low-powered micro-radio antennas mounted on lampposts and utility poles to boost coverage in dense shopping streets.",
+        "hi": "भीड़भाड़ वाले बाजारों और मॉल में क्षमता बढ़ाने के लिए स्ट्रीट लाइट और खंभों पर लगाए जाने वाले छोटे बेस स्टेशनों (स्मॉल सेल) को सोचें।"
+      },
+      "explanation": {
+        "en": "Small cells are compact, short-range base stations deployed on lamp posts and buildings to offload traffic and provide mmWave coverage in high-density areas.",
+        "hi": "स्मॉल सेल छोटे आकार के बेस स्टेशन होते हैं जिन्हें खंभों या इमारतों पर लगाया जाता है ताकि मॉल या स्टेडियम में इंटरनेट की गति बनी रहे।"
+      },
+      "key_takeaway": {
+        "en": "Small Cell = Compact base station deployed for dense local capacity",
+        "hi": "स्मॉल सेल छोटे आकार के बेस स्टेशन होते हैं जिन्हें खंभों या इमारतों पर लगाया जाता है ताकि मॉल या स्टेडियम में इंटरनेट की गति बनी रहे।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: 5G Mid-Band, Page 35] Which key frequency band serves as the primary 'mid-band' 5G workhorse in India, balancing wide coverage with high speed?",
+        "hi": "[विषय: 5G मिड-बैंड स्पेक्ट्रम, पृष्ठ 35] भारत में कौन सा मुख्य फ्रीक्वेंसी बैंड प्राथमिक 'मिड-बैंड' 5G कार्यवाहक के रूप में कार्य करता है, जो कवरेज और गति का आदर्श संतुलन देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "3.3 GHz – 3.6 GHz (Band n78)",
+          "hi": "3.3 से 3.6 GHz (बैंड n78)"
+        },
+        "b": {
+          "en": "700 MHz only",
+          "hi": "केवल 700 MHz"
+        },
+        "c": {
+          "en": "26 GHz only",
+          "hi": "केवल 26 GHz"
+        },
+        "d": {
+          "en": "100 kHz",
+          "hi": "100 kHz"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the 300-MHz-wide mid-band frequency block (band n78) auctioned in 2022 that delivers the optimal blend of citywide coverage and gigabit speed.",
+        "hi": "2022 की नीलामी में शामिल उस प्रमुख मिड-बैंड (3.3 से 3.6 GHz, बैंड n78) को देखें जो कवरेज और स्पीड का आदर्श संतुलन प्रदान करता है।"
+      },
+      "explanation": {
+        "en": "The 3.3 to 3.6 GHz band (band n78) is the global and Indian benchmark mid-band 5G spectrum providing the ideal blend of city-wide coverage and multi-hundred-Mbps speeds.",
+        "hi": "3.3 से 3.6 GHz (बैंड n78) भारत का मुख्य 5G मिड-बैंड स्पेक्ट्रम है जो कवरेज और स्पीड का बेहतरीन संतुलन देता है।"
+      },
+      "key_takeaway": {
+        "en": "Core 5G Mid-Band in India = 3.3 to 3.6 GHz (Band n78)",
+        "hi": "3.3 से 3.6 GHz (बैंड n78) भारत का मुख्य 5G मिड-बैंड स्पेक्ट्रम है जो कवरेज और स्पीड का बेहतरीन संतुलन देता है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: 5GC SBA, Page 35] What is the primary architecture model adopted in the 5G Core (5GC)?",
+        "hi": "[विषय: 5G कोर सर्विस-बेस्ड आर्किटेक्चर, पृष्ठ 35] 5G कोर (5GC) नेटवर्क में कौन सा प्राथमिक आर्किटेक्चर मॉडल अपनाया गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "Manual Switchboard Hub",
+          "hi": "Manual Switchboard Hub"
+        },
+        "b": {
+          "en": "Analog Circuit Switching",
+          "hi": "Analog Circuit Switching"
+        },
+        "c": {
+          "en": "Service-Based Architecture (SBA)",
+          "hi": "सर्विस-बेस्ड आर्किटेक्चर (SBA)"
+        },
+        "d": {
+          "en": "Coaxial Ring",
+          "hi": "Coaxial Ring"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "In a 5G Core, network functions interact as modular software microservices over standard HTTP/2 APIs under a Service-Based Architecture.",
+        "hi": "5G कोर नेटवर्क में सभी घटक मॉड्यूलर सॉफ्टवेयर सेवाओं के रूप में आपस में संवाद करते हैं (सर्विस-बेस्ड आर्किटेक्चर - SBA)।"
+      },
+      "explanation": {
+        "en": "The 5G Core uses a cloud-native Service-Based Architecture (SBA), where modular software functions interact via standardized RESTful APIs.",
+        "hi": "5G कोर नेटवर्क एक आधुनिक सर्विस-बेस्ड आर्किटेक्चर (SBA) पर काम करता है जहाँ सभी कार्य क्लाउड-नेटिव सॉफ्टवेयर सेवाओं के रूप में होते हैं।"
+      },
+      "key_takeaway": {
+        "en": "5G Core Model = Service-Based Architecture (SBA)",
+        "hi": "5G कोर नेटवर्क एक आधुनिक सर्विस-बेस्ड आर्किटेक्चर (SBA) पर काम करता है जहाँ सभी कार्य क्लाउड-नेटिव सॉफ्टवेयर सेवाओं के रूप में होते हैं।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: 6G Terahertz, Page 35] What potential frequency range is under research for achieving ultra-fast speeds up to 1 Tbps in future 6G networks?",
+        "hi": "[विषय: 6G टेराहर्ट्ज़ स्पेक्ट्रम, पृष्ठ 35] भविष्य के 6G नेटवर्क में 1 Tbps तक की सुपरफास्ट गति प्राप्त करने के लिए किस फ्रीक्वेंसी रेंज पर शोध चल रहा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Infrared remote control pulses",
+          "hi": "Infrared remote control pulses"
+        },
+        "b": {
+          "en": "Kilohertz (kHz) AM radio bands",
+          "hi": "Kilohertz (kHz) AM radio bands"
+        },
+        "c": {
+          "en": "Very Low Frequency (VLF) submarine bands",
+          "hi": "Very Low Frequency (VLF) submarine bands"
+        },
+        "d": {
+          "en": "Terahertz (THz) and sub-terahertz bands",
+          "hi": "टेराहर्ट्ज़ (THz) और सब-टेराहर्ट्ज़ बैंड"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Moving beyond gigahertz microwave radio, 6G research explores frequencies operating in the terahertz (THz) spectrum to achieve terabits-per-second.",
+        "hi": "गीगाहर्ट्ज़ से आगे बढ़कर, 6G अनुसंधान प्रति सेकंड टेराबिट (Tbps) गति प्राप्त करने के लिए टेराहर्ट्ज़ (THz) स्पेक्ट्रम का उपयोग करता है।"
+      },
+      "explanation": {
+        "en": "6G research focuses on sub-THz and Terahertz (THz) spectrum (100 GHz to 3 THz) to unlock massive channel bandwidths for terabit-per-second transfers.",
+        "hi": "6G में 1 Tbps तक की डेटा गति के लिए टेराहर्ट्ज़ (THz) और सब-टेराहर्ट्ज़ आवृत्तियों पर शोध किया जा रहा है।"
+      },
+      "key_takeaway": {
+        "en": "6G Speed Spectrum = Terahertz (THz) & sub-THz (Up to 1 Tbps)",
+        "hi": "6G में 1 Tbps तक की डेटा गति के लिए टेराहर्ट्ज़ (THz) और सब-टेराहर्ट्ज़ आवृत्तियों पर शोध किया जा रहा है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Bharat 5G Portal, Page 35] What is the official unified national portal that coordinates information and collaboration across India's 5G ecosystem?",
+        "hi": "[विषय: भारत 5G पोर्टल, पृष्ठ 35] भारत के 5G पारिस्थितिकी तंत्र में जानकारी और सहयोग को बढ़ावा देने वाला आधिकारिक राष्ट्रीय पोर्टल कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Bharat 5G Portal",
+          "hi": "भारत 5G पोर्टल"
+        },
+        "b": {
+          "en": "Tarang Sanchar",
+          "hi": "Tarang Sanchar"
+        },
+        "c": {
+          "en": "CEIR",
+          "hi": "CEIR"
+        },
+        "d": {
+          "en": "Device Setu",
+          "hi": "Device Setu"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the comprehensive national web portal launched by DoT to unify all information, startups, and use cases in India's 5G ecosystem.",
+        "hi": "भारत के 5G इकोसिस्टम, स्टार्टअप्स और शोध परियोजनाओं को एक साथ लाने के लिए DoT द्वारा शुरू किए गए 'भारत 5G पोर्टल' को देखें।"
+      },
+      "explanation": {
+        "en": "The Bharat 5G Portal (bharat5gportal.com) is DoT's comprehensive platform bringing together startups, academic labs, and industry across India's 5G and 6G roadmap.",
+        "hi": "भारत 5G पोर्टल (Bharat 5G Portal) 5G नवाचारों, प्रयोगशालाओं और उद्योग सहयोग के लिए DoT का केंद्रीय मंच है।"
+      },
+      "key_takeaway": {
+        "en": "National 5G Platform = Bharat 5G Portal",
+        "hi": "भारत 5G पोर्टल (Bharat 5G Portal) 5G नवाचारों, प्रयोगशालाओं और उद्योग सहयोग के लिए DoT का केंद्रीय मंच है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: NTN Integration, Page 35] What does Non-Terrestrial Network (NTN) integration bring to 5G-Advanced and 6G systems?",
+        "hi": "[विषय: गैर-स्थलीय नेटवर्क (NTN), पृष्ठ 35] नॉन-टेरेस्ट्रियल नेटवर्क (NTN) का एकीकरण 5G-एडवांस्ड और 6G प्रणालियों में क्या सुविधा जोड़ता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Elimination of mobile phones",
+          "hi": "मोबाइल फोन को हटाना"
+        },
+        "b": {
+          "en": "Seamless integration of satellites, High-Altitude Platform Stations (HAPS), and drones with terrestrial mobile towers",
+          "hi": "जमीन के टावरों के साथ उपग्रहों, ड्रोन और HAPS का निर्बाध जुड़ाव"
+        },
+        "c": {
+          "en": "Underground mining exclusively",
+          "hi": "केवल भूमिगत खनन"
+        },
+        "d": {
+          "en": "Submarine voice calls only",
+          "hi": "केवल पनडुब्बी कॉल"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Non-Terrestrial Networks integrate satellites, high-altitude balloons (HAPS), and airborne base stations into the standard cellular architecture.",
+        "hi": "गैर-स्थलीय नेटवर्क (NTN) उपग्रहों, गुब्बारों (HAPS) और ड्रोनों को सीधे सेलुलर नेटवर्क से जोड़कर दुर्गम क्षेत्रों में सिग्नल पहुंचाते हैं।"
+      },
+      "explanation": {
+        "en": "NTN integrates satellite constellations, stratospheric HAPS balloons, and aerial drones directly into the cellular standard for ubiquitous 3D global coverage.",
+        "hi": "NTN के जरिए उपग्रह, ड्रोन और जमीन के मोबाइल टावर आपस में मिलकर काम करेंगे, जिससे महासागरों और रेगिस्तानों में भी सीधा नेटवर्क मिलेगा।"
+      },
+      "key_takeaway": {
+        "en": "NTN = Satellite + HAPS + Drone integration with cellular networks",
+        "hi": "NTN के जरिए उपग्रह, ड्रोन और जमीन के मोबाइल टावर आपस में मिलकर काम करेंगे, जिससे महासागरों और रेगिस्तानों में भी सीधा नेटवर्क मिलेगा।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: RSRP Metric, Page 35] What signal metric is universally monitored in LTE and 5G networks to gauge received radio signal power from a reference signal?",
+        "hi": "[विषय: RSRP सिग्नल मापन, पृष्ठ 35] LTE और 5G नेटवर्क में बेस स्टेशन से प्राप्त रेडियो सिग्नल की शक्ति मापने के लिए किस मीट्रिक का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "SAR",
+          "hi": "SAR"
+        },
+        "b": {
+          "en": "RSRP (Reference Signal Received Power)",
+          "hi": "RSRP (Reference Signal Received Power)"
+        },
+        "c": {
+          "en": "IMEI",
+          "hi": "IMEI"
+        },
+        "d": {
+          "en": "IPDR",
+          "hi": "IPDR"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the radio engineering metric representing 'Reference Signal Received Power', measured in dBm across individual subcarriers.",
+        "hi": "सेलुलर सिग्नल शक्ति को मापने वाले तकनीकी मीट्रिक 'रेफरेंस सिग्नल रिसीव्ड पावर' (RSRP) को याद करें।"
+      },
+      "explanation": {
+        "en": "RSRP (Reference Signal Received Power) measures the average RF power received from specific reference signals across the channel bandwidth.",
+        "hi": "RSRP (रेफरेंस सिग्नल रिसीव्ड पावर) 4G और 5G में प्राप्त रेडियो सिग्नल की वास्तविक शक्ति को मापता है।"
+      },
+      "key_takeaway": {
+        "en": "5G Received Signal Metric = RSRP (Reference Signal Received Power)",
+        "hi": "RSRP (रेफरेंस सिग्नल रिसीव्ड पावर) 4G और 5G में प्राप्त रेडियो सिग्नल की वास्तविक शक्ति को मापता है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Carrier Aggregation, Page 35] What is the function of Carrier Aggregation in 4G-Advanced and 5G networks?",
+        "hi": "[विषय: कैरियर एग्रीगेशन, पृष्ठ 35] 4G-एडवांस्ड और 5G नेटवर्क में 'कैरियर एग्रीगेशन' (Carrier Aggregation) का क्या कार्य है?"
+      },
+      "options": {
+        "a": {
+          "en": "Carries physical mobile phones in a bag",
+          "hi": "फोन को बैग में ले जाना"
+        },
+        "b": {
+          "en": "Combines multiple separate frequency carriers into one wider channel to boost user data throughput",
+          "hi": "कई अलग-अलग फ्रीक्वेंसी बैंडों को जोड़कर डेटा स्पीड बढ़ाना"
+        },
+        "c": {
+          "en": "Aggregates phone bills",
+          "hi": "फोन बिल जोड़ना"
+        },
+        "d": {
+          "en": "Combines multiple phone numbers on one SIM",
+          "hi": "एक सिम पर कई नंबर चलाना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of combining multiple separate radio frequency channels together like widening a single-lane road into a multi-lane superhighway.",
+        "hi": "अधिकतम गति प्राप्त करने के लिए अलग-अलग फ्रीक्वेंसी बैंडों को आपस में जोड़ने (कैरियर एग्रीगेशन) की प्रक्रिया को सोचें।"
+      },
+      "explanation": {
+        "en": "Carrier Aggregation bonds multiple disparate frequency blocks together, creating a wider pipeline and significantly accelerating data transfer speeds.",
+        "hi": "कैरियर एग्रीगेशन कई फ्रीक्वेंसी बैंड्स को एक साथ जोड़कर एक चौड़ा चैनल बना देता है जिससे इंटरनेट स्पीड बहुत बढ़ जाती है।"
+      },
+      "key_takeaway": {
+        "en": "Carrier Aggregation = Combines frequency bands for higher speed",
+        "hi": "कैरियर एग्रीगेशन कई फ्रीक्वेंसी बैंड्स को एक साथ जोड़कर एक चौड़ा चैनल बना देता है जिससे इंटरनेट स्पीड बहुत बढ़ जाती है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Bharat 6G Vision, Page 35] What was the name of the comprehensive vision document released by the Prime Minister in 2023 outlining India's 6G ambitions?",
+        "hi": "[विषय: भारत 6G विज़न, पृष्ठ 35] 2023 में प्रधानमंत्री द्वारा जारी उस दृष्टिकोण दस्तावेज का क्या नाम था जो 6G के क्षेत्र में भारत के रोडमैप की रूपरेखा तैयार करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "National Telecom Policy 6G",
+          "hi": "National Telecom Policy 6G"
+        },
+        "b": {
+          "en": "Digital India 2030",
+          "hi": "Digital India 2030"
+        },
+        "c": {
+          "en": "Bharat 6G Vision",
+          "hi": "भारत 6G विजन"
+        },
+        "d": {
+          "en": "Vision Viksit Bharat Telecom",
+          "hi": "Vision Viksit Bharat Telecom"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Recall the strategic roadmap unveiled by Prime Minister Modi in March 2023 titled 'Bharat 6G Vision Statement'.",
+        "hi": "मार्च 2023 में प्रधानमंत्री मोदी द्वारा जारी किए गए 6G रणनीतिक रोडमैप 'भारत 6G विज़न' को याद करें।"
+      },
+      "explanation": {
+        "en": "The 'Bharat 6G Vision' document released in 2023 articulates India's roadmap to become an intellectual designer and developer of 6G standards by 2030.",
+        "hi": "'भारत 6G विजन' दस्तावेज 2023 में जारी किया गया, जिसका उद्देश्य 2030 तक भारत को 6G के डिजाइन और तकनीक में अग्रणी बनाना है।"
+      },
+      "key_takeaway": {
+        "en": "India's 6G Roadmap Document = Bharat 6G Vision (2023)",
+        "hi": "'भारत 6G विजन' दस्तावेज 2023 में जारी किया गया, जिसका उद्देश्य 2030 तक भारत को 6G के डिजाइन और तकनीक में अग्रणी बनाना है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: AI in 6G, Page 35] Which key pillar of modern computing is expected to play a central autonomous role in managing and self-healing 6G networks?",
+        "hi": "[विषय: 6G में कृत्रिम बुद्धिमत्ता, पृष्ठ 35] भविष्य के 6G नेटवर्क के प्रबंधन और स्वतः-मरम्मत (Self-healing) में कौन सी आधुनिक तकनीक केंद्रीय भूमिका निभाएगी?"
+      },
+      "options": {
+        "a": {
+          "en": "Manual telegraph keys",
+          "hi": "हाथ से चलने वाला तार"
+        },
+        "b": {
+          "en": "Analog circuit switching",
+          "hi": "एनालॉग सर्किट"
+        },
+        "c": {
+          "en": "Mechanical switches",
+          "hi": "मैकेनिकल स्विच"
+        },
+        "d": {
+          "en": "Artificial Intelligence and Machine Learning (AI/ML)",
+          "hi": "आर्टिफिशियल इंटेलिजेंस और मशीन लर्निंग"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "While 5G incorporates AI incrementally, 6G is architected from the physical layer up to be an 'AI-native' cognitive network.",
+        "hi": "6G को भौतिक परत से ही 'एआई-नेटिव' बनाया गया है, जहाँ कृत्रिम बुद्धिमत्ता स्वचालित रूप से पूरे नेटवर्क का संचालन करती है।"
+      },
+      "explanation": {
+        "en": "6G networks will be intrinsically AI-native, using deep machine learning algorithms to self-optimize radio beams, predict interference, and heal network faults automatically.",
+        "hi": "6G नेटवर्क में AI और मशीन लर्निंग पूरी तरह समाहित होंगे, जो नेटवर्क को अपने आप अनुकूलित और त्रुटि-मुक्त बनाएंगे।"
+      },
+      "key_takeaway": {
+        "en": "6G Network Management Core = AI and Machine Learning (AI-Native)",
+        "hi": "6G नेटवर्क में AI और मशीन लर्निंग पूरी तरह समाहित होंगे, जो नेटवर्क को अपने आप अनुकूलित और त्रुटि-मुक्त बनाएंगे।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: 5G Scale, Page 35] What is the maximum connection density supported by 5G mMTC networks per square kilometre?",
+        "hi": "[विषय: 5G उपकरण घनत्व, पृष्ठ 35] 5G mMTC नेटवर्क द्वारा प्रति वर्ग किलोमीटर समर्थित उपकरणों का अधिकतम घनत्व क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Up to 100 devices",
+          "hi": "100 उपकरण"
+        },
+        "b": {
+          "en": "Up to 1,000 devices",
+          "hi": "1,000 उपकरण"
+        },
+        "c": {
+          "en": "Up to 50,000 devices",
+          "hi": "50,000 उपकरण"
+        },
+        "d": {
+          "en": "Up to 1 million (10 lakh) devices per km²",
+          "hi": "10 लाख उपकरण प्रति वर्ग किमी तक"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Under 5G mMTC specifications, the network is designed to support up to 10^6 (one million) concurrent sensor connections per square kilometer.",
+        "hi": "5G mMTC मानक के तहत नेटवर्क प्रति वर्ग किलोमीटर में 10 लाख (1 मिलियन) तक IoT सेंसरों और उपकरणों को जोड़ने में सक्षम है।"
+      },
+      "explanation": {
+        "en": "5G mMTC standards support massive scale: connecting up to 1 million devices per square kilometre, compared to roughly 60,000 in 4G.",
+        "hi": "5G mMTC तकनीक प्रति वर्ग किलोमीटर 10 लाख (1 मिलियन) उपकरणों को एक साथ नेटवर्क से जोड़ सकती है।"
+      },
+      "key_takeaway": {
+        "en": "5G Device Density = Up to 1 Million devices/km² (mMTC)",
+        "hi": "5G mMTC तकनीक प्रति वर्ग किलोमीटर 10 लाख (1 मिलियन) उपकरणों को एक साथ नेटवर्क से जोड़ सकती है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: CNPN Private 5G, Page 35] What is a Captive Non-Public Network (CNPN) in 5G enterprise communications?",
+        "hi": "[विषय: कैप्टिव प्राइवेट 5G (CNPN), पृष्ठ 35] 5G उद्यम संचार में 'कैप्टिव नॉन-पब्लिक नेटवर्क' (CNPN) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A public Wi-Fi hotspot in a railway station",
+          "hi": "रेलवे स्टेशन का वाई-फाई"
+        },
+        "b": {
+          "en": "A prison telephone booth",
+          "hi": "जेल का टेलीफोन बूथ"
+        },
+        "c": {
+          "en": "A private, dedicated 5G network set up by an enterprise or industry for its own internal operations",
+          "hi": "किसी उद्योग द्वारा अपने आंतरिक संचालन के लिए लगाया गया निजी 5G नेटवर्क"
+        },
+        "d": {
+          "en": "An international submarine cable",
+          "hi": "सबमरीन केबल"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the dedicated enterprise network classification whose acronym stands for 'Captive Non-Public Network'.",
+        "hi": "औद्योगिक कारखानों और उद्यमों के लिए विशेष निजी 5G नेटवर्क को दर्शाने वाले संक्षिप्त नाम 'कैप्टिव नॉन-पब्लिक नेटवर्क' (CNPN) को देखें।"
+      },
+      "explanation": {
+        "en": "CNPN (Private 5G) allows industrial plants, ports, and smart factories to deploy secure, dedicated on-premise 5G connectivity for automation.",
+        "hi": "CNPN (प्राइवेट 5G) किसी कंपनी, बंदरगाह या कारखाने द्वारा अपने परिसर के भीतर स्थापित निजी और सुरक्षित 5G नेटवर्क है।"
+      },
+      "key_takeaway": {
+        "en": "CNPN = Captive Non-Public Network (Dedicated Private 5G for enterprises)",
+        "hi": "CNPN (प्राइवेट 5G) किसी कंपनी, बंदरगाह या कारखाने द्वारा अपने परिसर के भीतर स्थापित निजी और सुरक्षित 5G नेटवर्क है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: 5G Mobility, Page 35] Why does a 5G mobile connection offer vastly superior video conferencing reliability in moving cars compared to older generations?",
+        "hi": "[विषय: 5G मोबिलिटी व हैंडओवर, पृष्ठ 35] पुरानी पीढ़ियों की तुलना में 5G मोबाइल कनेक्शन चलती गाड़ी में वीडियो कॉन्फ्रेंसिंग को अधिक स्थिरता क्यों देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because 5G turns off the vehicle's engine",
+          "hi": "क्योंकि 5G इंजन बंद कर देता है"
+        },
+        "b": {
+          "en": "Because cars move faster than radio waves",
+          "hi": "क्योंकि कार सिग्नल से तेज चलती है"
+        },
+        "c": {
+          "en": "Due to ultra-low latency, robust beam management, and advanced carrier aggregation",
+          "hi": "अल्ट्रा-लो लेटेंसी, मजबूत बीम ट्रैकिंग और उन्नत कैरियर एग्रीगेशन के कारण"
+        },
+        "d": {
+          "en": "Because 5G only transmits in black-and-white",
+          "hi": "क्योंकि 5G केवल श्वेत-श्याम डेटा भेजता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "When travelling at 300 km/h in a high-speed Vande Bharat train, 5G uses rapid antenna beam steering and millisecond handovers to eliminate call drops.",
+        "hi": "300 किमी/घंटा की गति से चलने वाली ट्रेन में भी 5G तेजी से रेडियो बीम को ट्रैक करता है और मिलीसेकंड में हैंडओवर पूरा कर कॉल ड्रॉप रोकता है।"
+      },
+      "explanation": {
+        "en": "5G beamforming actively tracks moving receivers, and sub-millisecond handover coordination prevents packet drops while moving across cells.",
+        "hi": "5G की बीमफॉर्मिंग तकनीक चलते हुए फोन की दिशा को ट्रैक करती है, जिससे चलती गाड़ी में भी कॉल ड्रॉप और वीडियो बफरिंग नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "5G in Motion = Fast beam tracking & instant handover prevent call drops",
+        "hi": "5G की बीमफॉर्मिंग तकनीक चलते हुए फोन की दिशा को ट्रैक करती है, जिससे चलती गाड़ी में भी कॉल ड्रॉप और वीडियो बफरिंग नहीं होती।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: User Plane vs Control Plane, Page 35] What is the primary role of the User Plane (UP) versus the Control Plane (CP) in 5G network architecture?",
+        "hi": "[विषय: यूजर प्लेन बनाम कंट्रोल प्लेन, पृष्ठ 35] 5G नेटवर्क संरचना में यूजर प्लेन (User Plane) और कंट्रोल प्लेन (Control Plane) का क्या कार्य है?"
+      },
+      "options": {
+        "a": {
+          "en": "User Plane carries the customer's actual data payload (videos, web packets); Control Plane handles signalling, authentication, and connection setup",
+          "hi": "यूजर प्लेन वास्तविक डेटा ले जाता है; कंट्रोल प्लेन सिग्नलिंग और कनेक्शन प्रबंधन करता है"
+        },
+        "b": {
+          "en": "User Plane is for pilots; Control Plane is for air traffic controllers",
+          "hi": "दोनों विमानन के लिए हैं"
+        },
+        "c": {
+          "en": "Control Plane carries audio only",
+          "hi": "कंट्रोल प्लेन केवल ऑडियो भेजता है"
+        },
+        "d": {
+          "en": "They perform identical functions",
+          "hi": "दोनों समान कार्य करते हैं"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Differentiate between the plane carrying your actual YouTube video payload and the plane handling network session setup and signaling.",
+        "hi": "उपयोगकर्ता के वास्तविक इंटरनेट डेटा (यूजर प्लेन) और नेटवर्क के सिग्नलिंग व प्रबंधन (कंट्रोल प्लेन) के बीच के अंतर को पहचानें।"
+      },
+      "explanation": {
+        "en": "5G decouples the Control Plane (which negotiates session setup, billing, and mobility) from the User Plane (which forwards the raw user data packets at high speed).",
+        "hi": "यूजर प्लेन उपभोक्ता का वास्तविक डेटा (वीडियो, फाइलें) ले जाता है, जबकि कंट्रोल प्लेन नेटवर्क से जुड़ने, पासवर्ड जांचने और कॉल जोड़ने का काम करता है।"
+      },
+      "key_takeaway": {
+        "en": "User Plane = Data Payload | Control Plane = Signalling & Management",
+        "hi": "यूजर प्लेन उपभोक्ता का वास्तविक डेटा (वीडियो, फाइलें) ले जाता है, जबकि कंट्रोल प्लेन नेटवर्क से जुड़ने, पासवर्ड जांचने और कॉल जोड़ने का काम करता है।"
+      }
+    }
+  ]
+}

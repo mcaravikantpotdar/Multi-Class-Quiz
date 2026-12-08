@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 8,
+    "domain_number": 8,
+    "part": 1,
+    "chapter_title": "Indigenous Technology and Manufacturing",
+    "domain_title": "Indigenous Technology and Manufacturing",
+    "chapter_title_hindi": "स्वदेशी प्रौद्योगिकी और विनिर्माण",
+    "domain_title_hindi": "स्वदेशी प्रौद्योगिकी और विनिर्माण",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 8 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Make in India, Page 39] In which year was the flagship 'Make in India' initiative launched to boost domestic manufacturing, including mobile electronics?",
+        "hi": "[विषय: मेक इन इंडिया अभियान, पृष्ठ 39] मोबाइल इलेक्ट्रॉनिक्स सहित घरेलू विनिर्माण को बढ़ावा देने के लिए 'मेक इन इंडिया' पहल किस वर्ष शुरू की गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "2021",
+          "hi": "2021"
+        },
+        "b": {
+          "en": "2016",
+          "hi": "2016"
+        },
+        "c": {
+          "en": "2019",
+          "hi": "2019"
+        },
+        "d": {
+          "en": "2014",
+          "hi": "2014"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Remember the signature national campaign launched in September 2014 symbolized by the industrial lion emblem.",
+        "hi": "सितंबर 2014 में औद्योगिक शेर के प्रतीक के साथ शुरू किए गए प्रसिद्ध राष्ट्रीय अभियान 'मेक इन इंडिया' को याद करें।"
+      },
+      "explanation": {
+        "en": "The 'Make in India' initiative was launched in September 2014 to foster investment, enhance skill development, and build best-in-class manufacturing infrastructure.",
+        "hi": "घरेलू विनिर्माण को गति देने के लिए 'मेक इन इंडिया' की शुरुआत 2014 में की गई थी।"
+      },
+      "key_takeaway": {
+        "en": "Make in India Launched = 2014",
+        "hi": "घरेलू विनिर्माण को गति देने के लिए 'मेक इन इंडिया' की शुरुआत 2014 में की गई थी।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Handset Manufacturing Rank, Page 39] Where does India rank globally today in the production of mobile phone handsets?",
+        "hi": "[विषय: मोबाइल उत्पादन वैश्विक रैंक, पृष्ठ 39] आज मोबाइल फोन हैंडसेट के उत्पादन में भारत विश्व में किस स्थान पर है?"
+      },
+      "options": {
+        "a": {
+          "en": "Twentieth-largest producer",
+          "hi": "बीसवां सबसे बड़ा"
+        },
+        "b": {
+          "en": "Fifth-largest producer",
+          "hi": "पांचवां सबसे बड़ा"
+        },
+        "c": {
+          "en": "Tenth-largest producer",
+          "hi": "दसवां सबसे बड़ा"
+        },
+        "d": {
+          "en": "Second-largest producer in the world",
+          "hi": "विश्व का दूसरा सबसे बड़ा उत्पादक"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "From having only 2 handset assembly units in 2014 to over 200 factories today, India is the second-largest mobile producer globally.",
+        "hi": "2014 में केवल 2 मोबाइल कारखानों से बढ़कर आज 200 से अधिक इकाइयों के साथ भारत दुनिया का दूसरा सबसे बड़ा फोन निर्माता है।"
+      },
+      "explanation": {
+        "en": "India has risen rapidly from a heavy phone importer to become the world's second-largest manufacturer of mobile phones, trailing only China.",
+        "hi": "भारत चीन के बाद दुनिया का दूसरा सबसे बड़ा मोबाइल फोन उत्पादक देश बन गया है।"
+      },
+      "key_takeaway": {
+        "en": "Mobile Phone Production Rank = 2nd Largest in the World",
+        "hi": "भारत चीन के बाद दुनिया का दूसरा सबसे बड़ा मोबाइल फोन उत्पादक देश बन गया है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: C-DOT Role, Page 39] Which premier government R&D institution, established in 1984 under DoT, developed the core network for India's indigenous 4G/5G stack?",
+        "hi": "[विषय: C-DOT अनुसंधान संस्थान, पृष्ठ 39] 1984 में DoT के तहत स्थापित किस प्रमुख सरकारी अनुसंधान केंद्र ने भारत के स्वदेशी 4G/5G स्टैक का कोर नेटवर्क विकसित किया?"
+      },
+      "options": {
+        "a": {
+          "en": "ISRO",
+          "hi": "ISRO"
+        },
+        "b": {
+          "en": "C-DOT (Centre for Development of Telematics)",
+          "hi": "सी-डॉट (C-DOT)"
+        },
+        "c": {
+          "en": "DRDO",
+          "hi": "DRDO"
+        },
+        "d": {
+          "en": "BARC",
+          "hi": "BARC"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the premier telecom research organization established in 1984 under DoT that designed the indigenous 4G Core network.",
+        "hi": "1984 में स्थापित सरकार के प्रमुख दूरसंचार अनुसंधान संस्थान (C-DOT) को देखें जिसने स्वदेशी 4G कोर नेटवर्क को विकसित किया।"
+      },
+      "explanation": {
+        "en": "C-DOT (Centre for Development of Telematics) designed and engineered the cloud-native 4G/5G Core (EPC/5GC) for India's indigenous telecom stack.",
+        "hi": "C-DOT (सेंटर फॉर डेवलपमेंट ऑफ टेलीमैटिक्स) ने भारत के स्वदेशी 4G/5G स्टैक का कोर नेटवर्क (Core Network) तैयार किया।"
+      },
+      "key_takeaway": {
+        "en": "Indigenous Core Network Developer = C-DOT",
+        "hi": "C-DOT (सेंटर फॉर डेवलपमेंट ऑफ टेलीमैटिक्स) ने भारत के स्वदेशी 4G/5G स्टैक का कोर नेटवर्क (Core Network) तैयार किया।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: Tejas Networks RAN, Page 39] In India's indigenous 4G stack consortium, which domestic company supplied the Radio Access Network (RAN) base stations and radio equipment?",
+        "hi": "[विषय: तेजस नेटवर्क्स रेडियो, पृष्ठ 39] भारत के स्वदेशी 4G स्टैक कंसोर्टियम में किस भारतीय कंपनी ने रेडियो एक्सेस नेटवर्क (RAN) और बेस स्टेशन उपकरणों की आपूर्ति की?"
+      },
+      "options": {
+        "a": {
+          "en": "Ericsson",
+          "hi": "Ericsson"
+        },
+        "b": {
+          "en": "Nokia",
+          "hi": "Nokia"
+        },
+        "c": {
+          "en": "Tejas Networks",
+          "hi": "तेजस नेटवर्क्स"
+        },
+        "d": {
+          "en": "Samsung",
+          "hi": "Samsung"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Identify the domestic Tata-group telecom equipment manufacturer based in Bengaluru that supplies the radio towers and base stations for Swadeshi 4G.",
+        "hi": "बेंगलुरु स्थित उस घरेलू उपकरण निर्माता (तेजस नेटवर्क्स) की पहचान करें जो स्वदेशी 4G के लिए रेडियो बेस स्टेशन और एंटेना की आपूर्ति करता है।"
+      },
+      "explanation": {
+        "en": "Tejas Networks (a Tata group company) engineered and manufactured the homegrown Radio Access Network (base stations and radio units).",
+        "hi": "तेजस नेटवर्क्स (Tejas Networks) ने स्वदेशी 4G स्टैक के लिए रेडियो एक्सेस नेटवर्क (RAN) और बेस स्टेशन बनाए।"
+      },
+      "key_takeaway": {
+        "en": "Indigenous 4G RAN Supplier = Tejas Networks",
+        "hi": "तेजस नेटवर्क्स (Tejas Networks) ने स्वदेशी 4G स्टैक के लिए रेडियो एक्सेस नेटवर्क (RAN) और बेस स्टेशन बनाए।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: TCS System Integrator, Page 39] Which major Indian multinational company acted as the master System Integrator for deploying the indigenous 4G/5G stack?",
+        "hi": "[विषय: TCS सिस्टम इंटीग्रेटर, पृष्ठ 39] स्वदेशी 4G/5G स्टैक को एकीकृत और तैनात करने के लिए किस प्रमुख भारतीय बहुराष्ट्रीय कंपनी ने सिस्टम इंटीग्रेटर की भूमिका निभाई?"
+      },
+      "options": {
+        "a": {
+          "en": "Wipro",
+          "hi": "Wipro"
+        },
+        "b": {
+          "en": "Infosys",
+          "hi": "Infosys"
+        },
+        "c": {
+          "en": "Tata Consultancy Services (TCS)",
+          "hi": "टीसीएस (TCS)"
+        },
+        "d": {
+          "en": "HCL Technologies",
+          "hi": "HCL Technologies"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for India's largest IT services corporation that acted as the lead master system integrator binding hardware and software in the indigenous stack.",
+        "hi": "भारत की सबसे बड़ी आईटी सेवा कंपनी (TCS) को देखें जिसने स्वदेशी 4G स्टैक में विभिन्न हार्डवेयर और सॉफ्टवेयर को जोड़ने वाले मास्टर इंटीग्रेटर की भूमिका निभाई।"
+      },
+      "explanation": {
+        "en": "Tata Consultancy Services (TCS) led the consortium as the master system integrator, orchestrating hardware, core software, and deployment.",
+        "hi": "टाटा कंसल्टेंसी सर्विसेज (TCS) ने स्वदेशी 4G स्टैक के प्रमुख सिस्टम इंटीग्रेटर के रूप में पूरे प्रोजेक्ट का समन्वय किया।"
+      },
+      "key_takeaway": {
+        "en": "Indigenous Stack System Integrator = TCS (Tata Consultancy Services)",
+        "hi": "टाटा कंसल्टेंसी सर्विसेज (TCS) ने स्वदेशी 4G स्टैक के प्रमुख सिस्टम इंटीग्रेटर के रूप में पूरे प्रोजेक्ट का समन्वय किया।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: BSNL Swadeshi 4G, Page 39] Which public sector telecom operator rolled out India's homegrown 4G network across the nation?",
+        "hi": "[विषय: BSNL स्वदेशी 4G नेटवर्क, पृष्ठ 39] किस सार्वजनिक क्षेत्र के दूरसंचार ऑपरेटर ने देश भर में भारत के स्वदेशी 4G नेटवर्क को शुरू किया?"
+      },
+      "options": {
+        "a": {
+          "en": "MTNL",
+          "hi": "MTNL"
+        },
+        "b": {
+          "en": "Airtel",
+          "hi": "Airtel"
+        },
+        "c": {
+          "en": "Jio",
+          "hi": "Jio"
+        },
+        "d": {
+          "en": "BSNL (Bharat Sanchar Nigam Limited)",
+          "hi": "बीएसएनएल (BSNL)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Identify the state-owned nationwide telecom service provider deploying this 100% indigenous 4G and 5G-ready network stack.",
+        "hi": "उस सरकारी दूरसंचार सेवा प्रदाता (BSNL) की पहचान करें जो इस 100% स्वदेशी 4G और 5G-रेडी नेटवर्क को देश भर में लागू कर रहा है।"
+      },
+      "explanation": {
+        "en": "BSNL deployed the C-DOT + Tejas + TCS homegrown 4G network across more than 97,500 towers in India.",
+        "hi": "BSNL ने देश भर में 97,500 से अधिक टावरों पर स्वदेशी 4G नेटवर्क को तैनात किया।"
+      },
+      "key_takeaway": {
+        "en": "Swadeshi 4G Operator = BSNL",
+        "hi": "BSNL ने देश भर में 97,500 से अधिक टावरों पर स्वदेशी 4G नेटवर्क को तैनात किया।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Swadeshi 4G Launch Date, Page 39] On 27 September 2025, from which location did the Prime Minister inaugurate BSNL's 'Swadeshi' 4G network?",
+        "hi": "[विषय: स्वदेशी 4G शुभारंभ, पृष्ठ 39] 27 सितंबर 2025 को प्रधानमंत्री ने किस स्थान से BSNL के 'स्वदेशी' 4G नेटवर्क का उद्घाटन किया था?"
+      },
+      "options": {
+        "a": {
+          "en": "Jharsuguda, Odisha",
+          "hi": "झारसुगुड़ा, ओडिशा"
+        },
+        "b": {
+          "en": "New Delhi",
+          "hi": "नई दिल्ली"
+        },
+        "c": {
+          "en": "Varanasi, UP",
+          "hi": "वाराणसी, उत्तर प्रदेश"
+        },
+        "d": {
+          "en": "Ahmedabad, Gujarat",
+          "hi": "अहमदाबाद, गुजरात"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "This historic network was launched by the Prime Minister in late September 2025 from Jharsuguda in western Odisha.",
+        "hi": "इस ऐतिहासिक स्वदेशी 4G नेटवर्क का शुभारंभ प्रधानमंत्री मोदी द्वारा 27 सितंबर 2025 को पश्चिमी ओडिशा के झारसुगुड़ा से किया गया था।"
+      },
+      "explanation": {
+        "en": "On 27 September 2025, Prime Minister Narendra Modi officially launched BSNL's Swadeshi 4G network from Jharsuguda, Odisha, commissioning over 97,500 towers.",
+        "hi": "27 सितंबर 2025 को प्रधानमंत्री ने झारसुगुड़ा (ओडिशा) से BSNL के स्वदेशी 4G नेटवर्क का लोकार्पण किया।"
+      },
+      "key_takeaway": {
+        "en": "Swadeshi 4G Launch = 27 September 2025 from Jharsuguda, Odisha",
+        "hi": "27 सितंबर 2025 को प्रधानमंत्री ने झारसुगुड़ा (ओडिशा) से BSNL के स्वदेशी 4G नेटवर्क का लोकार्पण किया।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: ITI Limited, Page 39] What was India's first public sector undertaking (PSU) established after independence, dedicated to telecom manufacturing?",
+        "hi": "[विषय: ITI लिमिटेड (प्रथम PSU), पृष्ठ 39] स्वतंत्रता के बाद स्थापित भारत का पहला सार्वजनिक क्षेत्र का उपक्रम (PSU) कौन सा था, जो दूरसंचार विनिर्माण को समर्पित था?"
+      },
+      "options": {
+        "a": {
+          "en": "TCIL",
+          "hi": "TCIL"
+        },
+        "b": {
+          "en": "BSNL",
+          "hi": "BSNL"
+        },
+        "c": {
+          "en": "ITI Limited (Indian Telephone Industries)",
+          "hi": "आईटीआई लिमिटेड (ITI)"
+        },
+        "d": {
+          "en": "BHEL",
+          "hi": "BHEL"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Formed in 1948 in Bengaluru, this company was India's very first central public sector undertaking after independence.",
+        "hi": "1948 में बेंगलुरु में स्थापित यह कंपनी आजादी के बाद भारत का सबसे पहला केंद्रीय सार्वजनिक उपक्रम (ITI लिमिटेड) थी।"
+      },
+      "explanation": {
+        "en": "ITI Limited (Indian Telephone Industries), set up in 1948 in Bengaluru, was India's very first post-independence public sector manufacturing enterprise.",
+        "hi": "आईटीआई लिमिटेड (ITI Limited, 1948) स्वतंत्रता के बाद भारत का पहला सार्वजनिक उपक्रम (PSU) था, जिसने टेलीफोन उपकरण बनाने शुरू किए।"
+      },
+      "key_takeaway": {
+        "en": "First Post-Independence PSU = ITI Limited (1948)",
+        "hi": "आईटीआई लिमिटेड (ITI Limited, 1948) स्वतंत्रता के बाद भारत का पहला सार्वजनिक उपक्रम (PSU) था, जिसने टेलीफोन उपकरण बनाने शुरू किए।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: 5Gi Standard, Page 39] What was the landmark Indian 5G radio standard developed through TSDSI and adopted by the ITU in 2021?",
+        "hi": "[विषय: स्वदेशी 5Gi मानक, पृष्ठ 39] TSDSI द्वारा विकसित और 2021 में ITU द्वारा स्वीकृत भारत का ऐतिहासिक 5G रेडियो मानक कौन सा था?"
+      },
+      "options": {
+        "a": {
+          "en": "BharatG",
+          "hi": "BharatG"
+        },
+        "b": {
+          "en": "5Gi",
+          "hi": "5Gi"
+        },
+        "c": {
+          "en": "Indo5G",
+          "hi": "Indo5G"
+        },
+        "d": {
+          "en": "5G-Plus",
+          "hi": "5G-Plus"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the Indian-developed 5G standard that incorporated Low Mobility Large Cell (LMLC) technology to expand rural tower coverage ranges.",
+        "hi": "TSDSI द्वारा विकसित उस स्वदेशी 5G मानक (5Gi) को देखें जिसे ITU ने ग्रामीण क्षेत्रों में टावर कवरेज का दायरा बढ़ाने के लिए मान्यता दी।"
+      },
+      "explanation": {
+        "en": "5Gi is India's indigenous 5G standard developed by TSDSI, engineered specifically to enhance rural coverage range using fewer cell towers.",
+        "hi": "5Gi भारत का अपना 5G मानक है जिसे TSDSI ने विकसित किया और ITU ने 2021 में स्वीकार किया; यह कम टावरों से गांवों में बड़ा कवरेज देता है।"
+      },
+      "key_takeaway": {
+        "en": "India's Indigenous 5G Standard = 5Gi (TSDSI, accepted by ITU 2021)",
+        "hi": "5Gi भारत का अपना 5G मानक है जिसे TSDSI ने विकसित किया और ITU ने 2021 में स्वीकार किया; यह कम टावरों से गांवों में बड़ा कवरेज देता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: TSDSI Role, Page 39] What is the primary role of the Telecommunications Standards Development Society, India (TSDSI)?",
+        "hi": "[विषय: TSDSI मानक संस्था, पृष्ठ 39] भारतीय दूरसंचार मानक विकास सोसायटी (TSDSI) की मुख्य भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Conducting spectrum auctions",
+          "hi": "स्पेक्ट्रम नीलामी कराना"
+        },
+        "b": {
+          "en": "Selling SIM cards to schools",
+          "hi": "सिम कार्ड बेचना"
+        },
+        "c": {
+          "en": "Developing Indian telecom standards and advocating them in global bodies like ITU and 3GPP",
+          "hi": "भारतीय दूरसंचार मानक विकसित करना और उन्हें ITU व 3GPP जैसे वैश्विक मंचों पर शामिल कराना"
+        },
+        "d": {
+          "en": "Installing street lamps",
+          "hi": "स्ट्रीट लाइट लगाना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the national telecom standards development organisation of India recognized by ITU and 3GPP.",
+        "hi": "भारत की राष्ट्रीय दूरसंचार मानक संस्था 'टेलीकॉम स्टैंडर्ड्स डेवलपमेंट सोसाइटी, इंडिया' (TSDSI) को देखें।"
+      },
+      "explanation": {
+        "en": "TSDSI is India's national telecom standard-setting body recognized by DoT, representing Indian technology requirements in global standardization forums.",
+        "hi": "TSDSI भारत की राष्ट्रीय दूरसंचार मानक संस्था है जो भारतीय जरूरतों के अनुरूप मानक बनाकर उन्हें अंतरराष्ट्रीय स्तर पर स्थापित करती है।"
+      },
+      "key_takeaway": {
+        "en": "National Telecom Standards Body = TSDSI",
+        "hi": "TSDSI भारत की राष्ट्रीय दूरसंचार मानक संस्था है जो भारतीय जरूरतों के अनुरूप मानक बनाकर उन्हें अंतरराष्ट्रीय स्तर पर स्थापित करती है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: MTCTE Definition, Page 39] What does the MTCTE framework administered by TEC stand for?",
+        "hi": "[विषय: MTCTE अनिवार्य परीक्षण, पृष्ठ 39] TEC द्वारा संचालित MTCTE ढांचे का पूर्ण रूप क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Mandatory Testing and Certification of Telecom Equipment",
+          "hi": "दूरसंचार उपकरणों का अनिवार्य परीक्षण और प्रमाणन"
+        },
+        "b": {
+          "en": "Mobile Tower Communication Technical Evaluation",
+          "hi": "Mobile Tower Communication Technical Evaluation"
+        },
+        "c": {
+          "en": "Ministry of Telecom Commercial Trade Enterprise",
+          "hi": "Ministry of Telecom Commercial Trade Enterprise"
+        },
+        "d": {
+          "en": "Machine Tool Certification Testing Engine",
+          "hi": "Machine Tool Certification Testing Engine"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the regulatory framework under the Indian Telegraph Rules that requires telecom equipment to undergo mandatory security testing.",
+        "hi": "दूरसंचार उपकरणों के अनिवार्य परीक्षण और प्रमाणन को दर्शाने वाले संक्षिप्त नाम 'MTCTE' को याद करें।"
+      },
+      "explanation": {
+        "en": "MTCTE stands for Mandatory Testing and Certification of Telecom Equipment, ensuring all telecom gear sold or deployed in India meets rigorous safety and radio standards.",
+        "hi": "MTCTE का पूरा नाम Mandatory Testing and Certification of Telecom Equipment (दूरसंचार उपकरणों का अनिवार्य परीक्षण और प्रमाणन) है।"
+      },
+      "key_takeaway": {
+        "en": "MTCTE = Mandatory Testing and Certification of Telecom Equipment",
+        "hi": "MTCTE का पूरा नाम Mandatory Testing and Certification of Telecom Equipment (दूरसंचार उपकरणों का अनिवार्य परीक्षण और प्रमाणन) है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: MTCTE Equipment Scope, Page 39] Which of the following telecom equipment is subject to mandatory testing under the MTCTE framework?",
+        "hi": "[विषय: MTCTE उपकरण दायरा, पृष्ठ 39] निम्नलिखित में से कौन सा दूरसंचार उपकरण MTCTE ढांचे के तहत अनिवार्य परीक्षण के अधीन है?"
+      },
+      "options": {
+        "a": {
+          "en": "Optical Network Terminal (ONT) and transmission equipment",
+          "hi": "ऑप्टिकल नेटवर्क टर्मिनल (ONT) और ट्रांसमिशन उपकरण"
+        },
+        "b": {
+          "en": "Domestic kitchen refrigerator",
+          "hi": "घरेलू रेफ्रिजरेटर"
+        },
+        "c": {
+          "en": "Electric room ceiling fan",
+          "hi": "छत का पंखा"
+        },
+        "d": {
+          "en": "Gas stove",
+          "hi": "गैस चूल्हा"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "MTCTE strictly regulates communication transmission gear like ONTs, optical routers, and base stations, rather than ordinary household consumer appliances.",
+        "hi": "MTCTE केवल दूरसंचार गियर (जैसे ऑप्टिकल राउटर और बेस स्टेशन) पर लागू होता है, फ्रिज या वॉशिंग मशीन जैसे घरेलू उपकरणों पर नहीं।"
+      },
+      "explanation": {
+        "en": "MTCTE applies to telecom network hardware such as Optical Network Terminals (ONTs), base stations, routers, and IP PBXs (not household appliances).",
+        "hi": "MTCTE ऑप्टिकल नेटवर्क टर्मिनल (ONT), राउटर और ट्रांसमिशन जैसे दूरसंचार उपकरणों पर लागू होता है, घरेलू उपकरणों पर नहीं।"
+      },
+      "key_takeaway": {
+        "en": "MTCTE Applies to = Telecom equipment like ONTs, routers & base stations",
+        "hi": "MTCTE ऑप्टिकल नेटवर्क टर्मिनल (ONT), राउटर और ट्रांसमिशन जैसे दूरसंचार उपकरणों पर लागू होता है, घरेलू उपकरणों पर नहीं।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: Device Setu, Page 39] What is the primary function of DoT's 'Device Setu' (ICDR) portal for manufacturers and importers?",
+        "hi": "[विषय: डिवाइस सेतु पोर्टल, पृष्ठ 39] निर्माताओं और आयातकों के लिए DoT के 'डिवाइस सेतु' (ICDR) पोर्टल का मुख्य कार्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Conducting smartphone camera reviews",
+          "hi": "कैमरे की समीक्षा"
+        },
+        "b": {
+          "en": "Paying import customs duty",
+          "hi": "सीमा शुल्क का भुगतान"
+        },
+        "c": {
+          "en": "Registering mobile devices and obtaining tamper-proof IMEI certificates free of charge",
+          "hi": "मोबाइल उपकरणों का पंजीकरण कर निःशुल्क वैध IMEI प्रमाण पत्र प्राप्त करना"
+        },
+        "d": {
+          "en": "Purchasing second-hand phones",
+          "hi": "पुराने फोन खरीदना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The name of this portal literally means a 'bridge' that helps manufacturers register genuine mobile hardware IMEIs free of cost.",
+        "hi": "इस सरकारी पोर्टल के नाम का अर्थ 'पुल' या 'सेतु' (डिवाइस सेतु) है, जो निर्माताओं को मुफ्त में वैध IMEI पंजीकरण की सुविधा देता है।"
+      },
+      "explanation": {
+        "en": "Device Setu allows handset manufacturers and brand owners to register IMEI allocations and receive tamper-proof certificates, keeping clone devices out of India.",
+        "hi": "डिवाइस सेतु पोर्टल निर्माताओं को फोन का पंजीकरण करने और मुफ्त में वैध IMEI प्रमाण पत्र पाने की सुविधा देता है ताकि नकली फोन रोके जा सकें।"
+      },
+      "key_takeaway": {
+        "en": "Device Setu = Free IMEI registration & certificate portal for manufacturers",
+        "hi": "डिवाइस सेतु पोर्टल निर्माताओं को फोन का पंजीकरण करने और मुफ्त में वैध IMEI प्रमाण पत्र पाने की सुविधा देता है ताकि नकली फोन रोके जा सकें।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Open RAN, Page 39] What architectural freedom does Open RAN (Open Radio Access Network) provide to telecom operators?",
+        "hi": "[विषय: ओपन रैन (Open RAN), पृष्ठ 39] ओपन रैन (Open RAN) दूरसंचार ऑपरेटरों को क्या तकनीकी स्वतंत्रता प्रदान करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Eliminates the need for base station antennas",
+          "hi": "एंटीना की जरूरत खत्म करना"
+        },
+        "b": {
+          "en": "Allows mixing and matching hardware (radios) and software from different vendors via open, interoperable interfaces",
+          "hi": "अलग-अलग कंपनियों के हार्डवेयर और सॉफ्टवेयर को मिलाकर इस्तेमाल करने की आजादी"
+        },
+        "c": {
+          "en": "Makes all internet calls completely free of charge",
+          "hi": "कॉल पूरी तरह मुफ्त करना"
+        },
+        "d": {
+          "en": "Requires buying from a single monopoly supplier",
+          "hi": "केवल एक कंपनी से खरीदना अनिवार्य करना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of disaggregating proprietary hardware and software so operators can combine radios and basebands from different vendors seamlessly.",
+        "hi": "हार्डवेयर और सॉफ्टवेयर को अलग-अलग करके कई कंपनियों के उपकरणों को आपस में जोड़ने वाली संरचना 'ओपन रैन' (Open RAN) को सोचें।"
+      },
+      "explanation": {
+        "en": "Open RAN disaggregates hardware from software using open standards, breaking proprietary vendor lock-in and allowing Indian software firms to compete globally.",
+        "hi": "ओपन रैन (Open RAN) ऑपरेटरों को किसी एक विदेशी कंपनी पर निर्भर रहने के बजाय विभिन्न विक्रेताओं के हार्डवेयर व सॉफ्टवेयर को जोड़ने की छूट देता है।"
+      },
+      "key_takeaway": {
+        "en": "Open RAN = Multi-vendor interoperability; disaggregates hardware & software",
+        "hi": "ओपन रैन (Open RAN) ऑपरेटरों को किसी एक विदेशी कंपनी पर निर्भर रहने के बजाय विभिन्न विक्रेताओं के हार्डवेयर व सॉफ्टवेयर को जोड़ने की छूट देता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: BIS Standards, Page 39] Which national statutory organization prescribes quality and safety standards for mobile phone chargers and handsets under the Compulsory Registration Scheme?",
+        "hi": "[विषय: भारतीय मानक ब्यूरो (BIS), पृष्ठ 39] अनिवार्य पंजीकरण योजना के तहत मोबाइल फोन और चार्जर के लिए गुणवत्ता व सुरक्षा मानक कौन सी संस्था तय करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "TRAI",
+          "hi": "TRAI"
+        },
+        "b": {
+          "en": "Bureau of Indian Standards (BIS)",
+          "hi": "भारतीय मानक ब्यूरो"
+        },
+        "c": {
+          "en": "TDSAT",
+          "hi": "TDSAT"
+        },
+        "d": {
+          "en": "WPC",
+          "hi": "WPC"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the statutory national standards body under the Ministry of Consumer Affairs responsible for product quality marks and ISI stamps.",
+        "hi": "उपभोक्ता मामलों के मंत्रालय के तहत गुणवत्ता मानकों और ISI मार्क की देखरेख करने वाले 'भारतीय मानक ब्यूरो' (BIS) को देखें।"
+      },
+      "explanation": {
+        "en": "The Bureau of Indian Standards (BIS) sets consumer safety and electrical standards (IS standards) for electronics, power adapters, and mobile handsets.",
+        "hi": "भारतीय मानक ब्यूरो (BIS) मोबाइल चार्जर और फोन की सुरक्षा व गुणवत्ता के मानक तय करता है।"
+      },
+      "key_takeaway": {
+        "en": "Consumer Electronics Safety Standards = BIS (Bureau of Indian Standards)",
+        "hi": "भारतीय मानक ब्यूरो (BIS) मोबाइल चार्जर और फोन की सुरक्षा व गुणवत्ता के मानक तय करता है।"
+      }
+    }
+  ]
+}

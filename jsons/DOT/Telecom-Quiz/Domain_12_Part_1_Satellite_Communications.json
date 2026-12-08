@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 12,
+    "domain_number": 12,
+    "part": 1,
+    "chapter_title": "Satellite Communications and Connectivity",
+    "domain_title": "Satellite Communications and Connectivity",
+    "chapter_title_hindi": "उपग्रह संचार और कनेक्टिविटी",
+    "domain_title_hindi": "उपग्रह संचार और कनेक्टिविटी",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 12 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: GEO Altitude, Page 54] At approximately what orbital altitude above the Earth's equator do Geostationary Earth Orbit (GEO) satellites operate?",
+        "hi": "[विषय: भू-स्थिर कक्षा (GEO) ऊंचाई, पृष्ठ 54] भू-स्थिर पृथ्वी कक्षा (GEO) उपग्रह पृथ्वी की भूमध्य रेखा से लगभग कितनी ऊंचाई पर परिक्रमा करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "1,000 metres",
+          "hi": "1,000 मीटर"
+        },
+        "b": {
+          "en": "500 to 2,000 kilometres",
+          "hi": "500 से 2,000 किमी"
+        },
+        "c": {
+          "en": "100 kilometres",
+          "hi": "100 किमी"
+        },
+        "d": {
+          "en": "Approximately 36,000 kilometres (~35,786 km)",
+          "hi": "लगभग 36,000 किलोमीटर"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Geostationary satellites orbit above the equator at an altitude where their orbital period matches Earth's 24-hour rotation, roughly 35,786 km (36,000 km).",
+        "hi": "भू-स्थिर (GEO) उपग्रह भूमध्य रेखा से लगभग 36,000 किमी की ऊंचाई पर परिक्रमा करते हैं, जहाँ उनकी परिक्रमा अवधि पृथ्वी के 24 घंटे के घूर्णन से मेल खाती है।"
+      },
+      "explanation": {
+        "en": "GEO satellites orbit at an altitude of approximately 35,786 km (~36,000 km) where their orbital period matches Earth's 24-hour rotation, appearing stationary from the ground.",
+        "hi": "GEO उपग्रह भूमध्य रेखा से लगभग 36,000 किमी की ऊंचाई पर चक्कर लगाते हैं; इनकी गति पृथ्वी के घूमने की गति (24 घंटे) के बराबर होती है इसलिए वे जमीन से स्थिर दिखते हैं।"
+      },
+      "key_takeaway": {
+        "en": "GEO Satellite Altitude = ~36,000 km above Earth",
+        "hi": "GEO उपग्रह भूमध्य रेखा से लगभग 36,000 किमी की ऊंचाई पर चक्कर लगाते हैं; इनकी गति पृथ्वी के घूमने की गति (24 घंटे) के बराबर होती है इसलिए वे जमीन से स्थिर दिखते हैं।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: LEO Altitude, Page 54] At what typical orbital altitude do Low Earth Orbit (LEO) satellite constellations operate?",
+        "hi": "[विषय: निम्न भू-कक्षा (LEO) ऊंचाई, पृष्ठ 54] नम्न भू-कक्षा (LEO) उपग्रह समूह सामान्यतः किस ऊंचाई पर परिक्रमा करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "36,000 kilometres",
+          "hi": "36,000 किमी"
+        },
+        "b": {
+          "en": "500 to 2,000 kilometres",
+          "hi": "500 से 2,000 किलोमीटर"
+        },
+        "c": {
+          "en": "10,000 to 20,000 kilometres",
+          "hi": "10,000 से 20,000 किमी"
+        },
+        "d": {
+          "en": "50 kilometres",
+          "hi": "50 किमी"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Low Earth Orbit satellites skim close to the planet between 500 and 2,000 km, dramatically cutting the physical radio propagation distance.",
+        "hi": "निम्न भू-कक्षा (LEO) उपग्रह पृथ्वी से केवल 500 से 2,000 किमी की ऊंचाई पर उड़ते हैं, जिससे रेडियो सिग्नल बहुत कम समय में जमीन पर पहुंचता है।"
+      },
+      "explanation": {
+        "en": "LEO satellites orbit close to Earth between 500 km and 2,000 km, enabling low latency (~20-40 ms) broadband internet compared to GEO (~500 ms).",
+        "hi": "LEO उपग्रह 500 से 2,000 किमी की निचली कक्षा में होते हैं, जिससे सिग्नल की दूरी कम होने के कारण इंटरनेट में लेटेंसी बहुत कम आती है।"
+      },
+      "key_takeaway": {
+        "en": "LEO Satellite Altitude = 500 to 2,000 km (Low latency broadband)",
+        "hi": "LEO उपग्रह 500 से 2,000 किमी की निचली कक्षा में होते हैं, जिससे सिग्नल की दूरी कम होने के कारण इंटरनेट में लेटेंसी बहुत कम आती है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Satellite Transponder, Page 54] What is the crucial onboard component of a communications satellite that receives, amplifies, frequency-shifts, and retransmits signals back to Earth?",
+        "hi": "[विषय: उपग्रह ट्रांसपोंडर की भूमिका, पृष्ठ 54] संचार उपग्रह का वह महत्वपूर्ण घटक क्या है जो सिग्नल को ग्रहण करता है, प्रवर्धित (एम्प्लीफाई) करता है, फ्रीक्वेंसी बदलता है और वापस पृथ्वी पर भेजता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Transponder",
+          "hi": "ट्रांसपोंडर"
+        },
+        "b": {
+          "en": "Solar sail",
+          "hi": "सोलर सेल"
+        },
+        "c": {
+          "en": "Gyroscope",
+          "hi": "जाइरोस्कोप"
+        },
+        "d": {
+          "en": "Rocket thruster",
+          "hi": "रॉकेट थ्रस्टर"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "A portmanteau of 'transmitter' and 'responder', this onboard electronic package captures faint uplink signals, amplifies them, shifts frequencies, and retransmits down.",
+        "hi": "उपग्रह के मुख्य रिले इंजन 'ट्रांसपोंडर' को याद करें जो जमीन से आने वाले कमजोर सिग्नल को ग्रहण करता है, उसे बढ़ाता है और फ्रीक्वेंसी बदलकर वापस भेजता है।"
+      },
+      "explanation": {
+        "en": "A transponder receives the weak uplink signal from a ground station, amplifies it, converts it to a different downlink frequency, and beams it back to Earth.",
+        "hi": "ट्रांसपोंडर (Transponder) जमीन से आने वाले अपलिंक सिग्नल को ग्रहण करता है, उसे शक्तिशाली बनाता है, फ्रीक्वेंसी बदलता है और वापस डाउनलिंक के रूप में भेजता है।"
+      },
+      "key_takeaway": {
+        "en": "Satellite Relay Engine = Transponder (Amplifies & shifts frequencies)",
+        "hi": "ट्रांसपोंडर (Transponder) जमीन से आने वाले अपलिंक सिग्नल को ग्रहण करता है, उसे शक्तिशाली बनाता है, फ्रीक्वेंसी बदलता है और वापस डाउनलिंक के रूप में भेजता है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: Uplink vs Downlink, Page 54] Why do communication satellites strictly use different frequencies for Uplink (Earth-to-space) and Downlink (space-to-Earth)?",
+        "hi": "[विषय: अपलिंक व डाउनलिंक फ्रीक्वेंसी, पृष्ठ 54] संचार उपग्रह अपलिंक (जमीन से उपग्रह) और डाउनलिंक (उपग्रह से जमीन) के लिए अलग-अलग आवृत्तियों का उपयोग क्यों करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "To comply with international time zones",
+          "hi": "समय क्षेत्र के अनुसार"
+        },
+        "b": {
+          "en": "Because satellites travel in two directions",
+          "hi": "क्योंकि उपग्रह दो दिशा में चलते हैं"
+        },
+        "c": {
+          "en": "Because uplink travels slower than downlink",
+          "hi": "क्योंकि अपलिंक धीमा चलता है"
+        },
+        "d": {
+          "en": "To prevent the powerful outgoing downlink transmitter from blinding and interfering with its own sensitive incoming uplink receiver",
+          "hi": "मजबूत डाउनलिंक सिग्नल को अपने ही संवेदनशील रिसीवर में व्यवधान डालने से रोकने के लिए"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "If a satellite received and transmitted on the exact same frequency, its powerful high-gain downlink transmitter would instantly blind and overload its sensitive receiver.",
+        "hi": "यदि अपलिंक और डाउनलिंक की फ्रीक्वेंसी एक समान हो, तो उपग्रह का अपना शक्तिशाली ट्रांसमीटर ही उसके संवेदनशील रिसीवर को जाम कर देगा।"
+      },
+      "explanation": {
+        "en": "Using distinct uplink and downlink frequency bands prevents massive self-interference between the satellite's high-power transmitter and low-power receiver.",
+        "hi": "अलग-अलग फ्रीक्वेंसी रखने से उपग्रह का अपना शक्तिशाली ट्रांसमीटर अपने ही कमजोर रिसीवर के सिग्नल को नष्ट नहीं करता।"
+      },
+      "key_takeaway": {
+        "en": "Different Uplink & Downlink Frequencies = Prevents internal satellite self-interference",
+        "hi": "अलग-अलग फ्रीक्वेंसी रखने से उपग्रह का अपना शक्तिशाली ट्रांसमीटर अपने ही कमजोर रिसीवर के सिग्नल को नष्ट नहीं करता।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: NavIC Constellation, Page 54] What is NavIC developed and operated by the Indian Space Research Organisation (ISRO)?",
+        "hi": "[विषय: नाविक (NavIC) नेविगेशन, पृष्ठ 54] भारतीय अंतरिक्ष अनुसंधान संगठन (इसरो) द्वारा विकसित और संचालित नाविक (NavIC) क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "A submarine torpedo system",
+          "hi": "पनडुब्बी मिसाइल"
+        },
+        "b": {
+          "en": "India's independent regional satellite navigation system (Navigation with Indian Constellation)",
+          "hi": "भारत की स्वतंत्र क्षेत्रीय उपग्रह नेविगेशन प्रणाली"
+        },
+        "c": {
+          "en": "A commercial mobile phone brand",
+          "hi": "फोन ब्रांड"
+        },
+        "d": {
+          "en": "A television broadcast dish",
+          "hi": "टीवी डिश"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for India's indigenous independent satellite constellation developed by ISRO, formerly called the Indian Regional Navigation Satellite System (IRNSS).",
+        "hi": "इसरो द्वारा विकसित भारत की अपनी स्वतंत्र क्षेत्रीय उपग्रह नेविगेशन प्रणाली 'नाविक' (NavIC) को याद करें।"
+      },
+      "explanation": {
+        "en": "NavIC (Navigation with Indian Constellation, originally IRNSS) is India's sovereign satellite navigation constellation providing accurate positioning services.",
+        "hi": "नाविक (NavIC) इसरो द्वारा निर्मित भारत की स्वतंत्र उपग्रह नेविगेशन प्रणाली है जो सटीक स्थान और समय की जानकारी देती है।"
+      },
+      "key_takeaway": {
+        "en": "NavIC = India's sovereign regional satellite navigation constellation (ISRO)",
+        "hi": "नाविक (NavIC) इसरो द्वारा निर्मित भारत की स्वतंत्र उपग्रह नेविगेशन प्रणाली है जो सटीक स्थान और समय की जानकारी देती है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: NavIC Coverage Area, Page 54] What primary geographic area is covered by India's NavIC regional satellite navigation constellation?",
+        "hi": "[विषय: नाविक कवरेज का दायरा, पृष्ठ 54] भारत की नाविक (NavIC) क्षेत्रीय उपग्रह नेविगेशन प्रणाली द्वारा मुख्य रूप से कौन सा भौगोलिक क्षेत्र कवर किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Only the North and South Poles",
+          "hi": "केवल उत्तरी व दक्षिणी ध्रुव"
+        },
+        "b": {
+          "en": "The entire planet Earth globally",
+          "hi": "पूरी पृथ्वी"
+        },
+        "c": {
+          "en": "India and an extended region covering approximately 1,500 kilometres beyond its international borders",
+          "hi": "भारत और उसकी सीमाओं से लगभग 1,500 किमी आगे तक का क्षेत्र"
+        },
+        "d": {
+          "en": "The Indian Ocean islands only",
+          "hi": "केवल हिंद महासागर"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Beyond covering the entire Indian landmass, NavIC's primary service footprint extends outward by an extra 1,500 kilometers across the subcontinent and surrounding seas.",
+        "hi": "भारतीय भूभाग के अलावा, नाविक (NavIC) की प्राथमिक नेविगेशन सेवा देश की सीमाओं से लगभग 1,500 किलोमीटर बाहर तक सटीक संकेत प्रदान करती है।"
+      },
+      "explanation": {
+        "en": "NavIC provides primary coverage across the entire Indian landmass and extends approximately 1,500 km outward around India's borders and surrounding oceans.",
+        "hi": "नाविक पूरे भारत के साथ-साथ इसकी सीमाओं से बाहर लगभग 1,500 किमी के दायरे में उच्च सटीकता वाली नेविगेशन सेवा देता है।"
+      },
+      "key_takeaway": {
+        "en": "NavIC Coverage Radius = India + ~1,500 km beyond its borders",
+        "hi": "नाविक पूरे भारत के साथ-साथ इसकी सीमाओं से बाहर लगभग 1,500 किमी के दायरे में उच्च सटीकता वाली नेविगेशन सेवा देता है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: IN-SPACe Agency, Page 54] What is the single-window autonomous government agency under the Department of Space that authorizes and promotes private sector space and satellite activities in India?",
+        "hi": "[विषय: IN-SPACe अंतरिक्ष प्राधिकरण, पृष्ठ 54] अंतरिक्ष विभाग के तहत कौन सी एकल-खिड़की स्वायत्त एजेंसी भारत में निजी क्षेत्र की अंतरिक्ष और उपग्रह गतिविधियों को बढ़ावा व मंजूरी देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "IN-SPACe (Indian National Space Promotion and Authorization Centre)",
+          "hi": "इन-स्पेस (IN-SPACe)"
+        },
+        "b": {
+          "en": "TRAI",
+          "hi": "TRAI"
+        },
+        "c": {
+          "en": "Antrix Corporation exclusively",
+          "hi": "Antrix Corporation exclusively"
+        },
+        "d": {
+          "en": "ISRO Telemetry Centre",
+          "hi": "ISRO Telemetry Centre"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the single-window autonomous nodal agency under the Department of Space created in 2020 to authorize and facilitate private commercial space operations.",
+        "hi": "अंतरिक्ष विभाग के तहत निजी अंतरिक्ष कंपनियों को उपग्रह प्रक्षेपण और सेवाएं देने के लिए अधिकृत करने वाली एकल-खिड़की एजेंसी 'IN-SPACe' को देखें।"
+      },
+      "explanation": {
+        "en": "IN-SPACe serves as the single-window autonomous facilitator under the Department of Space to license and encourage private space missions and satellite ground networks.",
+        "hi": "IN-SPACe (भारतीय राष्ट्रीय अंतरिक्ष संवर्धन और प्राधिकरण केंद्र) निजी क्षेत्र की अंतरिक्ष कंपनियों और उपग्रह संचार को मंजूरी देने वाली एकल एजेंसी है।"
+      },
+      "key_takeaway": {
+        "en": "Private Space Facilitator & Authorizer = IN-SPACe (Dept of Space)",
+        "hi": "IN-SPACe (भारतीय राष्ट्रीय अंतरिक्ष संवर्धन और प्राधिकरण केंद्र) निजी क्षेत्र की अंतरिक्ष कंपनियों और उपग्रह संचार को मंजूरी देने वाली एकल एजेंसी है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: GMPCS Licence, Page 54] What specific license must be obtained from DoT to deliver commercial satellite-based mobile voice, data, and broadband services in India?",
+        "hi": "[विषय: GMPCS उपग्रह लाइसेंस, पृष्ठ 54] भारत में व्यावसायिक उपग्रह-आधारित मोबाइल वॉयस, डेटा और ब्रॉडबैंड सेवाएं प्रदान करने के लिए DoT से कौन सा लाइसेंस प्राप्त करना होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Cable TV operator permit",
+          "hi": "Cable TV operator permit"
+        },
+        "b": {
+          "en": "FM Radio licence",
+          "hi": "FM Radio licence"
+        },
+        "c": {
+          "en": "GMPCS (Global Mobile Personal Communication by Satellite) licence",
+          "hi": "जीएमपीसीएस (GMPCS) लाइसेंस"
+        },
+        "d": {
+          "en": "Aviation Pilot Licence",
+          "hi": "Aviation Pilot Licence"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the specialized telecom service license issued by DoT whose acronym stands for 'Global Mobile Personal Communication by Satellite'.",
+        "hi": "उपग्रह आधारित मोबाइल कॉलिंग और ब्रॉडबैंड इंटरनेट सेवाएं प्रदान करने के लिए DoT द्वारा जारी किए जाने वाले 'GMPCS' लाइसेंस को याद करें।"
+      },
+      "explanation": {
+        "en": "DoT issues the GMPCS licence authorising operators (like Starlink, OneWeb, or Inmarsat) to establish satellite gateways and deliver satellite connectivity in India.",
+        "hi": "सैटेलाइट फोन और उपग्रह इंटरनेट सेवाएं देने के लिए DoT से GMPCS (ग्लोबल मोबाइल पर्सनल कम्युनिकेशन बाय सैटेलाइट) लाइसेंस लेना अनिवार्य है।"
+      },
+      "key_takeaway": {
+        "en": "Satellite Mobile & Broadband Licence = GMPCS (DoT)",
+        "hi": "सैटेलाइट फोन और उपग्रह इंटरनेट सेवाएं देने के लिए DoT से GMPCS (ग्लोबल मोबाइल पर्सनल कम्युनिकेशन बाय सैटेलाइट) लाइसेंस लेना अनिवार्य है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: VSAT, Page 54] What is a Very Small Aperture Terminal (VSAT) commonly used for in remote parts of India?",
+        "hi": "[विषय: वी-सैट (VSAT) टर्मिनल, पृष्ठ 54] भारत के सुदूर क्षेत्रों में बहुत छोटे एपर्चर टर्मिनल (VSAT) का उपयोग आमतौर पर किसलिए किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A two-way satellite ground station dish connecting remote bank ATMs, rural schools, and border outposts directly to central networks",
+          "hi": "बैंक एटीएम, ग्रामीण स्कूलों व सीमा चौकियों को जोड़ने वाली दो-तरफा सैटेलाइट डिश"
+        },
+        "b": {
+          "en": "A smartphone battery charger",
+          "hi": "चार्जर"
+        },
+        "c": {
+          "en": "A mobile tower ladder",
+          "hi": "सीढ़ी"
+        },
+        "d": {
+          "en": "A terrestrial microwave relay",
+          "hi": "माइक्रोवेव रिले"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the small 1-to-2 meter satellite dish terminal whose acronym stands for 'Very Small Aperture Terminal', commonly seen atop rural bank branches.",
+        "hi": "दूरदराज के बैंक एटीएम और पेट्रोल पंपों की छत पर दिखने वाली छोटी डिश एंटीना प्रणाली 'वी-सैट' (VSAT) को देखें।"
+      },
+      "explanation": {
+        "en": "VSAT uses small ground dish antennas (typically 0.75m to 2.4m) to bounce voice and digital transactions directly to satellites, vital for remote bank branches and oil rigs.",
+        "hi": "VSAT एक छोटी उपग्रह छतरी (एंटीना) होती है जो जंगलों, पहाड़ों और दूरदराज के बैंक एटीएम व चौकियों को सीधे सैटेलाइट से जोड़ती है।"
+      },
+      "key_takeaway": {
+        "en": "VSAT = Small two-way satellite dish connecting remote ATMs & outposts",
+        "hi": "VSAT एक छोटी उपग्रह छतरी (एंटीना) होती है जो जंगलों, पहाड़ों और दूरदराज के बैंक एटीएम व चौकियों को सीधे सैटेलाइट से जोड़ती है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Disaster Satellite Links, Page 54] Why are satellite communications indispensable for emergency disaster management when severe cyclones strike coastal regions?",
+        "hi": "[विषय: आपदा में उपग्रह संचार, पृष्ठ 54] तटीय क्षेत्रों में भयंकर चक्रवात आने पर आपातकालीन आपदा प्रबंधन के लिए उपग्रह संचार अनिवार्य क्यों हो जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because satellites make storms stop",
+          "hi": "सैटेलाइट तूफान रोक देता है"
+        },
+        "b": {
+          "en": "Because ground towers, power lines, and optical fibre are often physically destroyed by storms, while satellite links remain intact in the sky",
+          "hi": "क्योंकि तूफान में जमीन के टावर और केबल नष्ट हो जाते हैं, जबकि अंतरिक्ष का उपग्रह सुरक्षित रहता है"
+        },
+        "c": {
+          "en": "Because satellite calls cost zero money",
+          "hi": "कॉल मुफ्त होती है"
+        },
+        "d": {
+          "en": "Because satellites fly inside clouds",
+          "hi": "सैटेलाइट बादलों में उड़ता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "When catastrophic cyclones, earthquakes, or floods wash away terrestrial towers, power grids, and fiber cables, satellite uplinks operate untouched from space.",
+        "hi": "जब चक्रवात या बाढ़ में जमीन के सभी टावर और फाइबर केबल नष्ट हो जाते हैं, तब भी उपग्रह संचार ऊपर अंतरिक्ष से बिना किसी रुकावट के काम करता रहता है।"
+      },
+      "explanation": {
+        "en": "Natural disasters devastate terrestrial towers and severed backhaul; satellite phones and portable VSAT flyaway terminals operate independently of damaged ground utilities.",
+        "hi": "बाढ़ या चक्रवात में जमीन के टावर गिर जाते हैं और बिजली कट जाती है; ऐसे समय अंतरिक्ष में स्थित सैटेलाइट से बचाव दल का संपर्क बना रहता है।"
+      },
+      "key_takeaway": {
+        "en": "Satellite in Disasters = Survives when ground towers & fibre are destroyed",
+        "hi": "बाढ़ या चक्रवात में जमीन के टावर गिर जाते हैं और बिजली कट जाती है; ऐसे समय अंतरिक्ष में स्थित सैटेलाइट से बचाव दल का संपर्क बना रहता है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: GEO vs LEO Latency, Page 54] What is the primary difference in propagation latency between a GEO satellite link and a modern LEO satellite constellation?",
+        "hi": "[विषय: GEO बनाम LEO लेटेंसी, पृष्ठ 54] GEO उपग्रह लिंक और आधुनिक LEO उपग्रह समूह के बीच लेटेंसी (विलंब) में क्या मुख्य अंतर होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Both have identical latency",
+          "hi": "दोनों की लेटेंसी समान होती है"
+        },
+        "b": {
+          "en": "GEO has zero latency",
+          "hi": "GEO में शून्य लेटेंसी होती है"
+        },
+        "c": {
+          "en": "LEO latency is 10 minutes",
+          "hi": "LEO में 10 मिनट लगते हैं"
+        },
+        "d": {
+          "en": "GEO has high round-trip latency (~500-600 ms) due to 36,000 km altitude, whereas LEO achieves low latency (~20-40 ms) similar to terrestrial broadband",
+          "hi": "GEO में दूरी के कारण लेटेंसी 500 ms होती है, जबकि LEO में केवल 20-40 ms होती है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Because radio waves take time to travel 72,000 km round-trip to GEO orbit, GEO introduces roughly 500 ms latency, while low LEO orbits achieve 20 to 40 ms.",
+        "hi": "36,000 किमी की भारी दूरी के कारण GEO उपग्रहों में लगभग 500 मिलीसेकंड का विलंब (लेटेंसी) होता है, जबकि पास उड़ने वाले LEO में यह केवल 20-40 ms होता है।"
+      },
+      "explanation": {
+        "en": "Because radio waves travel at the speed of light, traveling 72,000 km up and down to a GEO satellite takes ~250 ms each way (~500 ms round trip). LEO's 500-1,200 km orbit slashes round trip delay to ~30 ms.",
+        "hi": "GEO उपग्रह 36,000 किमी दूर होने से सिग्नल आने-जाने में आधा सेकंड (500 ms) लग जाता है, जबकि LEO पास होने से केवल 20 से 40 मिलीसेकंड में काम हो जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Satellite Latency = GEO is ~500 ms (High) | LEO is ~20-40 ms (Low)",
+        "hi": "GEO उपग्रह 36,000 किमी दूर होने से सिग्नल आने-जाने में आधा सेकंड (500 ms) लग जाता है, जबकि LEO पास होने से केवल 20 से 40 मिलीसेकंड में काम हो जाता है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Regenerative Payloads, Page 54] How does a 'regenerative payload' on a modern communication satellite differ from a traditional 'bent-pipe' transponder?",
+        "hi": "[विषय: रिजेनेरेटिव उपग्रह पेलोड, पृष्ठ 54] आधुनिक संचार उपग्रह पर 'रीजेनरेटिव पेलोड' पारंपरिक 'बेंट-पाइप' ट्रांसपोंडर से कैसे भिन्न होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "It requires zero radio antennas",
+          "hi": "एंटीना नहीं चाहिए"
+        },
+        "b": {
+          "en": "It bends the physical satellite chassis",
+          "hi": "यह उपग्रह को मोड़ता है"
+        },
+        "c": {
+          "en": "It uses solar wind instead of electricity",
+          "hi": "सौर ऊर्जा का उपयोग"
+        },
+        "d": {
+          "en": "A regenerative payload demodulates, decodes, switches, and processes data packets directly on board the satellite before retransmission",
+          "hi": "यह उपग्रह पर ही डेटा को डिकोड, प्रोसेस और रूट करके नीचे भेजता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Unlike a simple 'bent-pipe' mirror satellite, a regenerative satellite decodes, error-corrects, and routes IP packets onboard, acting like a flying router.",
+        "hi": "केवल सिग्नल परावर्तित करने वाले सामान्य उपग्रह के विपरीत, रिजेनेरेटिव पेलोड उपग्रह पर ही डेटा को प्रोसेस और रूट करता है (अंतरिक्ष में तैरता राउटर)।"
+      },
+      "explanation": {
+        "en": "Traditional 'bent-pipe' transponders merely amplify and mirror raw analog frequencies down. Regenerative payloads act as routers in the sky, performing onboard digital processing and switching.",
+        "hi": "पारंपरिक ट्रांसपोंडर केवल सिग्नल लौटाते हैं, जबकि रीजेनरेटिव पेलोड अंतरिक्ष में ही कंप्यूटर राउटर की तरह डेटा को प्रोसेस और रूट कर सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Regenerative Payload = Demodulates & processes data onboard (Router in the sky)",
+        "hi": "पारंपरिक ट्रांसपोंडर केवल सिग्नल लौटाते हैं, जबकि रीजेनरेटिव पेलोड अंतरिक्ष में ही कंप्यूटर राउटर की तरह डेटा को प्रोसेस और रूट कर सकता है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: HAPS Technology, Page 54] What is a High-Altitude Platform Station (HAPS) in next-generation telecom networks?",
+        "hi": "[विषय: HAPS समतापमंडलीय संचार, पृष्ठ 54] अगली पीढ़ी के दूरसंचार नेटवर्क में हाई-एल्टीट्यूड प्लेटफॉर्म स्टेशन (HAPS) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Solar-powered stratospheric aircraft, airships, or balloons operating at ~20 km altitude that act like hovering cellular towers in the sky",
+          "hi": "समताप मंडल (~20 किमी) में तैरने वाले सौर-ऊर्जा संचालित ड्रोन या गुब्बारे जो आसमान में टावर की तरह काम करते हैं"
+        },
+        "b": {
+          "en": "A high-altitude train station",
+          "hi": "पहाड़ पर रेलवे स्टेशन"
+        },
+        "c": {
+          "en": "A deep underground bunker",
+          "hi": "भूमिगत बंकर"
+        },
+        "d": {
+          "en": "A mountain-top school building",
+          "hi": "स्कूल की इमारत"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for High-Altitude Platform Stations—solar-powered unmanned aircraft flying in the quiet stratosphere at 20 km altitude to provide pseudo-satellite cellular coverage.",
+        "hi": "समताप मंडल (स्ट्रेटोस्फीयर) में 20 किमी की ऊंचाई पर हफ्तों तक उड़कर मोबाइल टावर की तरह काम करने वाले सौर-विमानों (HAPS) को याद करें।"
+      },
+      "explanation": {
+        "en": "HAPS operate in the stratosphere (above weather and commercial air traffic, ~20 km high) to provide persistent, low-latency mobile broadband over wide geographical areas.",
+        "hi": "HAPS सौर ऊर्जा से चलने वाले मानवरहित विमान या गुब्बारे होते हैं जो 20 किमी की ऊंचाई पर महीनों टिककर नीचे के इलाके में मोबाइल टावर जैसा नेटवर्क देते हैं।"
+      },
+      "key_takeaway": {
+        "en": "HAPS = Stratospheric solar aircraft (~20 km high) acting as cellular towers",
+        "hi": "HAPS सौर ऊर्जा से चलने वाले मानवरहित विमान या गुब्बारे होते हैं जो 20 किमी की ऊंचाई पर महीनों टिककर नीचे के इलाके में मोबाइल टावर जैसा नेटवर्क देते हैं।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Satellite Administrative Allocation, Page 54] Under the Telecommunications Act, 2023, why was satellite communication spectrum assigned administratively rather than through domestic auctions?",
+        "hi": "[विषय: उपग्रह स्पेक्ट्रम प्रशासनिक आवंटन, पृष्ठ 54] दूरसंचार अधिनियम, 2023 के तहत उपग्रह संचार स्पेक्ट्रम को घरेलू नीलामी के बजाय प्रशासनिक आधार पर क्यों आवंटित किया गया?"
+      },
+      "options": {
+        "a": {
+          "en": "Because no company wanted to buy it",
+          "hi": "कोई खरीदना नहीं चाहता था"
+        },
+        "b": {
+          "en": "Because satellites don't use radio waves",
+          "hi": "क्योंकि सैटेलाइट रेडियो तरंगों का उपयोग नहीं करते"
+        },
+        "c": {
+          "en": "Because satellites belong to the United Nations",
+          "hi": "क्योंकि सैटेलाइट संयुक्त राष्ट्र के हैं"
+        },
+        "d": {
+          "en": "Satellite spectrum is inherently international and shared globally among international orbital constellations under ITU coordination; terrestrial auctions would fragment international coordination",
+          "hi": "सैटेलाइट स्पेक्ट्रम अंतरराष्ट्रीय स्तर पर साझा होता है और ITU नियमों से बंधा होता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Because satellite frequency bands must coordinate with multiple nations across vast continental orbits under ITU rules, satellite spectrum is assigned administratively.",
+        "hi": "चूंकि उपग्रहों का कवरेज कई देशों में फैला होता है और ITU द्वारा समन्वित होता है, इसलिए अंतरराष्ट्रीय नियमों के तहत उपग्रह स्पेक्ट्रम प्रशासनिक रूप से आवंटित किया जाता है।"
+      },
+      "explanation": {
+        "en": "Satellite frequencies are shared resources coordinated globally through the ITU; exclusive domestic auctioning is incompatible with global constellation orbital architecture.",
+        "hi": "उपग्रह स्पेक्ट्रम पूरी दुनिया में साझा होता है और अंतरराष्ट्रीय नियमों (ITU) के तहत चलता है; इसे किसी एक देश में नीलाम करने से वैश्विक उपग्रहों के संचालन में बाधा आती।"
+      },
+      "key_takeaway": {
+        "en": "Satellite Spectrum Administrative Allocation = Inherently global shared resource (ITU aligned)",
+        "hi": "उपग्रह स्पेक्ट्रम पूरी दुनिया में साझा होता है और अंतरराष्ट्रीय नियमों (ITU) के तहत चलता है; इसे किसी एक देश में नीलाम करने से वैश्विक उपग्रहों के संचालन में बाधा आती।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: NavIC Constellation Architecture, Page 54] How many satellites make up the nominal operational constellation of India's NavIC regional positioning system?",
+        "hi": "[विषय: नाविक तारामंडल उपग्रह संख्या, पृष्ठ 54] भारत की नाविक (NavIC) क्षेत्रीय नेविगेशन प्रणाली के नाममात्र चालू तारामंडल में कितने उपग्रह शामिल हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "7 satellites (combination of Geostationary and Geosynchronous satellites)",
+          "hi": "7 उपग्रह (भू-स्थिर और भू-तुल्यकालिक उपग्रहों का संयोजन)"
+        },
+        "b": {
+          "en": "24 satellites",
+          "hi": "24 उपग्रह"
+        },
+        "c": {
+          "en": "2 satellites",
+          "hi": "2 उपग्रह"
+        },
+        "d": {
+          "en": "100 satellites",
+          "hi": "100 उपग्रह"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The operational NavIC space segment is maintained by exactly 7 primary satellites: 3 placed in Geostationary orbit and 4 in inclined Geosynchronous orbits.",
+        "hi": "नाविक (NavIC) तारामंडल में ठीक 7 परिचालन उपग्रह शामिल हैं: 3 भू-स्थिर (GEO) कक्षा में और 4 झुकी हुई भू-समकालिक (GSO) कक्षाओं में।"
+      },
+      "explanation": {
+        "en": "NavIC is engineered with a constellation of 7 operational satellites: 3 in Geostationary Earth Orbit (GEO) and 4 in inclined Geosynchronous Orbit (GSO).",
+        "hi": "नाविक प्रणाली में 7 चालू उपग्रह शामिल हैं: 3 भू-स्थिर (GEO) कक्षा में और 4 झुकी हुई भू-तुल्यकालिक (GSO) कक्षा में।"
+      },
+      "key_takeaway": {
+        "en": "NavIC Constellation Count = 7 Satellites (3 GEO + 4 GSO)",
+        "hi": "नाविक प्रणाली में 7 चालू उपग्रह शामिल हैं: 3 भू-स्थिर (GEO) कक्षा में और 4 झुकी हुई भू-तुल्यकालिक (GSO) कक्षा में।"
+      }
+    }
+  ]
+}

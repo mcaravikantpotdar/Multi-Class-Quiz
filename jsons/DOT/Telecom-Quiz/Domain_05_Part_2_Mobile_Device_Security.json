@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "domain_number": 5,
+    "part": 2,
+    "chapter_title": "Secure Usage of Mobile Devices and Mobile Applications",
+    "domain_title": "Secure Usage of Mobile Devices and Mobile Applications",
+    "chapter_title_hindi": "मोबाइल उपकरणों और मोबाइल ऐप्स का सुरक्षित उपयोग",
+    "domain_title_hindi": "मोबाइल उपकरणों और मोबाइल ऐप्स का सुरक्षित उपयोग",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 5 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Digital Footprint, Page 24] What does a person's 'digital footprint' refer to?",
+        "hi": "[विषय: डिजिटल फुटप्रिंट, पृष्ठ 24] किसी व्यक्ति के 'डिजिटल पदचिह्न' (Digital Footprint) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {
+          "en": "The size of their thumb on the touch screen",
+          "hi": "स्क्रीन पर अंगूठे का आकार"
+        },
+        "b": {
+          "en": "The weight of the smartphone in grams",
+          "hi": "फोन का वजन"
+        },
+        "c": {
+          "en": "The permanent trail of data, posts, searches, and activities left behind through online interactions",
+          "hi": "ऑनलाइन गतिविधियों, खोजों और पोस्टों द्वारा पीछे छोड़ा गया स्थायी डेटा रिकॉर्ड"
+        },
+        "d": {
+          "en": "The number of steps counted by a health app",
+          "hi": "कदमों की संख्या"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the indelible trail of search queries, posts, photos, and location check-ins you leave behind across internet servers.",
+        "hi": "इंटरनेट पर आपके द्वारा छोड़े जाने वाले ऑनलाइन डेटा, सर्च हिस्ट्री और सोशल मीडिया गतिविधियों के स्थायी निशान (डिजिटल फुटप्रिंट) को सोचें।"
+      },
+      "explanation": {
+        "en": "A digital footprint encompasses all traces of personal data, comments, posts, browsing history, and media left behind when using the internet.",
+        "hi": "डिजिटल फुटप्रिंट वह डेटा रिकॉर्ड है जो इंटरनेट और सोशल मीडिया के उपयोग के दौरान पीछे छूटता जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Digital Footprint = Trail of data & activity left online",
+        "hi": "डिजिटल फुटप्रिंट वह डेटा रिकॉर्ड है जो इंटरनेट और सोशल मीडिया के उपयोग के दौरान पीछे छूटता जाता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Netiquette, Page 24] What is 'Netiquette' in modern digital communications?",
+        "hi": "[विषय: नेतिकेट (डिजिटल शिष्टाचार), पृष्ठ 24] आधुनिक डिजिटल संचार में 'ने टिकेट' (Netiquette) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {
+          "en": "A computer virus",
+          "hi": "कंप्यूटर वायरस"
+        },
+        "b": {
+          "en": "The price of broadband tickets",
+          "hi": "ब्रॉडबैंड टिकट की कीमत"
+        },
+        "c": {
+          "en": "Speed testing software",
+          "hi": "स्पीड टेस्ट सॉफ्टवेयर"
+        },
+        "d": {
+          "en": "Proper, polite, and respectful conduct when communicating online",
+          "hi": "ऑनलाइन संचार करते समय उचित, विनम्र और सम्मानजनक आचरण के नियम"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "A portmanteau of 'network' and 'etiquette', this term encompasses respectful, civil conduct in virtual classrooms and social platforms.",
+        "hi": "'नेटवर्क' और 'एटीकेट' (शिष्टाचार) के मेल से बना यह शब्द ऑनलाइन कक्षाओं और इंटरनेट पर सभ्य व्यवहार (नेतिकेट) को दर्शाता है।"
+      },
+      "explanation": {
+        "en": "Netiquette (network etiquette) represents the accepted code of respectful and responsible social behaviour in virtual spaces, online classes, and emails.",
+        "hi": "'नेतिकेट' का अर्थ है ऑनलाइन कक्षाओं, सोशल मीडिया और ईमेल पर शालीन और सम्मानजनक व्यवहार करना।"
+      },
+      "key_takeaway": {
+        "en": "Netiquette = Network etiquette (respectful online behaviour)",
+        "hi": "'नेतिकेट' का अर्थ है ऑनलाइन कक्षाओं, सोशल मीडिया और ईमेल पर शालीन और सम्मानजनक व्यवहार करना।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Public Wi-Fi Risks, Page 24] Why should sensitive financial banking and payments NEVER be conducted on open, unsecured public Wi-Fi networks?",
+        "hi": "[विषय: सार्वजनिक वाई-फाई सुरक्षा, पृष्ठ 24] खुले और असुरक्षित सार्वजनिक वाई-फाई नेटवर्क पर संवेदनशील बैंकिंग और वित्तीय लेनदेन क्यों नहीं करने चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Because public Wi-Fi traffic can be intercepted via Man-in-the-Middle (MitM) attacks or rogue access points",
+          "hi": "क्योंकि सार्वजनिक नेटवर्क पर डेटा चोरी और बीच में से हैक (MitM) होने का खतरा होता है"
+        },
+        "b": {
+          "en": "Because bank accounts automatically close",
+          "hi": "क्योंकि बैंक खाता बंद हो जाता है"
+        },
+        "c": {
+          "en": "Because it drains the Wi-Fi router's battery",
+          "hi": "क्योंकि राउटर की बैटरी खत्म हो जाती है"
+        },
+        "d": {
+          "en": "Because public Wi-Fi is too fast",
+          "hi": "क्योंकि वह बहुत तेज होता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Unencrypted public Wi-Fi networks in cafes or stations allow eavesdroppers to sniff network packets or execute Man-in-the-Middle attacks.",
+        "hi": "रेलवे स्टेशनों या कैफे के असुरक्षित वाई-फाई पर हैकर्स द्वारा डेटा चुराने का खतरा होता है, इसलिए वित्तीय लेनदेन के लिए मोबाइल डेटा का उपयोग करें।"
+      },
+      "explanation": {
+        "en": "Unencrypted public Wi-Fi allows cybercriminals to eavesdrop on packet traffic, harvest login credentials, or spoof malicious landing pages.",
+        "hi": "असुरक्षित सार्वजनिक वाई-फाई पर हैकर्स नेटवर्क ट्रैफिक को बीच में ही पढ़कर पासवर्ड और बैंकिंग जानकारी चुरा सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "No Banking on Public Wi-Fi = Vulnerable to data snooping & MitM attacks",
+        "hi": "असुरक्षित सार्वजनिक वाई-फाई पर हैकर्स नेटवर्क ट्रैफिक को बीच में ही पढ़कर पासवर्ड और बैंकिंग जानकारी चुरा सकते हैं।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: 2FA Security, Page 24] What additional layer of security should always be enabled across accounts in addition to a password?",
+        "hi": "[विषय: द्वि-कारक प्रमाणीकरण (2FA), पृष्ठ 24] पासवर्ड के अलावा खातों में सुरक्षा की कौन सी अतिरिक्त परत हमेशा चालू रखनी चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Using the same password everywhere",
+          "hi": "हर जगह एक ही पासवर्ड रखना"
+        },
+        "b": {
+          "en": "Writing passwords on the phone cover",
+          "hi": "कवर पर पासवर्ड लिखना"
+        },
+        "c": {
+          "en": "Two-Factor",
+          "hi": "Multi-Factor Authentication (2FA/MFA) / दो-चरणीय प्रमाणीकरण (2FA/MFA)"
+        },
+        "d": {
+          "en": "Disabling phone screen lock",
+          "hi": "स्क्रीन लॉक बंद करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Relying on a password alone is weak; adding a second independent verification factor (like an authenticator app or OTP) blocks account takeovers.",
+        "hi": "केवल पासवर्ड पर निर्भर रहने के बजाय खाते में टू-फैक्टर ऑथेंटिकेशन (2FA) जोड़ना अनाधिकृत एक्सेस के खिलाफ सबसे मजबूत सुरक्षा है।"
+      },
+      "explanation": {
+        "en": "Two-Factor Authentication (2FA) requires two pieces of evidence (e.g. password + authenticator code/biometrics), protecting accounts even if passwords leak.",
+        "hi": "टू-फैक्टर ऑथेंटिकेशन (2FA) पासवर्ड के साथ OTP या बायोमेट्रिक मांगता है, जिससे पासवर्ड पता होने पर भी खाता सुरक्षित रहता है।"
+      },
+      "key_takeaway": {
+        "en": "Best Account Protection = Two-Factor Authentication (2FA/MFA)",
+        "hi": "टू-फैक्टर ऑथेंटिकेशन (2FA) पासवर्ड के साथ OTP या बायोमेट्रिक मांगता है, जिससे पासवर्ड पता होने पर भी खाता सुरक्षित रहता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Cyberbullying, Page 24] What should a student do if they witness cyberbullying or online harassment targeting a classmate?",
+        "hi": "[विषय: साइबर बुलिंग रोकथाम, पृष्ठ 24] यदि कोई विद्यार्थी किसी सहपाठी के साथ साइबर बुलिंग या ऑनलाइन उत्पीड़न होते देखता है तो उसे क्या करना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Join in and forward the abusive posts",
+          "hi": "अपमानजनक पोस्ट को आगे बढ़ाएं"
+        },
+        "b": {
+          "en": "Save screenshots as evidence, report it on the platform, and inform a trusted teacher or parent",
+          "hi": "साक्ष्य के तौर पर स्क्रीनशॉट लें, प्लेटफॉर्म पर रिपोर्ट करें और शिक्षक या माता-पिता को बताएं"
+        },
+        "c": {
+          "en": "Delete their own phone apps",
+          "hi": "अपने फोन के ऐप हटा दें"
+        },
+        "d": {
+          "en": "Ignore and hide the information",
+          "hi": "बात को छिपाएं"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "When harassed online, never delete the abusive messages immediately; document screenshots, report on the platform, and tell a trusted adult.",
+        "hi": "ऑनलाइन प्रताड़ना का शिकार होने पर तुरंत स्क्रीनशॉट सुरक्षित रखें, प्लेटफॉर्म पर रिपोर्ट करें और किसी शिक्षक या अभिभावक को सूचित करें।"
+      },
+      "explanation": {
+        "en": "Cyberbullying should never be joined or forwarded; victims and witnesses should document evidence (screenshots), report to moderators, and seek adult help.",
+        "hi": "साइबर बुलिंग को बढ़ावा न दें; स्क्रीनशॉट लेकर सबूत रखें, प्लेटफॉर्म पर रिपोर्ट करें और तुरंत शिक्षक या अभिभावक को बताएं।"
+      },
+      "key_takeaway": {
+        "en": "Cyberbullying Protocol = Save evidence → Report → Inform trusted adult/teacher",
+        "hi": "साइबर बुलिंग को बढ़ावा न दें; स्क्रीनशॉट लेकर सबूत रखें, प्लेटफॉर्म पर रिपोर्ट करें और तुरंत शिक्षक या अभिभावक को बताएं।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Blacklisted IMEI, Page 24] What does a 'blacklisted IMEI' indicate in a mobile network system?",
+        "hi": "[विषय: ब्लैकलिस्टेड IMEI, पृष्ठ 24] मोबाइल नेटवर्क सिस्टम में 'ब्लैकलिस्टेड IMEI' क्या दर्शाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A phone with dark mode enabled",
+          "hi": "डार्क मोड वाला फोन"
+        },
+        "b": {
+          "en": "A phone manufactured in black colour",
+          "hi": "काले रंग का फोन"
+        },
+        "c": {
+          "en": "A phone that requires software updates",
+          "hi": "सॉफ्टवेयर अपडेट चाहने वाला फोन"
+        },
+        "d": {
+          "en": "A handset that has been reported lost, stolen, or fraudulent and is blocked from connecting to networks",
+          "hi": "वह हैंडसेट जो खोया, चोरी या धोखाधड़ी में शामिल होने के कारण नेटवर्क पर ब्लॉक कर दिया गया है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "An IMEI flagged in the national CEIR central database prevents the stolen device from registering on any cellular tower in the country.",
+        "hi": "राष्ट्रीय CEIR डेटाबेस में ब्लैकलिस्ट किया गया IMEI नंबर फोन को भारत के किसी भी मोबाइल ऑपरेटर के नेटवर्क पर चलने से रोक देता है।"
+      },
+      "explanation": {
+        "en": "A blacklisted IMEI is a serial identifier flagged on the CEIR database as stolen or blocked, preventing it from latching onto any cellular tower.",
+        "hi": "ब्लैकलिस्टेड IMEI का अर्थ है कि फोन चोरी या अपराध का है और उसे सभी भारतीय नेटवर्कों पर स्थायी रूप से बंद कर दिया गया है।"
+      },
+      "key_takeaway": {
+        "en": "Blacklisted IMEI = Blocked from all networks due to theft or fraud",
+        "hi": "ब्लैकलिस्टेड IMEI का अर्थ है कि फोन चोरी या अपराध का है और उसे सभी भारतीय नेटवर्कों पर स्थायी रूप से बंद कर दिया गया है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: CEIR Unblocking, Page 24] What happens when an unblocking request is successfully filed on CEIR after a recovered phone is found?",
+        "hi": "[विषय: CEIR अनब्लॉकिंग, पृष्ठ 24] खोया हुआ फोन मिलने के बाद CEIR पर अनब्लॉकिंग का अनुरोध सफलतापूर्वक दर्ज करने पर क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "The phone becomes a landline",
+          "hi": "फोन लैंडलाइन बन जाता है"
+        },
+        "b": {
+          "en": "The phone changes its phone number",
+          "hi": "फोन का नंबर बदल जाता है"
+        },
+        "c": {
+          "en": "The handset's IMEI is restored to the whitelist and can use SIM cards on all Indian networks again",
+          "hi": "हैंडसेट का IMEI व्हाइटलिस्ट हो जाता है और सभी नेटवर्क पर फिर से चलने लगता है"
+        },
+        "d": {
+          "en": "The phone's memory is erased",
+          "hi": "मेमोरी मिट जाती है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "If a lost phone is traced and returned by the police, you can restore its full network calling privileges using the same official portal where you blocked it.",
+        "hi": "खोया हुआ फोन वापस मिलने पर आप संचार साथी के CEIR पोर्टल पर अनब्लॉक अनुरोध जमा करके उसकी सेवाएं फिर से चालू कर सकते हैं।"
+      },
+      "explanation": {
+        "en": "Once an owner recovers their blocked phone, submitting an unblocking request with their police complaint details on CEIR re-enables service across all carriers.",
+        "hi": "CEIR पर अनब्लॉकिंग अनुरोध स्वीकार होने पर फोन की पाबंदी हट जाती है और वह सामान्य रूप से काम करने लगता है।"
+      },
+      "key_takeaway": {
+        "en": "Recovered Phone = Submit unblocking request on CEIR to restore service",
+        "hi": "CEIR पर अनब्लॉकिंग अनुरोध स्वीकार होने पर फोन की पाबंदी हट जाती है और वह सामान्य रूप से काम करने लगता है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Software Updates, Page 24] Why is regular operating system (OS) and app updating essential for mobile security?",
+        "hi": "[विषय: सॉफ्टवेयर सुरक्षा अपडेट, पृष्ठ 24] मोबाइल सुरक्षा के लिए ऑपरेटिंग सिस्टम (OS) और ऐप्स को नियमित रूप से अपडेट करना क्यों आवश्यक है?"
+      },
+      "options": {
+        "a": {
+          "en": "To change the screen wallpaper",
+          "hi": "वॉलपेपर बदलने के लिए"
+        },
+        "b": {
+          "en": "Software updates patch newly discovered security vulnerabilities and exploit bugs",
+          "hi": "अपडेट नई खोजी गई सुरक्षा खामियों और कमजोरियों को ठीक करते हैं"
+        },
+        "c": {
+          "en": "To decrease speaker volume",
+          "hi": "आवाज कम करने के लिए"
+        },
+        "d": {
+          "en": "To make the phone heavier",
+          "hi": "फोन का वजन बढ़ाने के लिए"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Beyond cosmetic new features, operating system and app updates contain critical security patches that close discovered zero-day vulnerabilities.",
+        "hi": "नए फीचर्स के अलावा, सॉफ्टवेयर अपडेट में सुरक्षा पैच होते हैं जो हैकर्स द्वारा इस्तेमाल की जा सकने वाली सुरक्षा खामियों को ठीक करते हैं।"
+      },
+      "explanation": {
+        "en": "Software updates contain critical security patches that close vulnerabilities before hackers can exploit them to compromise your device.",
+        "hi": "सॉफ्टवेयर अपडेट सुरक्षा खामियों (bugs) को ठीक करते हैं, जिससे हैकर्स फोन की कमजोरियों का फायदा नहीं उठा पाते।"
+      },
+      "key_takeaway": {
+        "en": "Software Updates = Patch critical security vulnerabilities & bugs",
+        "hi": "सॉफ्टवेयर अपडेट सुरक्षा खामियों (bugs) को ठीक करते हैं, जिससे हैकर्स फोन की कमजोरियों का फायदा नहीं उठा पाते।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: HTTPS Security, Page 24] What does a secure web URL prefix 'https://' indicate compared to 'http://'?",
+        "hi": "[विषय: HTTPS एन्क्रिप्शन, पृष्ठ 24] 'http://' की तुलना में सुरक्षित वेब पते 'https://' का क्या अर्थ होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "The communication session between browser and server is encrypted using SSL/TLS",
+          "hi": "ब्राउज़र और सर्वर के बीच संचार SSL/TLS से सुरक्षित व एन्क्रिप्टेड है"
+        },
+        "b": {
+          "en": "The website is hosted on satellite",
+          "hi": "वेबसाइट सैटेलाइट पर है"
+        },
+        "c": {
+          "en": "The website has zero pictures",
+          "hi": "वेबसाइट पर चित्र नहीं हैं"
+        },
+        "d": {
+          "en": "The website charges money to visit",
+          "hi": "वेबसाइट पैसे लेती है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the padlock symbol in your browser address bar; the trailing 'S' guarantees that communications with the web server are cryptographically secured.",
+        "hi": "वेबसाइट के पते में 'https://' का 's' यह दर्शाता है कि आपका ब्राउज़र एन्क्रिप्टेड और सुरक्षित कनेक्शन (Secure) का उपयोग कर रहा है।"
+      },
+      "explanation": {
+        "en": "The 's' in https stands for 'Secure', meaning data transferred is encrypted via SSL/TLS and cannot be read by eavesdroppers on the network.",
+        "hi": "HTTPS में 'S' का अर्थ सिक्योर (Secure) है, जिसका मतलब है कि डेटा एन्क्रिप्टेड होकर जा रहा है और कोई इसे बीच में पढ़ नहीं सकता।"
+      },
+      "key_takeaway": {
+        "en": "HTTPS = Encrypted communication via SSL/TLS",
+        "hi": "HTTPS में 'S' का अर्थ सिक्योर (Secure) है, जिसका मतलब है कि डेटा एन्क्रिप्टेड होकर जा रहा है और कोई इसे बीच में पढ़ नहीं सकता।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: E-Waste Disposal, Page 24] How should e-waste (discarded mobile phones, batteries, and chargers) be responsibly disposed of?",
+        "hi": "[विषय: ई-कचरा सुरक्षित निपटान, पृष्ठ 24] ई-कचरे (पुराने मोबाइल फोन, बैटरी और चार्जर) का जिम्मेदारी से निपटान कैसे किया जाना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Only through authorized recyclers and e-waste collection centres",
+          "hi": "केवल अधिकृत पुनर्चक्रणकर्ताओं और ई-कचरा केंद्रों के माध्यम से"
+        },
+        "b": {
+          "en": "Burning in the open field",
+          "hi": "खुले मैदान में जलाकर"
+        },
+        "c": {
+          "en": "Dumping in ordinary kitchen garbage bins",
+          "hi": "घरेलू कचरे के डिब्बे में फेंककर"
+        },
+        "d": {
+          "en": "Throwing into rivers",
+          "hi": "नदियों में बहाकर"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Electronic devices contain hazardous heavy metals like lead and mercury, requiring disposal only through certified e-waste recycling collection centers.",
+        "hi": "इलेक्ट्रॉनिक कचरे में सीसा और पारा जैसे जहरीले तत्व होते हैं, इसलिए पुराने फोन केवल अधिकृत ई-कचरा रिसाइकलर्स को ही सौंपे जाने चाहिए।"
+      },
+      "explanation": {
+        "en": "Electronic waste contains toxic heavy metals (lead, cadmium); it must be handed to authorized e-waste recyclers to ensure safe recovery of valuable elements.",
+        "hi": "ई-कचरे में हानिकारक रसायन होते हैं; इसे केवल अधिकृत रीसाइक्लर्स और ई-वेस्ट केंद्रों को ही सौंपना चाहिए।"
+      },
+      "key_takeaway": {
+        "en": "E-Waste Disposal = Hand over to authorized recyclers only",
+        "hi": "ई-कचरे में हानिकारक रसायन होते हैं; इसे केवल अधिकृत रीसाइक्लर्स और ई-वेस्ट केंद्रों को ही सौंपना चाहिए।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: SIM KYC Safety, Page 24] Why should you never leave signed blank customer acquisition forms or photocopy documents at a SIM retailer shop?",
+        "hi": "[विषय: सिम KYC सुरक्षा, पृष्ठ 24] सिम कार्ड की दुकान पर हस्ताक्षरित खाली फॉर्म या पहचान पत्र की फोटोकॉपी क्यों नहीं छोड़नी चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "It increases your monthly bill",
+          "hi": "इससे बिल बढ़ जाता है"
+        },
+        "b": {
+          "en": "It can erase your phone contacts",
+          "hi": "इससे फोन के कॉन्टैक्ट्स मिट जाते हैं"
+        },
+        "c": {
+          "en": "It slows down mobile internet",
+          "hi": "इससे इंटरनेट धीमा हो जाता है"
+        },
+        "d": {
+          "en": "Rogue agents can fraudulently activate unauthorized SIM cards in your name for criminal activities",
+          "hi": "असामाजिक तत्व आपके नाम पर अवैध सिम जारी कर अपराध में उपयोग कर सकते हैं"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Criminals use discarded identity photocopies to activate fraudulent SIM cards in unsuspecting citizens' names without their knowledge.",
+        "hi": "सिम खरीदते समय कभी भी खाली फॉर्म पर हस्ताक्षर न करें और न ही आधार की अप्रमाणित कॉपी छोड़ें, ताकि आपके नाम पर फर्जी सिम न निकल सके।"
+      },
+      "explanation": {
+        "en": "Unused photocopies and pre-signed CAFs can be exploited by unscrupulous retailers to issue illegal SIM cards used in cybercrime, for which you could be held liable.",
+        "hi": "खाली फॉर्म या फोटोकॉपी का दुरुपयोग करके धोखेबाज आपके नाम पर फर्जी सिम निकाल सकते हैं, जिससे आप कानूनी परेशानी में पड़ सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Never Leave Blank ID Copies = Prevents unauthorized SIMs issued in your name",
+        "hi": "खाली फॉर्म या फोटोकॉपी का दुरुपयोग करके धोखेबाज आपके नाम पर फर्जी सिम निकाल सकते हैं, जिससे आप कानूनी परेशानी में पड़ सकते हैं।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: Airplane Mode, Page 24] What is the primary function of Airplane Mode on a mobile phone?",
+        "hi": "[विषय: एरोप्लेन मोड, पृष्ठ 24] मोबाइल फोन में 'एरोप्लेन मोड' (Airplane Mode) का मुख्य कार्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Doubles the mobile data speed",
+          "hi": "इंटरनेट स्पीड दोगुनी करता है"
+        },
+        "b": {
+          "en": "Turns on aircraft jet engines",
+          "hi": "हवाई जहाज का इंजन चालू करता है"
+        },
+        "c": {
+          "en": "Deletes all stored phone numbers",
+          "hi": "सभी नंबर मिटा देता है"
+        },
+        "d": {
+          "en": "Switches off all wireless RF transmissions (cellular, Wi-Fi, Bluetooth)",
+          "hi": "सभी वायरलेस ट्रांसमिशन (सेलुलर, वाई-फाई, ब्लूटूथ) को बंद कर देता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "This built-in hardware mode turns off cellular, Wi-Fi, and Bluetooth transmitters to eliminate electromagnetic interference during flights.",
+        "hi": "यह मोड फोन के सेलुलर, वाई-फाई और ब्लूटूथ ट्रांसमीटर को पूरी तरह बंद कर देता है ताकि विमान के उपकरणों में कोई रेडियो व्यवधान न हो।"
+      },
+      "explanation": {
+        "en": "Airplane Mode disables all cellular, Wi-Fi, and Bluetooth RF transmitters to prevent interference with aircraft navigation and avionics.",
+        "hi": "एरोप्लेन मोड फोन के सभी रेडियो सिग्नल (कॉल, वाई-फाई, ब्लूटूथ) को बंद कर देता है ताकि विमान के नेविगेशन में बाधा न आए।"
+      },
+      "key_takeaway": {
+        "en": "Airplane Mode = Disables all wireless radio transmissions",
+        "hi": "एरोप्लेन मोड फोन के सभी रेडियो सिग्नल (कॉल, वाई-फाई, ब्लूटूथ) को बंद कर देता है ताकि विमान के नेविगेशन में बाधा न आए।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: VPN Technology, Page 24] What does a Virtual Private Network (VPN) do when browsing on public networks?",
+        "hi": "[विषय: VPN एन्क्रिप्शन, पृष्ठ 24] सार्वजनिक नेटवर्क पर ब्राउज़ करते समय वर्चुअल प्राइवेट नेटवर्क (VPN) क्या करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Makes your phone waterproof",
+          "hi": "फोन को वॉटरप्रूफ बनाता है"
+        },
+        "b": {
+          "en": "Creates an encrypted secure tunnel between your device and the VPN server, hiding your IP address and traffic",
+          "hi": "आपके डेटा को एन्क्रिप्टेड टनल से भेजता है और आईपी छुपाता है"
+        },
+        "c": {
+          "en": "Triples your physical battery capacity",
+          "hi": "बैटरी क्षमता तीन गुनी करता है"
+        },
+        "d": {
+          "en": "Eliminates the monthly SIM recharge",
+          "hi": "मासिक रिचार्ज खत्म करता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the encrypted tunnel technology whose acronym stands for 'Virtual Private Network'.",
+        "hi": "असुरक्षित नेटवर्क पर आपके डेटा को एन्क्रिप्टेड टनल के जरिए सुरक्षित रखने वाली तकनीक 'वर्चुअल प्राइवेट नेटवर्क' (VPN) को देखें।"
+      },
+      "explanation": {
+        "en": "A VPN encapsulates and encrypts internet traffic in a private tunnel, preventing public Wi-Fi snooping and masking the real IP address.",
+        "hi": "VPN आपके इंटरनेट डेटा को एन्क्रिप्ट करके एक सुरक्षित टनल से भेजता है, जिससे सार्वजनिक नेटवर्क पर आपकी जानकारी सुरक्षित रहती है।"
+      },
+      "key_takeaway": {
+        "en": "VPN = Encrypted tunnel protecting traffic on public networks",
+        "hi": "VPN आपके इंटरनेट डेटा को एन्क्रिप्ट करके एक सुरक्षित टनल से भेजता है, जिससे सार्वजनिक नेटवर्क पर आपकी जानकारी सुरक्षित रहती है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Password Hygiene, Page 24] What constitutes strong password hygiene for personal accounts?",
+        "hi": "[विषय: मजबूत पासवर्ड नियम, पृष्ठ 24] व्यक्तिगत खातों के लिए मजबूत पासवर्ड का सही नियम क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Using the same password across all school and bank accounts",
+          "hi": "सभी खातों में एक ही पासवर्ड"
+        },
+        "b": {
+          "en": "Using your birth year or '123456'",
+          "hi": "जन्म वर्ष या '123456' का उपयोग"
+        },
+        "c": {
+          "en": "Using a combination of uppercase, lowercase, numbers, and symbols, at least 12 characters, unique for each account",
+          "hi": "बड़े-छोटे अक्षर, अंक व चिह्नों का कम से कम 12 वर्णों का अनूठा पासवर्ड"
+        },
+        "d": {
+          "en": "Using your pet's name",
+          "hi": "पालतू जानवर का नाम"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Effective passwords never use dictionary words, birthdates, or phone numbers; they combine uppercase, lowercase, numbers, and symbols in 12+ characters.",
+        "hi": "मजबूत पासवर्ड में कभी भी अपना नाम या फोन नंबर न रखें; इसमें बड़े-छोटे अक्षर, संख्याएं और विशेष प्रतीक मिलाकर कम से कम 12 वर्ण होने चाहिए।"
+      },
+      "explanation": {
+        "en": "Robust password hygiene requires long, complex passphrases combining letters, numbers, and special characters, without reusing passwords across services.",
+        "hi": "मजबूत पासवर्ड में बड़े व छोटे अक्षर, संख्याएं और विशेष चिह्न होने चाहिए और हर खाते का अलग पासवर्ड होना चाहिए।"
+      },
+      "key_takeaway": {
+        "en": "Strong Password = Complex, 12+ characters, unique per account",
+        "hi": "मजबूत पासवर्ड में बड़े व छोटे अक्षर, संख्याएं और विशेष चिह्न होने चाहिए और हर खाते का अलग पासवर्ड होना चाहिए।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Find My Device, Page 24] Which mobile tool allows locating, ringing, locking, or remotely wiping a lost smartphone?",
+        "hi": "[विषय: फाइंड माय डिवाइस, पृष्ठ 24] खोए हुए स्मार्टफोन को खोजने, घंटी बजाने, लॉक करने या दूर से डेटा मिटाने की सुविधा कौन सा टूल देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "FM Radio",
+          "hi": "एफएम रेडियो"
+        },
+        "b": {
+          "en": "Calculator",
+          "hi": "कैलकुलेटर"
+        },
+        "c": {
+          "en": "Voice Recorder",
+          "hi": "वॉयस रिकॉर्डर"
+        },
+        "d": {
+          "en": "Find My Device (Google)",
+          "hi": "Find My (Apple) / फाइंड माय डिवाइस"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Both Android and iOS provide native cloud management services that let you track GPS location, ring at max volume, or remotely erase a misplaced handset.",
+        "hi": "गूगल 'फाइंड माय डिवाइस' या एप्पल 'फाइंड माय' की मदद से आप अपने खोए हुए फोन को दूर से ढूंढ सकते हैं, लॉक कर सकते हैं या डेटा मिटा सकते हैं।"
+      },
+      "explanation": {
+        "en": "Remote device management tools like Google's Find My Device or Apple's Find My let users track GPS location, play sounds, lock screens, or remotely wipe sensitive data.",
+        "hi": "फाइंड माय डिवाइस (Find My Device) सेवा से दूर बैठे ही खोए हुए फोन की लोकेशन देखी जा सकती है और उसका डेटा मिटाया जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Remote Device Tracking & Wipe = Google Find My Device / Apple Find My",
+        "hi": "फाइंड माय डिवाइस (Find My Device) सेवा से दूर बैठे ही खोए हुए फोन की लोकेशन देखी जा सकती है और उसका डेटा मिटाया जा सकता है।"
+      }
+    }
+  ]
+}

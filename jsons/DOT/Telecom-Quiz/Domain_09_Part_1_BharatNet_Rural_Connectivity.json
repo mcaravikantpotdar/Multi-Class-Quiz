@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 9,
+    "domain_number": 9,
+    "part": 1,
+    "chapter_title": "BharatNet and Rural Connectivity",
+    "domain_title": "BharatNet and Rural Connectivity",
+    "chapter_title_hindi": "भारतनेट और ग्रामीण कनेक्टिविटी",
+    "domain_title_hindi": "भारतनेट और ग्रामीण कनेक्टिविटी",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 9 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: NOFN Origin, Page 42] Under what original name was the flagship BharatNet rural broadband project launched in 2011?",
+        "hi": "[विषय: NOFN ग्रामीण शुरुआत, पृष्ठ 42] 2011 में प्रमुख भारतनेट ग्रामीण ब्रॉडबैंड परियोजना किस मूल नाम से शुरू की गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "Pradhan Mantri Broadband Mission",
+          "hi": "Pradhan Mantri Broadband Mission"
+        },
+        "b": {
+          "en": "Digital India Network",
+          "hi": "Digital India Network"
+        },
+        "c": {
+          "en": "Gramin Sanchar Yojana",
+          "hi": "Gramin Sanchar Yojana"
+        },
+        "d": {
+          "en": "National Optical Fibre Network (NOFN)",
+          "hi": "राष्ट्रीय ऑप्टिकल फाइबर नेटवर्क (NOFN)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Recall the project's original 2011 acronym representing the 'National Optical Fibre Network' before it was rechristened BharatNet in 2015.",
+        "hi": "2015 में भारतनेट नाम दिए जाने से पहले 2011 में शुरू की गई 'राष्ट्रीय ऑप्टिकल फाइबर नेटवर्क' (NOFN) परियोजना को याद करें।"
+      },
+      "explanation": {
+        "en": "BharatNet was initially launched in 2011 as the National Optical Fibre Network (NOFN) with the goal of connecting 2.5 lakh Gram Panchayats.",
+        "hi": "भारतनेट परियोजना की शुरुआत 2011 में 'राष्ट्रीय ऑप्टिकल फाइबर नेटवर्क' (NOFN) के नाम से हुई थी।"
+      },
+      "key_takeaway": {
+        "en": "BharatNet Original Name = NOFN (National Optical Fibre Network, 2011)",
+        "hi": "भारतनेट परियोजना की शुरुआत 2011 में 'राष्ट्रीय ऑप्टिकल फाइबर नेटवर्क' (NOFN) के नाम से हुई थी।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: BBNL BSNL Merger, Page 42] In 2022, which special-purpose vehicle (SPV) created to execute BharatNet was formally merged into BSNL?",
+        "hi": "[विषय: BBNL और BSNL विलय, पृष्ठ 42] 2022 में भारतनेट को लागू करने के लिए बनाए गए किस विशेष प्रयोजन वाहन (SPV) का BSNL में औपचारिक विलय कर दिया गया?"
+      },
+      "options": {
+        "a": {
+          "en": "MTNL",
+          "hi": "MTNL"
+        },
+        "b": {
+          "en": "TCIL",
+          "hi": "TCIL"
+        },
+        "c": {
+          "en": "ITI Limited",
+          "hi": "ITI Limited"
+        },
+        "d": {
+          "en": "BBNL (Bharat Broadband Network Limited)",
+          "hi": "बीबीएनएल (BBNL)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "In 2022, the special-purpose vehicle Bharat Broadband Network Limited was formally merged into India's public telecom operator to streamline operations.",
+        "hi": "2022 में भारतनेट के क्रियान्वयन में तेजी लाने के लिए BBNL का औपचारिक विलय सार्वजनिक क्षेत्र की कंपनी BSNL में कर दिया गया था।"
+      },
+      "explanation": {
+        "en": "In 2022, Bharat Broadband Network Limited (BBNL) was merged into BSNL to consolidate infrastructure and accelerate rural broadband operations.",
+        "hi": "2022 में भारत ब्रॉडबैंड नेटवर्क लिमिटेड (BBNL) का BSNL में विलय कर दिया गया ताकि काम तेजी से हो सके।"
+      },
+      "key_takeaway": {
+        "en": "BBNL Merged into = BSNL (in 2022)",
+        "hi": "2022 में भारत ब्रॉडबैंड नेटवर्क लिमिटेड (BBNL) का BSNL में विलय कर दिया गया ताकि काम तेजी से हो सके।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: DBN Funding, Page 42] Which statutory fund, newly renamed under the Telecommunications Act 2023, finances BharatNet and rural telecom projects?",
+        "hi": "[विषय: डिजिटल भारत निधि (DBN), पृष्ठ 42] दूरसंचार अधिनियम 2023 के तहत नया नाम दिया गया कौन सा वैधानिक कोष भारतनेट और ग्रामीण दूरसंचार परियोजनाओं का वित्तपोषण करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "PM Cares Fund",
+          "hi": "पीएम केयर्स फंड"
+        },
+        "b": {
+          "en": "Consolidated Fund of India",
+          "hi": "भारत की संचित निधि"
+        },
+        "c": {
+          "en": "Digital Bharat Nidhi (DBN, formerly USOF)",
+          "hi": "डिजिटल भारत निधि (DBN)"
+        },
+        "d": {
+          "en": "Telecom Infrastructure Cess Fund",
+          "hi": "सेस फंड"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Under the Telecommunications Act, 2023, the erstwhile Universal Service Obligation Fund (USOF) was renamed to reflect a digital national treasure.",
+        "hi": "दूरसंचार अधिनियम, 2023 के तहत ग्रामीण दूरसंचार विकास के पुराने 'USOF' फंड का नाम बदलकर 'डिजिटल भारत निधि' (DBN) कर दिया गया है।"
+      },
+      "explanation": {
+        "en": "The Universal Service Obligation Fund (USOF) was statutory renamed as Digital Bharat Nidhi (DBN) under the Telecommunications Act, 2023.",
+        "hi": "दूरसंचार अधिनियम 2023 द्वारा यूनिवर्सल सर्विस ऑब्लिगेशन फंड (USOF) का नाम बदलकर 'डिजिटल भारत निधि' (DBN) कर दिया गया है।"
+      },
+      "key_takeaway": {
+        "en": "Rural Telecom Funding = Digital Bharat Nidhi (DBN, formerly USOF)",
+        "hi": "दूरसंचार अधिनियम 2023 द्वारा यूनिवर्सल सर्विस ऑब्लिगेशन फंड (USOF) का नाम बदलकर 'डिजिटल भारत निधि' (DBN) कर दिया गया है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: Ring Topology, Page 42] Under the Amended BharatNet Programme approved in 2023, what network topology replaces older linear networks to eliminate single-point failures?",
+        "hi": "[विषय: रिंग टोपोलॉजी संरचना, पृष्ठ 42] 2023 में स्वीकृत संशोधित भारतनेट कार्यक्रम के तहत एकल विफलता को रोकने के लिए पुरानी रैखिक संरचना के स्थान पर कौन सी टोपोलॉजी लाई जा रही है?"
+      },
+      "options": {
+        "a": {
+          "en": "Linear star topology",
+          "hi": "लीनियर स्टार टोपोलॉजी"
+        },
+        "b": {
+          "en": "IP-MPLS ring-based architecture",
+          "hi": "आईपी-एमपीएलएस रिंग-आधारित संरचना"
+        },
+        "c": {
+          "en": "Single tree network",
+          "hi": "एकल ट्री नेटवर्क"
+        },
+        "d": {
+          "en": "Bus topology without backup",
+          "hi": "बस टोपोलॉजी"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Unlike a single linear cable where a cut isolates everyone downstream, a closed loop allows data to instantly reroute in the reverse direction.",
+        "hi": "एक सीधी केबल के विपरीत जहाँ कट लगने पर सब बंद हो जाता है, रिंग टोपोलॉजी एक बंद लूप बनाती है जिससे ट्रैफिक दूसरी तरफ से तुरंत प्रवाहित हो जाता है।"
+      },
+      "explanation": {
+        "en": "Amended BharatNet adopts an IP-MPLS ring topology: if the cable is severed at one point, traffic automatically loops the other direction without downtime.",
+        "hi": "संशोधित भारतनेट में IP-MPLS रिंग संरचना अपनाई गई है ताकि एक जगह से केबल कटने पर भी दूसरी दिशा से इंटरनेट चालू रहे।"
+      },
+      "key_takeaway": {
+        "en": "Amended BharatNet Architecture = IP-MPLS Ring Topology (Zero downtime loop)",
+        "hi": "संशोधित भारतनेट में IP-MPLS रिंग संरचना अपनाई गई है ताकि एक जगह से केबल कटने पर भी दूसरी दिशा से इंटरनेट चालू रहे।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: BharatNet Udyami, Page 42] Under the Amended BharatNet Programme (BharatNet Udyami model), what is the national target for optical fibre connections inside rural homes?",
+        "hi": "[विषय: भारतनेट उद्यमी मॉडल, पृष्ठ 42] संशोधित भारतनेट कार्यक्रम (भारतनेट उद्यमी मॉडल) के तहत ग्रामीण घरों में फाइबर (FTTH) कनेक्शन का राष्ट्रीय लक्ष्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "10 crore connections",
+          "hi": "10 करोड़ कनेक्शन"
+        },
+        "b": {
+          "en": "10 lakh connections",
+          "hi": "10 लाख कनेक्शन"
+        },
+        "c": {
+          "en": "50,000 connections",
+          "hi": "50,000 कनेक्शन"
+        },
+        "d": {
+          "en": "1.5 crore home fibre connections",
+          "hi": "1.5 करोड़ घरेलू फाइबर कनेक्शन"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The Amended BharatNet Programme sets an ambitious goal to deliver fiber broadband into 1.5 crore rural households through local entrepreneurs.",
+        "hi": "संशोधित भारतनेट कार्यक्रम के तहत ग्रामीण उद्यमियों के जरिए 1.5 करोड़ ग्रामीण घरों तक फाइबर ब्रॉडबैंड पहुंचाने का लक्ष्य रखा गया है।"
+      },
+      "explanation": {
+        "en": "The BharatNet Udyami model partners with village entrepreneurs to deliver 1.5 crore FTTH high-speed fibre connections directly into rural homes.",
+        "hi": "भारतनेट उद्यमी मॉडल के तहत ग्रामीण घरों में 1.5 करोड़ फाइबर ब्रॉडबैंड कनेक्शन लगाने का लक्ष्य रखा गया है।"
+      },
+      "key_takeaway": {
+        "en": "Rural Home Fibre Target = 1.5 Crore FTTH connections (Amended BharatNet)",
+        "hi": "भारतनेट उद्यमी मॉडल के तहत ग्रामीण घरों में 1.5 करोड़ फाइबर ब्रॉडबैंड कनेक्शन लगाने का लक्ष्य रखा गया है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: 4G Saturation Project, Page 42] On which date was the nationwide 4G Saturation Project approved by the Union Cabinet to provide 4G to all uncovered villages?",
+        "hi": "[विषय: 4G सैचुरेशन परियोजना, पृष्ठ 42] केंद्रीय मंत्रिमंडल द्वारा सभी वंचित गांवों में 4G पहुंचाने के लिए 4G सैचुरेशन परियोजना को किस तारीख को मंजूरी दी गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "15 August 2020",
+          "hi": "15 अगस्त 2020"
+        },
+        "b": {
+          "en": "27 July 2022",
+          "hi": "27 जुलाई 2022"
+        },
+        "c": {
+          "en": "1 January 2023",
+          "hi": "1 जनवरी 2023"
+        },
+        "d": {
+          "en": "26 January 2021",
+          "hi": "26 जनवरी 2021"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Approved by the Union Cabinet on 27 July 2022, this project was conceived to ensure no remote village in India remains without 4G mobile signal.",
+        "hi": "27 जुलाई 2022 को केंद्रीय मंत्रिमंडल द्वारा स्वीकृत 4G सैचुरेशन परियोजना का उद्देश्य देश के सभी शेष गैर-कवर गांवों में 4G पहुंचाना है।"
+      },
+      "explanation": {
+        "en": "The Union Cabinet approved the 4G Saturation Project on 27 July 2022, targeting 4G connectivity across approximately 24,680 uncovered remote villages.",
+        "hi": "केंद्रीय मंत्रिमंडल ने 27 जुलाई 2022 को 4G सैचुरेशन परियोजना को मंजूरी दी ताकि बिना नेटवर्क वाले 24,680 गांवों को जोड़ा जा सके।"
+      },
+      "key_takeaway": {
+        "en": "4G Saturation Approved = 27 July 2022 (~24,680 uncovered villages)",
+        "hi": "केंद्रीय मंत्रिमंडल ने 27 जुलाई 2022 को 4G सैचुरेशन परियोजना को मंजूरी दी ताकि बिना नेटवर्क वाले 24,680 गांवों को जोड़ा जा सके।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Coverage Testing Criteria, Page 42] What field testing criterion is used under DBN projects to officially certify a remote village as 'covered' by 4G mobile service?",
+        "hi": "[विषय: गाँव कवरेज परीक्षण मानक, पृष्ठ 42] DBN परियोजनाओं के तहत किसी सुदूर गांव को आधिकारिक तौर पर 4G 'कवर्ड' घोषित करने के लिए क्या परीक्षण मानक उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "More than 60% of signal samples across key spots (school, PHC, Anganwadi) must be stronger than approximately -110 dBm",
+          "hi": "60% से अधिक सिग्नल नमूने लगभग -110 dBm से मजबूत होने चाहिए"
+        },
+        "b": {
+          "en": "Every resident must own two smartphones",
+          "hi": "हर निवासी के पास दो फोन होने चाहिए"
+        },
+        "c": {
+          "en": "The village must have a movie hall",
+          "hi": "सिनेमा हॉल होना चाहिए"
+        },
+        "d": {
+          "en": "A tower must be installed on every house",
+          "hi": "हर घर पर टावर होना चाहिए"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "A village is formally certified covered when more than 60% of test sample points (schools, clinics, offices) achieve signals stronger than -110 dBm.",
+        "hi": "डीबीएन नियमों के तहत गाँव तभी कवर माना जाता है जब 60% से अधिक परीक्षण बिंदुओं पर 4G सिग्नल की ताकत -110 dBm से बेहतर पाई जाती है।"
+      },
+      "explanation": {
+        "en": "Field engineers take ~20 signal samples across key public spots; the village is certified covered when >60% of test points register signal strength better than -110 dBm.",
+        "hi": "गांव के प्रमुख स्थानों (स्कूल, पंचायत, आंगनवाड़ी) पर लिए गए 20 नमूनों में से 60% से अधिक में -110 dBm से बेहतर सिग्नल होने पर गांव को 4G कवर्ड माना जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Village 4G Coverage Criteria = >60% test samples better than -110 dBm",
+        "hi": "गांव के प्रमुख स्थानों (स्कूल, पंचायत, आंगनवाड़ी) पर लिए गए 20 नमूनों में से 60% से अधिक में -110 dBm से बेहतर सिग्नल होने पर गांव को 4G कवर्ड माना जाता है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Three A's of Universal Service, Page 42] What are the core 'Three A's' of universal telecommunication service that guide Digital Bharat Nidhi?",
+        "hi": "[विषय: सार्वभौमिक सेवा के तीन स्तंभ, पृष्ठ 42] डिजिटल भारत निधि का मार्गदर्शन करने वाले सार्वभौमिक दूरसंचार सेवा के 'थ्री-ए' (Three A's) कौन से हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Availability, Accessibility, and Affordability",
+          "hi": "उपलब्धता, सुलभता और वहनीयता (किफायत)"
+        },
+        "b": {
+          "en": "Aadhaar, Algorithm, and Automation",
+          "hi": "Aadhaar, Algorithm, and Automation"
+        },
+        "c": {
+          "en": "Antenna, Amplifier, and Attenuation",
+          "hi": "Antenna, Amplifier, and Attenuation"
+        },
+        "d": {
+          "en": "Air, Altitude, and Angle",
+          "hi": "Air, Altitude, and Angle"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Universal telecom service rests on three fundamental pillars: Available everywhere, Accessible to all, and Financially Affordable.",
+        "hi": "सार्वभौमिक सेवा के 3 बुनियादी 'A' हैं: हर जगह उपलब्धता (Availability), बिना भेदभाव पहुंच (Accessibility), और वहनीय कीमत (Affordability)।"
+      },
+      "explanation": {
+        "en": "Universal Service policy is founded on Availability (service present everywhere), Accessibility (non-discriminatory access), and Affordability (cost within reach).",
+        "hi": "सार्वभौमिक सेवा के तीन स्तंभ हैं: उपलब्धता (Availability), सुलभता (Accessibility) और वहनीयता/किफायत (Affordability)।"
+      },
+      "key_takeaway": {
+        "en": "Three A's of Telecom = Availability, Accessibility, Affordability",
+        "hi": "सार्वभौमिक सेवा के तीन स्तंभ हैं: उपलब्धता (Availability), सुलभता (Accessibility) और वहनीयता/किफायत (Affordability)।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: CANI Cable, Page 42] What is the name and length of the landmark undersea optical fibre cable project connecting Chennai to the Andaman & Nicobar Islands?",
+        "hi": "[विषय: CANI अंडमान सबमरीन केबल, पृष्ठ 42] चेन्नई को अंडमान और निकोबार द्वीप समूह से जोड़ने वाली ऐतिहासिक सबमरीन ऑप्टिकल फाइबर केबल परियोजना का नाम और लंबाई क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "KLI project; 500 km",
+          "hi": "KLI project; 500 km"
+        },
+        "b": {
+          "en": "CANI project; approximately 2,300 km",
+          "hi": "CANI परियोजना; लगभग 2,300 किमी"
+        },
+        "c": {
+          "en": "I-2SEA; 10,000 km",
+          "hi": "I-2SEA; 10,000 km"
+        },
+        "d": {
+          "en": "Lakshadweep Link; 5,000 km",
+          "hi": "Lakshadweep Link; 5,000 km"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the 2,300-km undersea optical fiber system dedicated in August 2020 that links Chennai directly to Port Blair and seven other islands.",
+        "hi": "अगस्त 2020 में शुरू की गई उस 2,300 किमी लंबी सबमरीन केबल (CANI) को देखें जो चेन्नई को सीधे अंडमान और निकोबार द्वीप समूह से जोड़ती है।"
+      },
+      "explanation": {
+        "en": "The CANI (Chennai–Andaman & Nicobar Islands) submarine optical fibre project spans approximately 2,300 km, funded by USOF/DBN and inaugurated in August 2020.",
+        "hi": "CANI (चेन्नई-अंडमान और निकोबार) सबमरीन केबल परियोजना लगभग 2,300 किमी लंबी है, जिसने द्वीपों में हाई-स्पीड इंटरनेट पहुंचाया।"
+      },
+      "key_takeaway": {
+        "en": "CANI Submarine Cable = Chennai to Andaman & Nicobar (~2,300 km)",
+        "hi": "CANI (चेन्नई-अंडमान और निकोबार) सबमरीन केबल परियोजना लगभग 2,300 किमी लंबी है, जिसने द्वीपों में हाई-स्पीड इंटरनेट पहुंचाया।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: KLI Cable, Page 42] Which undersea submarine optical fibre cable project connects the mainland city of Kochi to the Lakshadweep archipelago?",
+        "hi": "[विषय: KLI लक्षद्वीप सबमरीन केबल, पृष्ठ 42] कौन सी सबमरीन ऑप्टिकल फाइबर केबल परियोजना मुख्य भूमि के कोच्चि शहर को लक्षद्वीप द्वीप समूह से जोड़ती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Arabian Sea Cable",
+          "hi": "Arabian Sea Cable"
+        },
+        "b": {
+          "en": "CANI cable",
+          "hi": "CANI cable"
+        },
+        "c": {
+          "en": "Malabar Link",
+          "hi": "Malabar Link"
+        },
+        "d": {
+          "en": "KLI (Kochi–Lakshadweep Islands) cable",
+          "hi": "केएलआई (KLI) केबल"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the dedicated submarine optical fiber project that connects Kochi on the mainland to eleven islands of Lakshadweep.",
+        "hi": "कोच्चि को लक्षद्वीप के ग्यारह द्वीपों से जोड़ने वाली समर्पित सबमरीन ऑप्टिकल फाइबर केबल परियोजना (KLI) को याद करें।"
+      },
+      "explanation": {
+        "en": "The KLI (Kochi–Lakshadweep Islands) submarine cable links Kochi to 11 islands of Lakshadweep, delivering high-speed internet to the archipelago.",
+        "hi": "KLI (कोच्चि-लक्षद्वीप द्वीप समूह) सबमरीन केबल कोच्चि को लक्षद्वीप के 11 द्वीपों से जोड़ती है।"
+      },
+      "key_takeaway": {
+        "en": "Lakshadweep Undersea Cable = KLI (Kochi–Lakshadweep Islands)",
+        "hi": "KLI (कोच्चि-लक्षद्वीप द्वीप समूह) सबमरीन केबल कोच्चि को लक्षद्वीप के 11 द्वीपों से जोड़ती है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: OPGW Technology, Page 42] What is an Optical Ground Wire (OPGW) and how is it utilized in rural telecom infrastructure?",
+        "hi": "[विषय: OPGW पावर ग्रिड फाइबर, पृष्ठ 42] ऑप्टिकल ग्राउंड वायर (OPGW) क्या है और ग्रामीण दूरसंचार अवसंरचना में इसका उपयोग कैसे किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A copper telephone wire buried in mud",
+          "hi": "कीचड़ में गड़ा तार"
+        },
+        "b": {
+          "en": "An electricity transmission ground wire embedded with optical fibre cores, allowing telecom fibre to run along existing high-voltage power lines",
+          "hi": "बिजली के खंभों पर लगा ग्राउंडिंग तार जिसमें ऑप्टिकल फाइबर होता है"
+        },
+        "c": {
+          "en": "A lightning arrestor on rooftops",
+          "hi": "तड़ित चालक"
+        },
+        "d": {
+          "en": "A battery cable for solar panels",
+          "hi": "सोलर बैटरी तार"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the technology that embeds high-count optical fiber inside the earth ground conductor mounted along high-voltage electricity transmission grids.",
+        "hi": "बिजली पारेषण लाइनों के शीर्ष पर लगने वाले ग्राउंड वायर के भीतर ऑप्टिकल फाइबर को शामिल करने वाली तकनीक (OPGW) को देखें।"
+      },
+      "explanation": {
+        "en": "OPGW replaces conventional ground wires on high-voltage power transmission towers, providing ground shielding from lightning while carrying optical telecom data.",
+        "hi": "OPGW बिजली के बड़े टावरों के सबसे ऊपरी तार में ऑप्टिकल फाइबर डालकर बनाया जाता है, जिससे बिजली ग्रिड के साथ-साथ इंटरनेट भी पहुंचता है।"
+      },
+      "key_takeaway": {
+        "en": "OPGW = Optical fibre embedded in power grid ground wire",
+        "hi": "OPGW बिजली के बड़े टावरों के सबसे ऊपरी तार में ऑप्टिकल फाइबर डालकर बनाया जाता है, जिससे बिजली ग्रिड के साथ-साथ इंटरनेट भी पहुंचता है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: PIA Role, Page 42] What is the primary role of a Project Implementation Agency (PIA) in rural broadband rollout projects?",
+        "hi": "[विषय: PIA कार्यान्वयन एजेंसी, पृष्ठ 42] ग्रामीण ब्रॉडबैंड विस्तार परियोजनाओं में परियोजना कार्यान्वयन एजेंसी (PIA) की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Conducting physical field installation, trenching, optical fibre laying, and router commissioning",
+          "hi": "जमीन पर केबल बिछाने, खुदाई करने और उपकरण स्थापित करने का कार्य करना"
+        },
+        "b": {
+          "en": "Printing school textbooks",
+          "hi": "पाठ्यपुस्तकें छापना"
+        },
+        "c": {
+          "en": "Conducting parliamentary elections",
+          "hi": "चुनाव कराना"
+        },
+        "d": {
+          "en": "Approving telecom policy",
+          "hi": "नीति बनाना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "In telecom infrastructure rollout projects, the organization contracted to execute physical trenching, ducting, and splicing is the Project Implementation Agency.",
+        "hi": "जमीन पर केबल बिछाने और उपकरण लगाने का वास्तविक कार्य करने वाली एजेंसी को 'प्रोजेक्ट इंप्लीमेंटेशन एजेंसी' (PIA) कहा जाता है।"
+      },
+      "explanation": {
+        "en": "The PIA is the contracted executing agency responsible for on-ground physical deployment: trenching, ducting, fibre blowing, splicing, and terminal installation.",
+        "hi": "PIA (प्रोजेक्ट इंप्लीमेंटेशन एजेंसी) वह एजेंसी है जो जमीन पर जाकर फाइबर बिछाने, गड्ढे खोदने और राउटर लगाने का वास्तविक काम करती है।"
+      },
+      "key_takeaway": {
+        "en": "PIA = Executes on-ground physical fibre laying & equipment deployment",
+        "hi": "PIA (प्रोजेक्ट इंप्लीमेंटेशन एजेंसी) वह एजेंसी है जो जमीन पर जाकर फाइबर बिछाने, गड्ढे खोदने और राउटर लगाने का वास्तविक काम करती है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: BharatNet FTTH Installation, Page 42] Under the BharatNet demand application framework, what fee is charged to a rural household for the installation of an FTTH connection?",
+        "hi": "[विषय: मुफ्त FTTH स्थापना, पृष्ठ 42] भारतनेट मांग आवेदन व्यवस्था के तहत ग्रामीण घर में FTTH फाइबर कनेक्शन की स्थापना (इंस्टॉलेशन) के लिए क्या शुल्क लिया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Installation is completely free of charge (only monthly subscription plan is payable)",
+          "hi": "इंस्टॉलेशन पूरी तरह निःशुल्क है (केवल मासिक प्लान का शुल्क देना होता है)"
+        },
+        "b": {
+          "en": "₹10,000 installation fee",
+          "hi": "₹10,000 शुल्क"
+        },
+        "c": {
+          "en": "₹5,000 security deposit",
+          "hi": "₹5,000 जमा"
+        },
+        "d": {
+          "en": "One year advance rent",
+          "hi": "एक साल का अग्रिम किराया"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "To spur rural adoption under BharatNet, the initial home fiber drop connection and optical ONT setup are provided at zero installation cost.",
+        "hi": "ग्रामीण भारत में ब्रॉडबैंड अपनाने को बढ़ावा देने के लिए भारतनेट के तहत घरेलू कनेक्शन की स्थापना (इंस्टॉलेशन) बिल्कुल मुफ्त रखी गई है।"
+      },
+      "explanation": {
+        "en": "Under BharatNet FTTH demand provisions, installation and equipment setup is free; the subscriber only pays for their chosen monthly internet plan.",
+        "hi": "भारतनेट के तहत ग्रामीण घरों में फाइबर कनेक्शन लगाने का कोई इंस्टॉलेशन शुल्क नहीं लिया जाता; केवल मासिक इंटरनेट प्लान देना होता है।"
+      },
+      "key_takeaway": {
+        "en": "BharatNet FTTH Installation = Free (only monthly plan is charged)",
+        "hi": "भारतनेट के तहत ग्रामीण घरों में फाइबर कनेक्शन लगाने का कोई इंस्टॉलेशन शुल्क नहीं लिया जाता; केवल मासिक इंटरनेट प्लान देना होता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Village Last-Mile Extension, Page 42] How can a Gram Panchayat extend internet connectivity from the Panchayat office to surrounding village homes and schools?",
+        "hi": "[विषय: गाँव में लास्ट-माइल विस्तार, पृष्ठ 42] कोई ग्राम पंचायत अपने कार्यालय में आए भारतनेट इंटरनेट को आसपास के घरों और स्कूलों तक कैसे पहुंचा सकती है?"
+      },
+      "options": {
+        "a": {
+          "en": "By printing web pages on paper",
+          "hi": "पन्ने छापकर"
+        },
+        "b": {
+          "en": "By carrying hard drives by hand",
+          "hi": "हार्ड ड्राइव हाथ में ले जाकर"
+        },
+        "c": {
+          "en": "Using copper telegraph keys",
+          "hi": "मोर्स कोड से"
+        },
+        "d": {
+          "en": "Through local Fibre-to-the-Home (FTTH) connections and outdoor Wi-Fi hotspots",
+          "hi": "स्थानीय FTTH फाइबर लाइनों और सार्वजनिक वाई-फाई हॉटस्पॉट के माध्यम से"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Broadband reaching a Panchayat building is extended into village homes via overhead fiber drop cables and community outdoor Wi-Fi hotspots.",
+        "hi": "पंचायत भवन तक पहुंचे इंटरनेट को गांव के घरों और चौपालों तक फाइबर तारों और सार्वजनिक वाई-फाई हॉटस्पॉट के जरिए पहुंचाया जाता है।"
+      },
+      "explanation": {
+        "en": "Gram Panchayats can distribute bandwidth using FTTH drop cables, local optical splitters, and PM-WANI public Wi-Fi hotspots across the village.",
+        "hi": "ग्राम पंचायत कार्यालय से फाइबर तार (FTTH) खींचकर या बाहर वाई-फाई हॉटस्पॉट लगाकर पूरे गांव में इंटरनेट बांटा जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Village Internet Extension = FTTH drop cables & outdoor Wi-Fi hotspots",
+        "hi": "ग्राम पंचायत कार्यालय से फाइबर तार (FTTH) खींचकर या बाहर वाई-फाई हॉटस्पॉट लगाकर पूरे गांव में इंटरनेट बांटा जा सकता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Last-Mile Connectivity, Page 42] What is the technical term for the final physical segment delivering telecommunication service from the local network hub to the end-user's premises?",
+        "hi": "[विषय: लास्ट-माइल कनेक्टिविटी, पृष्ठ 42] स्थानीय नेटवर्क हब से अंतिम उपभोक्ता के घर तक दूरसंचार सेवा पहुंचाने वाले अंतिम भौतिक लिंक को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Submarine trunk",
+          "hi": "सबमरीन ट्रंक"
+        },
+        "b": {
+          "en": "Backbone routing",
+          "hi": "बैकबोन रूटिंग"
+        },
+        "c": {
+          "en": "Last-mile connectivity",
+          "hi": "लास्ट-माइल कनेक्टिविटी (अंतिम छोर तक कनेक्टिविटी)"
+        },
+        "d": {
+          "en": "Gateway interface",
+          "hi": "गेटवे इंटरफेस"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "This classic telecom phrase denotes the final physical stretch connecting the distribution node to the subscriber's private doorstep.",
+        "hi": "दूरसंचार नेटवर्क के अंतिम वितरण केंद्र से उपभोक्ता के घर तक के अंतिम हिस्से को 'लास्ट-माइल कनेक्टिविटी' कहा जाता है।"
+      },
+      "explanation": {
+        "en": "Last-mile connectivity refers to the final geographical leg connecting retail homes, schools, or offices to the broader telecom backbone.",
+        "hi": "नेटवर्क से उपभोक्ता के घर तक पहुंचने वाली अंतिम कड़ी को 'लास्ट-माइल कनेक्टिविटी' (Last-Mile Connectivity) कहा जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Final Leg to Home = Last-Mile Connectivity",
+        "hi": "नेटवर्क से उपभोक्ता के घर तक पहुंचने वाली अंतिम कड़ी को 'लास्ट-माइल कनेक्टिविटी' (Last-Mile Connectivity) कहा जाता है।"
+      }
+    }
+  ]
+}

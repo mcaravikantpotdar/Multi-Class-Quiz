@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 2,
+    "domain_number": 2,
+    "part": 2,
+    "chapter_title": "General Awareness about DoT and the Telecom Sector",
+    "domain_title": "General Awareness about DoT and the Telecom Sector",
+    "chapter_title_hindi": "दूरसंचार विभाग (DoT) और दूरसंचार क्षेत्र के बारे में सामान्य जानकारी",
+    "domain_title_hindi": "दूरसंचार विभाग (DoT) और दूरसंचार क्षेत्र के बारे में सामान्य जानकारी",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 2 Part 2 (Questions 16 to 30) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: ICNIRP Limits, Page 10] Which international body's guidelines form the foundation for India's mobile tower EMF radiation limits?",
+        "hi": "[विषय: ICNIRP सीमाएं, पृष्ठ 10] भारत के मोबाइल टावर EMF विकिरण सीमा दिशा-निर्देश किस अंतरराष्ट्रीय निकाय की सिफारिशों पर आधारित हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "WTO",
+          "hi": "WTO"
+        },
+        "b": {
+          "en": "UNESCO",
+          "hi": "UNESCO"
+        },
+        "c": {
+          "en": "ICNIRP",
+          "hi": "ICNIRP"
+        },
+        "d": {
+          "en": "IMF",
+          "hi": "IMF"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the independent non-governmental scientific organization specifically dedicated to Non-Ionizing Radiation Protection.",
+        "hi": "उस स्वतंत्र वैज्ञानिक संगठन को देखें जो विशेष रूप से गैर-आयनकारी विकिरण संरक्षण (Non-Ionizing Radiation Protection) के लिए समर्पित है।"
+      },
+      "explanation": {
+        "en": "The International Commission on Non-Ionizing Radiation Protection (ICNIRP) issues global guidelines on electromagnetic field exposure adopted by DoT.",
+        "hi": "अंतरराष्ट्रीय गैर-आयनकारी विकिरण संरक्षण आयोग (ICNIRP) के दिशा-निर्देशों पर DoT के EMF नियम आधारित हैं।"
+      },
+      "key_takeaway": {
+        "en": "EMF Global Guidelines = ICNIRP",
+        "hi": "अंतरराष्ट्रीय गैर-आयनकारी विकिरण संरक्षण आयोग (ICNIRP) के दिशा-निर्देशों पर DoT के EMF नियम आधारित हैं।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Tarang Sanchar, Page 10] Which official DoT portal allows citizens to view mobile towers near their location and check their EMF compliance?",
+        "hi": "[विषय: तरंग संचार, पृष्ठ 10] दूरसंचार विभाग (DoT) का कौन सा आधिकारिक पोर्टल नागरिकों को अपने निकटतम टावर देखने और उनकी EMF अनुपालन स्थिति जांचने की सुविधा देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Tarang Sanchar",
+          "hi": "तरंग संचार"
+        },
+        "b": {
+          "en": "Sanchar Saathi",
+          "hi": "संचार साथी"
+        },
+        "c": {
+          "en": "GatiShakti Sanchar",
+          "hi": "गतिशक्ति संचार"
+        },
+        "d": {
+          "en": "Saral Sanchar",
+          "hi": "सरल संचार"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The Hindi name of this transparency portal translates to 'Wave Communication'.",
+        "hi": "इस पारदर्शिता पोर्टल के हिंदी नाम का शाब्दिक अर्थ 'तरंग' और 'संचार' से जुड़ा है।"
+      },
+      "explanation": {
+        "en": "The Tarang Sanchar portal (tarangsanchar.gov.in) provides public information on mobile towers and EMF compliance, and allows requesting localized EMF measurements.",
+        "hi": "तरंग संचार पोर्टल (tarangsanchar.gov.in) पर जाकर नागरिक अपने क्षेत्र के मोबाइल टावरों और उनकी विकिरण (EMF) सुरक्षा जांच सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Tower EMF Compliance Portal = Tarang Sanchar",
+        "hi": "तरंग संचार पोर्टल (tarangsanchar.gov.in) पर जाकर नागरिक अपने क्षेत्र के मोबाइल टावरों और उनकी विकिरण (EMF) सुरक्षा जांच सकते हैं।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Disaster Telecom, Page 10] What is the technical term for a mobile base station mounted on a vehicle deployed to restore emergency telecom connectivity during floods or cyclones?",
+        "hi": "[विषय: आपदा दूरसंचार, पृष्ठ 10] बाढ़ या चक्रवात के दौरान आपातकालीन कनेक्टिविटी बहाल करने के लिए वाहन पर लगे मोबाइल टावर को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "BTS on Wings",
+          "hi": "BTS on Wings"
+        },
+        "b": {
+          "en": "COW (Cell on Wheels)",
+          "hi": "COW (Cell on Wheels)"
+        },
+        "c": {
+          "en": "Ambulance Cell",
+          "hi": "Ambulance Cell"
+        },
+        "d": {
+          "en": "Mobile Base Transit",
+          "hi": "Mobile Base Transit"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of a bovine acronym that humorously spells out a self-contained portable telecom base station mounted on an automobile.",
+        "hi": "एक वाहन पर लगे पोर्टेबल मोबाइल बेस स्टेशन के संक्षिप्त नाम (सेल ऑन व्हील्स) पर विचार करें।"
+      },
+      "explanation": {
+        "en": "A Cell on Wheels (COW) is a portable cellular base station mounted on a trailer or truck used during disaster restoration or massive gatherings.",
+        "hi": "वाहन पर लगे मोबाइल टावर को सेल ऑन व्हील्स (COW) कहा जाता है, जिसे आपातकाल में त्वरित संचार बहाली के लिए भेजा जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Temporary Mobile Tower on Vehicle = COW (Cell on Wheels)",
+        "hi": "वाहन पर लगे मोबाइल टावर को सेल ऑन व्हील्स (COW) कहा जाता है, जिसे आपातकाल में त्वरित संचार बहाली के लिए भेजा जाता है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: ICR in Disasters, Page 10] Which emergency facility enables subscribers in disaster-hit areas to use any surviving operator's mobile network seamlessly?",
+        "hi": "[विषय: आपदा में ICR, पृष्ठ 10] आपदा प्रभावित क्षेत्रों में उपभोक्ता किसी भी उपलब्ध ऑपरेटर के नेटवर्क का उपयोग कर सकें, इसके लिए कौन सी सुविधा सक्रिय की जाती है?"
+      },
+      "options": {
+        "a": {
+          "en": "International Roaming",
+          "hi": "अंतरराष्ट्रीय रोमिंग"
+        },
+        "b": {
+          "en": "Intra-Circle Roaming (ICR)",
+          "hi": "इंट्रा-सर्किल रोमिंग"
+        },
+        "c": {
+          "en": "Mobile Number Portability",
+          "hi": "मोबाइल नंबर पोर्टेबिलिटी"
+        },
+        "d": {
+          "en": "VoWiFi Calling",
+          "hi": "वाई-फाई कॉलिंग"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the emergency protocol that allows subscriber devices to roam inside the same circle on any rival surviving tower.",
+        "hi": "उस आपातकालीन प्रोटोकॉल को देखें जो ग्राहक को अपने ही सर्किल में किसी भी चालू प्रतिद्वंद्वी टावर पर रोमिंग की सुविधा देता है।"
+      },
+      "explanation": {
+        "en": "Intra-Circle Roaming (ICR) allows subscribers of one operator to utilize another operator's functioning network towers in disaster zones.",
+        "hi": "इंट्रा-सर्किल रोमिंग (ICR) के तहत आपदा के समय एक कंपनी का ग्राहक दूसरी चालू कंपनी के टावर का उपयोग कर सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Disaster Cross-Network Roaming = Intra-Circle Roaming (ICR)",
+        "hi": "इंट्रा-सर्किल रोमिंग (ICR) के तहत आपदा के समय एक कंपनी का ग्राहक दूसरी चालू कंपनी के टावर का उपयोग कर सकता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: Emergency Calling, Page 10] Why does a mobile phone showing 'Emergency calls only' still successfully connect to emergency helpline 112?",
+        "hi": "[विषय: आपातकालीन कॉलिंग, पृष्ठ 10] 'Emergency calls only' दिखाने पर भी मोबाइल फोन आपातकालीन नंबर 112 पर कॉल कैसे कनेक्ट कर लेता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because it uses satellite communication directly",
+          "hi": "क्योंकि यह सीधे सैटेलाइट से जुड़ जाता है"
+        },
+        "b": {
+          "en": "Because it routes through another operator's available signal as mandated by law",
+          "hi": "क्योंकि कानून के तहत फोन किसी भी अन्य उपलब्ध ऑपरेटर के टावर से जुड़ जाता है"
+        },
+        "c": {
+          "en": "Because emergency calls require zero radio signal",
+          "hi": "क्योंकि आपातकालीन कॉल के लिए सिग्नल की जरूरत नहीं होती"
+        },
+        "d": {
+          "en": "Because the SIM card generates its own cellular frequency",
+          "hi": "क्योंकि सिम कार्ड खुद फ्रीक्वेंसी बनाता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Emergency dialling protocols mandate that handsets bypass SIM authentication and route distress calls through any available cellular carrier.",
+        "hi": "आपातकालीन डायलिंग नियम यह अनिवार्य करते हैं कि हैंडसेट सिम प्रमाणीकरण को दरकिनार कर किसी भी उपलब्ध नेटवर्क के माध्यम से कॉल कनेक्ट करे।"
+      },
+      "explanation": {
+        "en": "Even if the subscriber's own carrier has no coverage, handsets are engineered by law to route emergency 112 calls over any detectable base station belonging to any operator.",
+        "hi": "अपने ऑपरेटर का सिग्नल न होने पर भी फोन कानूनन किसी भी अन्य उपलब्ध कंपनी के टावर का उपयोग कर 112 से जुड़ जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Emergency Calls Only = 112 connects via ANY available network",
+        "hi": "अपने ऑपरेटर का सिग्नल न होने पर भी फोन कानूनन किसी भी अन्य उपलब्ध कंपनी के टावर का उपयोग कर 112 से जुड़ जाता है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: Cell Broadcast, Page 10] Why is 'Cell Broadcast' superior to ordinary SMS for sending emergency disaster warnings?",
+        "hi": "[विषय: सेल ब्रॉडकास्ट, पृष्ठ 10] आपातकालीन आपदा चेतावनियों के लिए 'सेल ब्रॉडकास्ट' सामान्य SMS की तुलना में बेहतर क्यों है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because it requires knowing every citizen's mobile number",
+          "hi": "क्योंकि इसमें सबका फोन नंबर चाहिए होता है"
+        },
+        "b": {
+          "en": "Because it only alerts smartphones",
+          "hi": "क्योंकि यह केवल स्मार्टफोन पर आता है"
+        },
+        "c": {
+          "en": "Because it works without radio waves",
+          "hi": "क्योंकि यह बिना रेडियो तरंगों के काम करता है"
+        },
+        "d": {
+          "en": "Because it is a one-to-many broadcast that is immune to mobile network traffic congestion",
+          "hi": "क्योंकि यह एक-से-अनेक प्रसारण है जो नेटवर्क जाम (कंजेशन) से अप्रभावित रहता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Unlike point-to-point SMS queues that bottleneck during emergencies, this technology broadcasts concurrently to every active antenna in the cell sector.",
+        "hi": "पॉइंट-टू-पॉइंट एसएमएस कतारों के विपरीत, यह तकनीक सेल सेक्टर के हर सक्रिय फोन पर बिना नेटवर्क जाम के एक साथ चेतावनी प्रसारित करती है।"
+      },
+      "explanation": {
+        "en": "Cell Broadcast sends messages simultaneously to every handset in a targeted cell without needing individual mobile numbers, bypassing SMS network congestion.",
+        "hi": "सेल ब्रॉडकास्ट एक साथ सभी फोन पर संदेश भेजता है, इसके लिए नंबर की जरूरत नहीं होती और यह नेटवर्क ट्रैफिक से जाम नहीं होता।"
+      },
+      "key_takeaway": {
+        "en": "Cell Broadcast = One-to-many instant alert, unaffected by SMS congestion",
+        "hi": "सेल ब्रॉडकास्ट एक साथ सभी फोन पर संदेश भेजता है, इसके लिए नंबर की जरूरत नहीं होती और यह नेटवर्क ट्रैफिक से जाम नहीं होता।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Wave Physics, Page 10] What is the physical propagation speed of electromagnetic radio waves through air or vacuum?",
+        "hi": "[विषय: तरंग भौतिकी, पृष्ठ 10] हवा या निर्वात में विद्युतचुंबकीय रेडियो तरंगों की संचरण गति क्या होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Speed of sound (~343 m/s)",
+          "hi": "ध्वनि की गति"
+        },
+        "b": {
+          "en": "100 km per hour",
+          "hi": "100 किमी प्रति घंटा"
+        },
+        "c": {
+          "en": "1,000 metres per second",
+          "hi": "1000 मीटर प्रति सेकंड"
+        },
+        "d": {
+          "en": "Speed of light (~3,00,000 km/s)",
+          "hi": "प्रकाश की गति (~3 लाख किमी/सेकंड)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Radio waves are part of the electromagnetic spectrum, meaning they propagate at the universal physical constant c.",
+        "hi": "रेडियो तरंगें विद्युतचुंबकीय स्पेक्ट्रम का हिस्सा हैं, जिसका अर्थ है कि वे भौतिक स्थिरांक c (प्रकाश की गति) से यात्रा करती हैं।"
+      },
+      "explanation": {
+        "en": "Radio waves are electromagnetic waves that propagate at the speed of light (approximately 3 × 10^8 m/s or 3,00,000 km/s).",
+        "hi": "रेडियो तरंगें विद्युतचुंबकीय तरंगें हैं जो प्रकाश की गति (लगभग 3 लाख किमी प्रति सेकंड) से चलती हैं।"
+      },
+      "key_takeaway": {
+        "en": "Radio Wave Speed = Speed of Light (~3 × 10^8 m/s)",
+        "hi": "रेडियो तरंगें विद्युतचुंबकीय तरंगें हैं जो प्रकाश की गति (लगभग 3 लाख किमी प्रति सेकंड) से चलती हैं।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Coverage Terms, Page 10] What does a 'dead zone' mean in cellular telecommunications?",
+        "hi": "[विषय: कवरेज शब्दावली, पृष्ठ 10] सेलुलर दूरसंचार में 'डेड जोन' (Dead Zone) का क्या अर्थ है?"
+      },
+      "options": {
+        "a": {
+          "en": "An area where all SIM cards expire",
+          "hi": "जहाँ सिम कार्ड समाप्त हो जाता है"
+        },
+        "b": {
+          "en": "A telecommunication museum",
+          "hi": "दूरसंचार संग्रहालय"
+        },
+        "c": {
+          "en": "A room where phone batteries cannot be recharged",
+          "hi": "जहाँ बैटरी चार्ज नहीं होती"
+        },
+        "d": {
+          "en": "A geographic area with little or no usable cellular network coverage",
+          "hi": "वह क्षेत्र जहाँ कोई प्रयोग करने योग्य मोबाइल सिग्नल नहीं होता"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of geographic gaps or shadows caused by terrain or building geometry where radio signal drops below detectable receiver limits.",
+        "hi": "इमारतों या पहाड़ियों के कारण बनने वाले उस शून्य क्षेत्र के बारे में सोचें जहाँ रेडियो सिग्नल रिसीवर की सीमा से नीचे गिर जाता है।"
+      },
+      "explanation": {
+        "en": "A dead zone refers to an area where cellular signal strength is insufficient to establish or sustain voice calls and data connections.",
+        "hi": "डेड जोन वह भौगोलिक क्षेत्र है जहाँ मोबाइल सिग्नल इतना कमजोर या अनुपस्थित होता है कि सेवा नहीं मिल पाती।"
+      },
+      "key_takeaway": {
+        "en": "Dead Zone = Area with no usable network coverage",
+        "hi": "डेड जोन वह भौगोलिक क्षेत्र है जहाँ मोबाइल सिग्नल इतना कमजोर या अनुपस्थित होता है कि सेवा नहीं मिल पाती।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: TEC Role, Page 10] What is the primary role of the Telecommunication Engineering Centre (TEC)?",
+        "hi": "[विषय: TEC की भूमिका, पृष्ठ 10] दूरसंचार अभियांत्रिकी केंद्र (TEC) की प्राथमिक भूमिका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Manufacturing smartphones",
+          "hi": "स्मार्टफोन बनाना"
+        },
+        "b": {
+          "en": "Collecting monthly telephone bills",
+          "hi": "फोन बिल एकत्र करना"
+        },
+        "c": {
+          "en": "Issuing TV channel licenses",
+          "hi": "टीवी चैनलों को लाइसेंस देना"
+        },
+        "d": {
+          "en": "Setting technical standards and testing/certifying telecom equipment",
+          "hi": "तकनीकी मानक तय करना और दूरसंचार उपकरणों का परीक्षण व प्रमाणन करना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the specialized technical arm of DoT responsible for drafting specifications and certifying equipment standards.",
+        "hi": "दूरसंचार विभाग की उस तकनीकी शाखा को देखें जो तकनीकी विनिर्देश तैयार करने और उपकरण मानकों को प्रमाणित करने के लिए जिम्मेदार है।"
+      },
+      "explanation": {
+        "en": "TEC is the technical arm of DoT that formulates standards, technical specifications, and manages testing and certification (MTCTE) of telecom equipment.",
+        "hi": "TEC दूरसंचार विभाग का तकनीकी अंग है जो दूरसंचार उपकरणों के लिए तकनीकी मानक और प्रमाणन (MTCTE) संभालता है।"
+      },
+      "key_takeaway": {
+        "en": "TEC = Technical standards, testing & equipment certification",
+        "hi": "TEC दूरसंचार विभाग का तकनीकी अंग है जो दूरसंचार उपकरणों के लिए तकनीकी मानक और प्रमाणन (MTCTE) संभालता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: CCA Role, Page 10] Which entity at the state level manages DoT's revenue collections and telecom employee pension disbursements?",
+        "hi": "[विषय: CCA की भूमिका, पृष्ठ 10] राज्य स्तर पर DoT के राजस्व संग्रह और पेंशन वितरण का प्रबंधन कौन सा कार्यालय करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "TRAI Regional Office",
+          "hi": "TRAI Regional Office"
+        },
+        "b": {
+          "en": "State Public Service Commission",
+          "hi": "राज्य लोक सेवा आयोग"
+        },
+        "c": {
+          "en": "Controller of Communication Accounts (CCA)",
+          "hi": "संचार लेखा नियंत्रक"
+        },
+        "d": {
+          "en": "District Collectorate",
+          "hi": "जिला कलेक्ट्रेट"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the specialized administrative office whose title includes 'Controller' and 'Accounts'.",
+        "hi": "उस प्रशासनिक कार्यालय को देखें जिसके पदनाम में 'नियंत्रक' (Controller) और 'लेखा' (Accounts) शामिल है।"
+      },
+      "explanation": {
+        "en": "The Controller of Communication Accounts (CCA) under DoT manages revenue collection, spectrum usage charges verification, and pension payments at the circle level.",
+        "hi": "संचार लेखा नियंत्रक (CCA) दूरसंचार विभाग के राजस्व, लाइसेंस शुल्क और पेंशन का राज्य स्तर पर प्रबंधन करता है।"
+      },
+      "key_takeaway": {
+        "en": "DoT State Revenue & Pension = Controller of Communication Accounts (CCA)",
+        "hi": "संचार लेखा नियंत्रक (CCA) दूरसंचार विभाग के राजस्व, लाइसेंस शुल्क और पेंशन का राज्य स्तर पर प्रबंधन करता है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: TERM Cells, Page 10] What did the field units of DoT (now LSA units) historically used to be called?",
+        "hi": "[विषय: TERM सेल, पृष्ठ 10] दूरसंचार विभाग की क्षेत्रीय इकाइयों (अब LSA इकाइयां) को पहले क्या कहा जाता था?"
+      },
+      "options": {
+        "a": {
+          "en": "TERM cells (Telecom Enforcement, Resource and Monitoring)",
+          "hi": "TERM सेल"
+        },
+        "b": {
+          "en": "DOT Police Units",
+          "hi": "DoT पुलिस"
+        },
+        "c": {
+          "en": "TRAI Field Battalions",
+          "hi": "TRAI फील्ड विंग"
+        },
+        "d": {
+          "en": "BSNL Vigilance Officers",
+          "hi": "BSNL सतर्कता दल"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the historic acronym representing 'Telecom Enforcement, Resource and Monitoring'.",
+        "hi": "'टेलीकॉम एनफोर्समेंट, रिसोर्स एंड मॉनिटरिंग' को दर्शाने वाले ऐतिहासिक संक्षिप्त नाम को याद करें।"
+      },
+      "explanation": {
+        "en": "LSA field units were earlier designated as TERM cells (and before that, VTM cells) tasked with monitoring EMF compliance and network security.",
+        "hi": "LSA क्षेत्रीय इकाइयों को पहले TERM सेल (टेलीकॉम एनफोर्समेंट, रिसोर्स एंड मॉनिटरिंग) कहा जाता था।"
+      },
+      "key_takeaway": {
+        "en": "Former Name of LSA Field Units = TERM Cells (Telecom Enforcement)",
+        "hi": "LSA क्षेत्रीय इकाइयों को पहले TERM सेल (टेलीकॉम एनफोर्समेंट, रिसोर्स एंड मॉनिटरिंग) कहा जाता था।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: EMF Units, Page 10] In what unit is Radio Frequency (RF) electromagnetic power density measured at mobile towers?",
+        "hi": "[विषय: EMF इकाइयाँ, पृष्ठ 10] मोबाइल टावरों पर रेडियो फ्रीक्वेंसी (RF) विद्युतचुंबकीय शक्ति घनत्व किस इकाई में मापा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Amperes per hour (Ah)",
+          "hi": "Amperes per hour (Ah)"
+        },
+        "b": {
+          "en": "Watts per square metre (W/m²)",
+          "hi": "Watts per square metre (W/m²)"
+        },
+        "c": {
+          "en": "Volts per second (V/s)",
+          "hi": "Volts per second (V/s)"
+        },
+        "d": {
+          "en": "Joules per kilogram (J/kg)",
+          "hi": "Joules per kilogram (J/kg)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Power density represents electromagnetic radiant power passing through a defined surface area.",
+        "hi": "पावर डेंसिटी एक निश्चित सतह क्षेत्र से गुजरने वाली विद्युतचुंबकीय विकिरण शक्ति को दर्शाती है।"
+      },
+      "explanation": {
+        "en": "RF electromagnetic field exposure from cellular towers is measured as power density in Watts per square metre (W/m²).",
+        "hi": "टावरों से निकलने वाले विद्युतचुंबकीय विकिरण के शक्ति घनत्व को वाट प्रति वर्ग मीटर (W/m²) में मापा जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Tower EMF Exposure Unit = Watts per square metre (W/m²)",
+        "hi": "टावरों से निकलने वाले विद्युतचुंबकीय विकिरण के शक्ति घनत्व को वाट प्रति वर्ग मीटर (W/m²) में मापा जाता है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: EMF Self-Certification, Page 10] How often must telecom operators submit EMF self-certification for every operational base station (BTS)?",
+        "hi": "[विषय: EMF स्व-प्रमाणन, पृष्ठ 10] दूरसंचार ऑपरेटरों को प्रत्येक चालू मोबाइल टावर (BTS) के लिए EMF स्व-प्रमाणन कितनी बार जमा करना होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Every month",
+          "hi": "हर महीने"
+        },
+        "b": {
+          "en": "Only once in the lifetime of the tower",
+          "hi": "टावर के जीवनकाल में केवल एक बार"
+        },
+        "c": {
+          "en": "At installation, after any upgrade, and once every three years",
+          "hi": "स्थापना पर, किसी भी अपग्रेड के बाद, और हर तीन साल में एक बार"
+        },
+        "d": {
+          "en": "Every ten years",
+          "hi": "हर दस साल में"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Operators must certify compliance upon initial commissioning, after major RF modifications, and periodically on a triennial cycle.",
+        "hi": "ऑपरेटरों को नए टावर लगाने पर, बड़े बदलाव के बाद और हर तीन साल के चक्र में अनुपालन प्रमाण पत्र जमा करना होता है।"
+      },
+      "explanation": {
+        "en": "Operators must submit an EMF self-certification at the time of installation, whenever hardware is modified/upgraded, and periodically once every 3 years.",
+        "hi": "ऑपरेटरों को टावर स्थापना पर, अपग्रेड करने पर और प्रत्येक 3 वर्ष में एक बार अनिवार्य रूप से EMF स्व-प्रमाणन देना होता है।"
+      },
+      "key_takeaway": {
+        "en": "EMF Self-Certification = At installation, upgrade & every 3 years",
+        "hi": "ऑपरेटरों को टावर स्थापना पर, अपग्रेड करने पर और प्रत्येक 3 वर्ष में एक बार अनिवार्य रूप से EMF स्व-प्रमाणन देना होता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Country Code, Page 10] What is India's international telephone dialling country code and standard mobile number length?",
+        "hi": "[विषय: कंट्री कोड व नंबरिंग, पृष्ठ 10] भारत का अंतरराष्ट्रीय टेलीफोन कॉलिंग कंट्री कोड और मानक मोबाइल नंबर की लंबाई क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "+44 and 11 digits",
+          "hi": "+44 और 11 अंक"
+        },
+        "b": {
+          "en": "+1 and 9 digits",
+          "hi": "+1 और 9 अंक"
+        },
+        "c": {
+          "en": "+91 and 10 digits",
+          "hi": "+91 और 10 अंक"
+        },
+        "d": {
+          "en": "+971 and 8 digits",
+          "hi": "+971 और 8 अंक"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Recall the two-digit country code dialed from overseas to reach India, followed by the National Numbering Plan length for mobile subscribers.",
+        "hi": "विदेश से भारत डायल करने के लिए उपयोग किए जाने वाले दो अंकों के कोड और मोबाइल नंबर की 10-अंकों की लंबाई को याद करें।"
+      },
+      "explanation": {
+        "en": "India's country calling code is +91, and standard consumer mobile numbers have exactly 10 digits.",
+        "hi": "भारत का देश कोड +91 है और सामान्य उपभोक्ता मोबाइल नंबर 10 अंकों का होता है।"
+      },
+      "key_takeaway": {
+        "en": "India Country Code = +91 | Standard Mobile Number = 10 digits",
+        "hi": "भारत का देश कोड +91 है और सामान्य उपभोक्ता मोबाइल नंबर 10 अंकों का होता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Congestion vs Signal, Page 10] Why can internet video freeze even when your mobile phone displays full signal bars?",
+        "hi": "[विषय: कंजेशन बनाम सिग्नल, पृष्ठ 10] मोबाइल पर पूरे सिग्नल बार होने पर भी इंटरनेट वीडियो क्यों अटक सकता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Due to network congestion or limited backhaul bandwidth shared across many users",
+          "hi": "नेटवर्क कंजेशन (भीड़) या सीमित बैकहॉल बैंडविड्थ के कारण"
+        },
+        "b": {
+          "en": "Because the phone is out of radio range",
+          "hi": "क्योंकि फोन रेंज से बाहर है"
+        },
+        "c": {
+          "en": "Because the SIM card ran out of memory",
+          "hi": "क्योंकि सिम कार्ड की मेमोरी भर गई है"
+        },
+        "d": {
+          "en": "Because full bars only support voice calls",
+          "hi": "क्योंकि पूरे बार सिर्फ वॉयस कॉल के लिए होते हैं"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "A clear radio connection from handset to antenna does not prevent delays if thousands of subscribers overload the backhaul bandwidth.",
+        "hi": "हैंडसेट और टावर के बीच मजबूत सिग्नल होने पर भी यदि बैकहॉल क्षमता पर हजारों उपयोगकर्ताओं का भार हो, तो इंटरनेट धीमा हो जाता है।"
+      },
+      "explanation": {
+        "en": "Signal bars indicate radio signal strength between the phone and tower. If the tower suffers from heavy user congestion or constrained backhaul, data speed plummets regardless of signal bars.",
+        "hi": "सिग्नल बार केवल फोन और टावर के बीच का रेडियो सिग्नल दिखाते हैं; यदि टावर पर बहुत अधिक यूजर्स हों (कंजेशन) तो वीडियो अटक सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Full Bars but Slow Internet = Heavy cell congestion or backhaul bottleneck",
+        "hi": "सिग्नल बार केवल फोन और टावर के बीच का रेडियो सिग्नल दिखाते हैं; यदि टावर पर बहुत अधिक यूजर्स हों (कंजेशन) तो वीडियो अटक सकता है।"
+      }
+    }
+  ]
+}

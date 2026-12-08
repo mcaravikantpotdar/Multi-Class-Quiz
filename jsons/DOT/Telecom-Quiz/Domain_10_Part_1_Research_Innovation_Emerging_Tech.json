@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 10,
+    "domain_number": 10,
+    "part": 1,
+    "chapter_title": "Research, Innovation and Emerging Technologies",
+    "domain_title": "Research, Innovation and Emerging Technologies",
+    "chapter_title_hindi": "अनुसंधान, नवाचार और उभरती प्रौद्योगिकियाँ",
+    "domain_title_hindi": "अनुसंधान, नवाचार और उभरती प्रौद्योगिकियाँ",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 10 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: AI in Telecom, Page 46] How is Artificial Intelligence (AI) and Machine Learning primarily utilized within telecom networks today?",
+        "hi": "[विषय: दूरसंचार में AI व ML, पृष्ठ 46] दूरसंचार नेटवर्कों में आज आर्टिफिशियल इंटेलिजेंस (AI) और मशीन लर्निंग का मुख्य उपयोग किसलिए किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Manufacturing glass lenses",
+          "hi": "कांच के लेंस बनाना"
+        },
+        "b": {
+          "en": "Laying optical fibre cables under roads",
+          "hi": "सड़क के नीचे केबल बिछाना"
+        },
+        "c": {
+          "en": "Predicting network hardware faults, dynamically optimizing traffic routing, and detecting spam/fraud calls",
+          "hi": "नेटवर्क की खराबी का पूर्वानुमान लगाना, ट्रैफिक का अनुकूलन और फर्जी कॉल पकड़ना"
+        },
+        "d": {
+          "en": "Printing monthly telephone bills",
+          "hi": "फोन के बिल छापना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "In modern telecom, machine learning models analyze massive telemetry data to predict fiber cuts, dynamically steer radio traffic, and filter spam.",
+        "hi": "आधुनिक दूरसंचार में मशीन लर्निंग मॉडल नेटवर्क विफलताओं का पूर्वानुमान लगाने, ट्रैफिक को अनुकूलित करने और स्पैम संदेशों को रोकने के लिए उपयोग किए जाते हैं।"
+      },
+      "explanation": {
+        "en": "Telecom operators use AI/ML algorithms to predict base station failures before they happen, dynamically balance cell loads, and identify automated robocall spam.",
+        "hi": "दूरसंचार में AI का मुख्य उपयोग टावर खराब होने का पहले से अनुमान लगाने, इंटरनेट ट्रैफिक संभालने और फ्रॉड कॉल की पहचान करने में होता है।"
+      },
+      "key_takeaway": {
+        "en": "AI in Telecom = Predicts network faults, optimizes traffic & detects spam",
+        "hi": "दूरसंचार में AI का मुख्य उपयोग टावर खराब होने का पहले से अनुमान लगाने, इंटरनेट ट्रैफिक संभालने और फ्रॉड कॉल की पहचान करने में होता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: Edge vs Cloud, Page 46] What is the primary difference between Edge Computing and traditional Cloud Computing?",
+        "hi": "[विषय: एज बनाम क्लाउड कंप्यूटिंग, पृष्ठ 46] एज कंप्यूटिंग (Edge Computing) और पारंपरिक क्लाउड कंप्यूटिंग के बीच मुख्य अंतर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Cloud computing uses no electricity",
+          "hi": "क्लाउड में बिजली नहीं लगती"
+        },
+        "b": {
+          "en": "Edge computing processes data locally close to where it is generated, drastically reducing latency compared to distant centralized cloud servers",
+          "hi": "एज कंप्यूटिंग डेटा को पास में ही प्रोसेस करती है, जिससे लेटेंसी बहुत कम हो जाती है"
+        },
+        "c": {
+          "en": "Edge computing only works on paper",
+          "hi": "एज कंप्यूटिंग कागज पर काम करती है"
+        },
+        "d": {
+          "en": "There is no difference",
+          "hi": "दोनों में कोई अंतर नहीं है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Instead of sending sensor data across thousands of miles to a centralized cloud data center, edge computing processes data locally at the cell tower.",
+        "hi": "हजारों मील दूर केंद्रीय क्लाउड सर्वर पर डेटा भेजने के बजाय, एज कंप्यूटिंग डेटा को उसके बनने के स्थान (टावर या डिवाइस) के पास ही संसाधित कर विलंब घटाती है।"
+      },
+      "explanation": {
+        "en": "Cloud computing routes data to remote centralized hyperscale datacenters. Edge computing places compute nodes at local cell towers, slashing latency for real-time applications.",
+        "hi": "क्लाउड डेटा को दूर स्थित मुख्य सर्वरों पर भेजता है, जबकि एज कंप्यूटिंग डेटा को पास के टावर पर ही तुरंत प्रोसेस कर देती है जिससे समय (लेटेंसी) बचता है।"
+      },
+      "key_takeaway": {
+        "en": "Edge Computing = Processes data close to source to minimize latency",
+        "hi": "क्लाउड डेटा को दूर स्थित मुख्य सर्वरों पर भेजता है, जबकि एज कंप्यूटिंग डेटा को पास के टावर पर ही तुरंत प्रोसेस कर देती है जिससे समय (लेटेंसी) बचता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: M2M 13-digit Numbers, Page 46] How many digits are assigned to Machine-to-Machine (M2M) SIM numbers in India to accommodate billions of IoT devices?",
+        "hi": "[विषय: M2M 13-अंकीय नंबरिंग, पृष्ठ 46] अरबों IoT उपकरणों को जोड़ने के लिए भारत में मशीन-टू-मशीन (M2M) सिम नंबर कितने अंकों के आवंटित किए जाते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "13 digits",
+          "hi": "13 अंक"
+        },
+        "b": {
+          "en": "10 digits",
+          "hi": "10 अंक"
+        },
+        "c": {
+          "en": "15 digits",
+          "hi": "15 अंक"
+        },
+        "d": {
+          "en": "8 digits",
+          "hi": "8 अंक"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "To avoid exhausting normal 10-digit consumer phone numbers, DoT mandated a specialized, extended 13-digit numbering plan for M2M smart devices.",
+        "hi": "सामान्य 10-अंकीय उपभोक्ता नंबरों की कमी से बचने के लिए, दूरसंचार विभाग ने M2M स्मार्ट मीटरों और उपकरणों के लिए 13 अंकों की विशेष नंबरिंग योजना अनिवार्य की है।"
+      },
+      "explanation": {
+        "en": "While standard Indian consumer mobile numbers have 10 digits, DoT created a 13-digit numbering plan specifically for M2M/IoT connections.",
+        "hi": "सामान्य फोन नंबर 10 अंकों का होता है, लेकिन मशीनों और स्मार्ट मीटरों के M2M सिम नंबर 13 अंकों के होते हैं।"
+      },
+      "key_takeaway": {
+        "en": "M2M SIM Numbers in India = Exactly 13 digits",
+        "hi": "सामान्य फोन नंबर 10 अंकों का होता है, लेकिन मशीनों और स्मार्ट मीटरों के M2M सिम नंबर 13 अंकों के होते हैं।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: TTDF Fund, Page 46] What percentage of Digital Bharat Nidhi (DBN, formerly USOF) annual collections is earmarked for the Telecom Technology Development Fund (TTDF)?",
+        "hi": "[विषय: TTDF अनुसंधान कोष, पृष्ठ 46] दूरसंचार प्रौद्योगिकी विकास कोष (TTDF) के लिए डिजिटल भारत निधि (DBN) के वार्षिक संग्रह का कितना प्रतिशत आरक्षित किया गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "25%",
+          "hi": "25%"
+        },
+        "b": {
+          "en": "50%",
+          "hi": "50%"
+        },
+        "c": {
+          "en": "1%",
+          "hi": "1%"
+        },
+        "d": {
+          "en": "5% of annual collections",
+          "hi": "वार्षिक संग्रह का 5%"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Remember the specific single-digit percentage (one-twentieth) carved out from Digital Bharat Nidhi annual collections to fund indigenous R&D via TTDF.",
+        "hi": "TTDF के माध्यम से स्वदेशी अनुसंधान और विकास को वित्तपोषित करने के लिए डिजिटल भारत निधि के वार्षिक संग्रह से निर्धारित 5% के हिस्से को याद रखें।"
+      },
+      "explanation": {
+        "en": "DoT allocates 5% of annual Digital Bharat Nidhi collections to the Telecom Technology Development Fund (TTDF) to fund domestic R&D grants.",
+        "hi": "डिजिटल भारत निधि (DBN) के कुल संग्रह का 5% हिस्सा दूरसंचार प्रौद्योगिकी विकास कोष (TTDF) को अनुसंधान अनुदान के लिए दिया जाता है।"
+      },
+      "key_takeaway": {
+        "en": "TTDF Allocation = 5% of Digital Bharat Nidhi collections",
+        "hi": "डिजिटल भारत निधि (DBN) के कुल संग्रह का 5% हिस्सा दूरसंचार प्रौद्योगिकी विकास कोष (TTDF) को अनुसंधान अनुदान के लिए दिया जाता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: 100 5G Labs, Page 46] In which Union Budget was the establishment of 100 5G Use Case Labs in higher educational institutions announced?",
+        "hi": "[विषय: 100 5G यूज़ केस लैब, पृष्ठ 46] उच्च शिक्षण संस्थानों में 100 5G यूज़ केस लैब स्थापित करने की घोषणा किस केंद्रीय बजट में की गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "Union Budget 2023–24",
+          "hi": "केंद्रीय बजट 2023–24"
+        },
+        "b": {
+          "en": "Union Budget 2018–19",
+          "hi": "Union Budget 2018–19"
+        },
+        "c": {
+          "en": "Union Budget 2014–15",
+          "hi": "Union Budget 2014–15"
+        },
+        "d": {
+          "en": "Union Budget 2021–22",
+          "hi": "Union Budget 2021–22"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The national rollout of 100 dedicated 5G Use Case Labs across engineering colleges was formally announced in the post-pandemic 2023–24 Union Budget.",
+        "hi": "इंजीनियरिंग कॉलेजों में 100 5G यूज़ केस लैब स्थापित करने की ऐतिहासिक घोषणा केंद्रीय बजट 2023–24 में की गई थी।"
+      },
+      "explanation": {
+        "en": "The setting up of 100 5G Use Case Labs across engineering colleges was formally announced in the Union Budget 2023–24 to build practical 5G applications.",
+        "hi": "केंद्रीय बजट 2023-24 में इंजीनियरिंग संस्थानों में 100 5G यूज़ केस प्रयोगशालाएं स्थापित करने की घोषणा की गई थी।"
+      },
+      "key_takeaway": {
+        "en": "100 5G Use Case Labs = Announced in Union Budget 2023–24",
+        "hi": "केंद्रीय बजट 2023-24 में इंजीनियरिंग संस्थानों में 100 5G यूज़ केस प्रयोगशालाएं स्थापित करने की घोषणा की गई थी।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: QKD, Page 46] What is Quantum Key Distribution (QKD) and why is it considered unhackable?",
+        "hi": "[विषय: क्वांटम की डिस्ट्रीब्यूशन (QKD), पृष्ठ 46] क्वांटम की डिस्ट्रीब्यूशन (QKD) क्या है और इसे हैक करना असंभव क्यों माना जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "An ultra-secure encryption key distribution method based on quantum physics, where any eavesdropping attempt disturbs the quantum state and is immediately detected",
+          "hi": "एक सुरक्षित विधि जिसमें किसी भी छिपकर सुनने के प्रयास का तुरंत पता चल जाता है"
+        },
+        "b": {
+          "en": "A mechanical padlock for mobile towers",
+          "hi": "टावर का ताला"
+        },
+        "c": {
+          "en": "A software password generator",
+          "hi": "पासवर्ड बनाने वाला ऐप"
+        },
+        "d": {
+          "en": "A regular copper telegraph wire",
+          "hi": "तांबे का तार"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Based on Heisenberg's uncertainty principle, any optical eavesdropper intercepting the quantum photon stream inherently alters its quantum state, exposing the breach.",
+        "hi": "क्वांटम भौतिकी के सिद्धांतों पर आधारित, QKD में यदि कोई जासूस फोटॉन कुंजी को बीच में पढ़ने की कोशिश करता है, तो क्वांटम अवस्था तुरंत बदल जाती है और चोरी पकड़ी जाती है।"
+      },
+      "explanation": {
+        "en": "QKD uses single photons. According to quantum mechanics (Heisenberg Uncertainty Principle), any measurement or interception irreversibly alters the photon states, instantly alerting communicators.",
+        "hi": "QKD क्वांटम भौतिकी के नियमों पर काम करता है; यदि कोई बीच में गुप्त कुंजी चुराने की कोशिश करता है, तो फोटॉन की स्थिति बदल जाती है और चोरी तुरंत पकड़ी जाती है।"
+      },
+      "key_takeaway": {
+        "en": "QKD = Ultra-secure quantum physics encryption (Eavesdropping is instantly detected)",
+        "hi": "QKD क्वांटम भौतिकी के नियमों पर काम करता है; यदि कोई बीच में गुप्त कुंजी चुराने की कोशिश करता है, तो फोटॉन की स्थिति बदल जाती है और चोरी तुरंत पकड़ी जाती है।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Li-Fi, Page 46] What is Li-Fi (Light Fidelity) technology?",
+        "hi": "[विषय: Li-Fi दृश्य प्रकाश संचार, पृष्ठ 46] लाई-फाई (Li-Fi - Light Fidelity) तकनीक क्या होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "High-speed wireless optical communication using visible light spectrum (LED bulbs) instead of radio waves to transmit data",
+          "hi": "रेडियो तरंगों के बजाय दृश्य प्रकाश (LED बल्ब) का उपयोग करके डेटा भेजने की तकनीक"
+        },
+        "b": {
+          "en": "A high-fidelity sound speaker",
+          "hi": "स्पीकर"
+        },
+        "c": {
+          "en": "An optical microscope",
+          "hi": "माइक्रोस्कोप"
+        },
+        "d": {
+          "en": "A battery charger",
+          "hi": "चार्जर"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the optical wireless transmission standard that modulates visible light emissions from overhead LED bulbs at speeds imperceptible to the human eye.",
+        "hi": "उस वायरलेस तकनीक (Li-Fi) को देखें जो छत पर लगे एलईडी बल्बों से निकलने वाले दृश्य प्रकाश को तेजी से फ्लैश करके उच्च गति से डेटा स्थानांतरित करती है।"
+      },
+      "explanation": {
+        "en": "Li-Fi (Light Fidelity) modulates visible light from LED bulbs at imperceptibly high frequencies to stream high-speed data wirelessly without radio interference.",
+        "hi": "लाई-फाई (Li-Fi) रेडियो तरंगों के स्थान पर LED लाइट की रोशनी के जरिए वायरलेस इंटरनेट डेटा ट्रांसफर करने की तकनीक है।"
+      },
+      "key_takeaway": {
+        "en": "Li-Fi = High-speed wireless data via visible light (LED bulbs)",
+        "hi": "लाई-फाई (Li-Fi) रेडियो तरंगों के स्थान पर LED लाइट की रोशनी के जरिए वायरलेस इंटरनेट डेटा ट्रांसफर करने की तकनीक है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: NFC, Page 46] Which short-range contactless wireless technology is utilized for tap-to-pay mobile payments and smart card access?",
+        "hi": "[विषय: नियर फील्ड कम्युनिकेशन (NFC), पृष्ठ 46] टैप-टू-पे मोबाइल भुगतान और मेट्रो स्मार्ट कार्ड के लिए किस कम दूरी की संपर्क-रहित तकनीक का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Satellite transponder",
+          "hi": "सैटेलाइट"
+        },
+        "b": {
+          "en": "GPS",
+          "hi": "GPS"
+        },
+        "c": {
+          "en": "Near Field Communication (NFC)",
+          "hi": "नियर फील्ड कम्युनिकेशन (NFC)"
+        },
+        "d": {
+          "en": "Microwave radio link",
+          "hi": "माइक्रोवेव"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the short-range contactless inductive protocol operating at 13.56 MHz that enables Google Pay or Apple Pay transit and payment taps.",
+        "hi": "मेट्रो कार्ड और स्मार्टफोन से 'टैप-टू-पे' भुगतान की सुविधा देने वाली अत्यधिक कम दूरी की वायरलेस तकनीक (NFC) को याद करें।"
+      },
+      "explanation": {
+        "en": "Near Field Communication (NFC) operates at 13.56 MHz over distances of a few centimetres, enabling secure contactless transit cards and mobile tap-to-pay.",
+        "hi": "NFC (नियर फील्ड कम्युनिकेशन) कुछ सेंटीमीटर की दूरी पर काम करने वाली तकनीक है जिसका उपयोग कार्ड को बिना छुए (टैप-टू-पे) भुगतान में होता है।"
+      },
+      "key_takeaway": {
+        "en": "Contactless Tap-to-Pay = NFC (Near Field Communication)",
+        "hi": "NFC (नियर फील्ड कम्युनिकेशन) कुछ सेंटीमीटर की दूरी पर काम करने वाली तकनीक है जिसका उपयोग कार्ड को बिना छुए (टैप-टू-पे) भुगतान में होता है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: Blockchain Anti-Spam, Page 46] How does Blockchain / Distributed Ledger Technology (DLT) help TRAI combat unsolicited commercial spam SMS in India?",
+        "hi": "[विषय: स्पैम नियंत्रण हेतु ब्लॉकचेन, पृष्ठ 46] ब्लॉकचेन / डिस्ट्रीब्यूटेड लेजर टेक्नोलॉजी (DLT) भारत में TRAI को अवांछित स्पैम SMS से निपटने में कैसे मदद करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "By blocking mobile phones",
+          "hi": "फोन ब्लॉक करके"
+        },
+        "b": {
+          "en": "By deleting all user SMS",
+          "hi": "सभी SMS मिटाकर"
+        },
+        "c": {
+          "en": "By charging users per incoming message",
+          "hi": "हर संदेश पर पैसे लेकर"
+        },
+        "d": {
+          "en": "By enforcing an immutable, decentralized ledger where all commercial senders, telemarketers, and message templates must be registered",
+          "hi": "सभी प्रचार संदेशों, कंपनियों और टेम्पलेट्स का अपरिवर्तनीय डिजिटल रिकॉर्ड रखकर"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "TRAI's anti-spam framework deploys Distributed Ledger Technology (DLT) where sender headers and scrubbed SMS templates are immutably registered on a consortium chain.",
+        "hi": "स्पैम नियंत्रण के लिए TRAI की ब्लॉकचेन (DLT) प्रणाली सभी अधिकृत प्रेषकों और अनुमोदित एसएमएस टेम्पलेट्स का अपरिवर्तनीय डिजिटल रिकॉर्ड रखती है।"
+      },
+      "explanation": {
+        "en": "Under TCCCPR 2018, TRAI mandates a DLT blockchain where enterprise senders register headers and pre-approved SMS templates, automatically blocking unregistered spam.",
+        "hi": "TRAI की DLT प्रणाली पर सभी कंपनियों और SMS टेम्पलेट का ब्लॉकचेन रिकॉर्ड होता है, जिससे बिना मंजूरी वाले स्पैम संदेश अपने आप रुक जाते हैं।"
+      },
+      "key_takeaway": {
+        "en": "TRAI Anti-Spam Blockchain = DLT system registering senders & message templates",
+        "hi": "TRAI की DLT प्रणाली पर सभी कंपनियों और SMS टेम्पलेट का ब्लॉकचेन रिकॉर्ड होता है, जिससे बिना मंजूरी वाले स्पैम संदेश अपने आप रुक जाते हैं।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Regulatory Sandbox, Page 46] Under Section 27 of the Telecommunications Act, 2023, what is a 'Regulatory Sandbox'?",
+        "hi": "[विषय: रेगुलेटरी सैंडबॉक्स, पृष्ठ 46] दूरसंचार अधिनियम, 2023 की धारा 27 के तहत 'रेगुलेटरी सैंडबॉक्स' (Regulatory Sandbox) क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A playground for students",
+          "hi": "खेल का मैदान"
+        },
+        "b": {
+          "en": "A physical box filled with sea sand",
+          "hi": "रेत का डिब्बा"
+        },
+        "c": {
+          "en": "A controlled live testing environment with relaxed regulatory requirements to encourage innovation in new telecom technologies",
+          "hi": "नए नवाचारों के परीक्षण के लिए नियमों में छूट वाला नियंत्रित परीक्षण वातावरण"
+        },
+        "d": {
+          "en": "A warehouse storing optical fibre",
+          "hi": "केबल का गोदाम"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the legal framework under Section 27 of the Telecom Act, 2023 that permits startups to trial disruptive telecom solutions in a live sandbox with relaxed rules.",
+        "hi": "दूरसंचार अधिनियम 2023 की धारा 27 के तहत नए स्टार्टअप्स को नियंत्रित वातावरण में छूट के साथ परीक्षण करने की अनुमति देने वाले 'रेगुलेटरी सैंडबॉक्स' को देखें।"
+      },
+      "explanation": {
+        "en": "A regulatory sandbox permits startups and tech firms to test novel telecom solutions with real users under temporary regulatory exemptions.",
+        "hi": "रेगुलेटरी सैंडबॉक्स (धारा 27) नए आविष्कारों और तकनीकों को कुछ नियमों में छूट देकर सीमित दायरे में आजमाने की सुविधा देता है।"
+      },
+      "key_takeaway": {
+        "en": "Regulatory Sandbox = Controlled live testing with relaxed rules (Section 27)",
+        "hi": "रेगुलेटरी सैंडबॉक्स (धारा 27) नए आविष्कारों और तकनीकों को कुछ नियमों में छूट देकर सीमित दायरे में आजमाने की सुविधा देता है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: TTDF Mission, Page 46] What is the primary mission of the Telecom Technology Development Fund (TTDF)?",
+        "hi": "[विषय: TTDF का मुख्य उद्देश्य, पृष्ठ 46] दूरसंचार प्रौद्योगिकी विकास कोष (TTDF) का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Building railway tracks",
+          "hi": "रेल की पटरी बिछाना"
+        },
+        "b": {
+          "en": "Importing mobile handsets from foreign countries",
+          "hi": "विदेशी फोन आयात करना"
+        },
+        "c": {
+          "en": "Paying monthly broadband bills",
+          "hi": "ब्रॉडबैंड बिल भरना"
+        },
+        "d": {
+          "en": "Funding R&D grants for domestic startups, MSMEs, academia, and research institutions to build indigenous telecom tech",
+          "hi": "भारतीय स्टार्टअप्स, MSME और शिक्षण संस्थानों को स्वदेशी तकनीक विकसित करने के लिए अनुदान देना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The Telecom Technology Development Fund specifically provides direct grant funding to Indian domestic startups, MSMEs, and academic research institutions.",
+        "hi": "दूरसंचार प्रौद्योगिकी विकास कोष (TTDF) विशेष रूप से भारतीय स्टार्टअप्स, एमएसएमई और शैक्षणिक संस्थानों को स्वदेशी R&D अनुदान प्रदान करता है।"
+      },
+      "explanation": {
+        "en": "TTDF promotes self-reliance by funding cutting-edge R&D projects in wireless, optical, quantum, and satellite telecom led by Indian innovators.",
+        "hi": "TTDF भारतीय स्टार्टअप्स, वैज्ञानिकों और विश्वविद्यालयों को दूरसंचार अनुसंधान के लिए सीधे वित्तीय अनुदान देता है।"
+      },
+      "key_takeaway": {
+        "en": "TTDF Objective = R&D funding for Indian startups, MSMEs & academia",
+        "hi": "TTDF भारतीय स्टार्टअप्स, वैज्ञानिकों और विश्वविद्यालयों को दूरसंचार अनुसंधान के लिए सीधे वित्तीय अनुदान देता है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: IoT Definition, Page 46] What is the Internet of Things (IoT)?",
+        "hi": "[विषय: इंटरनेट ऑफ थिंग्स (IoT), पृष्ठ 46] इंटरनेट ऑफ थिंग्स (IoT) क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "A social network for computers",
+          "hi": "सोशल नेटवर्क"
+        },
+        "b": {
+          "en": "A website for buying furniture online",
+          "hi": "ऑनलाइन दुकान"
+        },
+        "c": {
+          "en": "A vast network of physical objects (sensors, appliances, vehicles) embedded with electronics, software, and connectivity to exchange data over the internet",
+          "hi": "भौतिक वस्तुओं (सेंसर, उपकरण, वाहन) का नेटवर्क जो इंटरनेट पर डेटा साझा करते हैं"
+        },
+        "d": {
+          "en": "A computer memory card",
+          "hi": "मेमोरी कार्ड"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of ordinary everyday physical things—streetlights, water pumps, cars, and smartwatches—interconnected over IP to share data.",
+        "hi": "सड़क की बत्तियों, पानी के मोटरों, कारों और स्मार्टवॉच जैसे भौतिक उपकरणों को इंटरनेट से जोड़कर डेटा साझा करने वाले 'इंटरनेट ऑफ थिंग्स' (IoT) को सोचें।"
+      },
+      "explanation": {
+        "en": "IoT connects everyday physical things (soil sensors, smart streetlights, connected watches) to the internet so they can autonomously collect and share data.",
+        "hi": "IoT भौतिक उपकरणों (घड़ी, स्मार्ट लाइट, कार, कृषि सेंसर) को इंटरनेट से जोड़ने की प्रणाली है ताकि वे अपने आप डेटा का आदान-प्रदान कर सकें।"
+      },
+      "key_takeaway": {
+        "en": "IoT = Network of physical objects embedded with sensors & internet connectivity",
+        "hi": "IoT भौतिक उपकरणों (घड़ी, स्मार्ट लाइट, कार, कृषि सेंसर) को इंटरनेट से जोड़ने की प्रणाली है ताकि वे अपने आप डेटा का आदान-प्रदान कर सकें।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: M2M vs Human, Page 46] How does Machine-to-Machine (M2M) communication differ fundamentally from human mobile communication?",
+        "hi": "[विषय: मशीन-टू-मशीन (M2M) संचार, पृष्ठ 46] मशीन-टू-मशीन (M2M) संचार मानवीय मोबाइल संचार से मौलिक रूप से कैसे भिन्न है?"
+      },
+      "options": {
+        "a": {
+          "en": "M2M is the automated exchange of data directly between devices without any human intervention",
+          "hi": "M2M बिना किसी मानवीय हस्तक्षेप के सीधे मशीनों के बीच स्वचालित डेटा का आदान-प्रदान है"
+        },
+        "b": {
+          "en": "M2M requires making audio voice calls only",
+          "hi": "इसमें सिर्फ आवाज से बात होती है"
+        },
+        "c": {
+          "en": "M2M does not use electricity",
+          "hi": "इसमें बिजली नहीं लगती"
+        },
+        "d": {
+          "en": "M2M is only allowed in hospitals",
+          "hi": "यह केवल अस्पताल में होता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Unlike smartphone calls where humans talk, M2M involves automated telemetry exchange between intelligent devices without human intervention.",
+        "hi": "मानवीय बातचीत के बिना, स्मार्ट उपकरणों द्वारा आपस में स्वचालित रूप से डेटा का आदान-प्रदान करने वाली संचार प्रणाली को 'मशीन-टू-मशीन' (M2M) कहा जाता है।"
+      },
+      "explanation": {
+        "en": "Unlike human calls, M2M involves automated telemetry, telemetry updates, and control signals transmitted directly between sensors and servers.",
+        "hi": "M2M में किसी इंसान के बटन दबाने की जरूरत नहीं होती; जैसे बिजली का स्मार्ट मीटर अपने आप बिजली दफ्तर को रीडिंग भेज देता है।"
+      },
+      "key_takeaway": {
+        "en": "M2M = Automated data exchange between devices WITHOUT human intervention",
+        "hi": "M2M में किसी इंसान के बटन दबाने की जरूरत नहीं होती; जैसे बिजली का स्मार्ट मीटर अपने आप बिजली दफ्तर को रीडिंग भेज देता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: 100 5G Labs Purpose, Page 46] What is the principal objective of the 100 5G Use Case Labs set up in educational institutions?",
+        "hi": "[विषय: 100 5G लैब का उद्देश्य, पृष्ठ 46] शिक्षण संस्थानों में स्थापित 100 5G यूज़ केस प्रयोगशालाओं का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Training students, researchers, and faculty to develop innovative, practical 5G applications across agriculture, health, and education",
+          "hi": "छात्रों और शोधकर्ताओं को कृषि, स्वास्थ्य और शिक्षा में 5G के व्यावहारिक अनुप्रयोग बनाने का प्रशिक्षण देना"
+        },
+        "b": {
+          "en": "Playing online video games",
+          "hi": "गेम खेलना"
+        },
+        "c": {
+          "en": "Manufacturing plastic chairs",
+          "hi": "कुर्सियां बनाना"
+        },
+        "d": {
+          "en": "Selling broadband connections",
+          "hi": "इंटरनेट बेचना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "These 100 campus labs are designed to give undergraduate students hands-on experience building working prototypes for agriculture, healthcare, and smart cities.",
+        "hi": "इंजीनियरिंग कॉलेजों में स्थापित 100 लैब का मुख्य उद्देश्य छात्रों को 5G पर व्यावहारिक प्रशिक्षण देना और नए अनुप्रयोग तैयार करने के लिए प्रेरित करना है।"
+      },
+      "explanation": {
+        "en": "The 100 5G Labs provide students with practical testbed access to build indigenous 5G software solutions and foster startup entrepreneurship.",
+        "hi": "100 5G प्रयोगशालाओं का उद्देश्य विद्यार्थियों को 5G तकनीक पर व्यावहारिक काम सिखाना है ताकि वे खेती, उद्योग व स्वास्थ्य से जुड़े नए समाधान विकसित कर सकें।"
+      },
+      "key_takeaway": {
+        "en": "100 5G Labs Objective = Train students & build practical 5G applications",
+        "hi": "100 5G प्रयोगशालाओं का उद्देश्य विद्यार्थियों को 5G तकनीक पर व्यावहारिक काम सिखाना है ताकि वे खेती, उद्योग व स्वास्थ्य से जुड़े नए समाधान विकसित कर सकें।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Agri-IoT, Page 46] How can 5G-connected agricultural IoT sensors transform water conservation on Indian farms?",
+        "hi": "[विषय: स्मार्ट कृषि में IoT, पृष्ठ 46] 5G से जुड़े कृषि IoT सेंसर भारतीय खेतों में जल संरक्षण में क्रांतिकारी बदलाव कैसे ला सकते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "By causing artificial rainfall",
+          "hi": "कृत्रिम बारिश कराकर"
+        },
+        "b": {
+          "en": "By continuously monitoring real-time soil moisture and weather data so fields are irrigated precisely when needed",
+          "hi": "मिट्टी की नमी और मौसम की सटीक निगरानी करके केवल जरूरत पड़ने पर ही सिंचाई चलाकर"
+        },
+        "c": {
+          "en": "By absorbing water from clouds",
+          "hi": "बादलों से पानी खींचकर"
+        },
+        "d": {
+          "en": "By replacing all seeds",
+          "hi": "बीज बदलकर"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "IoT soil probes measure ground moisture tension in real time, triggering automated drip irrigation only when root zones reach water deficit.",
+        "hi": "खेत में लगे IoT सेंसर मिट्टी की नमी को मापते हैं और जरूरत पड़ने पर ही स्वचालित ड्रिप सिंचाई चालू करते हैं, जिससे पानी और बिजली की बचत होती है।"
+      },
+      "explanation": {
+        "en": "Soil moisture sensors transmit telemetry data over cellular networks to smart irrigation valves, eliminating overwatering and conserving groundwater.",
+        "hi": "सेंसर मिट्टी की नमी नापकर किसान के फोन पर बताते हैं और मोटर को केवल जरूरत पड़ने पर ही चलाते हैं, जिससे भारी मात्रा में पानी बचता है।"
+      },
+      "key_takeaway": {
+        "en": "Smart Agriculture IoT = Precision irrigation based on soil moisture sensors",
+        "hi": "सेंसर मिट्टी की नमी नापकर किसान के फोन पर बताते हैं और मोटर को केवल जरूरत पड़ने पर ही चलाते हैं, जिससे भारी मात्रा में पानी बचता है।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "domain_number": 1,
+    "part": 1,
+    "chapter_title": "History of Telecommunications and Its Evolution",
+    "domain_title": "History of Telecommunications and Its Evolution",
+    "chapter_title_hindi": "दूरसंचार का इतिहास और उसका विकास",
+    "domain_title_hindi": "दूरसंचार का इतिहास और उसका विकास",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 15,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-07T04:30:00Z",
+    "version": "1.0",
+    "note": "Domain 1 Part 1 (Questions 1 to 15) official question bank with smart cognitive hints, detailed bilingual explanations, and balanced option distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-07T04:30:00Z",
+    "corrections": [],
+    "notes": "Verified against the official Department of Telecommunications Information Booklet, Study Material, and Terms & Conditions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Topic: Early Telegraph, Page 5] Between which two stations was India's first experimental electric telegraph line established in 1850?",
+        "hi": "[विषय: प्रारंभिक टेलीग्राफ, पृष्ठ 5] 1850 में भारत की पहली प्रायोगिक इलेक्ट्रिक टेलीग्राफ लाइन किन दो स्टेशनों के बीच स्थापित की गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "Calcutta and Diamond Harbour",
+          "hi": "कलकत्ता और डायमंड हार्बर"
+        },
+        "b": {
+          "en": "Mumbai and Thane",
+          "hi": "मुंबई और ठाणे"
+        },
+        "c": {
+          "en": "Delhi and Agra",
+          "hi": "दिल्ली और आगरा"
+        },
+        "d": {
+          "en": "Chennai and Bangalore",
+          "hi": "चेन्नई और बैंगलोर"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of the river port route along the Hooghly River in Eastern India, distinct from the famous 1853 passenger railway line out of Bombay.",
+        "hi": "पूर्वी भारत में हुगली नदी के किनारे बने नदी-बंदरगाह मार्ग पर विचार करें, बॉम्बे से शुरू हुई 1853 की प्रसिद्ध यात्री रेलवे लाइन से भ्रमित न हों।"
+      },
+      "explanation": {
+        "en": "Dr. W. B. O'Shaughnessy established India's first experimental telegraph line in 1850 along the Hooghly River between Calcutta (Kolkata) and Diamond Harbour.",
+        "hi": "डॉ. डब्ल्यू. बी. ओ'शॉघनेसी ने 1850 में हुगली नदी के किनारे कलकत्ता (कोलकाता) और डायमंड हार्बर के बीच भारत की पहली प्रायोगिक टेलीग्राफ लाइन शुरू की थी।"
+      },
+      "key_takeaway": {
+        "en": "1850 Telegraph = Calcutta to Diamond Harbour (O'Shaughnessy)",
+        "hi": "डॉ. डब्ल्यू. बी. ओ'शॉघनेसी ने 1850 में हुगली नदी के किनारे कलकत्ता (कोलकाता) और डायमंड हार्बर के बीच भारत की पहली प्रायोगिक टेलीग्राफ लाइन शुरू की थी।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Topic: ITU Membership, Page 5] In which year did India officially become a member of the International Telecommunication Union (ITU)?",
+        "hi": "[विषय: ITU सदस्यता, पृष्ठ 5] भारत आधिकारिक तौर पर किस वर्ष अंतरराष्ट्रीय दूरसंचार संघ (ITU) का सदस्य बना?"
+      },
+      "options": {
+        "a": {
+          "en": "1995",
+          "hi": "1995"
+        },
+        "b": {
+          "en": "1947",
+          "hi": "1947"
+        },
+        "c": {
+          "en": "1885",
+          "hi": "1885"
+        },
+        "d": {
+          "en": "1869",
+          "hi": "1869"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Consider the decade just after the 1857 revolt, when the transatlantic and Indo-European telegraph cables were completed.",
+        "hi": "1857 के विद्रोह के ठीक बाद के दशक पर विचार करें, जब ट्रांसअटलांटिक और इंडो-यूरोपियन टेलीग्राफ केबल बिछाई जा रही थीं।"
+      },
+      "explanation": {
+        "en": "India has been a member of the International Telecommunication Union (ITU), the UN's specialized agency for ICT, since 1869.",
+        "hi": "भारत 1869 से अंतरराष्ट्रीय दूरसंचार संघ (ITU) का सदस्य रहा है, जो संयुक्त राष्ट्र की आईसीटी हेतु विशेष एजेंसी है।"
+      },
+      "key_takeaway": {
+        "en": "India joined ITU = 1869",
+        "hi": "भारत 1869 से अंतरराष्ट्रीय दूरसंचार संघ (ITU) का सदस्य रहा है, जो संयुक्त राष्ट्र की आईसीटी हेतु विशेष एजेंसी है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Topic: Radio Pioneers, Page 5] Which Indian physicist demonstrated wireless transmission of millimetre waves in Kolkata in 1895, prior to Marconi's commercial patent?",
+        "hi": "[विषय: रेडियो अग्रणी, पृष्ठ 5] 1895 में कोलकाता में मार्कोनी के वाणिज्यिक पेटेंट से पहले किस भारतीय भौतिक विज्ञानी ने मिलीमीटर तरंगों के बेतार संचरण का प्रदर्शन किया था?"
+      },
+      "options": {
+        "a": {
+          "en": "C. V. Raman",
+          "hi": "सी. वी. रमन"
+        },
+        "b": {
+          "en": "Jagadish Chandra Bose",
+          "hi": "जगदीश चंद्र बोस"
+        },
+        "c": {
+          "en": "Homi J. Bhabha",
+          "hi": "होमी जे. भाभा"
+        },
+        "d": {
+          "en": "Satyendra Nath Bose",
+          "hi": "सत्येंद्र नाथ बोस"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember the legendary Indian polymath from Presidency College who created the iron-mercury coherer and investigated 60 GHz millimetre waves.",
+        "hi": "प्रेसिडेंसी कॉलेज के उस महान भारतीय वैज्ञानिक को याद करें जिन्होंने आयरन-मर्करी कोहेरर बनाया और 60 GHz मिलीमीटर तरंगों का प्रदर्शन किया।"
+      },
+      "explanation": {
+        "en": "In 1895, Acharya J. C. Bose demonstrated wireless transmission of millimetre waves in Kolkata, laying the early groundwork for microwave and wireless communication.",
+        "hi": "1895 में आचार्य जे. सी. बोस ने कोलकाता में मिलीमीटर तरंगों का बेतार संचरण प्रदर्शित किया था, जो आधुनिक माइक्रोवेव और 5G की नींव बना।"
+      },
+      "key_takeaway": {
+        "en": "1895 Millimetre Waves = J. C. Bose (Kolkata)",
+        "hi": "1895 में आचार्य जे. सी. बोस ने कोलकाता में मिलीमीटर तरंगों का बेतार संचरण प्रदर्शित किया था, जो आधुनिक माइक्रोवेव और 5G की नींव बना।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Topic: C-DOT Revolution, Page 5] Who is popularly revered as the 'Father of the Indian Telecom Revolution' for spearheading C-DOT in 1984?",
+        "hi": "[विषय: C-DOT क्रांति, पृष्ठ 5] 1984 में C-DOT का नेतृत्व करने और भारत में दूरसंचार क्रांति लाने के लिए 'भारतीय दूरसंचार क्रांति का जनक' किसे कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Sukh Ram",
+          "hi": "सुख राम"
+        },
+        "b": {
+          "en": "Sam Pitroda",
+          "hi": "सैम पित्रोदा"
+        },
+        "c": {
+          "en": "Nandan Nilekani",
+          "hi": "नंदन नीलेकणि"
+        },
+        "d": {
+          "en": "Jyoti Basu",
+          "hi": "ज्योति बसु"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of the technocrat who returned to India during Rajiv Gandhi's tenure to develop indigenous rural digital automatic exchanges (RAX).",
+        "hi": "उस तकनीकी विशेषज्ञ के बारे में सोचें जो राजीव गांधी के कार्यकाल में स्वदेशी ग्रामीण डिजिटल स्वचालित एक्सचेंज (RAX) विकसित करने भारत आए थे।"
+      },
+      "explanation": {
+        "en": "Sam Pitroda led C-DOT established in 1984 to build indigenous digital telephone exchanges suited to Indian tropical conditions, earning him this title.",
+        "hi": "सैम पित्रोदा ने 1984 में स्थापित C-DOT का नेतृत्व किया, जिसने ग्रामीण भारत के लिए स्वदेशी इलेक्ट्रॉनिक एक्सचेंज विकसित किए।"
+      },
+      "key_takeaway": {
+        "en": "Father of Telecom Revolution = Sam Pitroda (C-DOT 1984)",
+        "hi": "सैम पित्रोदा ने 1984 में स्थापित C-DOT का नेतृत्व किया, जिसने ग्रामीण भारत के लिए स्वदेशी इलेक्ट्रॉनिक एक्सचेंज विकसित किए।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Topic: DoT Formation, Page 5] In which year was the Department of Posts and Telegraphs split into the Department of Posts and the Department of Telecommunications (DoT)?",
+        "hi": "[विषय: DoT का गठन, पृष्ठ 5] डाक और तार विभाग को किस वर्ष डाक विभाग और दूरसंचार विभाग (DoT) में विभाजित किया गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "1997",
+          "hi": "1997"
+        },
+        "b": {
+          "en": "1991",
+          "hi": "1991"
+        },
+        "c": {
+          "en": "1980",
+          "hi": "1980"
+        },
+        "d": {
+          "en": "1985",
+          "hi": "1985"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "This administrative bifurcation occurred right in the mid-1980s, exactly one year after the establishment of C-DOT.",
+        "hi": "यह प्रशासनिक विभाजन 1980 के दशक के मध्य में हुआ था, C-DOT की स्थापना के ठीक एक साल बाद।"
+      },
+      "explanation": {
+        "en": "In 1985, the Ministry of Communications bifurcated the old Department of Posts and Telegraphs into the Department of Posts and the Department of Telecommunications.",
+        "hi": "1985 में डाक और तार विभाग का विभाजन कर डाक विभाग और दूरसंचार विभाग (DoT) का अलग गठन किया गया।"
+      },
+      "key_takeaway": {
+        "en": "P&T Split into Posts & DoT = 1985",
+        "hi": "1985 में डाक और तार विभाग का विभाजन कर डाक विभाग और दूरसंचार विभाग (DoT) का अलग गठन किया गया।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Topic: First Mobile Call, Page 5] On which date was India's first commercial mobile phone call made between Jyoti Basu and Sukh Ram?",
+        "hi": "[विषय: पहली मोबाइल कॉल, पृष्ठ 5] ज्योति बसु और सुख राम के बीच भारत की पहली वाणिज्यिक मोबाइल फोन कॉल किस तारीख को की गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "15 August 1995",
+          "hi": "15 अगस्त 1995"
+        },
+        "b": {
+          "en": "26 January 1996",
+          "hi": "26 जनवरी 1996"
+        },
+        "c": {
+          "en": "1 October 2022",
+          "hi": "1 अक्टूबर 2022"
+        },
+        "d": {
+          "en": "31 July 1995",
+          "hi": "31 जुलाई 1995"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "This historic cellular call connected Writers' Building in Kolkata to Sanchar Bhawan in New Delhi in mid-1995, two weeks before public internet was launched.",
+        "hi": "यह ऐतिहासिक सेलुलर कॉल 1995 के मध्य में कोलकाता के राइटर्स बिल्डिंग से नई दिल्ली के संचार भवन के बीच हुई थी, इंटरनेट लॉन्च से दो हफ्ते पहले।"
+      },
+      "explanation": {
+        "en": "On 31 July 1995, West Bengal CM Jyoti Basu called Union Communications Minister Sukh Ram from Kolkata (Writers' Building) to New Delhi (Sanchar Bhawan).",
+        "hi": "31 जुलाई 1995 को पश्चिम बंगाल के मुख्यमंत्री ज्योति बसु ने कोलकाता से नई दिल्ली में संचार मंत्री सुख राम को पहली मोबाइल कॉल की थी।"
+      },
+      "key_takeaway": {
+        "en": "First Mobile Call = 31 July 1995 (Basu to Sukh Ram)",
+        "hi": "31 जुलाई 1995 को पश्चिम बंगाल के मुख्यमंत्री ज्योति बसु ने कोलकाता से नई दिल्ली में संचार मंत्री सुख राम को पहली मोबाइल कॉल की थी।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Topic: Internet Launch, Page 5] On 15 August 1995, which public sector entity launched commercial internet access for the Indian public?",
+        "hi": "[विषय: इंटरनेट की शुरुआत, पृष्ठ 5] 15 अगस्त 1995 को किस सार्वजनिक उपक्रम ने भारतीय नागरिकों के लिए पहली बार वाणिज्यिक इंटरनेट सेवा शुरू की थी?"
+      },
+      "options": {
+        "a": {
+          "en": "BSNL",
+          "hi": "BSNL"
+        },
+        "b": {
+          "en": "MTNL",
+          "hi": "MTNL"
+        },
+        "c": {
+          "en": "VSNL",
+          "hi": "VSNL"
+        },
+        "d": {
+          "en": "C-DOT",
+          "hi": "C-DOT"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the public sector corporation that specifically handled overseas communications before its privatization into Tata Communications.",
+        "hi": "उस सार्वजनिक उपक्रम को देखें जो टाटा कम्युनिकेशंस में निजीकरण से पहले विशेष रूप से विदेशी संचार संभालता था।"
+      },
+      "explanation": {
+        "en": "Videsh Sanchar Nigam Limited (VSNL) launched India's first commercial public internet services on 15 August 1995.",
+        "hi": "विदेश संचार निगम लिमिटेड (VSNL) ने 15 अगस्त 1995 को भारत में पहली सार्वजनिक व्यावसायिक इंटरनेट सेवा शुरू की।"
+      },
+      "key_takeaway": {
+        "en": "Public Internet in India = 15 August 1995 by VSNL",
+        "hi": "विदेश संचार निगम लिमिटेड (VSNL) ने 15 अगस्त 1995 को भारत में पहली सार्वजनिक व्यावसायिक इंटरनेट सेवा शुरू की।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Topic: Exchange Milestones, Page 5] In which city was India's first automatic telephone exchange installed?",
+        "hi": "[विषय: एक्सचेंज के पड़ाव, पृष्ठ 5] भारत का पहला स्वचालित टेलीफोन एक्सचेंज किस शहर में स्थापित किया गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "Kolkata",
+          "hi": "कोलकाता"
+        },
+        "b": {
+          "en": "Shimla",
+          "hi": "शिमला"
+        },
+        "c": {
+          "en": "Mumbai",
+          "hi": "मुंबई"
+        },
+        "d": {
+          "en": "Delhi",
+          "hi": "दिल्ली"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of the scenic hill station that served as the summer capital of British India, where early automated Strowger gear was trialled in 1913-14.",
+        "hi": "ब्रिटिश भारत की ग्रीष्मकालीन राजधानी रहे उस सुरम्य हिल स्टेशन के बारे में सोचें, जहाँ 1913-14 में प्रारंभिक स्वचालित स्ट्रोवगर उपकरण का परीक्षण किया गया था।"
+      },
+      "explanation": {
+        "en": "India's first automatic telephone exchange was installed in Shimla in 1913-1914, handling up to 700 lines.",
+        "hi": "भारत का पहला स्वचालित टेलीफोन एक्सचेंज 1913-14 में शिमला में स्थापित किया गया था।"
+      },
+      "key_takeaway": {
+        "en": "First Automatic Exchange = Shimla",
+        "hi": "भारत का पहला स्वचालित टेलीफोन एक्सचेंज 1913-14 में शिमला में स्थापित किया गया था।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Topic: STD History, Page 5] Between which two cities was India's first Subscriber Trunk Dialling (STD) service inaugurated in 1960?",
+        "hi": "[विषय: STD का इतिहास, पृष्ठ 5] 1960 में भारत की पहली सब्सक्राइबर ट्रंक डायलिंग (STD) सेवा किन दो शहरों के बीच शुरू की गई थी?"
+      },
+      "options": {
+        "a": {
+          "en": "Delhi and Agra",
+          "hi": "दिल्ली और आगरा"
+        },
+        "b": {
+          "en": "Lucknow and Kanpur",
+          "hi": "लखनऊ और कानपुर"
+        },
+        "c": {
+          "en": "Mumbai and Pune",
+          "hi": "मुंबई और पुणे"
+        },
+        "d": {
+          "en": "Calcutta and Asansol",
+          "hi": "कलकत्ता और आसनसोल"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the two neighbouring industrial and administrative hubs in Central Uttar Pradesh separated by approximately 75 kilometres.",
+        "hi": "मध्य उत्तर प्रदेश के उन दो पड़ोसी औद्योगिक और प्रशासनिक केंद्रों को देखें जो लगभग 75 किलोमीटर की दूरी पर स्थित हैं।"
+      },
+      "explanation": {
+        "en": "India's first direct long-distance STD route was operationalized in 1960 between Lucknow and Kanpur.",
+        "hi": "1960 में भारत की पहली डायरेक्ट लंबी दूरी की STD सेवा लखनऊ और कानपुर के बीच शुरू की गई थी।"
+      },
+      "key_takeaway": {
+        "en": "First STD Route (1960) = Lucknow to Kanpur",
+        "hi": "1960 में भारत की पहली डायरेक्ट लंबी दूरी की STD सेवा लखनऊ और कानपुर के बीच शुरू की गई थी।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Topic: Telegram Closure, Page 5] In which year did the 163-year-old telegram service officially come to an end in India?",
+        "hi": "[विषय: टेलीग्राम सेवा का समापन, पृष्ठ 5] भारत में 163 साल पुरानी ऐतिहासिक टेलीग्राम सेवा आधिकारिक तौर पर किस वर्ष समाप्त हुई?"
+      },
+      "options": {
+        "a": {
+          "en": "2013",
+          "hi": "2013"
+        },
+        "b": {
+          "en": "2008",
+          "hi": "2008"
+        },
+        "c": {
+          "en": "2015",
+          "hi": "2015"
+        },
+        "d": {
+          "en": "2020",
+          "hi": "2020"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Recall the exact year in the early 2010s when declining revenue and ubiquitous mobile messaging prompted BSNL to retire the telegraph service after 163 years.",
+        "hi": "2010 के दशक की शुरुआत के उस वर्ष को याद करें जब घटते राजस्व और मोबाइल मैसेजिंग के प्रसार के कारण BSNL ने 163 साल बाद टेलीग्राम सेवा को बंद कर दिया।"
+      },
+      "explanation": {
+        "en": "The historic telegram service, which began in 1850, was officially retired by BSNL in July 2013 due to modern mobile and internet adoption.",
+        "hi": "1850 में शुरू हुई ऐतिहासिक तार (टेलीग्राम) सेवा को BSNL ने जुलाई 2013 में आधिकारिक रूप से बंद किया।"
+      },
+      "key_takeaway": {
+        "en": "Telegram Service Ended = July 2013",
+        "hi": "1850 में शुरू हुई ऐतिहासिक तार (टेलीग्राम) सेवा को BSNL ने जुलाई 2013 में आधिकारिक रूप से बंद किया।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Topic: Mobile Generations, Page 5] Which major mobile generation first introduced digital voice and Short Message Service (SMS)?",
+        "hi": "[विषय: मोबाइल पीढ़ियाँ, पृष्ठ 5] किस मोबाइल पीढ़ी ने पहली बार डिजिटल वॉयस और शॉर्ट मैसेज सर्विस (SMS) की शुरुआत की?"
+      },
+      "options": {
+        "a": {
+          "en": "2G",
+          "hi": "2G"
+        },
+        "b": {
+          "en": "1G",
+          "hi": "1G"
+        },
+        "c": {
+          "en": "3G",
+          "hi": "3G"
+        },
+        "d": {
+          "en": "4G",
+          "hi": "4G"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Consider the cellular generation that transitioned mobile telephony from analog circuits to digital GSM standards and 160-character texts.",
+        "hi": "उस सेलुलर पीढ़ी पर विचार करें जिसने मोबाइल टेलीफोनी को एनालॉग सर्किट से डिजिटल जीएसएम मानकों और 160-वर्णों के टेक्स्ट में बदल दिया।"
+      },
+      "explanation": {
+        "en": "2G (based predominantly on GSM) replaced analog 1G, digitizing voice calls and introducing text SMS and MMS.",
+        "hi": "2G (GSM मानक) ने एनालॉग 1G की जगह ली और डिजिटल वॉयस व टेक्स्ट SMS/MMS की शुरुआत की।"
+      },
+      "key_takeaway": {
+        "en": "Digital Voice + SMS = 2G (GSM)",
+        "hi": "2G (GSM मानक) ने एनालॉग 1G की जगह ली और डिजिटल वॉयस व टेक्स्ट SMS/MMS की शुरुआत की।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Topic: 2.5G Standards, Page 5] What was the theoretical peak data transfer rate supported by 2.5G GPRS technology?",
+        "hi": "[विषय: 2.5G मानक, पृष्ठ 5] 2.5G GPRS तकनीक द्वारा समर्थित सैद्धांतिक अधिकतम डेटा ट्रांसफर दर क्या थी?"
+      },
+      "options": {
+        "a": {
+          "en": "171 kbps",
+          "hi": "171 kbps"
+        },
+        "b": {
+          "en": "2 Mbps",
+          "hi": "2 Mbps"
+        },
+        "c": {
+          "en": "100 Mbps",
+          "hi": "100 Mbps"
+        },
+        "d": {
+          "en": "20 Gbps",
+          "hi": "20 Gbps"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think about the maximum speed of 2.5G GPRS packet data, which operated in kilobits per second and was roughly triple the speed of dial-up.",
+        "hi": "2.5G GPRS पैकेट डेटा की अधिकतम गति के बारे में सोचें, जो किलोबिट प्रति सेकंड में मापी जाती थी और डायल-अप की गति से लगभग तीन गुना थी।"
+      },
+      "explanation": {
+        "en": "GPRS (General Packet Radio Service), often referred to as 2.5G, provided packet-switched data with a theoretical peak rate of around 171 kbps.",
+        "hi": "GPRS (2.5G) ने पैकेट-स्विच्ड डेटा पेश किया, जिसकी सैद्धांतिक अधिकतम गति लगभग 171 kbps थी।"
+      },
+      "key_takeaway": {
+        "en": "GPRS Peak Speed = ~171 kbps",
+        "hi": "GPRS (2.5G) ने पैकेट-स्विच्ड डेटा पेश किया, जिसकी सैद्धांतिक अधिकतम गति लगभग 171 kbps थी।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Topic: 4G Architecture, Page 5] What is the primary defining architecture of a 4G LTE network?",
+        "hi": "[विषय: 4G संरचना, पृष्ठ 5] 4G LTE नेटवर्क की प्राथमिक पहचान और मुख्य संरचना क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Analog circuit switching",
+          "hi": "एनालॉग सर्किट स्विचिंग"
+        },
+        "b": {
+          "en": "Dual-tone multi-frequency signaling",
+          "hi": "डुअल-टोन मल्टी-फ्रीक्वेंसी"
+        },
+        "c": {
+          "en": "Optical circuit relay",
+          "hi": "ऑप्टिकल सर्किट रिले"
+        },
+        "d": {
+          "en": "All-IP packet-switched core",
+          "hi": "ऑल-आईपी पैकेट-स्विच्ड कोर"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Focus on the end-to-end packet architecture that completely eliminated legacy circuit-switched voice in favor of Voice over LTE (VoLTE).",
+        "hi": "उस एंड-टू-एंड पैकेट आर्किटेक्चर पर ध्यान केंद्रित करें जिसने वॉयस ओवर एलटीई (VoLTE) के पक्ष में पारंपरिक सर्किट-स्विच्ड वॉयस को पूरी तरह से समाप्त कर दिया।"
+      },
+      "explanation": {
+        "en": "The defining hallmark of 4G LTE is an all-IP, packet-switched architecture where even voice travels as data packets using VoLTE.",
+        "hi": "4G LTE की मुख्य विशेषता इसका पूर्णतः ऑल-आईपी (All-IP), पैकेट-स्विच्ड कोर है, जिसमें वॉयस कॉल भी VoLTE के जरिए डेटा पैकेट बन जाती है।"
+      },
+      "key_takeaway": {
+        "en": "4G LTE = Fully All-IP Packet-Switched Core (VoLTE)",
+        "hi": "4G LTE की मुख्य विशेषता इसका पूर्णतः ऑल-आईपी (All-IP), पैकेट-स्विच्ड कोर है, जिसमें वॉयस कॉल भी VoLTE के जरिए डेटा पैकेट बन जाती है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Topic: Core Databases, Page 5] Which database in a traditional mobile network permanently stores a subscriber's profile and service entitlements?",
+        "hi": "[विषय: कोर डेटाबेस, पृष्ठ 5] पारंपरिक मोबाइल नेटवर्क में कौन सा डेटाबेस ग्राहक की स्थायी प्रोफाइल और सेवा अधिकारों को सुरक्षित रखता है?"
+      },
+      "options": {
+        "a": {
+          "en": "VLR (Visitor Location Register)",
+          "hi": "VLR (Visitor Location Register)"
+        },
+        "b": {
+          "en": "SGSN (Serving GPRS Support Node)",
+          "hi": "SGSN (Serving GPRS Support Node)"
+        },
+        "c": {
+          "en": "BTS (Base Transceiver Station)",
+          "hi": "BTS (Base Transceiver Station)"
+        },
+        "d": {
+          "en": "HLR (Home Location Register)",
+          "hi": "HLR (Home Location Register)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The name reflects your 'primary home' where your SIM identity, IMSI, subscribed plans, and account privileges are permanently anchored.",
+        "hi": "इसका नाम आपके 'मुख्य घर' को दर्शाता है जहाँ आपकी सिम पहचान, IMSI, सब्सक्राइब किए गए प्लान और विशेषाधिकार स्थायी रूप से दर्ज रहते हैं।"
+      },
+      "explanation": {
+        "en": "The Home Location Register (HLR) is the main permanent database containing subscriber information and services with the operator.",
+        "hi": "होम लोकेशन रजिस्टर (HLR) वह स्थायी केंद्रीय डेटाबेस है जिसमें ग्राहक की प्रोफाइल और अनुमत सेवाएं दर्ज होती हैं।"
+      },
+      "key_takeaway": {
+        "en": "Permanent Subscriber Database = HLR (Home Location Register)",
+        "hi": "होम लोकेशन रजिस्टर (HLR) वह स्थायी केंद्रीय डेटाबेस है जिसमें ग्राहक की प्रोफाइल और अनुमत सेवाएं दर्ज होती हैं।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Topic: Roaming Databases, Page 5] When a subscriber travels outside their home area, which temporary database stores their roaming profile under an MSC?",
+        "hi": "[विषय: रोमिंग डेटाबेस, पृष्ठ 5] जब कोई उपभोक्ता अपने मूल क्षेत्र से बाहर जाता है, तो MSC के अधीन कौन सा अस्थायी डेटाबेस उसकी प्रोफाइल रखता है?"
+      },
+      "options": {
+        "a": {
+          "en": "VLR (Visitor Location Register)",
+          "hi": "VLR (Visitor Location Register)"
+        },
+        "b": {
+          "en": "AUC (Authentication Centre)",
+          "hi": "AUC (Authentication Centre)"
+        },
+        "c": {
+          "en": "HLR",
+          "hi": "HLR"
+        },
+        "d": {
+          "en": "EIR (Equipment Identity Register)",
+          "hi": "EIR (Equipment Identity Register)"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of the 'guest' registry that temporarily tracks your location coordinates when you move into a different service area or mobile switching center.",
+        "hi": "उस 'अतिथि' (विज़िटर) रजिस्ट्री के बारे में सोचें जो किसी दूसरे सेवा क्षेत्र या मोबाइल स्विचिंग सेंटर में जाने पर आपके स्थान को अस्थायी रूप से ट्रैक करती है।"
+      },
+      "explanation": {
+        "en": "The Visitor Location Register (VLR) temporarily caches subscriber information for devices currently visiting the area served by a Mobile Switching Centre (MSC).",
+        "hi": "विजिटर लोकेशन रजिस्टर (VLR) उस क्षेत्र में उपस्थित रोमिंग ग्राहकों का विवरण अस्थायी रूप से सहेजता है।"
+      },
+      "key_takeaway": {
+        "en": "Temporary Roaming Database = VLR (Visitor Location Register)",
+        "hi": "विजिटर लोकेशन रजिस्टर (VLR) उस क्षेत्र में उपस्थित रोमिंग ग्राहकों का विवरण अस्थायी रूप से सहेजता है।"
+      }
+    }
+  ]
+}
