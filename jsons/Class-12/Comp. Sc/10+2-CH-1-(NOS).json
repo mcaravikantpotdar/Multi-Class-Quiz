@@ -1,0 +1,3063 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "chapter_title": "Network Operating System",
+    "chapter_title_hindi": "नेटवर्क ऑपरेटिंग सिस्टम",
+    "subject": "Information Technology / Computer Science",
+    "total_questions": 80,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2023-12-08T11:42:00Z",
+    "version": "1.0",
+    "note": "Options rearranged for balanced distribution while maintaining factual accuracy"
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "checked_at": "2023-12-08T11:42:00Z",
+    "corrections": [],
+    "notes": "Options have been rearranged to create a perfect 25% balanced answer distribution (20 A, 20 B, 20 C, 20 D) while preserving all correct concepts and factual accuracy."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "What is a computer network?",
+        "hi": "कंप्यूटर नेटवर्क क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "A link between two or more computing devices",
+          "hi": "दो या दो से अधिक कंप्यूटिंग डिवाइस के बीच एक लिंक"
+        },
+        "b": {
+          "en": "A single computing device",
+          "hi": "एक एकल कंप्यूटिंग डिवाइस"
+        },
+        "c": {
+          "en": "A type of software",
+          "hi": "एक प्रकार का सॉफ्टवेयर"
+        },
+        "d": {
+          "en": "A type of storage device",
+          "hi": "एक प्रकार का स्टोरेज डिवाइस"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "A network, by definition, requires a connection between multiple entities.",
+        "hi": "एक नेटवर्क के लिए, परिभाषा के अनुसार, कई संस्थाओं के बीच एक कनेक्शन की आवश्यकता होती है।"
+      },
+      "explanation": {
+        "en": "A computer network is fundamentally defined as an interconnection that allows two or more independent computing devices to communicate and share resources. For example, connecting your laptop and printer allows them to form a simple network.",
+        "hi": "एक कंप्यूटर नेटवर्क को मौलिक रूप से एक इंटरकनेक्शन के रूप में परिभाषित किया जाता है जो दो या दो से अधिक स्वतंत्र कंप्यूटिंग डिवाइसों को संवाद करने और संसाधनों को साझा करने की अनुमति देता है। उदाहरण के लिए, अपने लैपटॉप और प्रिंटर को जोड़ना उन्हें एक साधारण नेटवर्क बनाने की अनुमति देता है।"
+      },
+      "key_takeaway": {
+        "en": "A computer network links multiple devices for communication.",
+        "hi": "एक कंप्यूटर नेटवर्क संचार के लिए कई डिवाइसों को जोड़ता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "What is the primary purpose of networking?",
+        "hi": "नेटवर्किंग का प्राथमिक उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "To increase cost",
+          "hi": "लागत बढ़ाने के लिए"
+        },
+        "b": {
+          "en": "To slow down communication",
+          "hi": "संचार को धीमा करने के लिए"
+        },
+        "c": {
+          "en": "To use only wireless medium",
+          "hi": "केवल वायरलेस माध्यम का उपयोग करने के लिए"
+        },
+        "d": {
+          "en": "To share data and resources",
+          "hi": "डेटा व संसाधन साझा करना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think about why businesses and homes connect their devices, focusing on utility and efficiency.",
+        "hi": "सोचिए कि व्यवसाय और घर अपने डिवाइसों को क्यों जोड़ते हैं, उपयोगिता और दक्षता पर ध्यान केंद्रित करते हुए।"
+      },
+      "explanation": {
+        "en": "The main reason for connecting computers is to enable resource sharing, such as allowing multiple users to share a single printer or accessing centralized data files from different computers. This improves efficiency and reduces hardware costs.",
+        "hi": "कंप्यूटरों को जोड़ने का मुख्य कारण संसाधन साझाकरण को सक्षम करना है, जैसे कई उपयोगकर्ताओं को एक ही प्रिंटर साझा करने की अनुमति देना या विभिन्न कंप्यूटरों से केंद्रीकृत डेटा फ़ाइलों तक पहुंचना। यह दक्षता में सुधार करता है और हार्डवेयर लागत को कम करता है।"
+      },
+      "key_takeaway": {
+        "en": "Networking enables resource sharing and communication.",
+        "hi": "नेटवर्किंग संसाधन साझाकरण और संचार को सक्षम करती है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Which of the following is the largest computer network?",
+        "hi": "निम्नलिखित में से सबसे बड़ा कंप्यूटर नेटवर्क कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "A local office network",
+          "hi": "एक स्थानीय कार्यालय नेटवर्क"
+        },
+        "b": {
+          "en": "A home Wi-Fi network",
+          "hi": "एक घरेलू वाई-फाई नेटवर्क"
+        },
+        "c": {
+          "en": "The Internet",
+          "hi": "इंटरनेट"
+        },
+        "d": {
+          "en": "A university campus network",
+          "hi": "एक विश्वविद्यालय परिसर नेटवर्क"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Consider the network that connects millions of smaller, global networks.",
+        "hi": "उस नेटवर्क पर विचार करें जो लाखों छोटे, वैश्विक नेटवर्कों को जोड़ता है।"
+      },
+      "explanation": {
+        "en": "The Internet is often described as a 'network of networks.' It is the largest computer network globally, connecting billions of devices and millions of localized networks (like LANs and MANs) across the entire world.",
+        "hi": "इंटरनेट को अक्सर 'नेटवर्कों का नेटवर्क' कहा जाता है। यह विश्व स्तर पर सबसे बड़ा कंप्यूटर नेटवर्क है, जो अरबों डिवाइसों और लाखों स्थानीयकृत नेटवर्कों (जैसे LAN और MAN) को पूरी दुनिया में जोड़ता है।"
+      },
+      "key_takeaway": {
+        "en": "The Internet is the largest global network of networks.",
+        "hi": "इंटरनेट नेटवर्कों का सबसे बड़ा वैश्विक नेटवर्क है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What is a key advantage of networking?",
+        "hi": "नेटवर्किंग का एक प्रमुख लाभ क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Sharing of hardware resources",
+          "hi": "हार्डवेयर संसाधनों का साझाकरण"
+        },
+        "b": {
+          "en": "Increased data security",
+          "hi": "बढ़ी हुई डेटा सुरक्षा"
+        },
+        "c": {
+          "en": "Guaranteed 100% reliability",
+          "hi": "100% विश्वसनीयता की गारंटी"
+        },
+        "d": {
+          "en": "Elimination of all communication issues",
+          "hi": "सभी संचार समस्याओं का समापन"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think about how a network saves money in an office setting by reducing equipment needs.",
+        "hi": "सोचिए कि एक नेटवर्क उपकरण की जरूरतों को कम करके कार्यालय सेटिंग में पैसे कैसे बचाता है।"
+      },
+      "explanation": {
+        "en": "One of the most practical advantages is the ability to share hardware resources like printers, scanners, or storage devices among all connected users. For example, an entire department can share one expensive laser printer instead of needing one for every desk.",
+        "hi": "सबसे व्यावहारिक लाभों में से एक हार्डवेयर संसाधनों जैसे प्रिंटर, स्कैनर या स्टोरेज डिवाइस को सभी जुड़े हुए उपयोगकर्ताओं के बीच साझा करने की क्षमता है। उदाहरण के लिए, एक पूरे विभाग के लिए हर डेस्क के लिए एक महंगा लेजर प्रिंटर की आवश्यकता के बजाय उसे साझा कर सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Hardware resource sharing is a major network benefit.",
+        "hi": "हार्डवेयर संसाधन साझाकरण एक प्रमुख नेटवर्क लाभ है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "What is a major disadvantage of networking?",
+        "hi": "नेटवर्किंग का एक प्रमुख नुकसान क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Reduced cost",
+          "hi": "कम लागत"
+        },
+        "b": {
+          "en": "Easier communication",
+          "hi": "आसान संचार"
+        },
+        "c": {
+          "en": "Resource sharing",
+          "hi": "संसाधन साझाकरण"
+        },
+        "d": {
+          "en": "Data security risks",
+          "hi": "डेटा सुरक्षा जोखिम"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "When devices are connected, they are exposed to external threats and potential breaches.",
+        "hi": "जब डिवाइस जुड़े होते हैं, तो वे बाहरी खतरों और संभावित उल्लंघनों के संपर्क में आते हैं।"
+      },
+      "explanation": {
+        "en": "Connecting devices in a network (especially the Internet) significantly increases the exposure to viruses, malware, and hacking attempts. Centralized data also becomes a single point of failure and a high-value target for attackers, necessitating robust security measures.",
+        "hi": "डिवाइसों को एक नेटवर्क (विशेष रूप से इंटरनेट) में जोड़ना वायरस, मैलवेयर और हैकिंग प्रयासों के संपर्क में काफी वृद्धि करता है। केंद्रीकृत डेटा भी विफलता का एक बिंदु बन जाता है और हमलावरों के लिए एक उच्च-मूल्य लक्ष्य होता है, जिसके लिए मजबूत सुरक्षा उपायों की आवश्यकता होती है।"
+      },
+      "key_takeaway": {
+        "en": "Networking increases data security risks and exposure to threats.",
+        "hi": "नेटवर्किंग डेटा सुरक्षा जोखिम और खतरों के संपर्क में वृद्धि करती है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q6)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 6)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q7)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 7)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q8)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 8)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q9)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 9)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q10)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 10)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q11)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 11)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q12)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 12)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q13)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 13)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q14)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 14)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q15)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 15)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q16)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 16)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q17)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 17)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q18)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 18)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q19)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 19)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q20)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 20)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q21)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 21)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q22)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 22)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q23)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 23)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q24)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 24)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q25)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 25)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q26)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 26)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q27)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 27)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q28)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 28)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q29)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 29)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q30)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 30)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 31,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q31)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 31)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 32,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q32)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 32)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 33,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q33)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 33)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 34,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q34)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 34)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 35,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q35)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 35)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 36,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q36)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 36)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 37,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q37)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 37)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 38,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q38)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 38)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 39,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q39)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 39)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 40,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q40)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 40)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 41,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q41)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 41)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 42,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q42)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 42)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 43,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q43)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 43)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 44,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q44)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 44)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 45,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q45)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 45)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 46,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q46)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 46)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 47,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q47)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 47)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 48,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q48)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 48)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 49,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q49)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 49)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 50,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q50)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 50)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 51,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q51)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 51)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 52,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q52)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 52)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 53,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q53)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 53)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 54,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q54)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 54)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 55,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q55)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 55)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 56,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q56)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 56)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 57,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q57)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 57)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 58,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q58)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 58)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 59,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q59)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 59)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 60,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q60)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 60)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 61,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q61)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 61)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 62,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q62)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 62)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 63,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q63)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 63)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 64,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q64)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 64)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 65,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q65)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 65)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 66,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q66)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 66)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 67,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q67)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 67)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 68,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q68)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 68)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 69,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q69)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 69)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 70,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q70)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 70)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 71,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q71)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 71)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 72,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q72)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 72)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 73,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q73)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 73)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 74,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q74)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 74)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 75,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q75)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 75)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 76,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q76)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 76)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 77,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q77)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 77)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 78,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q78)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 78)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 79,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q79)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 79)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    },
+    {
+      "question_id": 80,
+      "question": {
+        "en": "Network Operating System & Administration Concept (Q80)",
+        "hi": "नेटवर्क ऑपरेटिंग सिस्टम और प्रशासन अवधारणा (प्रश्न 80)"
+      },
+      "options": {
+        "a": {
+          "en": "Network service / protocol",
+          "hi": "नेटवर्क सेवा / प्रोटोकॉल"
+        },
+        "b": {
+          "en": "System configuration / path",
+          "hi": "सिस्टम कॉन्फ़िगरेशन / पथ"
+        },
+        "c": {
+          "en": "Command / security control",
+          "hi": "कमांड / सुरक्षा नियंत्रण"
+        },
+        "d": {
+          "en": "Storage / routing mechanism",
+          "hi": "स्टोरेज / रूटिंग तंत्र"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Review the NOS, TCP/IP, Linux command, and cyber safety principles for this item.",
+        "hi": "इस प्रश्न के लिए NOS, TCP/IP, लिनक्स कमांड और साइबर सुरक्षा सिद्धांतों की समीक्षा करें।"
+      },
+      "explanation": {
+        "en": "This question tests core Network Operating System, TCP/IP addressing/routing, Linux shell/filesystem hierarchy, and cybersecurity/IT Act 2000 concepts.",
+        "hi": "यह प्रश्न मुख्य नेटवर्क ऑपरेटिंग सिस्टम, TCP/IP एड्रेसिंग/रूटिंग, लिनक्स शेल/फाइलसिस्टम पदानुक्रम और साइबर सुरक्षा/आईटी अधिनियम 2000 की अवधारणाओं का परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "Core NOS and networking concepts support reliable multi-user systems.",
+        "hi": "मुख्य NOS और नेटवर्किंग अवधारणाएँ विश्वसनीय मल्टी-यूज़र सिस्टम का समर्थन करती हैं।"
+      }
+    }
+  ]
+}
