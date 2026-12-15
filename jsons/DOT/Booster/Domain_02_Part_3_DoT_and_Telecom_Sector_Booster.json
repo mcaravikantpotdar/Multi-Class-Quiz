@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 2,
+    "domain_number": 2,
+    "part": 3,
+    "chapter_title": "General Awareness about DoT and the Telecom Sector",
+    "domain_title": "General Awareness about DoT and the Telecom Sector",
+    "chapter_title_hindi": "दूरसंचार विभाग (DoT) और दूरसंचार क्षेत्र के बारे में सामान्य जानकारी",
+    "domain_title_hindi": "दूरसंचार विभाग (DoT) और दूरसंचार क्षेत्र के बारे में सामान्य जानकारी",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 2 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 2] What is the role of the Telecommunication Engineering Centre (TEC) in India?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 2] भारत में दूरसंचार इंजीनियरिंग केंद्र (TEC) की क्या भूमिका है?"
+      },
+      "options": {
+        "a": {
+          "en": "Managing railway timetables",
+          "hi": "रेल की समय-सारणी का प्रबंधन करना"
+        },
+        "b": {
+          "en": "Providing technical standards, testing, and certification support for telecom equipment",
+          "hi": "दूरसंचार उपकरणों के लिए तकनीकी मानक, परीक्षण और प्रमाणन से जुड़ी सहायता उपलब्ध कराना"
+        },
+        "c": {
+          "en": "Operating all mobile towers in India",
+          "hi": "भारत के सभी मोबाइल टावरों का संचालन करना"
+        },
+        "d": {
+          "en": "Issuing passports to telecom engineers",
+          "hi": "दूरसंचार इंजीनियरों को पासपोर्ट जारी करना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Focus on the word 'Engineering Centre'—it acts as DoT's technical arm ensuring hardware meets Indian safety and quality benchmarks.",
+        "hi": "'इंजीनियरिंग केंद्र' शब्द पर ध्यान दें—यह DoT की तकनीकी शाखा है जो उपकरणों की गुणवत्ता और मानकों की जांच करती है।"
+      },
+      "explanation": {
+        "en": "TEC is DoT's technical wing that sets technical standards, prepares specifications, and oversees testing and certification (such as MTCTE) for telecom equipment in India.",
+        "hi": "TEC दूरसंचार विभाग (DoT) की तकनीकी इकाई है जो भारत में दूरसंचार उपकरणों के लिए तकनीकी मानक तय करती है और परीक्षण व प्रमाणन (जैसे MTCTE) करती है।"
+      },
+      "key_takeaway": {
+        "en": "TEC = Technical Standards, Testing & Certification for Telecom Equipment.",
+        "hi": "TEC = दूरसंचार उपकरणों के तकनीकी मानक, परीक्षण और प्रमाणन।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 2] A student joins an online class over a mobile network. Even though the phone shows strong signal bars, the video keeps freezing. What could be the reason?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 2] कोई विद्यार्थी मोबाइल नेटवर्क के माध्यम से ऑनलाइन कक्षा में शामिल है। फ़ोन में मज़बूत सिग्नल दिखने के बावजूद वीडियो बार-बार अटक जाता है। इसका क्या कारण हो सकता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Network congestion or lack of available bandwidth",
+          "hi": "नेटवर्क पर भीड़ (कंजेशन) या उपलब्ध बैंडविड्थ की कमी"
+        },
+        "b": {
+          "en": "The mobile phone has too many contacts",
+          "hi": "मोबाइल फोन में बहुत ज़्यादा कॉन्टैक्ट हैं"
+        },
+        "c": {
+          "en": "The SIM card has expired automatically",
+          "hi": "सिम कार्ड अपने-आप एक्सपायर हो गया है"
+        },
+        "d": {
+          "en": "Strong signal always guarantees fast internet speed",
+          "hi": "मज़बूत सिग्नल हमेशा तेज़ इंटरनेट गति की गारंटी देता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Signal bars only measure how close/clear the radio link to the tower is—not how many other people are sharing that tower's capacity at the same time.",
+        "hi": "सिग्नल बार केवल टावर से रेडियो संपर्क की मजबूती दिखाते हैं, यह नहीं कि उसी समय कितने अन्य लोग उस टावर की क्षमता साझा कर रहे हैं।"
+      },
+      "explanation": {
+        "en": "Strong signal bars show good radio reception from the tower, but if many users are streaming simultaneously on that cell or its backhaul is busy, congestion reduces available bandwidth per user.",
+        "hi": "मज़बूत सिग्नल बार टावर से अच्छे रेडियो सिग्नल को दर्शाते हैं, लेकिन यदि एक साथ कई उपयोगकर्ता जुड़े हों तो नेटवर्क कंजेशन से उपलब्ध बैंडविड्थ कम हो जाती है और वीडियो अटकता है।"
+      },
+      "key_takeaway": {
+        "en": "Full Signal Bars + Slow Video = Network Congestion / Bandwidth Bottleneck.",
+        "hi": "पूरे सिग्नल + अटकता वीडियो = नेटवर्क भीड़ (कंजेशन) या बैंडविड्थ की कमी।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 2] What does a mobile phone use to connect wirelessly to a nearby mobile network tower?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 2] मोबाइल फ़ोन पास के मोबाइल नेटवर्क टावर से बेतार तरीके से जुड़ने के लिए किसका उपयोग करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Radio waves",
+          "hi": "रेडियो तरंगों का"
+        },
+        "b": {
+          "en": "USB cable",
+          "hi": "USB केबल का"
+        },
+        "c": {
+          "en": "Loudspeaker",
+          "hi": "लाउडस्पीकर का"
+        },
+        "d": {
+          "en": "SIM tray",
+          "hi": "सिम ट्रे का"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Eliminate the three physical hardware parts; only one option is an invisible electromagnetic wave.",
+        "hi": "तीन भौतिक हार्डवेयर भागों को हटा दें; केवल एक विकल्प अदृश्य विद्युत-चुंबकीय तरंग है।"
+      },
+      "explanation": {
+        "en": "Mobile phones communicate wirelessly with the nearest base transceiver station (cell tower) using non-ionising electromagnetic radio waves.",
+        "hi": "मोबाइल फ़ोन पास के मोबाइल टावर से बेतार (वायरलेस) संपर्क के लिए गैर-आयनकारी रेडियो तरंगों का उपयोग करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Phone to Tower Wireless Link = Radio Waves.",
+        "hi": "फ़ोन से टावर का बेतार संपर्क = रेडियो तरंगें।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 2] In discussions related to telecommunications and EMF, what is the full form of RF?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 2] दूरसंचार और EMF संबंधी चर्चाओं में RF का पूरा नाम क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Radio Facility",
+          "hi": "रेडियो फ़ैसिलिटी"
+        },
+        "b": {
+          "en": "Radio Frequency",
+          "hi": "रेडियो फ़्रीक्वेंसी"
+        },
+        "c": {
+          "en": "Registered Frequency",
+          "hi": "रजिस्टर्ड फ़्रीक्वेंसी"
+        },
+        "d": {
+          "en": "Remote File",
+          "hi": "रिमोट फ़ाइल"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "It refers to the rate of oscillation of electromagnetic waves in the 3 kHz to 300 GHz range.",
+        "hi": "यह 3 kHz से 300 GHz की सीमा में विद्युत-चुंबकीय तरंगों के दोलन (Frequency) की दर को दर्शाता है।"
+      },
+      "explanation": {
+        "en": "RF stands for Radio Frequency, covering electromagnetic wave frequencies from about 3 kHz to 300 GHz used in mobile networks, Wi-Fi, and broadcasting.",
+        "hi": "RF का पूरा नाम रेडियो फ़्रीक्वेंसी (Radio Frequency) है, जो मोबाइल नेटवर्क, वाई-फाई और प्रसारण में उपयोग होने वाली 3 kHz से 300 GHz तरंगों को दर्शाता है।"
+      },
+      "key_takeaway": {
+        "en": "RF = Radio Frequency (3 kHz to 300 GHz).",
+        "hi": "RF = रेडियो फ़्रीक्वेंसी (3 kHz से 300 GHz)।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: Did You Know? | Domain 2] Why can heating food in a microwave oven sometimes slow down your home Wi-Fi?",
+        "hi": "[पुस्तिका: क्या आप जानते हैं? | डोमेन 2] माइक्रोवेव ओवन में खाना गर्म करने पर कभी-कभी आपके घर का वाई-फ़ाई धीमा क्यों हो सकता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Microwave ovens absorb optical fibre light",
+          "hi": "माइक्रोवेव ओवन ऑप्टिकल फाइबर की रोशनी सोख लेते हैं"
+        },
+        "b": {
+          "en": "They convert IPv6 addresses back to IPv4",
+          "hi": "वे IPv6 पते को वापस IPv4 में बदल देते हैं"
+        },
+        "c": {
+          "en": "Microwave ovens turn off the DoT's Tarang Sanchar portal",
+          "hi": "माइक्रोवेव ओवन DoT के तरंग संचार पोर्टल को बंद कर देते हैं"
+        },
+        "d": {
+          "en": "Home Wi-Fi, Bluetooth speakers, and microwave ovens often share the same 2.4 GHz band",
+          "hi": "घर का वाई-फ़ाई, ब्लूटूथ स्पीकर और माइक्रोवेव ओवन अक्सर एक ही 2.4 GHz बैंड का उपयोग करते हैं"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think about frequency crowding in the unlicensed ISM band commonly used by household wireless gadgets.",
+        "hi": "घरेलू वायरलेस उपकरणों द्वारा उपयोग किए जाने वाले लाइसेंस-मुक्त 2.4 GHz बैंड में आवृत्ति भीड़भाड़ के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "As highlighted in the booklet's 'Did You Know?' box, home Wi-Fi often operates in the 2.4 GHz band—the very same band used by microwave ovens and Bluetooth speakers—causing interference.",
+        "hi": "पुस्तिका के 'क्या आप जानते हैं?' बॉक्स के अनुसार, घर का वाई-फ़ाई, ब्लूटूथ स्पीकर और माइक्रोवेव ओवन अक्सर एक ही 2.4 GHz बैंड का उपयोग करते हैं, जिससे हस्तक्षेप (इंटरफेरेंस) होता है।"
+      },
+      "key_takeaway": {
+        "en": "2.4 GHz Band Shared by Wi-Fi + Bluetooth + Microwave Ovens.",
+        "hi": "2.4 GHz बैंड साझा = वाई-फ़ाई + ब्लूटूथ + माइक्रोवेव ओवन।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: 5G EMF Limits Update | Domain 2] To align India's 5G base station EMF exposure limits with international ICNIRP guidelines, what limit was set from September 2026?",
+        "hi": "[पुस्तिका: 5G EMF सीमा अपडेट | डोमेन 2] भारत के 5G बेस स्टेशनों की EMF एक्सपोज़र सीमा को अंतरराष्ट्रीय ICNIRP दिशानिर्देशों के अनुरूप करने के लिए सितंबर 2026 से क्या सीमा तय की गई?"
+      },
+      "options": {
+        "a": {
+          "en": "100 W/m²",
+          "hi": "100 W/m²"
+        },
+        "b": {
+          "en": "0.1 W/m²",
+          "hi": "0.1 W/m²"
+        },
+        "c": {
+          "en": "500 W/m²",
+          "hi": "500 W/m²"
+        },
+        "d": {
+          "en": "10 W/m² (raised from 5 W/m² in Feb 2025)",
+          "hi": "10 W/m² (फरवरी 2025 में 5 W/m² से बढ़ाकर)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "India originally used 1/10th of ICNIRP (1 W/m²), raised 5G limits to 5 W/m² in Feb 2025, and then doubled it in Sept 2026.",
+        "hi": "भारत ने पहले ICNIRP का दसवाँ हिस्सा (1 W/m²) रखा था, फिर फरवरी 2025 में इसे 5 W/m² और सितंबर 2026 में दोगुना किया।"
+      },
+      "explanation": {
+        "en": "India's 5G base station EMF limits were revised from 1 W/m² to 5 W/m² in February 2025 and to 10 W/m² from September 2026, aligning with ICNIRP guidelines.",
+        "hi": "5G बेस स्टेशनों के लिए भारत की EMF सीमा फरवरी 2025 में 1 से बढ़ाकर 5 W/m² और सितंबर 2026 से 10 W/m² की गई, जो अब ICNIRP सीमाओं के अनुरूप है।"
+      },
+      "key_takeaway": {
+        "en": "5G Base Station EMF Limit = 5 W/m² (Feb 2025) → 10 W/m² (Sept 2026).",
+        "hi": "5G बेस स्टेशन EMF सीमा = 5 W/m² (फरवरी 2025) → 10 W/m² (सितंबर 2026)।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: Wave Physics | Domain 2] For electromagnetic radio waves travelling in the same medium, what happens to the wavelength as the frequency increases?",
+        "hi": "[पुस्तिका: तरंग भौतिकी | डोमेन 2] एक ही माध्यम में चलने वाली विद्युत-चुंबकीय रेडियो तरंगों की आवृत्ति (Frequency) बढ़ने पर उनकी तरंगदैर्ध्य (Wavelength) पर क्या प्रभाव पड़ता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Wavelength increases proportionally",
+          "hi": "तरंगदैर्ध्य अनुपातिक रूप से बढ़ती है"
+        },
+        "b": {
+          "en": "Wavelength remains constant",
+          "hi": "तरंगदैर्ध्य स्थिर रहती है"
+        },
+        "c": {
+          "en": "Wave speed drops to zero",
+          "hi": "तरंग की गति शून्य हो जाती है"
+        },
+        "d": {
+          "en": "Wavelength decreases",
+          "hi": "तरंगदैर्ध्य घटती है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Speed = Frequency × Wavelength. Since speed is constant in the same medium, if one goes up, the other must go down.",
+        "hi": "गति = आवृत्ति × तरंगदैर्ध्य। चूँकि एक ही माध्यम में गति स्थिर है, एक के बढ़ने पर दूसरी घटेगी।"
+      },
+      "explanation": {
+        "en": "In the same medium, wave speed is constant, so frequency and wavelength are inversely related: as frequency increases, wavelength decreases.",
+        "hi": "एक ही माध्यम में तरंग की गति स्थिर रहती है, इसलिए आवृत्ति बढ़ने पर तरंगदैर्ध्य घटती है।"
+      },
+      "key_takeaway": {
+        "en": "Higher Frequency = Shorter Wavelength (Inverse Relation).",
+        "hi": "अधिक आवृत्ति = कम तरंगदैर्ध्य (विपरीत संबंध)।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: Radio Frequency & Modulation | Domain 2] In radio communication, what is the purpose of 'modulation'?",
+        "hi": "[पुस्तिका: रेडियो आवृत्ति और मॉड्यूलेशन | डोमेन 2] रेडियो संचार में 'मॉड्यूलेशन' (Modulation) का क्या उद्देश्य है?"
+      },
+      "options": {
+        "a": {
+          "en": "To cool down mobile tower antennas",
+          "hi": "मोबाइल टावर एंटीना को ठंडा करना"
+        },
+        "b": {
+          "en": "To permanently delete subscriber records",
+          "hi": "ग्राहक रिकॉर्ड को स्थायी रूप से हटाना"
+        },
+        "c": {
+          "en": "To place information (voice/data) onto a high-frequency carrier signal",
+          "hi": "सूचना (आवाज़/डेटा) को एक उच्च-आवृत्ति वाले वाहक (Carrier) सिग्नल पर डालना"
+        },
+        "d": {
+          "en": "To increase the SAR value of a handset",
+          "hi": "हैंडसेट का SAR मान बढ़ाना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the carrier wave as a truck and your voice/data as the cargo loaded onto it for long-distance travel.",
+        "hi": "वाहक तरंग (Carrier signal) को एक वाहन मानें जिस पर आपकी आवाज़ या डेटा को लंबी दूरी तक ले जाने के लिए लोड किया जाता है।"
+      },
+      "explanation": {
+        "en": "Radio systems use modulation to encode information (like voice or data) onto a carrier signal so it can travel efficiently through the air.",
+        "hi": "रेडियो प्रणालियाँ सूचना (आवाज़ या डेटा) को वाहक सिग्नल पर डालने के लिए मॉड्यूलेशन का उपयोग करती हैं ताकि वह हवा में दूर तक जा सके।"
+      },
+      "key_takeaway": {
+        "en": "Modulation = Loading information onto a radio carrier signal.",
+        "hi": "मॉड्यूलेशन = सूचना को रेडियो वाहक सिग्नल पर डालना।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: Everyday Telecom | Domain 2] What is the difference between a Toll-Free number (like 1800) and a Missed-Call alert service?",
+        "hi": "[पुस्तिका: दैनिक दूरसंचार सेवाएँ | डोमेन 2] टोल-फ्री नंबर (जैसे 1800) और मिस्ड-कॉल अलर्ट सेवा में क्या अंतर है?"
+      },
+      "options": {
+        "a": {
+          "en": "Toll-free numbers work only on 5G phones",
+          "hi": "टोल-फ्री नंबर केवल 5G फोन पर काम करते हैं"
+        },
+        "b": {
+          "en": "Both require international roaming charges",
+          "hi": "दोनों में अंतरराष्ट्रीय रोमिंग शुल्क लगता है"
+        },
+        "c": {
+          "en": "Toll-free calls are paid by the called organization; missed-call alerts notify you of calls that came when your phone was off or unreachable",
+          "hi": "टोल-फ्री कॉल का खर्च प्राप्तकर्ता संस्था उठाती है; मिस्ड-कॉल अलर्ट फोन बंद/अप्राप्य होने पर आई कॉल की सूचना देता है"
+        },
+        "d": {
+          "en": "Missed-call alerts block all incoming SMS",
+          "hi": "मिस्ड-कॉल अलर्ट सभी आने वाले SMS को ब्लॉक कर देते हैं"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "'Toll-free' means free of charge to the caller, while 'missed-call alert' catches calls you couldn't receive.",
+        "hi": "'टोल-फ्री' का अर्थ है कॉल करने वाले के लिए निःशुल्क, जबकि 'मिस्ड-कॉल अलर्ट' नेटवर्क न होने पर आई कॉल की जानकारी देता है।"
+      },
+      "explanation": {
+        "en": "Toll-free numbers (like 1800) allow callers to reach helplines or support at zero cost to the caller, whereas missed-call alerts inform subscribers via SMS about calls missed while unreachable.",
+        "hi": "टोल-फ्री नंबर (1800) पर कॉल करने का कोई शुल्क नहीं लगता, जबकि मिस्ड-कॉल अलर्ट फोन बंद या नेटवर्क से बाहर होने पर आई कॉल की SMS सूचना देता है।"
+      },
+      "key_takeaway": {
+        "en": "Toll-Free (1800) = Free for caller | Missed-Call Alert = Notifies unreachable calls.",
+        "hi": "टोल-फ्री (1800) = कॉलर के लिए निःशुल्क | मिस्ड-कॉल अलर्ट = छूटी कॉल की सूचना।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: EMF Distance Rule | Domain 2] As a person moves farther away from a mobile tower antenna, what happens to the RF electromagnetic field intensity?",
+        "hi": "[पुस्तिका: EMF दूरी नियम | डोमेन 2] जैसे-जैसे कोई व्यक्ति मोबाइल टावर के एंटीना से दूर जाता है, RF विद्युत-चुंबकीय क्षेत्र की तीव्रता पर क्या असर होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "It increases exponentially",
+          "hi": "यह कई गुना बढ़ जाती है"
+        },
+        "b": {
+          "en": "It stays identical at every distance",
+          "hi": "यह हर दूरी पर एक समान रहती है"
+        },
+        "c": {
+          "en": "It decreases rapidly as distance from the antenna increases",
+          "hi": "एंटीना से दूरी बढ़ने पर क्षेत्र की तीव्रता घटती है"
+        },
+        "d": {
+          "en": "It turns into X-rays",
+          "hi": "यह एक्स-रे में बदल जाती है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Just like light from a bulb or heat from a candle, radio wave energy spreads out and weakens rapidly with distance.",
+        "hi": "बल्ब की रोशनी या मोमबत्ती की गर्मी की तरह, रेडियो तरंगों की तीव्रता भी दूरी बढ़ने पर तेजी से कम होती जाती है।"
+      },
+      "explanation": {
+        "en": "RF power density (measured in W/m²) drops sharply as you move farther from a tower antenna, and WHO confirms no adverse health effects within prescribed limits.",
+        "hi": "टावर एंटीना से दूरी बढ़ने पर RF क्षेत्र की तीव्रता (W/m²) तेजी से घटती है, और WHO के अनुसार निर्धारित सीमाओं में कोई प्रतिकूल स्वास्थ्य प्रभाव नहीं पाया गया है।"
+      },
+      "key_takeaway": {
+        "en": "Greater Distance from Tower = Lower RF Field Intensity.",
+        "hi": "टावर से अधिक दूरी = कम RF तीव्रता।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 10,
+    "domain_number": 10,
+    "part": 3,
+    "chapter_title": "Research, Innovation and Emerging Technologies",
+    "domain_title": "Research, Innovation and Emerging Technologies",
+    "chapter_title_hindi": "अनुसंधान, नवाचार और उभरती प्रौद्योगिकियाँ",
+    "domain_title_hindi": "अनुसंधान, नवाचार और उभरती प्रौद्योगिकियाँ",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 10 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 10] How is Artificial Intelligence (AI) used in modern telecom networks?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 10] आधुनिक दूरसंचार नेटवर्कों में कृत्रिम बुद्धिमत्ता (AI) का उपयोग कैसे किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "To change the plastic of SIM cards",
+          "hi": "सिम कार्ड का प्लास्टिक बदलने के लिए"
+        },
+        "b": {
+          "en": "To physically climb mobile towers",
+          "hi": "मोबाइल टावरों पर भौतिक रूप से चढ़ने के लिए"
+        },
+        "c": {
+          "en": "To manufacture copper wires",
+          "hi": "ताँबे के तार बनाने के लिए"
+        },
+        "d": {
+          "en": "To predict network faults, optimise traffic, and automatically detect spam/fraudulent calls",
+          "hi": "नेटवर्क की ख़राबियों का पूर्वानुमान लगाने, ट्रैफ़िक को अनुकूलित करने और स्पैम/धोखाधड़ी वाली कॉलों का अपने-आप पता लगाने के लिए"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "AI is software intelligence—it cannot climb towers or melt copper, but it excels at spotting patterns in massive network traffic.",
+        "hi": "AI एक सॉफ्टवेयर तकनीक है—यह टावर पर चढ़ नहीं सकती, लेकिन नेटवर्क ट्रैफिक में खराबी और स्पैम पैटर्न को तुरंत पहचान लेती है।"
+      },
+      "explanation": {
+        "en": "AI/ML in modern telecom predicts hardware faults before outages happen, dynamically optimises traffic routing, and automatically detects spam or fraud patterns (like DoT's ASTR).",
+        "hi": "आधुनिक दूरसंचार में AI नेटवर्क की खराबियों का पूर्वानुमान लगाने, ट्रैफिक को अनुकूलित करने और स्पैम व धोखाधड़ी वाली कॉलों का स्वतः पता लगाने में उपयोग होता है।"
+      },
+      "key_takeaway": {
+        "en": "AI in Telecom = Fault Prediction + Traffic Optimisation + Spam/Fraud Detection.",
+        "hi": "टेलीकॉम में AI = खराबी पूर्वानुमान + ट्रैफिक प्रबंधन + स्पैम/फ्रॉड पहचान।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 10] Phones, mobile towers, and network equipment must remain safe from hackers and espionage. A DoT body works on the security of telecom networks and equipment in India and sets security standards for them. What is the name of this body?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 10] फ़ोन, मोबाइल टावर और नेटवर्क उपकरणों को हैकरों और जासूसी से सुरक्षित रहना चाहिए। DoT की एक संस्था भारत में दूरसंचार नेटवर्क और उपकरणों की सुरक्षा पर काम करती है और उनके लिए सुरक्षा मानक तय करती है। इस संस्था का नाम क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "National Centre for Communication Security (NCCS)",
+          "hi": "राष्ट्रीय संचार सुरक्षा केंद्र (NCCS)"
+        },
+        "b": {
+          "en": "Bharat Sanchar Nigam Limited (BSNL)",
+          "hi": "भारत संचार निगम लिमिटेड (BSNL)"
+        },
+        "c": {
+          "en": "National Climate Control Centre",
+          "hi": "राष्ट्रीय जलवायु नियंत्रण केंद्र"
+        },
+        "d": {
+          "en": "National Institute of Disaster Management (NIDM)",
+          "hi": "राष्ट्रीय आपदा प्रबंधन संस्थान (NIDM)"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look at the words 'Communication Security'—it is DoT's dedicated centre that sets ITSAR security standards.",
+        "hi": "नाम में ही 'संचार सुरक्षा' (Communication Security) है—यह DoT का विशेष केंद्र है।"
+      },
+      "explanation": {
+        "en": "The National Centre for Communication Security (NCCS) under DoT develops Indian Telecom Security Assurance Requirements (ITSARs) and oversees security testing of telecom gear.",
+        "hi": "DoT के अधीन राष्ट्रीय संचार सुरक्षा केंद्र (NCCS) दूरसंचार नेटवर्क और उपकरणों की सुरक्षा के लिए मानक (ITSAR) तय करता है और परीक्षण करता है।"
+      },
+      "key_takeaway": {
+        "en": "DoT Body for Telecom Network & Equipment Security Standards = NCCS.",
+        "hi": "दूरसंचार सुरक्षा मानक तय करने वाली DoT संस्था = NCCS।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Booklet: Solved Example - Factory Robots | Domain 10] A factory's robots receive instructions from a computer in a distant city and respond too slowly even on 5G. What is the solution explained in the booklet?",
+        "hi": "[पुस्तिका: हल किया गया उदाहरण | डोमेन 10] एक फैक्ट्री के रोबोट दूर के शहर में रखे कंप्यूटर से निर्देश लेते हैं और 5G पर भी धीमी प्रतिक्रिया देते हैं। पुस्तिका में इसका क्या समाधान बताया गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "Using Morse code instead of 5G",
+          "hi": "5G के बजाय मोर्स कोड का उपयोग करना"
+        },
+        "b": {
+          "en": "Switching the factory to 2G GPRS",
+          "hi": "फैक्ट्री को 2G GPRS पर स्विच करना"
+        },
+        "c": {
+          "en": "Edge Computing—processing data at or near the factory instead of sending it to a faraway cloud server",
+          "hi": "एज कंप्यूटिंग—डेटा को दूर के सर्वर पर भेजने के बजाय फैक्ट्री में या उसके पास ही प्रोसेस करना"
+        },
+        "d": {
+          "en": "Turning off all sensors",
+          "hi": "सभी सेंसर बंद कर देना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The round-trip travel time to a distant city is the bottleneck—move the computing power to the 'edge' right next to the robots.",
+        "hi": "दूर के शहर तक डेटा आने-जाने में समय लगता है—कंप्यूटिंग को रोबोटों के पास 'एज' (किनारे) पर ले आएँ।"
+      },
+      "explanation": {
+        "en": "From the booklet's 'Solved Example': Edge computing processes data right at or near the factory (or roadside camera), eliminating round-trip travel delay to distant cloud servers.",
+        "hi": "पुस्तिका के 'हल किए गए उदाहरण' के अनुसार: एज कंप्यूटिंग डेटा को फैक्ट्री के पास ही प्रोसेस करती है, जिससे दूरस्थ सर्वर तक जाने-आने का विलंब समाप्त हो जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Eliminate Remote Cloud Delay = Edge Computing (Process Locally).",
+        "hi": "क्लाउड विलंब घटाना = एज कंप्यूटिंग (पास में डेटा प्रोसेसिंग)।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Booklet: ASTR Tool | Domain 10] Which AI/ML-powered tool developed by DoT detects and weeds out mobile connections obtained using fake or fraudulent documents?",
+        "hi": "[पुस्तिका: ASTR टूल | डोमेन 10] DoT द्वारा विकसित कौन-सा AI/ML टूल फर्जी या जाली दस्तावेजों पर लिए गए मोबाइल कनेक्शनों का पता लगाकर उन्हें बंद करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "NavIC",
+          "hi": "नाविक (NavIC)"
+        },
+        "b": {
+          "en": "DIKSHA",
+          "hi": "दीक्षा (DIKSHA)"
+        },
+        "c": {
+          "en": "ASTR (Artificial Intelligence and Facial Recognition powered Solution for Telecom SIM Subscriber Verification)",
+          "hi": "ASTR (कृत्रिम बुद्धिमत्ता व चेहरा पहचान आधारित सिम ग्राहक सत्यापन प्रणाली)"
+        },
+        "d": {
+          "en": "OPGW",
+          "hi": "OPGW"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Its acronym sounds like the Sanskrit/Hindi word for a weapon ('Astra')—hunting down fake SIMs at scale.",
+        "hi": "इसका संक्षिप्त नाम 'अस्त्र' जैसा है—जो फर्जी दस्तावेजों से लिए गए लाखों सिम कार्ड की पहचान करता है।"
+      },
+      "explanation": {
+        "en": "ASTR is DoT's AI and facial-recognition tool that scans subscriber databases to identify and disconnect SIM cards acquired on fraudulent or forged documents.",
+        "hi": "ASTR दूरसंचार विभाग का AI/ML टूल है जो फर्जी दस्तावेजों और नकली तस्वीरों से लिए गए मोबाइल सिम कनेक्शनों की पहचान कर उन्हें बंद करता है।"
+      },
+      "key_takeaway": {
+        "en": "DoT AI Tool Detecting Fake-Document SIMs = ASTR.",
+        "hi": "फर्जी सिम पकड़ने वाला DoT का AI टूल = ASTR।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: QKD Quantum Security | Domain 10] Why is 'Quantum Key Distribution' (QKD), demonstrated by C-DOT, considered ultra-secure against eavesdropping?",
+        "hi": "[पुस्तिका: QKD क्वांटम सुरक्षा | डोमेन 10] C-DOT द्वारा प्रदर्शित 'क्वांटम की डिस्ट्रीब्यूशन' (QKD) को जासूसी (Eavesdropping) के खिलाफ अत्यंत सुरक्षित क्यों माना जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because it writes passwords on paper",
+          "hi": "क्योंकि यह पासवर्ड कागज पर लिखती है"
+        },
+        "b": {
+          "en": "Because quantum physics ensures any attempt to intercept the encryption key immediately alters the quantum state and alerts the users",
+          "hi": "क्योंकि क्वांटम भौतिकी के अनुसार एन्क्रिप्शन कुंजी को चुराने की कोई भी कोशिश क्वांटम अवस्था बदल देती है और तुरंत पकड़ी जाती है"
+        },
+        "c": {
+          "en": "Because it uses 1G analog waves",
+          "hi": "क्योंकि यह 1G एनालॉग तरंगों का उपयोग करती है"
+        },
+        "d": {
+          "en": "Because it removes all encryption",
+          "hi": "क्योंकि यह सारा एन्क्रिप्शन हटा देती है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "In quantum mechanics, the mere act of observing or measuring a photon disturbs it—making secret snooping impossible.",
+        "hi": "क्वांटम भौतिकी में किसी कण को चुपके से देखने मात्र से ही उसकी स्थिति बदल जाती है, जिससे जासूसी तुरंत पता चल जाती है।"
+      },
+      "explanation": {
+        "en": "QKD uses quantum physics principles to share encryption keys; if an eavesdropper tries to intercept the photons, their quantum state changes, immediately exposing the intrusion.",
+        "hi": "QKD एन्क्रिप्शन कुंजी साझा करने के लिए क्वांटम भौतिकी का उपयोग करता है; यदि कोई जासूस इसे बीच में पढ़ने की कोशिश करे, तो क्वांटम अवस्था बदलने से तुरंत अलर्ट मिल जाता है।"
+      },
+      "key_takeaway": {
+        "en": "QKD = Quantum Physics Immediately Detects Any Key Eavesdropping.",
+        "hi": "QKD = क्वांटम भौतिकी से एन्क्रिप्शन कुंजी की जासूसी तुरंत पकड़ी जाती है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: Li-Fi Environments | Domain 10] Where is 'Li-Fi' (Light Fidelity—wireless data via visible LED light) preferred over traditional Wi-Fi?",
+        "hi": "[पुस्तिका: Li-Fi का उपयोग | डोमेन 10] पारंपरिक वाई-फ़ाई की तुलना में 'Li-Fi' (दृश्य प्रकाश से वायरलेस डेटा) का उपयोग किन स्थानों पर अधिक पसंद किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "In RF-sensitive environments like hospital ICUs, operation theatres, and aircraft cabins",
+          "hi": "अस्पताल के ICU, ऑपरेशन थिएटर और विमान केबिन जैसे रेडियो-संवेदनशील स्थानों में"
+        },
+        "b": {
+          "en": "Between two satellites 36,000 km apart in space",
+          "hi": "अंतरिक्ष में 36,000 किमी दूर दो उपग्रहों के बीच"
+        },
+        "c": {
+          "en": "Inside pitch-dark underground coal mines with lights turned off",
+          "hi": "बंद लाइट वाली अंधेरी कोयला खदानों में"
+        },
+        "d": {
+          "en": "Across 500 km of ocean",
+          "hi": "500 किमी समुद्र के पार"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Li-Fi uses harmless visible light instead of radio waves, so it cannot interfere with delicate medical monitors or airplane instruments.",
+        "hi": "Li-Fi रेडियो तरंगों के बजाय सामान्य रोशनी का उपयोग करता है, इसलिए यह मेडिकल या विमान उपकरणों में हस्तक्षेप नहीं करता।"
+      },
+      "explanation": {
+        "en": "Li-Fi transmits high-speed data using visible light from LEDs without emitting radio frequencies, making it ideal for RF-sensitive areas like hospital ICUs and aircraft cabins.",
+        "hi": "Li-Fi बिना रेडियो तरंगों के LED प्रकाश से डेटा भेजता है, इसलिए यह अस्पताल के ICU और विमान केबिन जैसे संवेदनशील स्थानों के लिए बेहतरीन है।"
+      },
+      "key_takeaway": {
+        "en": "Li-Fi = Visible LED Light Data, Ideal for Hospital ICUs & Aircraft Cabins.",
+        "hi": "Li-Fi = LED प्रकाश से डेटा, अस्पताल ICU व विमान केबिन के लिए उपयुक्त।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: NCIIPC Role | Domain 10] Which national agency is specifically tasked with protecting India's Critical Information Infrastructure—such as telecom networks and power grids?",
+        "hi": "[पुस्तिका: NCIIPC की भूमिका | डोमेन 10] भारत के महत्वपूर्ण सूचना ढाँचे (Critical Information Infrastructure)—जैसे दूरसंचार नेटवर्क और पावर ग्रिड—की सुरक्षा की जिम्मेदारी किस राष्ट्रीय एजेंसी की है?"
+      },
+      "options": {
+        "a": {
+          "en": "C-DOT",
+          "hi": "C-DOT"
+        },
+        "b": {
+          "en": "NCIIPC (National Critical Information Infrastructure Protection Centre)",
+          "hi": "NCIIPC (राष्ट्रीय महत्वपूर्ण सूचना अवसंरचना संरक्षण केंद्र)"
+        },
+        "c": {
+          "en": "NPCI",
+          "hi": "NPCI"
+        },
+        "d": {
+          "en": "PM-WANI",
+          "hi": "PM-WANI"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Its name literally contains 'Critical Information Infrastructure Protection Centre'.",
+        "hi": "इसके नाम में ही 'महत्वपूर्ण सूचना अवसंरचना संरक्षण केंद्र' शामिल है।"
+      },
+      "explanation": {
+        "en": "NCIIPC is India's nodal agency dedicated to safeguarding Critical Information Infrastructure, including national telecom networks, banking systems, and power grids.",
+        "hi": "NCIIPC भारत के महत्वपूर्ण सूचना ढाँचे—जैसे दूरसंचार नेटवर्क, पावर ग्रिड और बैंकिंग प्रणालियों—को साइबर हमलों से बचाने वाली प्रमुख एजेंसी है।"
+      },
+      "key_takeaway": {
+        "en": "Protects Critical Telecom & Power Infrastructure = NCIIPC.",
+        "hi": "महत्वपूर्ण दूरसंचार व पावर ढाँचे का रक्षक = NCIIPC।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: Local Problem Innovation | Domain 10] A school team builds a low-cost sensor that alerts villagers by phone when a local river's water level rises. What two concepts from Domain 10 does this illustrate?",
+        "hi": "[पुस्तिका: स्थानीय समस्या नवाचार | डोमेन 10] एक स्कूल टीम कम लागत वाला सेंसर बनाती है जो नदी का जल स्तर बढ़ने पर ग्रामीणों को फ़ोन पर अलर्ट भेजता है। यह डोमेन 10 की किन दो अवधारणाओं को दर्शाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Typosquatting and Phishing",
+          "hi": "टाइपोस्क्वैटिंग और फ़िशिंग"
+        },
+        "b": {
+          "en": "IoT (Internet of Things) and local problem-solving innovation",
+          "hi": "IoT (इंटरनेट ऑफ़ थिंग्स) और स्थानीय समस्या-समाधान नवाचार"
+        },
+        "c": {
+          "en": "Sun Outage and Rain Fade",
+          "hi": "सन आउटेज और रेन फ़ेड"
+        },
+        "d": {
+          "en": "SIM Swap and Juice Jacking",
+          "hi": "सिम स्वैप और जूस जैकिंग"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "A physical river sensor connected to the telecom network to send automated alerts is a classic IoT innovation.",
+        "hi": "नदी से जुड़ा एक भौतिक सेंसर जो नेटवर्क के जरिए अपने आप अलर्ट भेजे, यह IoT नवाचार का सटीक उदाहरण है।"
+      },
+      "explanation": {
+        "en": "As highlighted in Domain 10, a school river-level sensor sending automated flood alerts combines IoT sensors with grassroots innovation to solve a real local problem.",
+        "hi": "डोमेन 10 के अनुसार, नदी का जल स्तर मापकर अलर्ट भेजने वाला सेंसर IoT और स्थानीय समस्या को हल करने वाले नवाचार का बेहतरीन उदाहरण है।"
+      },
+      "key_takeaway": {
+        "en": "River-Flood Sensor Alerting Villagers = Grassroots IoT Innovation.",
+        "hi": "नदी बाढ़ सेंसर अलर्ट = स्थानीय समस्या हेतु IoT नवाचार।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: TTDF Funding | Domain 10] How is the Telecom Technology Development Fund (TTDF)—which gives R&D grants to start-ups, MSMEs, and academia—financed?",
+        "hi": "[पुस्तिका: TTDF वित्तपोषण | डोमेन 10] स्टार्ट-अप्स, MSME और शिक्षा जगत को R&D अनुदान देने वाले 'दूरसंचार प्रौद्योगिकी विकास कोष' (TTDF) का वित्तपोषण कैसे होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Through DTH television advertisements",
+          "hi": "DTH टीवी विज्ञापनों के माध्यम से"
+        },
+        "b": {
+          "en": "Through fines collected on 1930",
+          "hi": "1930 पर वसूले गए जुर्माने से"
+        },
+        "c": {
+          "en": "By charging ₹100 per KYM SMS",
+          "hi": "प्रत्येक KYM SMS पर ₹100 शुल्क लेकर"
+        },
+        "d": {
+          "en": "5% of annual collections under Digital Bharat Nidhi (formerly USOF) are earmarked for TTDF",
+          "hi": "डिजिटल भारत निधि (पूर्व USOF) के वार्षिक संग्रह का 5% हिस्सा TTDF के लिए निर्धारित है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Remember the exact percentage from the rural/innovation fund: one-twentieth (5%) of Digital Bharat Nidhi.",
+        "hi": "डिजिटल भारत निधि का सटीक प्रतिशत याद रखें: कुल संग्रह का 5% हिस्सा।"
+      },
+      "explanation": {
+        "en": "TTDF is financed by earmarking 5% of annual collections under Digital Bharat Nidhi (DBN) to fund indigenous telecom R&D by Indian start-ups, MSMEs, and academic institutions.",
+        "hi": "TTDF को डिजिटल भारत निधि (DBN) के वार्षिक संग्रह के 5% हिस्से से वित्तपोषित किया जाता है ताकि भारतीय स्टार्ट-अप्स व संस्थान स्वदेशी शोध कर सकें।"
+      },
+      "key_takeaway": {
+        "en": "TTDF Funding = 5% of Digital Bharat Nidhi (DBN) Collections.",
+        "hi": "TTDF वित्तपोषण = डिजिटल भारत निधि (DBN) का 5%।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: Blockchain Anti-Spam | Domain 10] Why is Blockchain hard to tamper with when used by TRAI to register commercial SMS senders and message templates?",
+        "hi": "[पुस्तिका: ब्लॉकचेन स्पैम रोकथाम | डोमेन 10] TRAI द्वारा वाणिज्यिक SMS प्रेषकों को पंजीकृत करने के लिए उपयोग किए जाने वाले ब्लॉकचेन से छेड़छाड़ करना कठिन क्यों है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because it uses 1G analog radio",
+          "hi": "क्योंकि यह 1G एनालॉग रेडियो का उपयोग करता है"
+        },
+        "b": {
+          "en": "Because it stores records on a single floppy disk",
+          "hi": "क्योंकि यह रिकॉर्ड एक ही फ्लॉपी डिस्क पर रखता है"
+        },
+        "c": {
+          "en": "Because it deletes all records every 5 minutes",
+          "hi": "क्योंकि यह हर 5 मिनट में सभी रिकॉर्ड मिटा देता है"
+        },
+        "d": {
+          "en": "Because every entry is cryptographically linked to earlier entries and multiple computers hold copies",
+          "hi": "क्योंकि हर प्रविष्टि पिछली प्रविष्टियों से जुड़ी होती है और कई कंप्यूटरों के पास इसकी प्रतियाँ होती हैं"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of a 'chain of blocks' where changing one page would break every page after it across thousands of shared ledgers.",
+        "hi": "इसे एक ऐसी श्रृंखला समझें जिसमें एक भी बदलाव करने पर आगे की पूरी श्रृंखला और सभी प्रतियों में गड़बड़ी तुरंत पकड़ में आ जाती है।"
+      },
+      "explanation": {
+        "en": "Blockchain is a distributed ledger where each record is cryptographically linked to earlier ones and replicated across many nodes, making unauthorized changes virtually impossible.",
+        "hi": "ब्लॉकचेन एक वितरित लेज़र है जहाँ हर रिकॉर्ड पिछले रिकॉर्ड से जुड़ा होता है और कई कंप्यूटरों में सुरक्षित रहता है, जिससे छेड़छाड़ असंभव हो जाती है।"
+      },
+      "key_takeaway": {
+        "en": "Blockchain = Linked Entries + Distributed Copies (Tamper-Resistant).",
+        "hi": "ब्लॉकचेन = आपस में जुड़े रिकॉर्ड + वितरित प्रतियाँ (छेड़छाड़-रोधी)।"
+      }
+    }
+  ]
+}

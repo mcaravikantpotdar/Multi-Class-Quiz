@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 9,
+    "domain_number": 9,
+    "part": 3,
+    "chapter_title": "BharatNet and Rural Connectivity",
+    "domain_title": "BharatNet and Rural Connectivity",
+    "chapter_title_hindi": "भारतनेट और ग्रामीण कनेक्टिविटी",
+    "domain_title_hindi": "भारतनेट और ग्रामीण कनेक्टिविटी",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 9 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Style | Domain 9] A village health centre wants to start telemedicine consultations with a city hospital. Which combination of telecom and local setup is most essential?",
+        "hi": "[वास्तविक क्विज़ शैली | डोमेन 9] एक गाँव का स्वास्थ्य केंद्र शहर के अस्पताल के साथ टेलीमेडिसिन परामर्श शुरू करना चाहता है। इसके लिए कौन-सी चीज़ें सबसे आवश्यक हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Only a landline telegraph key",
+          "hi": "केवल एक लैंडलाइन टेलीग्राफ कुंजी"
+        },
+        "b": {
+          "en": "Reliable high-speed internet connectivity, a camera-enabled device, and trained health staff",
+          "hi": "विश्वसनीय हाई-स्पीड इंटरनेट कनेक्टिविटी, कैमरे वाला उपकरण और प्रशिक्षित स्वास्थ्य कर्मी"
+        },
+        "c": {
+          "en": "Removing all mobile towers near the village",
+          "hi": "गाँव के पास के सभी मोबाइल टावर हटा देना"
+        },
+        "d": {
+          "en": "Using only 140-series promotional calls",
+          "hi": "केवल 140-सीरीज़ की प्रचार कॉल का उपयोग करना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think practically: a doctor in the city needs to see and hear the patient clearly, and someone at the clinic must operate the system.",
+        "hi": "व्यावहारिक रूप से सोचें: शहर के डॉक्टर को मरीज़ को साफ देखने-सुनने के लिए तेज़ इंटरनेट, कैमरा डिवाइस और प्रशिक्षित स्टाफ चाहिए।"
+      },
+      "explanation": {
+        "en": "Effective rural telemedicine requires reliable broadband connectivity (such as BharatNet), a camera/microphone-equipped computer or tablet, and trained local healthcare staff.",
+        "hi": "ग्रामीण टेलीमेडिसिन के लिए विश्वसनीय ब्रॉडबैंड (जैसे भारतनेट), कैमरे वाला डिवाइस और प्रशिक्षित स्वास्थ्य कर्मियों की सबसे अधिक आवश्यकता होती है।"
+      },
+      "key_takeaway": {
+        "en": "Village Telemedicine Needs = Reliable Internet + Camera Device + Trained Staff.",
+        "hi": "ग्रामीण टेलीमेडिसिन = विश्वसनीय इंटरनेट + कैमरा डिवाइस + प्रशिक्षित स्टाफ।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Booklet: Linear vs Ring Topology | Domain 9] Why does the Amended BharatNet Programme upgrade village fibre networks from 'linear chains' to an 'IP-MPLS Ring Topology'?",
+        "hi": "[पुस्तिका: रिंग टोपोलॉजी | डोमेन 9] संशोधित भारतनेट कार्यक्रम गाँवों के फाइबर नेटवर्क को 'सीधी लाइन' (Linear) से 'IP-MPLS रिंग टोपोलॉजी' में क्यों बदल रहा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Ring cables use zero glass",
+          "hi": "रिंग केबल में कांच का उपयोग नहीं होता"
+        },
+        "b": {
+          "en": "In a ring loop, if one fibre cable is cut, traffic automatically reroutes the other way with zero village downtime",
+          "hi": "रिंग लूप में एक तरफ से केबल कटने पर भी डेटा दूसरी दिशा से स्वतः पहुँच जाता है, जिससे गाँव का इंटरनेट बंद नहीं होता"
+        },
+        "c": {
+          "en": "It slows internet speeds down to 2G",
+          "hi": "यह इंटरनेट की गति को 2G तक धीमा कर देता है"
+        },
+        "d": {
+          "en": "It removes all Gram Panchayats from the network",
+          "hi": "यह सभी ग्राम पंचायतों को नेटवर्क से हटा देता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Compare a dead-end street (one roadblock traps everyone) with a circular ring road (cars simply turn the other way).",
+        "hi": "एक बंद गली (रास्ता बंद होने पर सब रुक जाते हैं) की तुलना एक गोल रिंग रोड से करें जहाँ दूसरी तरफ से रास्ता खुला रहता है।"
+      },
+      "explanation": {
+        "en": "In a linear cable, a single cut disconnects every village downstream; an IP-MPLS Ring Topology provides a redundant two-way loop so traffic reroutes instantly.",
+        "hi": "सीधी केबल कटने पर आगे के सभी गाँवों का नेटवर्क बंद हो जाता है, जबकि IP-MPLS रिंग टोपोलॉजी में दोहरा रास्ता होने से डेटा दूसरी दिशा से तुरंत पहुँचता है।"
+      },
+      "key_takeaway": {
+        "en": "IP-MPLS Ring Topology = Two-Way Backup Loop Preventing Village Outages.",
+        "hi": "IP-MPLS रिंग टोपोलॉजी = केबल कटने पर भी वैकल्पिक रास्ते से निरंतर इंटरनेट।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Booklet: OPGW Technology | Domain 9] How does 'OPGW' (Optical Ground Wire) help BharatNet reach difficult rural terrains faster without digging trenches everywhere?",
+        "hi": "[पुस्तिका: OPGW तकनीक | डोमेन 9] 'OPGW' (ऑप्टिकल ग्राउंड वायर) हर जगह गड्ढे खोदे बिना कठिन ग्रामीण इलाकों तक भारतनेट पहुँचाने में कैसे मदद करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "It uses Bluetooth between districts",
+          "hi": "यह जिलों के बीच ब्लूटूथ का उपयोग करता है"
+        },
+        "b": {
+          "en": "It floats cables in rivers",
+          "hi": "यह नदियों में केबल तैराता है"
+        },
+        "c": {
+          "en": "It sends data through underground water pipes",
+          "hi": "यह पानी के पाइपों से डेटा भेजता है"
+        },
+        "d": {
+          "en": "It embeds optical fibres inside the overhead ground wire of existing high-voltage electricity grid towers",
+          "hi": "यह मौजूदा हाई-वोल्टेज बिजली ग्रिड टावरों के ऊपरी ग्राउंड वायर के अंदर ऑप्टिकल फाइबर को समाहित करता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Electricity pylons already cross mountains and forests—hiding optical fibre inside their top lightning-protection wire saves trenching.",
+        "hi": "बिजली के टावर पहले से ही पहाड़ों और जंगलों से गुजरते हैं—उनके सबसे ऊपरी तार में फाइबर लगाने से खुदाई नहीं करनी पड़ती।"
+      },
+      "explanation": {
+        "en": "OPGW (Optical Ground Wire) combines earthing/lightning protection and optical fibre inside one overhead cable strung along existing power transmission towers.",
+        "hi": "OPGW बिजली टावरों के सबसे ऊपरी ग्राउंड वायर के भीतर ऑप्टिकल फाइबर को जोड़ता है, जिससे बिना खुदाई के दुर्गम इलाकों तक फाइबर पहुँचता है।"
+      },
+      "key_takeaway": {
+        "en": "OPGW = Optical Fibre Embedded Inside Overhead Power Grid Ground Wire.",
+        "hi": "OPGW = बिजली ग्रिड के ऊपरी तार के अंदर लगा ऑप्टिकल फाइबर।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Booklet: BharatNet Udyami | Domain 9] Under the 'BharatNet Udyami' model, who installs and maintains the last-mile FTTH broadband connections to rural homes?",
+        "hi": "[पुस्तिका: भारतनेट उद्यमी | डोमेन 9] 'भारतनेट उद्यमी' मॉडल के तहत ग्रामीण घरों तक अंतिम-मील (Last-mile) FTTH ब्रॉडबैंड कनेक्शन कौन लगाता और संभालता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Local village-level entrepreneurs / youth trained as BharatNet Udyamis",
+          "hi": "भारतनेट उद्यमी के रूप में प्रशिक्षित स्थानीय ग्रामीण युवा और उद्यमी"
+        },
+        "b": {
+          "en": "Foreign submarine crews",
+          "hi": "विदेशी पनडुब्बी चालक दल"
+        },
+        "c": {
+          "en": "Only satellite astronauts",
+          "hi": "केवल उपग्रह अंतरिक्ष यात्री"
+        },
+        "d": {
+          "en": "TRAI tribunal judges",
+          "hi": "TRAI न्यायाधिकरण के न्यायाधीश"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "'Udyami' means entrepreneur—creating local rural jobs while giving village homes free FTTH installation.",
+        "hi": "'उद्यमी' का अर्थ है स्थानीय व्यवसायी—जो गाँव में ही रोज़गार पैदा करते हुए घरों तक फाइबर पहुँचाते हैं।"
+      },
+      "explanation": {
+        "en": "BharatNet Udyami empowers local village-level entrepreneurs (youth) to deliver and maintain 1.5 crore rural FTTH home connections, with free installation for households.",
+        "hi": "भारतनेट उद्यमी मॉडल स्थानीय ग्रामीण युवाओं को घरों तक 1.5 करोड़ FTTH कनेक्शन लगाने और रखरखाव करने के लिए सशक्त बनाता है।"
+      },
+      "key_takeaway": {
+        "en": "BharatNet Udyami = Local Youth Delivering Rural Home FTTH (1.5 Cr Target).",
+        "hi": "भारतनेट उद्यमी = गाँव के घरों तक FTTH पहुँचाने वाले स्थानीय युवा।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: 4G Saturation Criteria | Domain 9] Under the Digital Bharat Nidhi (DBN) 4G Saturation Project, when is a village officially certified as having usable 4G coverage?",
+        "hi": "[पुस्तिका: 4G सैचुरेशन मानदंड | डोमेन 9] डिजिटल भारत निधि (DBN) 4G सैचुरेशन प्रोजेक्ट के तहत किसी गाँव को आधिकारिक तौर पर कब 4G-कवर माना जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "When the village has one PCO booth",
+          "hi": "जब गाँव में एक PCO बूथ हो"
+        },
+        "b": {
+          "en": "When at least 1 person owns a feature phone",
+          "hi": "जब कम से कम 1 व्यक्ति के पास फीचर फोन हो"
+        },
+        "c": {
+          "en": "When more than 60% of field test samples show signal strength better than -110 dBm",
+          "hi": "जब फील्ड परीक्षण के 60% से अधिक नमूनों में सिग्नल की शक्ति -110 dBm से बेहतर हो"
+        },
+        "d": {
+          "en": "When Wi-Fi is turned off",
+          "hi": "जब वाई-फाई बंद हो"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Remember the exact benchmark: more than 60% of samples stronger than -110 dBm (note: -90 dBm is stronger than -110 dBm!).",
+        "hi": "सटीक मानक याद रखें: 60% से अधिक नमूने -110 dBm से बेहतर होने चाहिए।"
+      },
+      "explanation": {
+        "en": "To ensure real-world quality, DBN's 4G Saturation Project requires >60% of field drive-test samples in a village to record RSRP stronger than -110 dBm.",
+        "hi": "DBN की 4G सैचुरेशन परियोजना में वास्तविक गुणवत्ता जांचने के लिए गाँव के 60% से अधिक परीक्षण नमूनों में -110 dBm से बेहतर सिग्नल होना अनिवार्य है।"
+      },
+      "key_takeaway": {
+        "en": "4G Saturation Verification = >60% Samples Better Than -110 dBm.",
+        "hi": "4G सैचुरेशन मानक = 60% से अधिक नमूने -110 dBm से बेहतर।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: Three A's of Universal Service | Domain 9] What are the 'Three A's' that guide India's universal rural telecom policy under Digital Bharat Nidhi?",
+        "hi": "[पुस्तिका: सार्वभौमिक सेवा के तीन 'A' | डोमेन 9] डिजिटल भारत निधि के तहत भारत की ग्रामीण दूरसंचार नीति को दिशा देने वाले 'तीन A' (Three A's) क्या हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Audits, Alerts, and Archives",
+          "hi": "ऑडिट, अलर्ट और आर्काइव"
+        },
+        "b": {
+          "en": "Analog, Antenna, and Auction",
+          "hi": "एनालॉग, एंटीना और नीलामी"
+        },
+        "c": {
+          "en": "Apps, AI, and Aerospace",
+          "hi": "ऐप्स, AI और एयरोस्पेस"
+        },
+        "d": {
+          "en": "Availability, Accessibility, and Affordability",
+          "hi": "उपलब्धता (Availability), सुगमता (Accessibility) और वहनीयता/किफायती (Affordability)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Network must be present (1), usable by all including persons with disabilities/remote areas (2), and priced fairly (3).",
+        "hi": "नेटवर्क मौजूद होना चाहिए (1), सबकी पहुँच में होना चाहिए (2), और सस्ता/किफायती होना चाहिए (3)।"
+      },
+      "explanation": {
+        "en": "India's universal telecom mission is built on the Three A's: Availability (network reach), Accessibility (usable by everyone), and Affordability (low cost).",
+        "hi": "भारत की ग्रामीण दूरसंचार नीति तीन 'A' पर आधारित है: उपलब्धता (Availability), सुगमता (Accessibility) और वहनीयता/किफायती (Affordability)।"
+      },
+      "key_takeaway": {
+        "en": "Three A's of Telecom = Availability + Accessibility + Affordability.",
+        "hi": "दूरसंचार के 3 A = उपलब्धता + सुगमता + वहनीयता।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: Island Submarine Links | Domain 9] Which two landmark undersea optical fibre cable projects brought mainland-grade high-speed broadband to India's island territories?",
+        "hi": "[पुस्तिका: द्वीप समुद्री केबल | डोमेन 9] किन दो प्रमुख समुद्री ऑप्टिकल फाइबर केबल परियोजनाओं ने भारत के द्वीप क्षेत्रों तक मुख्य भूमि जैसा हाई-स्पीड ब्रॉडबैंड पहुँचाया?"
+      },
+      "options": {
+        "a": {
+          "en": "SACHET and CBuD",
+          "hi": "SACHET और CBuD"
+        },
+        "b": {
+          "en": "STD and PCO",
+          "hi": "STD और PCO"
+        },
+        "c": {
+          "en": "CANI (Chennai–Andaman & Nicobar) and KLI (Kochi–Lakshadweep Islands)",
+          "hi": "CANI (चेन्नई–अंडमान व निकोबार) और KLI (कोच्चि–लक्षद्वीप द्वीपसमूह)"
+        },
+        "d": {
+          "en": "HLR and VLR",
+          "hi": "HLR और VLR"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Match the coastal mainland ports with India's two island groups: Chennai → Andaman (CANI) and Kochi → Lakshadweep (KLI).",
+        "hi": "मुख्य भूमि के बंदरगाहों को द्वीपों से मिलाएँ: चेन्नई से अंडमान (CANI) और कोच्चि से लक्षद्वीप (KLI)।"
+      },
+      "explanation": {
+        "en": "The CANI (~2,300 km) and KLI undersea optical fibre cables connected Andaman & Nicobar and Lakshadweep to high-speed mainland broadband, replacing slow satellite-only links.",
+        "hi": "CANI और KLI समुद्री ऑप्टिकल फाइबर केबल परियोजनाओं ने अंडमान-निकोबार और लक्षद्वीप द्वीपों को हाई-स्पीड ब्रॉडबैंड से जोड़ा।"
+      },
+      "key_takeaway": {
+        "en": "Island Fibre Links = CANI (Andaman & Nicobar) + KLI (Lakshadweep).",
+        "hi": "द्वीप फाइबर लिंक = CANI (अंडमान-निकोबार) + KLI (लक्षद्वीप)।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: Solar Rural Towers | Domain 9] Why are many remote 4G Saturation towers in India powered by solar panels with battery backups?",
+        "hi": "[पुस्तिका: सौर ऊर्जा टावर | डोमेन 9] भारत के कई दूरदराज़ के 4G सैचुरेशन टावर बैटरी बैकअप वाले सौर पैनलों से क्यों चलाए जाते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "To maintain 24×7 uptime during rural power cuts and reduce carbon emissions (Green Telecom)",
+          "hi": "ग्रामीण बिजली कटौती के दौरान 24×7 नेटवर्क चालू रखने और कार्बन उत्सर्जन घटाने (ग्रीन टेलीकॉम) के लिए"
+        },
+        "b": {
+          "en": "Because solar panels boost radio frequency to 100 GHz",
+          "hi": "क्योंकि सौर पैनल रेडियो आवृत्ति को 100 GHz कर देते हैं"
+        },
+        "c": {
+          "en": "To make towers visible from Mars",
+          "hi": "ताकि टावर मंगल ग्रह से दिखाई दें"
+        },
+        "d": {
+          "en": "Because optical fibres require sunlight inside the ground",
+          "hi": "क्योंकि जमीन के अंदर फाइबर को धूप चाहिए होती है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of two wins: uninterrupted signal when grid electricity fails, plus cleaner green energy.",
+        "hi": "दो फायदे सोचें: बिजली जाने पर भी नेटवर्क चालू रहना और स्वच्छ हरित ऊर्जा (ग्रीन टेलीकॉम)।"
+      },
+      "explanation": {
+        "en": "Solar-powered towers ensure reliable 24×7 connectivity in villages with unstable grid power while advancing NBM 2.0's Green Telecom goal of 30% sustainable energy.",
+        "hi": "सौर ऊर्जा चालित टावर बिजली कटौती वाले गाँवों में भी 24×7 नेटवर्क चालू रखते हैं और ग्रीन टेलीकॉम के तहत प्रदूषण घटाते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Solar Towers = 24×7 Rural Uptime + Green Telecom Emission Cuts.",
+        "hi": "सौर टावर = बिजली कटौती में भी निरंतर नेटवर्क + ग्रीन टेलीकॉम।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: Satellite Fallback in BharatNet | Domain 9] How does BharatNet connect Gram Panchayats located on snow-bound Himalayan peaks or dense forests where laying optical fibre is physically impossible?",
+        "hi": "[पुस्तिका: भारतनेट में सैटेलाइट | डोमेन 9] बर्फ से ढकी हिमालयी चोटियों या घने जंगलों में, जहाँ ऑप्टिकल फाइबर बिछाना असंभव है, वहाँ भारतनेट ग्राम पंचायतों को कैसे जोड़ता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Via Satellite (VSAT) connectivity",
+          "hi": "सैटेलाइट (VSAT) कनेक्टिविटी के माध्यम से"
+        },
+        "b": {
+          "en": "Via Morse code flags",
+          "hi": "मोर्स कोड झंडों के माध्यम से"
+        },
+        "c": {
+          "en": "Via USB cables",
+          "hi": "USB केबल के माध्यम से"
+        },
+        "d": {
+          "en": "Those villages are left disconnected",
+          "hi": "उन गाँवों को बिना इंटरनेट के छोड़ दिया जाता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "When you cannot dig trenches or string poles across cliffs, you beam the signal straight from space.",
+        "hi": "जब पहाड़ों पर खुदाई या खंभे लगाना संभव न हो, तो सिग्नल सीधे अंतरिक्ष से आता है।"
+      },
+      "explanation": {
+        "en": "For geographically inaccessible Gram Panchayats in high mountains, dense forests, or remote islands, BharatNet uses Satellite (VSAT) terminals.",
+        "hi": "अत्यंत दुर्गम पहाड़ी, जंगली या द्वीपीय ग्राम पंचायतों को जोड़ने के लिए भारतनेट सैटेलाइट (VSAT) तकनीक का उपयोग करता है।"
+      },
+      "key_takeaway": {
+        "en": "Inaccessible Fibre Terrains in BharatNet = Connected via Satellite (VSAT).",
+        "hi": "दुर्गम क्षेत्रों में भारतनेट कनेक्टिविटी = सैटेलाइट (VSAT)।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: DBN Replacement | Domain 9] Under the Telecommunications Act, 2023, the Universal Service Obligation Fund (USOF) was renamed and expanded into which fund?",
+        "hi": "[पुस्तिका: DBN परिवर्तन | डोमेन 9] दूरसंचार अधिनियम, 2023 के तहत 'यूनिवर्सल सर्विस ऑब्लिगेशन फंड' (USOF) का नाम बदलकर और दायरा बढ़ाकर क्या रखा गया?"
+      },
+      "options": {
+        "a": {
+          "en": "Tarang Sanchar Fund",
+          "hi": "तरंग संचार कोष"
+        },
+        "b": {
+          "en": "Sanchar Saathi Fund",
+          "hi": "संचार साथी कोष"
+        },
+        "c": {
+          "en": "Digital Bharat Nidhi (DBN)",
+          "hi": "डिजिटल भारत निधि (DBN)"
+        },
+        "d": {
+          "en": "PM-WANI Fund",
+          "hi": "PM-WANI कोष"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Its new Hindi-English name reflects 'Digital India Fund' and now also funds R&D (TTDF) and pilot projects.",
+        "hi": "इसके नए नाम में 'डिजिटल भारत' और 'निधि' शब्द हैं, और यह अब R&D (TTDF) को भी फंड करता है।"
+      },
+      "explanation": {
+        "en": "The Telecommunications Act, 2023 transformed USOF into Digital Bharat Nidhi (DBN) to support rural connectivity, underserved urban pockets, and indigenous telecom R&D.",
+        "hi": "दूरसंचार अधिनियम, 2023 ने USOF को 'डिजिटल भारत निधि' (DBN) में बदल दिया ताकि ग्रामीण कनेक्टिविटी के साथ-साथ स्वदेशी रिसर्च को भी बढ़ावा मिले।"
+      },
+      "key_takeaway": {
+        "en": "USOF Renamed & Expanded = Digital Bharat Nidhi (DBN).",
+        "hi": "USOF का नया नाम = डिजिटल भारत निधि (DBN)।"
+      }
+    }
+  ]
+}

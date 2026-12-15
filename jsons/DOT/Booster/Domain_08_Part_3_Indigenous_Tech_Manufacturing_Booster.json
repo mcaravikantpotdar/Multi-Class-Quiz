@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 8,
+    "domain_number": 8,
+    "part": 3,
+    "chapter_title": "Indigenous Technology and Manufacturing",
+    "domain_title": "Indigenous Technology and Manufacturing",
+    "chapter_title_hindi": "स्वदेशी प्रौद्योगिकी और विनिर्माण",
+    "domain_title_hindi": "स्वदेशी प्रौद्योगिकी और विनिर्माण",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 8 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 8] Why is trusted telecom equipment important?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 8] विश्वसनीय (ट्रस्टेड) दूरसंचार उपकरण महत्त्वपूर्ण क्यों हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "It eliminates the need for network operators",
+          "hi": "यह नेटवर्क ऑपरेटरों की ज़रूरत को ख़त्म कर देता है"
+        },
+        "b": {
+          "en": "It helps reduce security risks in communication networks",
+          "hi": "यह संचार नेटवर्कों में सुरक्षा जोखिम घटाने में मदद करता है"
+        },
+        "c": {
+          "en": "It makes all equipment waterproof",
+          "hi": "यह सभी उपकरणों को वाटरप्रूफ़ बना देता है"
+        },
+        "d": {
+          "en": "It guarantees free mobile data",
+          "hi": "यह मुफ़्त मोबाइल डेटा की गारंटी देता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "National telecom networks carry sensitive banking, defence, and citizen data—verified equipment prevents hidden snooping or backdoors.",
+        "hi": "राष्ट्रीय दूरसंचार नेटवर्क संवेदनशील बैंकिंग, रक्षा और नागरिक डेटा ले जाते हैं—विश्वसनीय उपकरण सुरक्षा जोखिम घटाते हैं।"
+      },
+      "explanation": {
+        "en": "Using trusted telecom equipment from verified sources reduces cybersecurity risks, prevents hidden hardware/software backdoors, and protects national communication networks.",
+        "hi": "विश्वसनीय (ट्रस्टेड) स्रोतों से प्राप्त दूरसंचार उपकरण संचार नेटवर्कों में साइबर सुरक्षा जोखिम और जासूसी के खतरों को घटाने में मदद करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Trusted Telecom Equipment = Reduces Security Risks in Networks.",
+        "hi": "विश्वसनीय दूरसंचार उपकरण = संचार नेटवर्कों में सुरक्षा जोखिम घटाते हैं।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Booklet: Why Make It Ourselves? | Domain 8] According to the booklet, what are the three major benefits of 'Atmanirbhar Bharat' (self-reliance) in telecom manufacturing?",
+        "hi": "[पुस्तिका: इसे स्वयं क्यों बनाएँ? | डोमेन 8] पुस्तिका के अनुसार, दूरसंचार निर्माण में 'आत्मनिर्भर भारत' के तीन बड़े लाभ क्या हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Using only 1G analog phones",
+          "hi": "केवल 1G एनालॉग फ़ोन का उपयोग करना"
+        },
+        "b": {
+          "en": "Slower internet, fewer towers, and costlier phones",
+          "hi": "धीमा इंटरनेट, कम टावर और महंगे फ़ोन"
+        },
+        "c": {
+          "en": "Closing all Indian R&D labs",
+          "hi": "सभी भारतीय R&D लैब बंद करना"
+        },
+        "d": {
+          "en": "Jobs & growth, lower import dependence/bill, and higher national network security",
+          "hi": "रोज़गार व विकास, आयात पर कम निर्भरता/बिल में कमी, और उच्च राष्ट्रीय सुरक्षा"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think economically (jobs + saving foreign exchange) and strategically (trusted domestic networks).",
+        "hi": "आर्थिक (रोज़गार + आयात बिल में कमी) और सामरिक (सुरक्षित घरेलू नेटवर्क) दोनों लाभों पर ध्यान दें।"
+      },
+      "explanation": {
+        "en": "Self-reliance in telecom brings three core benefits: (1) jobs and economic growth, (2) reduced import dependence and import bills, and (3) stronger security via trusted indigenous gear.",
+        "hi": "दूरसंचार में आत्मनिर्भरता तीन लाभ लाती है: (1) रोज़गार और विकास, (2) आयात पर कम निर्भरता व बिल में कमी, और (3) स्वदेशी तकनीक से अधिक सुरक्षा।"
+      },
+      "key_takeaway": {
+        "en": "Atmanirbhar Telecom = Jobs + Lower Import Bill + National Security.",
+        "hi": "आत्मनिर्भर दूरसंचार = रोज़गार + कम आयात बिल + राष्ट्रीय सुरक्षा।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Booklet: Open RAN | Domain 8] How does 'Open RAN' (Open Radio Access Network) create new opportunities for Indian telecom manufacturers?",
+        "hi": "[पुस्तिका: ओपन RAN | डोमेन 8] 'ओपन RAN' (Open Radio Access Network) भारतीय दूरसंचार निर्माताओं के लिए नए अवसर कैसे खोलता है?"
+      },
+      "options": {
+        "a": {
+          "en": "It forces operators to buy everything from one foreign monopoly",
+          "hi": "यह ऑपरेटरों को एक ही विदेशी कंपनी से सब कुछ खरीदने को मजबूर करता है"
+        },
+        "b": {
+          "en": "It removes all antennas from mobile towers",
+          "hi": "यह मोबाइल टावरों से सभी एंटीना हटा देता है"
+        },
+        "c": {
+          "en": "Its open, interoperable architecture lets operators mix and match hardware and software from different vendors",
+          "hi": "इसकी खुली, अंतर-संचालनीय संरचना ऑपरेटरों को अलग-अलग विक्रेताओं के हार्डवेयर व सॉफ़्टवेयर मिलाकर उपयोग करने देती है"
+        },
+        "d": {
+          "en": "It works only on landline telephones",
+          "hi": "यह केवल लैंडलाइन टेलीफोन पर काम करता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Instead of buying a locked 'all-in-one' box from one giant vendor, operators can plug in Indian radios or software.",
+        "hi": "एक ही कंपनी के बंद सिस्टम के बजाय, ऑपरेटर अलग-अलग भारतीय कंपनियों के हार्डवेयर और सॉफ़्टवेयर मिलाकर इस्तेमाल कर सकते हैं।"
+      },
+      "explanation": {
+        "en": "Open RAN disaggregates hardware and software with open interfaces, letting telecom operators mix and match components from diverse vendors including Indian start-ups.",
+        "hi": "ओपन RAN एक खुली और अंतर-संचालनीय संरचना है जो ऑपरेटरों को किसी एक आपूर्तिकर्ता के बजाय अलग-अलग भारतीय व वैश्विक विक्रेताओं के हार्डवेयर-सॉफ़्टवेयर उपयोग करने देती है।"
+      },
+      "key_takeaway": {
+        "en": "Open RAN = Mix & Match Multi-Vendor Hardware & Software.",
+        "hi": "ओपन RAN = विभिन्न विक्रेताओं के हार्डवेयर व सॉफ़्टवेयर का लचीला उपयोग।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Booklet: Mobile Manufacturing Shift | Domain 8] How has India's global position in mobile handset manufacturing transformed since Make in India launched in 2014?",
+        "hi": "[पुस्तिका: मोबाइल विनिर्माण बदलाव | डोमेन 8] 2014 में 'मेक इन इंडिया' शुरू होने के बाद मोबाइल हैंडसेट निर्माण में भारत की वैश्विक स्थिति कैसे बदली है?"
+      },
+      "options": {
+        "a": {
+          "en": "From a net importer to the world's second-largest mobile phone producer (assembling brands like Apple iPhones for India and export)",
+          "hi": "शुद्ध आयातक से दुनिया का दूसरा सबसे बड़ा मोबाइल फ़ोन उत्पादक (भारत व निर्यात के लिए एप्पल आइफ़ोन आदि का निर्माण)"
+        },
+        "b": {
+          "en": "India stopped manufacturing all mobile phones",
+          "hi": "भारत ने सभी मोबाइल फ़ोन बनाना बंद कर दिया"
+        },
+        "c": {
+          "en": "India manufactures only landline rotary phones",
+          "hi": "भारत केवल लैंडलाइन रोटरी फ़ोन बनाता है"
+        },
+        "d": {
+          "en": "India imports 100% of its smartphones today",
+          "hi": "भारत आज भी 100% स्मार्टफोन आयात करता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look at the contrast: from importing almost everything to becoming #2 globally—even flagship Apple iPhones are assembled in India.",
+        "hi": "बदलाव देखें: लगभग सब कुछ आयात करने से लेकर दुनिया में दूसरा सबसे बड़ा उत्पादक बनना—जहाँ एप्पल आइफ़ोन भी भारत में बनते हैं।"
+      },
+      "explanation": {
+        "en": "Driven by Make in India (2014) and PLI schemes, India shifted from a net importer to the world's second-largest mobile phone producer, assembling global flagships like Apple iPhones.",
+        "hi": "मेक इन इंडिया (2014) और PLI योजनाओं से भारत शुद्ध आयातक से दुनिया का दूसरा सबसे बड़ा मोबाइल उत्पादक बन गया है, जहाँ एप्पल के आइफ़ोन भी असेंबल होते हैं।"
+      },
+      "key_takeaway": {
+        "en": "India = Net Importer → World's 2nd-Largest Mobile Phone Producer.",
+        "hi": "भारत = शुद्ध आयातक → दुनिया का दूसरा सबसे बड़ा मोबाइल उत्पादक।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: Swadeshi 4G Launch | Domain 8] On 27 September 2025, BSNL's fully indigenous Swadeshi 4G network—built by C-DOT, Tejas Networks, and TCS—was launched from which city?",
+        "hi": "[पुस्तिका: स्वदेशी 4G शुभारंभ | डोमेन 8] 27 सितंबर 2025 को C-DOT, तेजस नेटवर्क्स और TCS द्वारा निर्मित BSNL का पूर्ण स्वदेशी 4G नेटवर्क किस शहर से शुरू किया गया?"
+      },
+      "options": {
+        "a": {
+          "en": "Diamond Harbour, West Bengal",
+          "hi": "डायमंड हार्बर, पश्चिम बंगाल"
+        },
+        "b": {
+          "en": "Shimla, Himachal Pradesh",
+          "hi": "शिमला, हिमाचल प्रदेश"
+        },
+        "c": {
+          "en": "Jharsuguda, Odisha",
+          "hi": "झारसुगुड़ा, ओडिशा"
+        },
+        "d": {
+          "en": "Lucknow, Uttar Pradesh",
+          "hi": "लखनऊ, उत्तर प्रदेश"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "It was inaugurated in an eastern Indian state—Odisha—making India one of only a handful of nations with a homegrown 4G stack.",
+        "hi": "इसका शुभारंभ पूर्वी भारत के राज्य ओडिशा से हुआ, जिससे भारत स्वदेशी 4G स्टैक वाले चुनिंदा देशों में शामिल हुआ।"
+      },
+      "explanation": {
+        "en": "On 27 September 2025, India launched BSNL's Swadeshi 4G network from Jharsuguda, Odisha, using C-DOT's core, Tejas Networks' RAN, and TCS as system integrator.",
+        "hi": "27 सितंबर 2025 को ओडिशा के झारसुगुड़ा से BSNL का स्वदेशी 4G नेटवर्क शुरू हुआ, जिसमें C-DOT का कोर, तेजस का RAN और TCS सिस्टम इंटीग्रेटर है।"
+      },
+      "key_takeaway": {
+        "en": "Swadeshi 4G Launch = 27 Sept 2025, Jharsuguda (Odisha).",
+        "hi": "स्वदेशी 4G शुभारंभ = 27 सितंबर 2025, झारसुगुड़ा (ओडिशा)।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: 5Gi Rural Advantage | Domain 8] What special feature of India's indigenous '5Gi' standard (developed by TSDSI and accepted by ITU) makes it especially useful for rural India?",
+        "hi": "[पुस्तिका: 5Gi ग्रामीण लाभ | डोमेन 8] TSDSI द्वारा विकसित भारत के स्वदेशी '5Gi' मानक की कौन-सी विशेषता इसे ग्रामीण भारत के लिए विशेष रूप से उपयोगी बनाती है?"
+      },
+      "options": {
+        "a": {
+          "en": "It blocks voice calls",
+          "hi": "यह वॉयस कॉल को ब्लॉक कर देता है"
+        },
+        "b": {
+          "en": "It requires 100 times more towers per village",
+          "hi": "इसके लिए हर गाँव में 100 गुना अधिक टावर लगते हैं"
+        },
+        "c": {
+          "en": "It only works underwater",
+          "hi": "यह केवल पानी के नीचे काम करता है"
+        },
+        "d": {
+          "en": "Low-Mobility Large Cell (LMLC) support, letting fewer towers cover much wider rural areas",
+          "hi": "लो-मोबिलिटी लार्ज सेल (LMLC) तकनीक, जिससे कम टावरों से बड़े ग्रामीण क्षेत्रों में कवरेज मिलता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of rural economics: villages are spread out, so a single tower needs to reach farther ('Large Cell').",
+        "hi": "ग्रामीण क्षेत्रों में घर दूर-दूर होते हैं, इसलिए एक ही टावर की पहुँच बड़ी ('लार्ज सेल') होनी चाहिए।"
+      },
+      "explanation": {
+        "en": "5Gi introduced Low-Mobility Large Cell (LMLC) capability—accepted into the global 3GPP/ITU 5G standard—allowing a single base station to cover much larger rural distances.",
+        "hi": "5Gi में लो-मोबिलिटी लार्ज सेल (LMLC) क्षमता है, जिससे कम टावरों के साथ दूर-दराज के बड़े ग्रामीण क्षेत्रों में 5G कवरेज पहुँचाया जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "5Gi Advantage = Large Cell Coverage (LMLC) for Rural Areas.",
+        "hi": "5Gi लाभ = ग्रामीण क्षेत्रों के लिए बड़ा टावर कवरेज (LMLC)।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: Trusted Telecom Portal | Domain 8] Which official portal must telecom operators use to get approval before procuring network equipment under the National Security Directive on Telecom Sector (NSDTS)?",
+        "hi": "[पुस्तिका: ट्रस्टेड टेलीकॉम पोर्टल | डोमेन 8] दूरसंचार क्षेत्र पर राष्ट्रीय सुरक्षा निर्देश (NSDTS) के तहत नेटवर्क उपकरण खरीदने से पहले ऑपरेटरों को किस पोर्टल से मंजूरी लेनी होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Trusted Telecom Portal (TTP)",
+          "hi": "ट्रस्टेड टेलीकॉम पोर्टल (TTP)"
+        },
+        "b": {
+          "en": "SWAYAM Portal",
+          "hi": "स्वयं (SWAYAM) पोर्टल"
+        },
+        "c": {
+          "en": "PM-WANI Registry",
+          "hi": "PM-WANI रजिस्ट्री"
+        },
+        "d": {
+          "en": "e-Sanjeevani Portal",
+          "hi": "ई-संजीवनी पोर्टल"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Its name directly reflects 'Trusted Telecom'—managed by the National Cyber Security Coordinator (NCSC).",
+        "hi": "इसके नाम में ही 'ट्रस्टेड टेलीकॉम' है—जिसका प्रबंधन राष्ट्रीय साइबर सुरक्षा समन्वयक (NCSC) द्वारा किया जाता है।"
+      },
+      "explanation": {
+        "en": "Under NSDTS, telecom service providers must seek approval for trusted sources and trusted products via the Trusted Telecom Portal (TTP), overseen by the NCSC.",
+        "hi": "NSDTS के तहत, दूरसंचार कंपनियों को नेटवर्क उपकरण खरीदने से पहले NCSC द्वारा संचालित 'ट्रस्टेड टेलीकॉम पोर्टल' (TTP) से अनुमति लेनी होती है।"
+      },
+      "key_takeaway": {
+        "en": "Trusted Sources Approval Portal = Trusted Telecom Portal (TTP) by NCSC.",
+        "hi": "विश्वसनीय उपकरण मंजूरी पोर्टल = ट्रस्टेड टेलीकॉम पोर्टल (TTP)।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: MTCTE Certification | Domain 8] Why does DoT mandate 'MTCTE' testing before telecom equipment like routers and ONTs can be sold or connected in India?",
+        "hi": "[पुस्तिका: MTCTE प्रमाणन | डोमेन 8] भारत में राउटर और ONT जैसे दूरसंचार उपकरणों की बिक्री या उपयोग से पहले DoT द्वारा 'MTCTE' परीक्षण अनिवार्य क्यों किया गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "To replace SIM cards with landline wires",
+          "hi": "सिम कार्ड को लैंडलाइन तारों से बदलने के लिए"
+        },
+        "b": {
+          "en": "To paint all routers the same colour",
+          "hi": "सभी राउटर को एक ही रंग में रंगने के लिए"
+        },
+        "c": {
+          "en": "To slow down internet speeds",
+          "hi": "इंटरनेट की गति धीमी करने के लिए"
+        },
+        "d": {
+          "en": "To ensure safety, electromagnetic compatibility, technical performance, and security compliance",
+          "hi": "सुरक्षा, विद्युत-चुंबकीय अनुकूलता, तकनीकी प्रदर्शन और सुरक्षा मानकों का पालन सुनिश्चित करने के लिए"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "MTCTE stands for 'Mandatory Testing and Certification of Telecom Equipment'—checking that gear won't harm networks or users.",
+        "hi": "MTCTE का अर्थ 'दूरसंचार उपकरणों का अनिवार्य परीक्षण और प्रमाणन' है—ताकि उपकरण नेटवर्क व उपयोगकर्ता के लिए सुरक्षित रहें।"
+      },
+      "explanation": {
+        "en": "MTCTE ensures every telecom device connected to Indian networks meets strict safety, EMF/EMI, technical, and security requirements set by TEC.",
+        "hi": "MTCTE सुनिश्चित करता है कि भारतीय नेटवर्क से जुड़ने वाला हर दूरसंचार उपकरण TEC द्वारा तय सुरक्षा, तकनीकी और गुणवत्ता मानकों पर खरा उतरे।"
+      },
+      "key_takeaway": {
+        "en": "MTCTE = Mandatory Safety, Quality & Security Testing before Telecom Gear Sale.",
+        "hi": "MTCTE = बिक्री से पहले दूरसंचार उपकरणों का अनिवार्य सुरक्षा व गुणवत्ता परीक्षण।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: Design-Led PLI | Domain 8] How does the 'Design-Led PLI' scheme go beyond basic factory assembly in India?",
+        "hi": "[पुस्तिका: डिज़ाइन-लेड PLI | डोमेन 8] 'डिज़ाइन-लेड PLI' योजना भारत में केवल सामान्य फैक्ट्री असेंबली से आगे कैसे बढ़ती है?"
+      },
+      "options": {
+        "a": {
+          "en": "It only funds imported finished routers",
+          "hi": "यह केवल आयातित तैयार राउटर को फंड करती है"
+        },
+        "b": {
+          "en": "It gives extra incentives for indigenous R&D and creating Indian Intellectual Property (IP)",
+          "hi": "यह स्वदेशी अनुसंधान एवं विकास (R&D) और भारतीय बौद्धिक संपदा (IP) बनाने पर अतिरिक्त प्रोत्साहन देती है"
+        },
+        "c": {
+          "en": "It bans Indian start-ups from telecom",
+          "hi": "यह भारतीय स्टार्ट-अप्स को दूरसंचार से प्रतिबंधित करती है"
+        },
+        "d": {
+          "en": "It funds only 2G feature phones",
+          "hi": "यह केवल 2G फीचर फोन को फंड करती है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Focus on the word 'Design-Led'—owning the blueprints and patents, not just screwing parts together.",
+        "hi": "'डिज़ाइन-लेड' शब्द पर ध्यान दें—केवल पुर्जे जोड़ने के बजाय खुद तकनीक का डिज़ाइन और पेटेंट बनाना।"
+      },
+      "explanation": {
+        "en": "Design-Led PLI offers additional financial incentives to companies that design telecom products and create Intellectual Property (IP) inside India.",
+        "hi": "डिज़ाइन-लेड PLI भारत में दूरसंचार उत्पादों के स्वदेशी डिज़ाइन, R&D और बौद्धिक संपदा (IP) निर्माण को अतिरिक्त प्रोत्साहन देती है।"
+      },
+      "key_takeaway": {
+        "en": "Design-Led PLI = Extra Incentives for Indian R&D & IP Creation.",
+        "hi": "डिज़ाइन-लेड PLI = स्वदेशी R&D और IP निर्माण पर अतिरिक्त प्रोत्साहन।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: ONT Home Device | Domain 8] In a fibre-to-the-home (FTTH) broadband setup, what does the small box called an 'ONT' (Optical Network Terminal) do?",
+        "hi": "[पुस्तिका: ONT डिवाइस | डोमेन 8] फाइबर-टू-द-होम (FTTH) ब्रॉडबैंड कनेक्शन में 'ONT' (ऑप्टिकल नेटवर्क टर्मिनल) नामक छोटा बॉक्स क्या काम करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "It measures EMF radiation from towers",
+          "hi": "यह टावरों से EMF विकिरण मापता है"
+        },
+        "b": {
+          "en": "It launches satellites into LEO orbit",
+          "hi": "यह LEO कक्षा में उपग्रह प्रक्षेपित करता है"
+        },
+        "c": {
+          "en": "It converts incoming optical light signals from the fibre cable into electrical Ethernet/Wi-Fi signals for your home devices",
+          "hi": "यह फाइबर केबल से आने वाले प्रकाशीय (लाइट) सिग्नल को आपके घर के उपकरणों के लिए इलेक्ट्रिकल ईथरनेट/वाई-फ़ाई सिग्नल में बदलता है"
+        },
+        "d": {
+          "en": "It blocks spam calls on 140 series",
+          "hi": "यह 140 सीरीज़ की स्पैम कॉल ब्लॉक करता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Laptops and phones cannot read laser light pulses directly—the ONT is the translator at your home wall.",
+        "hi": "लैपटॉप और फ़ोन सीधे फाइबर की रोशनी को नहीं पढ़ सकते—ONT घर में रोशनी को वाई-फ़ाई/ईथरनेट में बदलता है।"
+      },
+      "explanation": {
+        "en": "An Optical Network Terminal (ONT) sits at the customer's home or office and converts optical light pulses from BharatNet/FTTH fibre into electrical Wi-Fi and Ethernet data.",
+        "hi": "ONT (ऑप्टिकल नेटवर्क टर्मिनल) ग्राहक के घर पर फाइबर केबल से आने वाली प्रकाश तरंगों को कंप्यूटर व फ़ोन के लिए वाई-फ़ाई/ईथरनेट सिग्नल में बदलता है।"
+      },
+      "key_takeaway": {
+        "en": "ONT = Converts Fibre Light Pulses into Home Wi-Fi / Ethernet.",
+        "hi": "ONT = फाइबर के प्रकाश सिग्नल को घर के वाई-फ़ाई/ईथरनेट में बदलता है।"
+      }
+    }
+  ]
+}

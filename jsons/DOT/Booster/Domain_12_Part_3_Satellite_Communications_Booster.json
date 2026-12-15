@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 12,
+    "domain_number": 12,
+    "part": 3,
+    "chapter_title": "Satellite Communications and Connectivity",
+    "domain_title": "Satellite Communications and Connectivity",
+    "chapter_title_hindi": "उपग्रह संचार और कनेक्टिविटी",
+    "domain_title_hindi": "उपग्रह संचार और कनेक्टिविटी",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 12 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 12] Which of these is India's own regional satellite navigation system?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 12] इनमें से कौन-सा भारत की अपनी क्षेत्रीय उपग्रह नेविगेशन प्रणाली है?"
+      },
+      "options": {
+        "a": {
+          "en": "GPS",
+          "hi": "GPS"
+        },
+        "b": {
+          "en": "NavIC",
+          "hi": "नाविक (NavIC)"
+        },
+        "c": {
+          "en": "GLONASS",
+          "hi": "ग्लोनास (GLONASS)"
+        },
+        "d": {
+          "en": "Galileo",
+          "hi": "गैलीलियो (Galileo)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "GPS is American, GLONASS is Russian, Galileo is European—India's ISRO-built system means 'sailor/navigator' in Hindi.",
+        "hi": "GPS अमेरिका का, GLONASS रूस का और Galileo यूरोप का है—ISRO द्वारा निर्मित भारतीय प्रणाली का नाम हिंदी में 'नाविक' है।"
+      },
+      "explanation": {
+        "en": "NavIC (Navigation with Indian Constellation) is India's autonomous regional satellite navigation system developed and operated by ISRO, covering India and ~1,500 km beyond.",
+        "hi": "नाविक (NavIC) इसरो (ISRO) द्वारा विकसित भारत की अपनी क्षेत्रीय उपग्रह नेविगेशन प्रणाली है, जो भारत और सीमा से 1,500 किमी आगे तक सेवा देती है।"
+      },
+      "key_takeaway": {
+        "en": "India's Regional Satellite Navigation System = NavIC (by ISRO).",
+        "hi": "भारत की अपनी उपग्रह नेविगेशन प्रणाली = नाविक (NavIC)।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Booklet: Satellite History | Domain 12] Which two milestones mark the world's first artificial satellite (1957) and India's first satellite (1975), respectively?",
+        "hi": "[पुस्तिका: उपग्रह इतिहास | डोमेन 12] क्रमशः दुनिया के पहले कृत्रिम उपग्रह (1957) और भारत के पहले उपग्रह (1975) के नाम क्या हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Apollo 11 and Chandrayaan 3",
+          "hi": "अपोलो 11 और चंद्रयान 3"
+        },
+        "b": {
+          "en": "Sputnik 1 and Aryabhata",
+          "hi": "स्पुतनिक 1 (Sputnik 1) और आर्यभट (Aryabhata)"
+        },
+        "c": {
+          "en": "Galileo and NavIC",
+          "hi": "गैलीलियो और नाविक"
+        },
+        "d": {
+          "en": "GSAT-1 and Starlink",
+          "hi": "GSAT-1 और स्टारलिंक"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "The USSR launched the first artificial satellite in 1957; India named its 1975 first satellite after the ancient Indian mathematician-astronomer.",
+        "hi": "1957 में सोवियत संघ ने पहला उपग्रह छोड़ा और 1975 में भारत ने अपने पहले उपग्रह का नाम महान भारतीय गणितज्ञ के नाम पर रखा।"
+      },
+      "explanation": {
+        "en": "Sputnik 1 (1957) was the world's first artificial satellite, and Aryabhata (1975) was India's first satellite, paving the way for ISRO's INSAT and GSAT series.",
+        "hi": "स्पुतनिक 1 (1957) दुनिया का पहला कृत्रिम उपग्रह था, और आर्यभट (1975) भारत का पहला उपग्रह था।"
+      },
+      "key_takeaway": {
+        "en": "First World Satellite (1957) = Sputnik 1 | First Indian Satellite (1975) = Aryabhata.",
+        "hi": "विश्व का पहला उपग्रह (1957) = स्पुतनिक 1 | भारत का पहला उपग्रह (1975) = आर्यभट।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Booklet: INSAT / GSAT Series | Domain 12] What are India's civilian geostationary satellite series—INSAT and GSAT—primarily used for?",
+        "hi": "[पुस्तिका: INSAT / GSAT श्रृंखला | डोमेन 12] भारत की नागरिक भू-स्थिर उपग्रह श्रृंखला—INSAT और GSAT—का मुख्य रूप से किस लिए उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Manufacturing SIM cards in orbit",
+          "hi": "कक्षा में सिम कार्ड बनाने के लिए"
+        },
+        "b": {
+          "en": "Laying underground optical fibre cables",
+          "hi": "जमीन के नीचे ऑप्टिकल फाइबर केबल बिछाने के लिए"
+        },
+        "c": {
+          "en": "Communication, television broadcasting, weather observation, and remote-area connectivity",
+          "hi": "संचार, टेलीविज़न प्रसारण, मौसम अवलोकन और दूरदराज़ के क्षेत्रों की कनेक्टिविटी"
+        },
+        "d": {
+          "en": "Blocking 140-series spam calls",
+          "hi": "140-सीरीज़ की स्पैम कॉल ब्लॉक करने के लिए"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of DTH TV on rooftops, cyclone weather maps on the news, and connecting far-off islands and hills.",
+        "hi": "छतों पर लगे DTH टीवी, समाचारों में मौसम के नक्शे और दूरदराज़ के इलाकों की कनेक्टिविटी के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "ISRO's INSAT and GSAT geostationary satellites deliver telecommunications, DTH television, meteorological weather observation, disaster warnings, and remote connectivity.",
+        "hi": "ISRO के INSAT और GSAT भू-स्थिर उपग्रह संचार, टीवी प्रसारण, मौसम पूर्वानुमान और दूरदराज़ के क्षेत्रों को जोड़ने का काम करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "INSAT / GSAT = Communication + TV + Weather + Remote Connectivity.",
+        "hi": "INSAT / GSAT = संचार + टीवी + मौसम अवलोकन + दूरदराज़ कनेक्टिविटी।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Booklet: GEO vs LEO Latency | Domain 12] Why do Low Earth Orbit (LEO) satellites (500–2,000 km) deliver much lower internet latency (~20–40 ms) than Geostationary (GEO) satellites (~36,000 km)?",
+        "hi": "[पुस्तिका: GEO बनाम LEO लेटेंसी | डोमेन 12] भू-स्थिर (GEO, ~36,000 किमी) उपग्रहों की तुलना में निम्न भू-कक्षा (LEO, 500–2,000 किमी) उपग्रह इतनी कम लेटेंसी (~20–40 ms) क्यों देते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Because LEO satellites never move",
+          "hi": "क्योंकि LEO उपग्रह कभी हिलते नहीं हैं"
+        },
+        "b": {
+          "en": "Because GEO satellites travel slower than sound",
+          "hi": "क्योंकि GEO उपग्रह ध्वनि से धीमे चलते हैं"
+        },
+        "c": {
+          "en": "Because LEO satellites use copper wires to the ground",
+          "hi": "क्योंकि LEO उपग्रह जमीन तक तांबे के तार लगाते हैं"
+        },
+        "d": {
+          "en": "Because LEO satellites orbit much closer to Earth, drastically reducing the round-trip travel distance for radio signals",
+          "hi": "क्योंकि LEO उपग्रह पृथ्वी के बहुत करीब होते हैं, जिससे रेडियो सिग्नल के आने-जाने की दूरी बहुत कम हो जाती है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Even at the speed of light, travelling 36,000 km up and 36,000 km back down takes ~500 ms, whereas 500 km is 70 times closer.",
+        "hi": "प्रकाश की गति से भी 36,000 किमी ऊपर जाकर वापस आने में ~500 ms लगते हैं, जबकि LEO 70 गुना करीब होता है।"
+      },
+      "explanation": {
+        "en": "GEO satellites sit ~36,000 km away, creating ~500 ms round-trip delay; LEO satellites orbit at 500–2,000 km, cutting latency to ~20–40 ms for smooth video calls and broadband.",
+        "hi": "GEO उपग्रह ~36,000 किमी दूर होने से ~500 ms का विलंब देते हैं, जबकि LEO उपग्रह 500–2,000 किमी पर होने से लेटेंसी ~20–40 ms तक घट जाती है।"
+      },
+      "key_takeaway": {
+        "en": "LEO (500–2,000 km) = ~20–40 ms Latency | GEO (~36,000 km) = ~500 ms Latency.",
+        "hi": "LEO (500–2,000 किमी) = कम लेटेंसी (~20–40 ms) | GEO (~36,000 किमी) = अधिक लेटेंसी (~500 ms)।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: IN-SPACe Role | Domain 12] Which single-window autonomous agency under the Department of Space promotes and authorises private sector space activities in India, including satellite communication?",
+        "hi": "[पुस्तिका: IN-SPACe | डोमेन 12] अंतरिक्ष विभाग के अधीन कौन-सी एकल-खिड़की स्वायत्त एजेंसी भारत में उपग्रह संचार सहित निजी क्षेत्र की अंतरिक्ष गतिविधियों को बढ़ावा और अनुमति देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "IN-SPACe",
+          "hi": "इन-स्पेस (IN-SPACe)"
+        },
+        "b": {
+          "en": "TRAI",
+          "hi": "TRAI"
+        },
+        "c": {
+          "en": "C-DOT",
+          "hi": "C-DOT"
+        },
+        "d": {
+          "en": "NPCI",
+          "hi": "NPCI"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look at the word 'SPACe' right inside the acronym—formed to open India's space sector to private companies.",
+        "hi": "इसके नाम में ही 'SPACe' शब्द है—जिसे निजी कंपनियों को अंतरिक्ष क्षेत्र में अनुमति देने के लिए बनाया गया है।"
+      },
+      "explanation": {
+        "en": "IN-SPACe (Indian National Space Promotion and Authorisation Centre) is the single-window agency under the Department of Space authorising private Indian space and satcom activities.",
+        "hi": "IN-SPACe अंतरिक्ष विभाग के अंतर्गत एकल-खिड़की स्वायत्त एजेंसी है जो भारत में निजी अंतरिक्ष और सैटकॉम गतिविधियों को बढ़ावा व मंजूरी देती है।"
+      },
+      "key_takeaway": {
+        "en": "Private Space & Satcom Authoriser = IN-SPACe.",
+        "hi": "निजी अंतरिक्ष व सैटकॉम मंजूरी एजेंसी = IN-SPACe।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: NTN Future | Domain 12] In 5G-Advanced and 6G, what will 'Non-Terrestrial Networks' (NTN) combine with ground cell towers for seamless global coverage?",
+        "hi": "[पुस्तिका: NTN भविष्य | डोमेन 12] 5G-एडवांस्ड और 6G में निर्बाध वैश्विक कवरेज के लिए 'नॉन-टेरेस्ट्रियल नेटवर्क' (NTN) जमीनी मोबाइल टावरों के साथ किसे जोड़ेंगे?"
+      },
+      "options": {
+        "a": {
+          "en": "Only PCO booths",
+          "hi": "केवल PCO बूथ"
+        },
+        "b": {
+          "en": "Only underground copper telegraph cables",
+          "hi": "केवल भूमिगत तांबे की टेलीग्राफ केबल"
+        },
+        "c": {
+          "en": "Satellites, High-Altitude Platform Stations (HAPS), and drones",
+          "hi": "उपग्रह (Satellites), हाई-एल्टीट्यूड प्लेटफॉर्म स्टेशन (HAPS) और ड्रोन"
+        },
+        "d": {
+          "en": "Only landline fax machines",
+          "hi": "केवल लैंडलाइन फैक्स मशीनें"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "'Non-Terrestrial' literally means 'above the Earth's surface'—combining sky platforms at multiple heights with ground towers.",
+        "hi": "'नॉन-टेरेस्ट्रियल' का अर्थ है पृथ्वी की सतह से ऊपर—यानी अंतरिक्ष और आकाश के विभिन्न स्तरों से कनेक्टिविटी।"
+      },
+      "explanation": {
+        "en": "NTN integrates satellites, stratospheric HAPS aircraft (~20 km altitude), and drones with terrestrial 5G/6G towers so phones stay connected over oceans, deserts, and mountains.",
+        "hi": "NTN जमीनी टावरों के साथ उपग्रहों, HAPS विमानों और ड्रोन को जोड़कर समुद्र, रेगिस्तान और पहाड़ों में भी निरंतर नेटवर्क कवरेज देगा।"
+      },
+      "key_takeaway": {
+        "en": "NTN = Ground Towers + Satellites + HAPS + Drones.",
+        "hi": "NTN = जमीनी टावर + उपग्रह + HAPS + ड्रोन।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: Rain Fade | Domain 12] Why can heavy monsoon thunderstorms temporarily weaken high-frequency Ku-band or Ka-band satellite TV and broadband signals?",
+        "hi": "[पुस्तिका: रेन फ़ेड | डोमेन 12] भारी मानसूनी बारिश उच्च-आवृत्ति वाले Ku-बैंड या Ka-बैंड सैटेलाइट टीवी व ब्रॉडबैंड सिग्नल को अस्थायी रूप से कमज़ोर क्यों कर सकती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because raindrops absorb and scatter high-frequency microwave signals ('Rain Fade')",
+          "hi": "क्योंकि बारिश की बूँदें उच्च-आवृत्ति वाले माइक्रोवेव सिग्नल को सोख लेती और बिखेर देती हैं ('रेन फ़ेड')"
+        },
+        "b": {
+          "en": "Because rain pushes satellites out of orbit",
+          "hi": "क्योंकि बारिश उपग्रहों को कक्षा से बाहर धकेल देती है"
+        },
+        "c": {
+          "en": "Because rain turns optical fibre into copper",
+          "hi": "क्योंकि बारिश फाइबर को तांबे में बदल देती है"
+        },
+        "d": {
+          "en": "Because clouds turn off ISRO's NavIC",
+          "hi": "क्योंकि बादल ISRO के नाविक को बंद कर देते हैं"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of why your DTH satellite TV sometimes says 'No Signal' during a heavy downpour.",
+        "hi": "सोचें कि तेज मूसलाधार बारिश में छत की DTH टीवी पर कभी-कभी 'नो सिग्नल' क्यों आ जाता है।"
+      },
+      "explanation": {
+        "en": "Higher satellite frequencies (Ku and Ka bands) have wavelengths close to raindrop sizes, causing rain to absorb and scatter the signal—a phenomenon called Rain Fade.",
+        "hi": "उच्च आवृत्ति वाले Ku और Ka बैंड के सैटेलाइट सिग्नल बारिश की बूँदों से अवशोषित व बिखर जाते हैं, जिसे 'रेन फ़ेड' (Rain Fade) कहते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Rain Fade = Heavy Rain Absorbs High-Frequency Ku/Ka Satellite Signals.",
+        "hi": "रेन फ़ेड = तेज बारिश में Ku/Ka सैटेलाइट सिग्नल कमज़ोर होना।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: Fixed Dish Geometry | Domain 12] Why do rooftop DTH television dishes stay bolted in one fixed direction without needing motors to track the satellite?",
+        "hi": "[पुस्तिका: स्थिर DTH डिश | डोमेन 12] छत पर लगी DTH टीवी डिश बिना किसी मोटर के एक ही दिशा में स्थिर क्यों लगी रहती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because DTH dishes connect to submarine cables",
+          "hi": "क्योंकि DTH डिश समुद्री केबल से जुड़ी होती हैं"
+        },
+        "b": {
+          "en": "Because GEO satellites orbit at ~36,000 km matching Earth's 24-hour rotation, appearing stationary in the sky",
+          "hi": "क्योंकि GEO उपग्रह ~36,000 किमी पर पृथ्वी की 24-घंटे की घूर्णन गति के बराबर घूमते हैं और आकाश में स्थिर दिखते हैं"
+        },
+        "c": {
+          "en": "Because GEO satellites orbit at 500 km every 90 minutes",
+          "hi": "क्योंकि GEO उपग्रह 500 किमी पर हर 90 मिनट में चक्कर लगाते हैं"
+        },
+        "d": {
+          "en": "Because DTH uses 2.4 GHz Wi-Fi",
+          "hi": "क्योंकि DTH 2.4 GHz वाई-फ़ाई का उपयोग करता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "The prefix 'Geo-stationary' literally means 'stationary relative to the Earth'.",
+        "hi": "'भू-स्थिर' (Geostationary) शब्द का अर्थ ही है पृथ्वी के सापेक्ष आकाश में एक ही स्थान पर स्थिर दिखना।"
+      },
+      "explanation": {
+        "en": "Geostationary (GEO) satellites orbit above the equator at ~36,000 km with a 24-hour period matching Earth's rotation, so ground dishes can stay permanently pointed at one spot.",
+        "hi": "भू-स्थिर (GEO) उपग्रह पृथ्वी की घूर्णन गति से मेल खाते हुए एक ही बिंदु पर स्थिर प्रतीत होते हैं, इसलिए छत की DTH डिश को घुमाने की जरूरत नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "Fixed Rooftop Dish = Tracks Geostationary (GEO) Satellites Matching Earth's Spin.",
+        "hi": "स्थिर छत डिश = पृथ्वी की गति के साथ घूमते GEO उपग्रह के कारण।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: VSAT & Disaster Links | Domain 12] Why are VSAT terminals and satellite phones indispensable for remote bank ATMs and disaster rescue teams?",
+        "hi": "[पुस्तिका: VSAT और आपदा संपर्क | डोमेन 12] दूरदराज़ के बैंक ATM और आपदा बचाव दलों के लिए VSAT टर्मिनल और सैटेलाइट फ़ोन क्यों अनिवार्य हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "They work only inside metro shopping malls",
+          "hi": "ये केवल मेट्रो शॉपिंग मॉल के अंदर काम करते हैं"
+        },
+        "b": {
+          "en": "They require underground copper lines",
+          "hi": "इनके लिए जमीन के नीचे तांबे के तार जरूरी होते हैं"
+        },
+        "c": {
+          "en": "They communicate directly with satellites in space, continuing to work even where no towers exist or ground fibre is destroyed",
+          "hi": "ये सीधे अंतरिक्ष के उपग्रहों से जुड़ते हैं, इसलिए बिना टावर वाले इलाकों या आपदा में जमीनी फाइबर टूटने पर भी काम करते हैं"
+        },
+        "d": {
+          "en": "They replace UPI with paper cheques",
+          "hi": "ये UPI को कागजी चेक से बदल देते हैं"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Cyclones and earthquakes can knock down cell towers and snap fibre—space links bypass damaged ground infrastructure completely.",
+        "hi": "चक्रवात या भूकंप में जमीनी टावर व फाइबर टूट सकते हैं—सैटेलाइट लिंक सीधे अंतरिक्ष से जुड़कर काम करते रहते हैं।"
+      },
+      "explanation": {
+        "en": "VSAT (Very Small Aperture Terminal) dishes and satellite phones bypass terrestrial towers and cables, keeping remote ATMs online and rescue teams connected during disasters.",
+        "hi": "VSAT टर्मिनल और सैटेलाइट फ़ोन जमीनी टावरों या केबल पर निर्भर नहीं होते, इसलिए वे दूरदराज़ के ATM और आपदा राहत दलों को जोड़े रखते हैं।"
+      },
+      "key_takeaway": {
+        "en": "VSAT & Satellite Phones = Survive Ground Tower/Fibre Failure in Remote & Disaster Areas.",
+        "hi": "VSAT व सैटेलाइट फ़ोन = दुर्गम क्षेत्रों व आपदा में भी निरंतर संपर्क।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: GMPCS Licence | Domain 12] Which specific licence does DoT issue to companies providing satellite-based mobile and broadband services in India?",
+        "hi": "[पुस्तिका: GMPCS लाइसेंस | डोमेन 12] भारत में उपग्रह-आधारित मोबाइल और ब्रॉडबैंड सेवाएँ देने वाली कंपनियों को DoT कौन-सा विशेष लाइसेंस जारी करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "STD/PCO Booth Permit",
+          "hi": "STD/PCO बूथ परमिट"
+        },
+        "b": {
+          "en": "PM-WANI PDO Licence",
+          "hi": "PM-WANI PDO लाइसेंस"
+        },
+        "c": {
+          "en": "MTCTE Router Sticker",
+          "hi": "MTCTE राउटर स्टिकर"
+        },
+        "d": {
+          "en": "GMPCS (Global Mobile Personal Communication by Satellite)",
+          "hi": "GMPCS (ग्लोबल मोबाइल पर्सनल कम्युनिकेशन बाय सैटेलाइट)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the five-letter telecom licence ending with 'by Satellite' (S).",
+        "hi": "पाँच अक्षरों वाले उस लाइसेंस को पहचानें जिसके अंत में 'बाय सैटेलाइट' (S) आता है।"
+      },
+      "explanation": {
+        "en": "DoT issues the GMPCS (Global Mobile Personal Communication by Satellite) licence for satellite-based mobile and broadband services, with spectrum assigned administratively under the 2023 Act.",
+        "hi": "भारत में उपग्रह-आधारित मोबाइल और ब्रॉडबैंड सेवाओं के लिए दूरसंचार विभाग (DoT) GMPCS लाइसेंस जारी करता है।"
+      },
+      "key_takeaway": {
+        "en": "Satellite Mobile & Broadband Licence by DoT = GMPCS.",
+        "hi": "उपग्रह मोबाइल व ब्रॉडबैंड हेतु DoT लाइसेंस = GMPCS।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 5,
+    "domain_number": 5,
+    "part": 3,
+    "chapter_title": "Secure Usage of Mobile Devices and Mobile Applications",
+    "domain_title": "Secure Usage of Mobile Devices and Mobile Applications",
+    "chapter_title_hindi": "मोबाइल उपकरणों और मोबाइल ऐप्स का सुरक्षित उपयोग",
+    "domain_title_hindi": "मोबाइल उपकरणों और मोबाइल ऐप्स का सुरक्षित उपयोग",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 5 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 5] How does DoT's Sanchar Saathi portal/app help citizens?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 5] DoT का संचार साथी पोर्टल/ऐप नागरिकों की किस प्रकार मदद करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "In applying for a passport",
+          "hi": "पासपोर्ट के लिए आवेदन करने में"
+        },
+        "b": {
+          "en": "In paying electricity bills",
+          "hi": "बिजली के बिल भरने में"
+        },
+        "c": {
+          "en": "In protecting themselves from telecom fraud and tracking or blocking a lost phone",
+          "hi": "दूरसंचार धोखाधड़ी से स्वयं को बचाने और खोए हुए फ़ोन को ट्रैक या ब्लॉक करने में"
+        },
+        "d": {
+          "en": "In booking rail tickets",
+          "hi": "रेल टिकट बुक करने में"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the suite of services inside Sanchar Saathi: Chakshu (fraud reporting), CEIR (lost phone blocking), TAFCOP (SIM check), and KYM.",
+        "hi": "संचार साथी के अंदर मौजूद सेवाओं को याद करें: चक्षु (धोखाधड़ी शिकायत), CEIR (खोया फोन ब्लॉक), TAFCOP और KYM।"
+      },
+      "explanation": {
+        "en": "Sanchar Saathi is DoT's citizen-centric portal/app that empowers users to check SIMs in their name, report suspected fraud (Chakshu), and block/trace lost or stolen phones (CEIR).",
+        "hi": "संचार साथी DoT का नागरिक-केंद्रित पोर्टल/ऐप है जो नागरिकों को दूरसंचार धोखाधड़ी से बचने, अपने नाम पर जारी सिम जांचने और खोए/चोरी हुए फ़ोन को ब्लॉक या ट्रैक करने में मदद करता है।"
+      },
+      "key_takeaway": {
+        "en": "Sanchar Saathi = Telecom Fraud Protection + Block/Track Lost Phones.",
+        "hi": "संचार साथी = दूरसंचार धोखाधड़ी से बचाव + खोए फ़ोन की ट्रैकिंग/ब्लॉकिंग।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 5] Which official portal launched by the Department of Telecommunications (DoT) enables citizens to block and trace their lost or stolen mobile phones?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 5] दूरसंचार विभाग (DoT) द्वारा शुरू किया गया कौन-सा आधिकारिक पोर्टल नागरिकों को अपने खोए या चोरी हुए मोबाइल फ़ोन को ब्लॉक करने और ट्रेस करने की सुविधा देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Digital India Portal",
+          "hi": "डिजिटल इंडिया पोर्टल"
+        },
+        "b": {
+          "en": "Aadhaar Tele-Check",
+          "hi": "आधार टेली-चेक"
+        },
+        "c": {
+          "en": "CyberSafe Bharat",
+          "hi": "साइबरसेफ़ भारत"
+        },
+        "d": {
+          "en": "Sanchar Saathi Portal",
+          "hi": "संचार साथी पोर्टल"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Its name literally translates to 'Communication Companion' and hosts the CEIR service.",
+        "hi": "इसका नाम ही 'संचार का साथी' है और इसी पर CEIR सेवा उपलब्ध है।"
+      },
+      "explanation": {
+        "en": "The Sanchar Saathi portal (sancharsaathi.gov.in) is DoT's official platform hosting CEIR, where citizens can block and trace lost or stolen mobile handsets.",
+        "hi": "संचार साथी पोर्टल (sancharsaathi.gov.in) दूरसंचार विभाग का आधिकारिक पोर्टल है जो नागरिकों को खोए या चोरी हुए मोबाइल फ़ोन ब्लॉक व ट्रेस करने की सुविधा देता है।"
+      },
+      "key_takeaway": {
+        "en": "Official DoT Portal to Block/Trace Lost Phones = Sanchar Saathi.",
+        "hi": "खोए फ़ोन ब्लॉक/ट्रेस करने का आधिकारिक DoT पोर्टल = संचार साथी।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 5] What is the main purpose of the Central Equipment Identity Register (CEIR) service on the Sanchar Saathi portal?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 5] संचार साथी पोर्टल पर केंद्रीय उपकरण पहचान रजिस्टर (CEIR) सेवा का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Registering new mobile subscribers",
+          "hi": "नए मोबाइल ग्राहकों का पंजीकरण करना"
+        },
+        "b": {
+          "en": "Blocking lost or stolen mobile handsets and helping trace them",
+          "hi": "खोए या चोरी हुए मोबाइल हैंडसेट को ब्लॉक करना और उनका पता लगाने में मदद करना"
+        },
+        "c": {
+          "en": "Measuring mobile network speed",
+          "hi": "मोबाइल नेटवर्क की गति मापना"
+        },
+        "d": {
+          "en": "Checking EMF radiation from mobile towers",
+          "hi": "मोबाइल टावरों से EMF विकिरण की जाँच करना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "'Equipment Identity' refers to the 15-digit IMEI number of a handset—blacklisting it across all Indian telecom networks.",
+        "hi": "'उपकरण पहचान' का संबंध मोबाइल के 15-अंकीय IMEI नंबर से है—जिसे सभी नेटवर्क पर ब्लॉक किया जाता है।"
+      },
+      "explanation": {
+        "en": "CEIR maintains a central IMEI database across all telecom operators to block lost or stolen handsets so they cannot be used even with a new SIM, and helps police trace them.",
+        "hi": "CEIR सभी टेलीकॉम नेटवर्क पर खोए या चोरी हुए मोबाइल हैंडसेट के IMEI को ब्लॉक करता है ताकि नया सिम डालने पर भी वे न चलें, और उन्हें खोजने में मदद करता है।"
+      },
+      "key_takeaway": {
+        "en": "CEIR = Blocks & Helps Trace Lost/Stolen Phones via IMEI.",
+        "hi": "CEIR = IMEI के जरिए खोए/चोरी हुए फ़ोन ब्लॉक और ट्रेस करता है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 5] A customer visits a telecom retailer to get a new SIM card. The retailer asks the customer to send an old passport-size photo on WhatsApp and claims live identity verification is not required. What should the customer do?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 5] एक ग्राहक नया सिम कार्ड लेने के लिए किसी दूरसंचार रिटेलर के पास जाता है। रिटेलर ग्राहक से वॉट्सऐप पर अपनी पुरानी पासपोर्ट-साइज़ फ़ोटो भेजने को कहता है और दावा करता है कि लाइव पहचान सत्यापन ज़रूरी नहीं है। ग्राहक को क्या करना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Insist on completing the prescribed identity verification process, including live photo capture and biometric authentication where applicable, through an authorised e-KYC or D-KYC process",
+          "hi": "निर्धारित पहचान सत्यापन प्रक्रिया पूरी करने पर ज़ोर देना, जिसमें जहाँ लागू हो वहाँ लाइव फ़ोटो लेना और बायोमेट्रिक प्रमाणीकरण शामिल है, और यह अधिकृत e-KYC या D-KYC प्रक्रिया के ज़रिए हो"
+        },
+        "b": {
+          "en": "Share the OTP with the retailer, as OTP verification alone is sufficient in all cases",
+          "hi": "रिटेलर के साथ OTP साझा करना, क्योंकि सभी मामलों में केवल OTP सत्यापन पर्याप्त है"
+        },
+        "c": {
+          "en": "Take the SIM without verification, as identity verification can be completed after activation",
+          "hi": "बिना सत्यापन के सिम ले लेना, क्योंकि पहचान सत्यापन सक्रियण के बाद भी पूरा किया जा सकता है"
+        },
+        "d": {
+          "en": "Send the old photo, as that is sufficient for issuing a new SIM",
+          "hi": "पुरानी फ़ोटो भेज देना, क्योंकि नया सिम जारी करने के लिए वही पर्याप्त है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Under DoT rules, Digital KYC requires live facial capture and liveness detection—never old photos sent over chat apps.",
+        "hi": "DoT के नियमों के अनुसार, डिजिटल KYC में लाइव फ़ोटो और बायोमेट्रिक सत्यापन अनिवार्य है—व्हाट्सएप पर पुरानी फ़ोटो कभी मान्य नहीं होती।"
+      },
+      "explanation": {
+        "en": "DoT mandates proper e-KYC or D-KYC with live photo capture and liveness detection before issuing a SIM; accepting old photos on WhatsApp is a major security violation.",
+        "hi": "नया सिम जारी करने से पहले अधिकृत e-KYC या D-KYC प्रक्रिया के तहत लाइव फ़ोटो और बायोमेट्रिक प्रमाणीकरण अनिवार्य है; पुरानी फ़ोटो से सिम लेना नियमों का उल्लंघन है।"
+      },
+      "key_takeaway": {
+        "en": "New SIM KYC = Always Insist on Live Photo & Authorised e-KYC / D-KYC.",
+        "hi": "नया सिम KYC = हमेशा लाइव फ़ोटो और अधिकृत e-KYC / D-KYC पर ज़ोर दें।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: Stay Safe - Permissions | Domain 5] You download a simple calculator app, and it asks for permission to access your Contacts, Microphone, and Location. What is the safest action?",
+        "hi": "[पुस्तिका: सुरक्षित रहें - अनुमतियाँ | डोमेन 5] आप एक साधारण कैलकुलेटर ऐप डाउनलोड करते हैं, और वह आपके कॉन्टैक्ट्स, माइक्रोफ़ोन और लोकेशन की अनुमति मांगता है। सबसे सुरक्षित कदम क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Deny the unnecessary permissions and uninstall the suspicious app",
+          "hi": "अनावश्यक अनुमतियों को अस्वीकार करें और उस संदिग्ध ऐप को अनइंस्टॉल कर दें"
+        },
+        "b": {
+          "en": "Grant all permissions quickly so it opens faster",
+          "hi": "जल्दी से सभी अनुमतियाँ दे दें ताकि ऐप तेज़ी से खुले"
+        },
+        "c": {
+          "en": "Share your banking PIN inside the app",
+          "hi": "ऐप के अंदर अपना बैंकिंग पिन दर्ज करें"
+        },
+        "d": {
+          "en": "Forward the app APK to all classmates",
+          "hi": "ऐप का APK अपने सभी सहपाठियों को भेज दें"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Ask yourself: why would a math calculator ever need to listen to your microphone or read your friends' phone numbers?",
+        "hi": "खुद से पूछें: गणित जोड़ने वाले कैलकुलेटर को आपके माइक्रोफ़ोन या दोस्तों के फोन नंबर की क्या जरूरत है?"
+      },
+      "explanation": {
+        "en": "Apps requesting permissions unrelated to their core function (e.g., a calculator wanting Contacts or Microphone) are major spyware red flags; deny and uninstall them.",
+        "hi": "अपने काम से असंबद्ध अनुमतियाँ (जैसे कैलकुलेटर द्वारा कॉन्टैक्ट्स या माइक मांगना) स्पाइवेयर का संकेत हैं; इन्हें तुरंत अस्वीकार कर ऐप हटा दें।"
+      },
+      "key_takeaway": {
+        "en": "Unrelated App Permissions = Spyware Red Flag → Deny & Uninstall.",
+        "hi": "अनावश्यक ऐप अनुमतियाँ = खतरा → अस्वीकार करें और अनइंस्टॉल करें।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: VoWiFi / Wi-Fi Calling | Domain 5] When you are inside a room with very weak mobile tower signal but good home Wi-Fi, which feature lets you make normal voice calls seamlessly?",
+        "hi": "[पुस्तिका: VoWiFi / वाई-फ़ाई कॉलिंग | डोमेन 5] जब आप किसी ऐसे कमरे में हों जहाँ मोबाइल नेटवर्क सिग्नल बहुत कमजोर हो लेकिन घर का वाई-फ़ाई अच्छा चल रहा हो, तो कौन-सी सुविधा सामान्य वॉयस कॉल करने देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Airplane Mode without Wi-Fi",
+          "hi": "वाई-फ़ाई के बिना एयरप्लेन मोड"
+        },
+        "b": {
+          "en": "VoWiFi (Voice over Wi-Fi / Wi-Fi Calling)",
+          "hi": "VoWiFi (वॉयस ओवर वाई-फ़ाई / वाई-फ़ाई कॉलिंग)"
+        },
+        "c": {
+          "en": "Dial *#07#",
+          "hi": "*#07# डायल करना"
+        },
+        "d": {
+          "en": "Illegal signal booster",
+          "hi": "अवैध सिग्नल बूस्टर"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Instead of buying an illegal signal booster, modern smartphones route standard mobile voice calls over your broadband Wi-Fi.",
+        "hi": "अवैध सिग्नल बूस्टर लगाने के बजाय आधुनिक स्मार्टफोन आपके ब्रॉडबैंड वाई-फ़ाई के जरिए सामान्य मोबाइल कॉल कर सकते हैं।"
+      },
+      "explanation": {
+        "en": "VoWiFi (Wi-Fi Calling) routes your mobile voice calls and SMS securely over an existing Wi-Fi connection when indoor cellular reception is weak.",
+        "hi": "VoWiFi (वाई-फ़ाई कॉलिंग) कमजोर इनडोर मोबाइल सिग्नल होने पर आपके वाई-फ़ाई नेटवर्क के माध्यम से स्पष्ट वॉयस कॉल करने की सुविधा देता है।"
+      },
+      "key_takeaway": {
+        "en": "Weak Indoor Signal + Good Wi-Fi = Use VoWiFi (Wi-Fi Calling).",
+        "hi": "कमजोर इनडोर सिग्नल + अच्छा वाई-फ़ाई = VoWiFi (वाई-फ़ाई कॉलिंग)।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: Device Security Basics | Domain 5] Why should you avoid charging your smartphone directly at unknown public USB charging ports (such as at airports or cafés)?",
+        "hi": "[पुस्तिका: डिवाइस सुरक्षा | डोमेन 5] हवाई अड्डों या कैफ़े जैसे अनजान सार्वजनिक USB चार्जिंग पोर्ट पर सीधे अपना स्मार्टफोन चार्ज करने से क्यों बचना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "It deletes your SIM card's phone number",
+          "hi": "यह आपके सिम कार्ड का नंबर मिटा देता है"
+        },
+        "b": {
+          "en": "It permanently changes your 15-digit IMEI",
+          "hi": "इससे आपका 15-अंकीय IMEI नंबर हमेशा के लिए बदल जाता है"
+        },
+        "c": {
+          "en": "Public USB ports can carry malware or silently steal data ('Juice Jacking')",
+          "hi": "सार्वजनिक USB पोर्ट से मैलवेयर आ सकता है या चुपचाप डेटा चोरी ('जूस जैकिंग') हो सकती है"
+        },
+        "d": {
+          "en": "It converts 5G into 1G",
+          "hi": "यह 5G को 1G में बदल देता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "A USB cable has both power pins and data pins—hackers can tamper with public kiosks to read data while charging.",
+        "hi": "USB केबल में बिजली के साथ डेटा पिन भी होते हैं—हैकर्स चार्जिंग के दौरान डेटा चुरा सकते हैं।"
+      },
+      "explanation": {
+        "en": "Public USB ports can be compromised for 'Juice Jacking'—stealing data or installing malware through the USB data pins. Always use your own AC wall adapter or power bank.",
+        "hi": "सार्वजनिक USB पोर्ट पर 'जूस जैकिंग' का खतरा होता है जहाँ डेटा पिन से डेटा चोरी या मैलवेयर इंस्टॉल हो सकता है। हमेशा अपना चार्जर एडॉप्टर या पावर बैंक इस्तेमाल करें।"
+      },
+      "key_takeaway": {
+        "en": "Public USB Ports = Risk of Juice Jacking → Use Personal Wall Adapter / Power Bank.",
+        "hi": "सार्वजनिक USB पोर्ट = जूस जैकिंग का खतरा → अपना एडॉप्टर या पावर बैंक उपयोग करें।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: Digital Signature vs Certificate | Domain 5] In cybersecurity, what is the difference between a Digital Signature and a Digital Certificate?",
+        "hi": "[पुस्तिका: डिजिटल हस्ताक्षर बनाम प्रमाणपत्र | डोमेन 5] साइबर सुरक्षा में डिजिटल हस्ताक्षर (Digital Signature) और डिजिटल प्रमाणपत्र (Digital Certificate) में क्या अंतर है?"
+      },
+      "options": {
+        "a": {
+          "en": "A Digital Signature authenticates electronic records and proves they are unchanged; a Digital Certificate binds a website's identity to its public key",
+          "hi": "डिजिटल हस्ताक्षर इलेक्ट्रॉनिक रिकॉर्ड को प्रमाणित करता है और साबित करता है कि वे बदले नहीं गए; डिजिटल प्रमाणपत्र वेबसाइट की पहचान को उसकी पब्लिक की से जोड़ता है"
+        },
+        "b": {
+          "en": "Both are handwritten ink signatures scanned as JPEGs",
+          "hi": "दोनों कागज पर किए गए स्याही के हस्ताक्षर की स्कैन कॉपी हैं"
+        },
+        "c": {
+          "en": "Digital Certificates are only for 2G SIM cards",
+          "hi": "डिजिटल प्रमाणपत्र केवल 2G सिम कार्ड के लिए होते हैं"
+        },
+        "d": {
+          "en": "Digital Signatures are used to measure mobile tower radiation",
+          "hi": "डिजिटल हस्ताक्षर का उपयोग टावर रेडिएशन मापने के लिए होता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "One proves a document hasn't been tampered with; the other proves a website (like HTTPS) actually belongs to who it claims.",
+        "hi": "एक यह साबित करता है कि दस्तावेज़ से छेड़छाड़ नहीं हुई; दूसरा यह साबित करता है कि वेबसाइट असली है।"
+      },
+      "explanation": {
+        "en": "From the Cybersecurity Glossary: a Digital Signature authenticates electronic records and proves integrity, while a Digital Certificate binds a website's identity to its public key.",
+        "hi": "साइबर सुरक्षा शब्दावली के अनुसार: डिजिटल हस्ताक्षर इलेक्ट्रॉनिक दस्तावेज़ के अपरिवर्तित होने को प्रमाणित करता है, जबकि डिजिटल प्रमाणपत्र वेबसाइट की पहचान को उसकी पब्लिक की से जोड़ता है।"
+      },
+      "key_takeaway": {
+        "en": "Digital Signature = Proves Record Integrity | Digital Certificate = Binds Website Identity.",
+        "hi": "डिजिटल हस्ताक्षर = रिकॉर्ड की सत्यता | डिजिटल प्रमाणपत्र = वेबसाइट की पहचान।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: KYM Before Buying | Domain 5] Before paying for a second-hand smartphone from a stranger, which SMS command should you send to 14422 to verify it is genuine and not blacklisted?",
+        "hi": "[पुस्तिका: सेकंड-हैंड फ़ोन जाँच | डोमेन 5] किसी अनजान व्यक्ति से पुराना स्मार्टफोन खरीदने से पहले, वह असली और सुरक्षित है यह जांचने के लिए 14422 पर कौन-सा SMS भेजना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "PORT <10-digit number>",
+          "hi": "PORT <10-अंकीय नंबर>"
+        },
+        "b": {
+          "en": "SAR <IMEI>",
+          "hi": "SAR <IMEI>"
+        },
+        "c": {
+          "en": "START 0",
+          "hi": "START 0"
+        },
+        "d": {
+          "en": "KYM <15-digit IMEI>",
+          "hi": "KYM <15-अंकीय IMEI>"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "KYM stands for 'Know Your Mobile', and you pass the phone's 15-digit hardware ID.",
+        "hi": "KYM का अर्थ 'नो योर मोबाइल' (अपने मोबाइल को जानें) है, जिसके साथ 15 अंकों का IMEI भेजा जाता है।"
+      },
+      "explanation": {
+        "en": "By sending 'KYM <15-digit IMEI>' to 14422 (or using the Sanchar Saathi app), buyers can verify manufacturer details and ensure a used phone is not stolen or blacklisted.",
+        "hi": "14422 पर 'KYM <15-अंकीय IMEI>' SMS भेजकर (या संचार साथी ऐप से) आप जाँच सकते हैं कि पुराना फ़ोन असली है और चोरी या ब्लैकलिस्टेड नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "Verify Used Phone = SMS 'KYM <IMEI>' to 14422.",
+        "hi": "पुराने फ़ोन की जाँच = 'KYM <IMEI>' को 14422 पर SMS करें।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: Device Setu | Domain 5] How does DoT's 'Device Setu' (ICDR) portal help protect Indian mobile buyers from fake or duplicate IMEI phones?",
+        "hi": "[पुस्तिका: डिवाइस सेतु | डोमेन 5] DoT का 'डिवाइस सेतु' (Device Setu / ICDR) पोर्टल भारतीय मोबाइल खरीदारों को नकली या डुप्लीकेट IMEI वाले फ़ोन से कैसे बचाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "It deletes all photos on stolen phones remotely",
+          "hi": "यह चोरी हुए फोन की सभी फोटो दूर से डिलीट करता है"
+        },
+        "b": {
+          "en": "It sells second-hand SIM cards",
+          "hi": "यह पुराने सिम कार्ड बेचता है"
+        },
+        "c": {
+          "en": "It increases mobile battery charging speed",
+          "hi": "यह मोबाइल बैटरी चार्जिंग की गति बढ़ाता है"
+        },
+        "d": {
+          "en": "It lets manufacturers and importers register devices and obtain free IMEI certificates before sale",
+          "hi": "यह निर्माताओं और आयातकों को बिक्री से पहले उपकरण पंजीकृत करने और निःशुल्क IMEI प्रमाणपत्र प्राप्त करने की सुविधा देता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of it as an official entry gate where genuine phone makers register valid IMEIs free of charge.",
+        "hi": "इसे एक आधिकारिक प्रवेश द्वार समझें जहाँ असली फोन निर्माता और आयातक बिक्री से पहले मुफ्त IMEI पंजीकरण कराते हैं।"
+      },
+      "explanation": {
+        "en": "Device Setu (ICDR) allows mobile manufacturers and importers to register devices and get IMEI certificates free of charge, keeping fake and duplicate IMEIs out of the market.",
+        "hi": "डिवाइस सेतु (ICDR) निर्माताओं और आयातकों को उपकरण पंजीकृत करने व निःशुल्क IMEI प्रमाणपत्र प्राप्त करने देता है, जिससे नकली व डुप्लीकेट IMEI बाजार से बाहर रहते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Device Setu = Free IMEI Registration Portal Blocking Fake/Duplicate IMEIs.",
+        "hi": "डिवाइस सेतु = नकली व डुप्लीकेट IMEI रोकने वाला निःशुल्क पंजीकरण पोर्टल।"
+      }
+    }
+  ]
+}

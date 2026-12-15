@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 3,
+    "domain_number": 3,
+    "part": 3,
+    "chapter_title": "Digital India and Telecom Infrastructure",
+    "domain_title": "Digital India and Telecom Infrastructure",
+    "chapter_title_hindi": "डिजिटल इंडिया और दूरसंचार अवसंरचना",
+    "domain_title_hindi": "डिजिटल इंडिया और दूरसंचार अवसंरचना",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 3 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 3] Suppose a village gets high-speed broadband connectivity, but most residents do not know how to use digital services. What should the government's next step be?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 3] मान लीजिए किसी गाँव को हाई-स्पीड ब्रॉडबैंड कनेक्टिविटी मिल जाती है, लेकिन अधिकांश निवासियों को डिजिटल सेवाओं का उपयोग करना नहीं आता। सरकार को अगला कदम क्या उठाना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Provide digital literacy, awareness, and training in local languages",
+          "hi": "स्थानीय भाषाओं में डिजिटल साक्षरता, जागरूकता और प्रशिक्षण उपलब्ध कराना"
+        },
+        "b": {
+          "en": "Restrict internet access",
+          "hi": "इंटरनेट पहुँच पर रोक लगाना"
+        },
+        "c": {
+          "en": "Shut down government online services",
+          "hi": "सरकारी ऑनलाइन सेवाएँ बंद कर देना"
+        },
+        "d": {
+          "en": "Replace all mobile phones with computers",
+          "hi": "सभी मोबाइल फ़ोन की जगह कंप्यूटर देना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "When the physical pipe is already built, the missing bridge is human skill and confidence—especially in the language villagers actually speak.",
+        "hi": "जब इंटरनेट केबल पहले ही बिछ चुकी हो, तो असली कमी लोगों के कौशल और समझ की होती है—विशेषकर उनकी अपनी भाषा में।"
+      },
+      "explanation": {
+        "en": "From the booklet's 'Real-Life Thinking' box: once broadband reaches a village, the next step is not more cables but digital literacy, awareness, and training in local languages.",
+        "hi": "पुस्तिका के 'रियल-लाइफ थिंकिंग' बॉक्स के अनुसार: गाँव में ब्रॉडबैंड पहुँचने के बाद अगला कदम और केबल बिछाना नहीं, बल्कि स्थानीय भाषाओं में डिजिटल साक्षरता, जागरूकता और प्रशिक्षण देना है।"
+      },
+      "key_takeaway": {
+        "en": "After Broadband Connectivity = Digital Literacy & Training in Local Languages.",
+        "hi": "ब्रॉडबैंड के बाद अगला कदम = स्थानीय भाषाओं में डिजिटल साक्षरता व प्रशिक्षण।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 3] Why is backhaul connectivity (such as optical fibre) necessary for mobile towers?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 3] मोबाइल टावरों के लिए बैकहॉल कनेक्टिविटी (जैसे ऑप्टिकल फ़ाइबर) आवश्यक क्यों है?"
+      },
+      "options": {
+        "a": {
+          "en": "It keeps the tower batteries cool",
+          "hi": "यह टावर की बैटरियों को ठंडा रखती है"
+        },
+        "b": {
+          "en": "It increases the height of the tower",
+          "hi": "यह टावर की ऊँचाई बढ़ाती है"
+        },
+        "c": {
+          "en": "It converts 5G signals into 2G signals",
+          "hi": "यह 5G सिग्नलों को 2G सिग्नलों में बदल देती है"
+        },
+        "d": {
+          "en": "It connects the mobile tower to the core telecom network and the internet",
+          "hi": "यह मोबाइल टावर को कोर दूरसंचार नेटवर्क और इंटरनेट से जोड़ती है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "A tower only talks wirelessly to your phone; it still needs a high-capacity highway behind it to reach the rest of the world.",
+        "hi": "टावर आपके फ़ोन से तो वायरलेस जुड़ता है, लेकिन दुनिया के बाकी हिस्सों से जुड़ने के लिए उसे पीछे एक तेज़ हाईवे की जरूरत होती है।"
+      },
+      "explanation": {
+        "en": "Backhaul is the high-capacity link (usually optical fibre or microwave) that carries aggregated traffic from cell towers back to the core network and the internet.",
+        "hi": "बैकहॉल वह उच्च क्षमता वाला लिंक (आमतौर पर ऑप्टिकल फाइबर या माइक्रोवेव) है जो मोबाइल टावरों को कोर दूरसंचार नेटवर्क और इंटरनेट से जोड़ता है।"
+      },
+      "key_takeaway": {
+        "en": "Backhaul = Links Mobile Tower to Core Network & Internet.",
+        "hi": "बैकहॉल = मोबाइल टावर को कोर नेटवर्क और इंटरनेट से जोड़ता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 3] What is a router used for?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 3] राउटर का उपयोग किसलिए किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "To charge phones",
+          "hi": "फ़ोन चार्ज करने के लिए"
+        },
+        "b": {
+          "en": "To share an internet connection among multiple devices",
+          "hi": "कई उपकरणों के बीच इंटरनेट कनेक्शन साझा करने के लिए"
+        },
+        "c": {
+          "en": "To store files",
+          "hi": "फ़ाइलें संग्रहीत करने के लिए"
+        },
+        "d": {
+          "en": "To print documents",
+          "hi": "दस्तावेज़ छापने के लिए"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of the small box at home or school that takes one broadband line and lets laptops, TVs, and phones all go online.",
+        "hi": "घर या स्कूल में रखे उस छोटे बॉक्स के बारे में सोचें जो एक ब्रॉडबैंड लाइन से लैपटॉप, टीवी और फ़ोन सभी को इंटरनेट देता है।"
+      },
+      "explanation": {
+        "en": "A router directs data packets between networks and allows multiple home or office devices to share a single internet connection via Wi-Fi or Ethernet.",
+        "hi": "राउटर डेटा पैकेट को सही दिशा में भेजता है और वाई-फाई या केबल के जरिए कई उपकरणों के बीच एक इंटरनेट कनेक्शन साझा करता है।"
+      },
+      "key_takeaway": {
+        "en": "Router = Directs packets & shares internet across multiple devices.",
+        "hi": "राउटर = कई उपकरणों के बीच इंटरनेट कनेक्शन साझा करता है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Booklet: Digital India Vision | Domain 3] What are the three key vision areas of the Digital India programme launched in 2015?",
+        "hi": "[पुस्तिका: डिजिटल इंडिया विज़न | डोमेन 3] 2015 में शुरू किए गए डिजिटल इंडिया कार्यक्रम के तीन मुख्य विज़न क्षेत्र क्या हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Replacing all schools with video games",
+          "hi": "सभी स्कूलों को वीडियो गेम से बदलना"
+        },
+        "b": {
+          "en": "Only building smartphone factories in metro cities",
+          "hi": "केवल महानगरों में स्मार्टफोन कारखाने बनाना"
+        },
+        "c": {
+          "en": "Digital infrastructure as utility, governance & services on demand, and digital empowerment of citizens",
+          "hi": "यूटिलिटी के रूप में डिजिटल अवसंरचना, मांग पर शासन व सेवाएँ, और नागरिकों का डिजिटल सशक्तिकरण"
+        },
+        "d": {
+          "en": "Exporting copper telegraph wires",
+          "hi": "तांबे के टेलीग्राफ तारों का निर्यात करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the three pillars: (1) pipes/infrastructure, (2) online government services, and (3) empowering citizens to use them.",
+        "hi": "तीन स्तंभों को याद करें: (1) डिजिटल ढाँचा, (2) मांग पर सरकारी सेवाएँ, और (3) नागरिकों का डिजिटल सशक्तिकरण।"
+      },
+      "explanation": {
+        "en": "Digital India (2015) rests on three vision areas: digital infrastructure as a core utility, governance and services on demand, and digital empowerment of citizens.",
+        "hi": "डिजिटल इंडिया (2015) के तीन विज़न क्षेत्र हैं: हर नागरिक के लिए डिजिटल अवसंरचना, मांग पर शासन और सेवाएँ, और नागरिकों का डिजिटल सशक्तिकरण।"
+      },
+      "key_takeaway": {
+        "en": "Digital India 3 Vision Areas = Infrastructure + Services on Demand + Citizen Empowerment.",
+        "hi": "डिजिटल इंडिया के 3 विज़न = अवसंरचना + मांग पर सेवाएँ + नागरिक सशक्तिकरण।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: E-Governance | Domain 3] How do Common Services Centres (CSCs) depend on telecom infrastructure in rural India?",
+        "hi": "[पुस्तिका: ई-गवर्नेंस | डोमेन 3] ग्रामीण भारत में कॉमन सर्विस सेंटर (CSC) दूरसंचार अवसंरचना पर कैसे निर्भर करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "They manufacture SIM card plastic",
+          "hi": "वे सिम कार्ड का प्लास्टिक बनाते हैं"
+        },
+        "b": {
+          "en": "They only repair broken television screens",
+          "hi": "वे केवल टूटी हुई टीवी स्क्रीन की मरम्मत करते हैं"
+        },
+        "c": {
+          "en": "They use internet connectivity to deliver government-to-citizen (G2C) services in villages",
+          "hi": "वे गाँवों में सरकारी-से-नागरिक (G2C) सेवाएँ पहुँचाने के लिए इंटरनेट कनेक्टिविटी का उपयोग करते हैं"
+        },
+        "d": {
+          "en": "They auction 5G spectrum bands",
+          "hi": "वे 5G स्पेक्ट्रम बैंड की नीलामी करते हैं"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Villagers visit these local kiosks to apply for certificates, banking, and welfare schemes online.",
+        "hi": "ग्रामीण लोग प्रमाणपत्र, बैंकिंग और सरकारी योजनाओं का ऑनलाइन लाभ लेने के लिए इन स्थानीय केंद्रों पर जाते हैं।"
+      },
+      "explanation": {
+        "en": "Common Services Centres (CSCs) are village-level centres that rely on reliable telecom internet connectivity to deliver government-to-citizen (G2C) services.",
+        "hi": "कॉमन सर्विस सेंटर (CSC) ग्राम-स्तरीय केंद्र हैं जो ग्रामीण क्षेत्रों में सरकारी-से-नागरिक (G2C) सेवाएँ देने के लिए इंटरनेट कनेक्टिविटी का उपयोग करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "CSC = Village kiosks using telecom internet for G2C services.",
+        "hi": "CSC = इंटरनेट के माध्यम से गाँवों में G2C सेवाएँ देने वाले केंद्र।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: Bit, Byte & Speed | Domain 3] If a student's home broadband plan has a speed of 80 Mbps, what is the maximum theoretical download speed in Megabytes per second (MB/s)?",
+        "hi": "[पुस्तिका: बिट, बाइट और स्पीड | डोमेन 3] यदि किसी छात्र के घर के ब्रॉडबैंड प्लान की गति 80 Mbps है, तो मेगाबाइट प्रति सेकंड (MB/s) में अधिकतम सैद्धांतिक डाउनलोड गति क्या होगी?"
+      },
+      "options": {
+        "a": {
+          "en": "640 MB/s",
+          "hi": "640 MB/s"
+        },
+        "b": {
+          "en": "10 MB/s",
+          "hi": "10 MB/s"
+        },
+        "c": {
+          "en": "80 MB/s",
+          "hi": "80 MB/s"
+        },
+        "d": {
+          "en": "8 MB/s",
+          "hi": "8 MB/s"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember: 1 Byte equals 8 bits, so divide Megabits per second (Mbps) by 8.",
+        "hi": "याद रखें: 1 बाइट में 8 बिट होते हैं, इसलिए Mbps को 8 से भाग दें।"
+      },
+      "explanation": {
+        "en": "Since 1 Byte = 8 bits, an 80 Mbps (megabits per second) connection translates to 80 ÷ 8 = 10 MB/s (megabytes per second).",
+        "hi": "चूँकि 1 बाइट = 8 बिट होते हैं, इसलिए 80 Mbps की गति 80 ÷ 8 = 10 MB/s के बराबर होती है।"
+      },
+      "key_takeaway": {
+        "en": "Mbps ÷ 8 = MB/s (80 Mbps = 10 MB/s).",
+        "hi": "Mbps ÷ 8 = MB/s (80 Mbps = 10 MB/s)।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: Optical Fibre Structure | Domain 3] In an optical fibre cable, how do the inner 'core' and outer 'cladding' keep light trapped inside?",
+        "hi": "[पुस्तिका: ऑप्टिकल फाइबर संरचना | डोमेन 3] ऑप्टिकल फाइबर केबल में अंदरूनी 'कोर' (Core) और बाहरी 'क्लैडिंग' (Cladding) प्रकाश को अंदर कैसे रोककर रखते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "The core is wrapped in a copper magnet",
+          "hi": "कोर को तांबे के चुंबक से लपेटा जाता है"
+        },
+        "b": {
+          "en": "Electricity pushes the light waves forward",
+          "hi": "बिजली प्रकाश तरंगों को आगे धकेलती है"
+        },
+        "c": {
+          "en": "Cladding absorbs all light and turns it into heat",
+          "hi": "क्लैडिंग सारा प्रकाश सोखकर गर्मी में बदल देता है"
+        },
+        "d": {
+          "en": "Light reflects back inside the core at the core-cladding boundary via Total Internal Reflection",
+          "hi": "पूर्ण आंतरिक परावर्तन (TIR) द्वारा प्रकाश कोर-क्लैडिंग सीमा से अंदर ही परावर्तित होता रहता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The core has a higher refractive index than the cladding, causing light to bounce repeatedly like in a hall of mirrors.",
+        "hi": "कोर का अपवर्तनांक क्लैडिंग से अधिक होता है, जिससे प्रकाश अंदर ही बार-बार टकराकर आगे बढ़ता है।"
+      },
+      "explanation": {
+        "en": "An optical fibre's glass core is surrounded by cladding with a lower refractive index, trapping light pulses via Total Internal Reflection even around bends.",
+        "hi": "ऑप्टिकल फाइबर के कांच के कोर के चारों ओर कम अपवर्तनांक वाली क्लैडिंग होती है, जो पूर्ण आंतरिक परावर्तन द्वारा प्रकाश को अंदर रखती है।"
+      },
+      "key_takeaway": {
+        "en": "Core + Cladding = Traps light via Total Internal Reflection.",
+        "hi": "कोर + क्लैडिंग = पूर्ण आंतरिक परावर्तन से प्रकाश का संचरण।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: IXP Advantage | Domain 3] How does an Internet Exchange Point (IXP) improve internet speed and reduce cost for Indian users?",
+        "hi": "[पुस्तिका: IXP का लाभ | डोमेन 3] इंटरनेट एक्सचेंज पॉइंट (IXP) भारतीय उपयोगकर्ताओं के लिए इंटरनेट की गति कैसे बढ़ाता है और लागत कैसे कम करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "By routing local Indian traffic through Europe first",
+          "hi": "स्थानीय भारतीय ट्रैफिक को पहले यूरोप से गुजारकर"
+        },
+        "b": {
+          "en": "By turning off DNS servers at night",
+          "hi": "रात में DNS सर्वर बंद करके"
+        },
+        "c": {
+          "en": "By letting Indian ISPs exchange domestic traffic directly within India instead of using international links",
+          "hi": "भारतीय ISP को अंतरराष्ट्रीय लिंक के बजाय भारत के भीतर ही सीधे डेटा आदान-प्रदान करने देकर"
+        },
+        "d": {
+          "en": "By replacing Wi-Fi with 1G voice calls",
+          "hi": "वाई-फाई को 1G वॉयस कॉल से बदलकर"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of two neighbours talking directly over the fence instead of sending letters via another country.",
+        "hi": "सोचें कि दो पड़ोसी दूसरे देश के जरिए चिट्ठी भेजने के बजाय सीधे आपस में बात कर रहे हैं।"
+      },
+      "explanation": {
+        "en": "IXPs allow local Internet Service Providers (ISPs) to exchange domestic traffic directly inside India, lowering latency and saving international bandwidth costs.",
+        "hi": "IXP स्थानीय इंटरनेट सेवा प्रदाताओं (ISP) को देश के भीतर ही सीधे ट्रैफिक साझा करने देते हैं, जिससे लेटेंसी और अंतरराष्ट्रीय लागत घटती है।"
+      },
+      "key_takeaway": {
+        "en": "IXP = Keeps domestic internet traffic local, fast & low-cost.",
+        "hi": "IXP = घरेलू इंटरनेट ट्रैफिक को देश के भीतर तेज़ व सस्ता रखता है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: URL vs DNS | Domain 3] What is the exact difference between a URL (like https://dot.gov.in) and DNS?",
+        "hi": "[पुस्तिका: URL बनाम DNS | डोमेन 3] URL (जैसे https://dot.gov.in) और DNS के बीच सटीक अंतर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "URL is the web address of a resource; DNS is the directory system that translates the domain name into a numerical IP address",
+          "hi": "URL किसी वेब संसाधन का पता है; DNS वह प्रणाली है जो डोमेन नाम को संख्यात्मक IP पते में बदलती है"
+        },
+        "b": {
+          "en": "Both are hardware cables laid under the sea",
+          "hi": "दोनों समुद्र के नीचे बिछाई जाने वाली केबल हैं"
+        },
+        "c": {
+          "en": "DNS is a browser, while URL is a SIM card",
+          "hi": "DNS एक ब्राउज़र है, जबकि URL एक सिम कार्ड है"
+        },
+        "d": {
+          "en": "URL only works in IPv4, while DNS only works in 5G",
+          "hi": "URL केवल IPv4 में और DNS केवल 5G में काम करता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "One is the address you type into your browser; the other acts like the internet's phonebook looking up the IP number.",
+        "hi": "एक वह पता है जिसे आप ब्राउज़र में टाइप करते हैं; दूसरा इंटरनेट की फोनबुक की तरह उसका IP नंबर ढूँढता है।"
+      },
+      "explanation": {
+        "en": "A URL (Uniform Resource Locator) is the complete web address of a page, whereas DNS (Domain Name System) translates human-readable domain names into IP addresses.",
+        "hi": "URL किसी वेब पेज का पूरा पता होता है, जबकि DNS डोमेन नाम को कंप्यूटर द्वारा समझे जाने वाले IP पते में बदलता है।"
+      },
+      "key_takeaway": {
+        "en": "URL = Web Address | DNS = Phonebook converting Domain to IP.",
+        "hi": "URL = वेब पता | DNS = डोमेन नाम को IP पते में बदलने वाली प्रणाली।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: Submarine Cable Safety | Domain 3] Why are submarine optical fibre cables armoured with multiple protective layers near coastal landing stations?",
+        "hi": "[पुस्तिका: समुद्री केबल सुरक्षा | डोमेन 3] तटीय लैंडिंग स्टेशनों के पास समुद्री ऑप्टिकल फाइबर केबलों पर कई सुरक्षात्मक परतें (Armouring) क्यों चढ़ाई जाती हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "To protect the delicate glass fibres from ship anchors, fishing gear, and water pressure",
+          "hi": "नाजुक कांच के फाइबर को जहाज के लंगर, मछली पकड़ने के जाल और पानी के दबाव से बचाने के लिए"
+        },
+        "b": {
+          "en": "To make them float on top of ocean waves",
+          "hi": "ताकि वे समुद्र की लहरों के ऊपर तैर सकें"
+        },
+        "c": {
+          "en": "To transmit electricity to submarines",
+          "hi": "पनडुब्बियों को बिजली भेजने के लिए"
+        },
+        "d": {
+          "en": "To block satellite signals from passing",
+          "hi": "उपग्रह संकेतों को गुजरने से रोकने के लिए"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Shallow coastal waters have heavy ship traffic and anchors that could easily snap an unprotected hair-thin glass strand.",
+        "hi": "तट के पास उथले पानी में जहाजों के लंगर और मछली पकड़ने के जाल से पतले कांच के रेशों के कटने का खतरा रहता है।"
+      },
+      "explanation": {
+        "en": "Submarine cables carrying 95%+ of India's international traffic are heavily armoured—especially near shallow coasts—against ship anchors, fishing trawlers, and sea-bed hazards.",
+        "hi": "भारत के 95% से अधिक अंतरराष्ट्रीय डेटा को ले जाने वाली समुद्री केबलों को जहाज के लंगर, जाल और समुद्री दबाव से बचाने के लिए मजबूत सुरक्षात्मक परतों से ढका जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Submarine Cable Armour = Protects glass fibres from ship anchors & sea hazards.",
+        "hi": "समुद्री केबल कवच = जहाज के लंगर व समुद्री खतरों से सुरक्षा।"
+      }
+    }
+  ]
+}

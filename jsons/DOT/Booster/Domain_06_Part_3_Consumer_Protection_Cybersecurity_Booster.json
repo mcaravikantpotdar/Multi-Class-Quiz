@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 6,
+    "domain_number": 6,
+    "part": 3,
+    "chapter_title": "Consumer Protection and Cybersecurity",
+    "domain_title": "Consumer Protection and Cybersecurity",
+    "chapter_title_hindi": "उपभोक्ता संरक्षण और साइबर सुरक्षा",
+    "domain_title_hindi": "उपभोक्ता संरक्षण और साइबर सुरक्षा",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 6 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 6] A mobile number belongs to a person who has passed away. Their family wants to keep that number. What should they do?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 6] एक मोबाइल नंबर ऐसे व्यक्ति का है जिसकी मृत्यु हो चुकी है। उसका परिवार वह नंबर रखना चाहता है। उन्हें क्या करना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "The number must be permanently closed forever and can never be transferred",
+          "hi": "नंबर को हमेशा के लिए स्थायी रूप से बंद कर देना चाहिए और उसे कभी हस्तांतरित नहीं किया जा सकता"
+        },
+        "b": {
+          "en": "Buy a new SIM and ask the company to give the same number",
+          "hi": "नया सिम खरीदकर कंपनी से वही नंबर देने के लिए कहना"
+        },
+        "c": {
+          "en": "Apply to the mobile company for a change of user, providing the death certificate, proof of relationship, and the new user's ID proof",
+          "hi": "मोबाइल कंपनी को उपयोगकर्ता बदलने के लिए आवेदन देना, और मृत्यु प्रमाणपत्र, संबंध का प्रमाण तथा नए उपयोगकर्ता का पहचान पत्र देना"
+        },
+        "d": {
+          "en": "Quietly keep using it, because no one will find out",
+          "hi": "चुपचाप उसका उपयोग करते रहना, क्योंकि किसी को पता नहीं चलेगा"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Telecom rules allow legal transfer of ownership to a family member, provided proper documents (death certificate + relationship proof + KYC) are submitted.",
+        "hi": "टेलीकॉम नियम परिवार के सदस्य को कानूनी रूप से नंबर ट्रांसफर करने की अनुमति देते हैं, बशर्ते सही दस्तावेज़ (मृत्यु प्रमाणपत्र + संबंध प्रमाण + KYC) दिए जाएँ।"
+      },
+      "explanation": {
+        "en": "When a subscriber passes away, a family member can legally retain the number by applying for a change of ownership with the death certificate, proof of relationship, and the new user's KYC.",
+        "hi": "किसी ग्राहक की मृत्यु होने पर परिवार का सदस्य मृत्यु प्रमाणपत्र, संबंध के प्रमाण और नए उपयोगकर्ता के KYC के साथ स्वामित्व परिवर्तन का आवेदन करके वह नंबर रख सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Deceased Subscriber's Number = Transfer Ownership via Death Certificate + Relationship Proof + New KYC.",
+        "hi": "मृतक का नंबर = मृत्यु प्रमाणपत्र + संबंध प्रमाण + नए KYC से स्वामित्व परिवर्तन।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 6] Cyberbullying means:",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 6] साइबरबुलिंग का अर्थ है:"
+      },
+      "options": {
+        "a": {
+          "en": "Playing online games",
+          "hi": "ऑनलाइन गेम खेलना"
+        },
+        "b": {
+          "en": "Sending greeting messages",
+          "hi": "शुभकामना संदेश भेजना"
+        },
+        "c": {
+          "en": "Learning online",
+          "hi": "ऑनलाइन सीखना"
+        },
+        "d": {
+          "en": "Harassing, teasing, or threatening someone online",
+          "hi": "ऑनलाइन किसी को परेशान करना, चिढ़ाना या धमकाना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "'Bullying' in the physical world means intimidating or teasing someone—'cyber' simply moves that harmful behaviour onto phones and the internet.",
+        "hi": "'बुलिंग' का अर्थ किसी को डराना या चिढ़ाना है—'साइबर' का मतलब यही व्यवहार इंटरनेट या फोन पर करना है।"
+      },
+      "explanation": {
+        "en": "Cyberbullying is using digital platforms (social media, messaging apps, or games) to harass, tease, threaten, or humiliate someone.",
+        "hi": "साइबरबुलिंग का अर्थ डिजिटल प्लेटफॉर्म (सोशल मीडिया, मैसेजिंग ऐप आदि) का उपयोग करके ऑनलाइन किसी को परेशान करना, चिढ़ाना या धमकाना है।"
+      },
+      "key_takeaway": {
+        "en": "Cyberbullying = Harassing, teasing, or threatening someone online.",
+        "hi": "साइबरबुलिंग = ऑनलाइन किसी को परेशान करना, चिढ़ाना या धमकाना।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 6] What is the main purpose of a firewall in a computer network?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 6] कंप्यूटर नेटवर्क में फ़ायरवॉल का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Increasing optical power in fibre cables",
+          "hi": "फ़ाइबर केबलों में प्रकाशीय शक्ति (ऑप्टिकल पावर) बढ़ाना"
+        },
+        "b": {
+          "en": "Monitoring and controlling network traffic according to security rules",
+          "hi": "सुरक्षा नियमों के अनुसार नेटवर्क ट्रैफ़िक की निगरानी और नियंत्रण करना"
+        },
+        "c": {
+          "en": "Providing mobile number portability",
+          "hi": "मोबाइल नंबर पोर्टेबिलिटी उपलब्ध कराना"
+        },
+        "d": {
+          "en": "Converting radio waves into sound",
+          "hi": "रेडियो तरंगों को ध्वनि में बदलना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of a security guard at a building gate checking who is allowed to enter or exit based on a rulebook.",
+        "hi": "इसे किसी इमारत के गेट पर खड़े सुरक्षा गार्ड की तरह समझें जो नियमों के अनुसार आने-जाने वालों की जाँच करता है।"
+      },
+      "explanation": {
+        "en": "A firewall acts as a network security barrier that monitors incoming and outgoing network traffic and blocks or allows it based on defined security rules.",
+        "hi": "फ़ायरवॉल एक नेटवर्क सुरक्षा प्रणाली है जो तय सुरक्षा नियमों के अनुसार आने-जाने वाले नेटवर्क ट्रैफ़िक की निगरानी और नियंत्रण करती है।"
+      },
+      "key_takeaway": {
+        "en": "Firewall = Monitors & Controls Network Traffic by Security Rules.",
+        "hi": "फ़ायरवॉल = सुरक्षा नियमों के अनुसार नेटवर्क ट्रैफ़िक की निगरानी व नियंत्रण।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 6] A caller claims that a parcel in your name contains illegal items and tells you to stay on a video call. According to government advisories, which statement is correct?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 6] कोई कॉल करने वाला कहता है कि आपके नाम के पार्सल में अवैध सामान है और आपसे वीडियो कॉल पर बने रहने को कहता है। सरकारी परामर्शों (एडवाइज़री) के अनुसार कौन-सा कथन सही है?"
+      },
+      "options": {
+        "a": {
+          "en": "CBI can arrest you over WhatsApp",
+          "hi": "CBI WhatsApp पर गिरफ्तार कर सकती है"
+        },
+        "b": {
+          "en": "You must stay online for 24 hours",
+          "hi": "आपको 24 घंटे ऑनलाइन रहना होगा"
+        },
+        "c": {
+          "en": "No agency arrests people over video calls or takes money to settle cases",
+          "hi": "कोई भी एजेंसी वीडियो कॉल पर लोगों को गिरफ़्तार नहीं करती और न ही मामले निपटाने के लिए पैसे लेती है"
+        },
+        "d": {
+          "en": "Paying a fine over a call is legal",
+          "hi": "कॉल पर जुर्माना भरना वैध है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "This is the classic 'Digital Arrest' scam—real police and investigation agencies never conduct arrests or demand bail money on Skype or WhatsApp.",
+        "hi": "यह 'डिजिटल अरेस्ट' घोटाला है—असली पुलिस या जांच एजेंसी कभी वीडियो कॉल पर गिरफ्तार नहीं करती और न ही पैसे मांगती है।"
+      },
+      "explanation": {
+        "en": "Government advisories clearly warn that 'Digital Arrest' is 100% fake: no law enforcement agency arrests anyone over a video call or demands money to settle a case.",
+        "hi": "सरकारी एडवाइज़री स्पष्ट करती है कि 'डिजिटल अरेस्ट' पूरी तरह फर्जी है: कोई भी एजेंसी वीडियो कॉल पर गिरफ़्तारी नहीं करती और न ही मामला निपटाने के पैसे लेती है।"
+      },
+      "key_takeaway": {
+        "en": "No Agency Arrests on Video Calls or Takes Settlement Money ('Digital Arrest' is FAKE).",
+        "hi": "कोई एजेंसी वीडियो कॉल पर गिरफ़्तारी या पैसे की मांग नहीं करती।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 6] Which of the following is the ONLY correct statement about the Financial Fraud Risk Indicator (FRI)?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 6] वित्तीय धोखाधड़ी जोखिम संकेतक (FRI) के बारे में निम्नलिखित में से कौन-सा एकमात्र सही कथन है?"
+      },
+      "options": {
+        "a": {
+          "en": "FRI is used only to trace money after fraud has already occurred",
+          "hi": "FRI का उपयोग केवल धोखाधड़ी हो जाने के बाद पैसे का पता लगाने के लिए होता है"
+        },
+        "b": {
+          "en": "Banks and payment apps can use it to block or delay risky transactions",
+          "hi": "बैंक और भुगतान ऐप इसका उपयोग जोखिम भरे लेन-देन को रोकने या विलंबित करने के लिए कर सकते हैं"
+        },
+        "c": {
+          "en": "It is operated by RBI",
+          "hi": "इसे RBI चलाता है"
+        },
+        "d": {
+          "en": "It is used to block the IMEI of stolen phones so they cannot be used",
+          "hi": "इसका उपयोग चोरी हुए फ़ोन का IMEI ब्लॉक करने के लिए होता है ताकि वे इस्तेमाल न हो सकें"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "FRI was introduced by DoT (not RBI) in May 2025 to classify mobile numbers as Medium, High, or Very High risk BEFORE money is lost.",
+        "hi": "FRI को DoT ने (RBI ने नहीं) मई 2025 में शुरू किया ताकि पैसे कटने से पहले ही बैंक व UPI ऐप संदिग्ध लेन-देन रोक या विलंबित कर सकें।"
+      },
+      "explanation": {
+        "en": "Introduced by DoT in May 2025 under the Digital Intelligence Platform, FRI classifies numbers by fraud risk (Medium/High/Very High) so banks and UPI apps can delay or decline risky transactions.",
+        "hi": "DoT द्वारा मई 2025 में शुरू किया गया FRI मोबाइल नंबरों के जोखिम को श्रेणीबद्ध करता है, जिससे बैंक और भुगतान ऐप जोखिम भरे लेन-देन को रोक या विलंबित कर सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "FRI (by DoT, May 2025) = Helps Banks & Payment Apps Block/Delay Risky Transactions.",
+        "hi": "FRI (DoT की पहल) = बैंक व भुगतान ऐप जोखिम भरे लेन-देन रोक/विलंबित करते हैं।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 6] To switch to another mobile operator while keeping your number, to which short code do you first send the SMS 'PORT <your 10-digit number>' to get a Unique Porting Code?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 6] अपना नंबर रखते हुए किसी दूसरे मोबाइल ऑपरेटर में जाने के लिए, यूनिक पोर्टिंग कोड पाने हेतु आप पहले 'PORT <आपका 10 अंकों का नंबर>' SMS किस शॉर्ट कोड पर भेजते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "1860",
+          "hi": "1860"
+        },
+        "b": {
+          "en": "1930",
+          "hi": "1930"
+        },
+        "c": {
+          "en": "1900",
+          "hi": "1900"
+        },
+        "d": {
+          "en": "1800",
+          "hi": "1800"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Do not confuse it with 1930 (Cyber Fraud) or 1909 (DND); Mobile Number Portability uses 1900.",
+        "hi": "इसे 1930 (साइबर फ्रॉड) या 1909 (DND) से भ्रमित न हों; नंबर पोर्टेबिलिटी के लिए 1900 का उपयोग होता है।"
+      },
+      "explanation": {
+        "en": "For Mobile Number Portability (MNP), sending 'PORT <10-digit number>' via SMS to 1900 generates a Unique Porting Code (UPC) to switch operators.",
+        "hi": "मोबाइल नंबर पोर्टेबिलिटी (MNP) के लिए 1900 पर 'PORT <10 अंकों का नंबर>' SMS भेजने से यूनिक पोर्टिंग कोड (UPC) मिलता है।"
+      },
+      "key_takeaway": {
+        "en": "MNP Porting SMS ('PORT <number>') = Send to 1900.",
+        "hi": "नंबर पोर्टेबिलिटी (MNP) SMS = 1900 पर भेजें।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: Which One When? | Domain 6] Your uncle just lost ₹25,000 to a fake bank-KYC link 10 minutes ago. Where should he report IMMEDIATELY to try freezing the stolen money?",
+        "hi": "[पुस्तिका: कब क्या करें? | डोमेन 6] आपके चाचा के 10 मिनट पहले एक नकली बैंक-KYC लिंक से ₹25,000 कट गए। चोरी हुए पैसे फ्रीज़ कराने के लिए उन्हें तुरंत कहाँ रिपोर्ट करनी चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Call 1930 and file on cybercrime.gov.in",
+          "hi": "1930 पर कॉल करें और cybercrime.gov.in पर शिकायत दर्ज करें"
+        },
+        "b": {
+          "en": "Report only on Chakshu and wait 30 days",
+          "hi": "केवल चक्षु पर रिपोर्ट करें और 30 दिन इंतज़ार करें"
+        },
+        "c": {
+          "en": "Send an SMS to 1900",
+          "hi": "1900 पर SMS भेजें"
+        },
+        "d": {
+          "en": "Check Tarang Sanchar for nearby towers",
+          "hi": "तरंग संचार पर नज़दीकी टावर देखें"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Chakshu is for SUSPECTED fraud BEFORE money is lost; once money IS lost, call the MHA/I4C emergency financial fraud helpline.",
+        "hi": "चक्षु पैसे जाने से पहले संदिग्ध धोखाधड़ी के लिए है; पैसे कट जाने पर तुरंत वित्तीय साइबर अपराध हेल्पलाइन पर कॉल करें।"
+      },
+      "explanation": {
+        "en": "The booklet's 'Chakshu or Cybercrime Portal?' box clarifies: Chakshu is for suspected fraud before loss; if money is already lost, immediately call 1930 and report at cybercrime.gov.in.",
+        "hi": "यदि पैसे कट चुके हैं, तो तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर रिपोर्ट करें ताकि राशि को फ्रीज़ किया जा सके; चक्षु केवल संदिग्ध कॉल/मैसेज की पूर्व-रिपोर्टिंग के लिए है।"
+      },
+      "key_takeaway": {
+        "en": "Money Lost = Call 1930 + cybercrime.gov.in | Suspected Fraud (No Loss) = Chakshu.",
+        "hi": "पैसे कटने पर = 1930 + cybercrime.gov.in | संदिग्ध धोखाधड़ी = चक्षु।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: Call Merging Scam | Domain 6] A stranger calls you pretending to be an event organiser and asks you to 'merge' their call with another incoming call on your phone. Why is this dangerous?",
+        "hi": "[पुस्तिका: कॉल मर्जिंग घोटाला | डोमेन 6] एक अजनबी आपसे अपनी कॉल को आपके फोन पर आ रही एक दूसरी कॉल के साथ 'मर्ज' (Merge) करने को कहता है। यह खतरनाक क्यों है?"
+      },
+      "options": {
+        "a": {
+          "en": "The second incoming call could be an automated bank OTP voice call, allowing the scammer to hear your OTP",
+          "hi": "दूसरी कॉल आपके बैंक की स्वचालित OTP वॉयस कॉल हो सकती है, जिससे ठग आपका OTP सुन सकता है"
+        },
+        "b": {
+          "en": "Merging two calls permanently damages your phone speaker",
+          "hi": "दो कॉल मर्ज करने से फोन का स्पीकर खराब हो जाता है"
+        },
+        "c": {
+          "en": "It doubles your monthly broadband bill",
+          "hi": "इससे आपका मासिक ब्रॉडबैंड बिल दोगुना हो जाता है"
+        },
+        "d": {
+          "en": "It turns your SIM into a 13-digit M2M SIM",
+          "hi": "इससे आपका सिम 13-अंकीय M2M सिम बन जाता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Banks often deliver OTPs via automated phone calls if SMS is not used—a conference call lets the fraudster listen in.",
+        "hi": "बैंक कई बार ऑटोमेटेड वॉयस कॉल से OTP बताते हैं—कॉल मर्ज करने पर ठग वह OTP सुन सकता है।"
+      },
+      "explanation": {
+        "en": "In the 'call merging trick', fraudsters trigger an automated OTP voice call from your bank and ask you to merge calls so they can eavesdrop on the OTP.",
+        "hi": "कॉल मर्जिंग घोटाले में ठग आपके बैंक से OTP वॉयस कॉल मंगवाते हैं और कॉल मर्ज कराकर खुद OTP सुन लेते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Call Merging with Strangers = Never Merge (Exposes Voice OTPs).",
+        "hi": "अजनबी के कहने पर कॉल मर्ज न करें = वॉयस OTP चोरी का खतरा।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: Insider Threat & CNAP | Domain 6] What does 'CNAP' (Calling Name Presentation) display on a mobile user's screen?",
+        "hi": "[पुस्तिका: CNAP | डोमेन 6] मोबाइल उपयोगकर्ता की स्क्रीन पर 'CNAP' (कॉलिंग नेम प्रेजेंटेशन) क्या प्रदर्शित करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "The caller's bank account balance",
+          "hi": "कॉलर का बैंक बैलेंस"
+        },
+        "b": {
+          "en": "The caller's registered name on your screen",
+          "hi": "कॉल करने वाले का पंजीकृत नाम"
+        },
+        "c": {
+          "en": "The EMF radiation of the nearest tower",
+          "hi": "नजदीकी टावर का EMF विकिरण"
+        },
+        "d": {
+          "en": "The Wi-Fi password of the caller",
+          "hi": "कॉलर का वाई-फाई पासवर्ड"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "The first two words of the acronym are literally 'Calling Name'—helping citizens spot unknown impersonators.",
+        "hi": "इसके नाम के पहले दो शब्द ही 'कॉलिंग नेम' हैं—जो अनजान कॉलर की असली पहचान दिखाने में मदद करता है।"
+      },
+      "explanation": {
+        "en": "CNAP (Calling Name Presentation) displays the caller's KYC-registered name on the recipient's screen, helping curb impersonation and spam calls.",
+        "hi": "CNAP (कॉलिंग नेम प्रेजेंटेशन) कॉल आने पर स्क्रीन पर कॉलर का पंजीकृत नाम दिखाता है, जिससे फर्जी कॉलों से बचाव होता है।"
+      },
+      "key_takeaway": {
+        "en": "CNAP = Displays Caller's Registered Name on Screen.",
+        "hi": "CNAP = स्क्रीन पर कॉलर का पंजीकृत नाम दिखाता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: Glossary - Insider Threat & Logs | Domain 6] In cybersecurity, what is an 'Insider Threat', and for how many days must service providers keep system logs under CERT-In's 2022 directions?",
+        "hi": "[पुस्तिका: इनसाइडर थ्रेट व लॉग | डोमेन 6] साइबर सुरक्षा में 'इनसाइडर थ्रेट' (Insider Threat) क्या है, और CERT-In के 2022 निर्देशों के तहत सेवा प्रदाताओं को सिस्टम लॉग कितने दिनों तक रखने होते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "A satellite sun outage; logs kept for 3 years",
+          "hi": "सैटेलाइट सन आउटेज; लॉग 3 वर्षों तक"
+        },
+        "b": {
+          "en": "A damaged submarine cable; logs kept for 7 days",
+          "hi": "क्षतिग्रस्त समुद्री केबल; लॉग 7 दिनों तक"
+        },
+        "c": {
+          "en": "A fake 140-series call; logs kept for 30 days",
+          "hi": "फर्जी 140-सीरीज़ कॉल; लॉग 30 दिनों तक"
+        },
+        "d": {
+          "en": "Risk from within an organization (e.g., emailing a file to the wrong person); logs kept for 180 days",
+          "hi": "संस्था के भीतर से जोखिम (जैसे गलत व्यक्ति को फाइल ईमेल करना); लॉग 180 दिनों तक सुरक्षित"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "An 'insider' works inside the organisation, and CERT-In's log retention period is roughly half a year.",
+        "hi": "'इनसाइडर' का अर्थ है संस्था के भीतर का व्यक्ति, और लॉग रखने की अवधि लगभग आधा वर्ष (6 महीने) है।"
+      },
+      "explanation": {
+        "en": "An Insider Threat is a risk originating from within (even accidentally, like emailing a file to the wrong person), and CERT-In's 2022 directions mandate keeping system logs for 180 days.",
+        "hi": "इनसाइडर थ्रेट संस्था के भीतर से आने वाला जोखिम है (जैसे गलती से गलत व्यक्ति को फाइल भेजना), और CERT-In के 2022 निर्देशों के तहत 180 दिनों तक लॉग रखना अनिवार्य है।"
+      },
+      "key_takeaway": {
+        "en": "Insider Threat = Risk from Within | CERT-In Log Retention = 180 Days.",
+        "hi": "इनसाइडर थ्रेट = भीतर से जोखिम | CERT-In लॉग अवधि = 180 दिन।"
+      }
+    }
+  ]
+}

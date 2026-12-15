@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "domain_number": 1,
+    "part": 3,
+    "chapter_title": "History of Telecommunications and Its Evolution",
+    "domain_title": "History of Telecommunications and Its Evolution",
+    "chapter_title_hindi": "दूरसंचार का इतिहास और उसका विकास",
+    "domain_title_hindi": "दूरसंचार का इतिहास और उसका विकास",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 1 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 1] In which year was the first telephone exchange established in India?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 1] भारत में पहला टेलीफ़ोन एक्सचेंज किस वर्ष स्थापित किया गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "1876",
+          "hi": "1876"
+        },
+        "b": {
+          "en": "1947",
+          "hi": "1947"
+        },
+        "c": {
+          "en": "1882",
+          "hi": "1882"
+        },
+        "d": {
+          "en": "1901",
+          "hi": "1901"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "It happened just six years after Alexander Graham Bell's 1876 telephone patent, simultaneously in Calcutta, Bombay, and Madras.",
+        "hi": "यह अलेक्जेंडर ग्राहम बेल के 1876 के टेलीफोन पेटेंट के ठीक छह साल बाद, कलकत्ता, बॉम्बे और मद्रास में एक साथ शुरू हुआ था।"
+      },
+      "explanation": {
+        "en": "India's first commercial telephone exchanges were established in 1882 in Kolkata, Mumbai, and Chennai, shortly after the telephone was invented in 1876.",
+        "hi": "भारत में पहले वाणिज्यिक टेलीफ़ोन एक्सचेंज 1882 में कोलकाता, मुंबई और चेन्नई में स्थापित किए गए थे, जो 1876 में टेलीफ़ोन के आविष्कार के कुछ ही वर्षों बाद की बात है।"
+      },
+      "key_takeaway": {
+        "en": "First Telephone Exchange in India = 1882 (Kolkata, Mumbai, Chennai).",
+        "hi": "भारत में पहला टेलीफ़ोन एक्सचेंज = 1882 (कोलकाता, मुंबई, चेन्नई)।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 1] What does 4G primarily provide compared to older mobile generations?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 1] पुरानी मोबाइल पीढ़ियों की तुलना में 4G मुख्य रूप से क्या प्रदान करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Satellite television",
+          "hi": "सैटेलाइट टेलीविज़न"
+        },
+        "b": {
+          "en": "Larger battery",
+          "hi": "बड़ी बैटरी"
+        },
+        "c": {
+          "en": "Only voice calls",
+          "hi": "केवल वॉयस कॉल"
+        },
+        "d": {
+          "en": "Faster mobile data and better network capabilities",
+          "hi": "तेज़ मोबाइल डेटा और बेहतर नेटवर्क क्षमताएँ"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think about what changed on smartphones when LTE arrived—streaming HD video and VoLTE became smooth.",
+        "hi": "सोचें कि LTE आने पर स्मार्टफोन में क्या बदला—HD वीडियो स्ट्रीमिंग और VoLTE आसान हो गए।"
+      },
+      "explanation": {
+        "en": "4G (Fourth Generation) primarily provides faster mobile data and improved network capabilities using an all-IP LTE architecture, making high-speed mobile broadband popular.",
+        "hi": "4G (चौथी पीढ़ी) मुख्य रूप से तेज़ मोबाइल डेटा और बेहतर नेटवर्क क्षमताएँ प्रदान करता है, जिससे हाई-स्पीड मोबाइल ब्रॉडबैंड लोकप्रिय हुआ।"
+      },
+      "key_takeaway": {
+        "en": "4G = Faster mobile data + better network capabilities (All-IP LTE).",
+        "hi": "4G = तेज़ मोबाइल डेटा + बेहतर नेटवर्क क्षमताएँ (All-IP LTE)।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Booklet: Meaning of Telecom | Domain 1] What is the literal meaning of the word 'telecommunication'?",
+        "hi": "[पुस्तिका: दूरसंचार का अर्थ | डोमेन 1] 'टेलीकम्युनिकेशन' (दूरसंचार) शब्द का शाब्दिक अर्थ क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Communication over a distance",
+          "hi": "दूरी पर संचार (Communication over a distance)"
+        },
+        "b": {
+          "en": "Communication only through wires",
+          "hi": "केवल तारों के माध्यम से संचार"
+        },
+        "c": {
+          "en": "Communication using satellites only",
+          "hi": "केवल उपग्रहों के माध्यम से संचार"
+        },
+        "d": {
+          "en": "High-speed computer storage",
+          "hi": "हाई-स्पीड कंप्यूटर स्टोरेज"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Break the word into 'tele-' (as in telescope or television) and 'communication'.",
+        "hi": "शब्द को 'टेली-' (जैसे टेलीस्कोप या टेलीविज़न) और 'कम्युनिकेशन' में तोड़कर देखें।"
+      },
+      "explanation": {
+        "en": "'Tele' means far or distant, so telecommunication literally means communicating over a distance—whether via telegraph dots, voice calls, or 5G video.",
+        "hi": "'टेली' (दूर) का अर्थ है दूरस्थ, इसलिए दूरसंचार का शाब्दिक अर्थ है दूरी पर संचार करना—चाहे वह टेलीग्राफ हो, वॉयस कॉल हो या 5G वीडियो।"
+      },
+      "key_takeaway": {
+        "en": "Telecommunication = Communicating over a distance.",
+        "hi": "दूरसंचार (Telecommunication) = दूरी पर संचार।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Booklet: 3G IMT-2000 Targets | Domain 1] Under the ITU's IMT-2000 framework for 3G, what target data speeds were set for stationary users versus moving users?",
+        "hi": "[पुस्तिका: 3G IMT-2000 लक्ष्य | डोमेन 1] 3G के लिए ITU के IMT-2000 ढाँचे में स्थिर (stationary) और चलते हुए उपयोगकर्ताओं के लिए क्रमशः क्या डेटा गति लक्ष्य तय किए गए थे?"
+      },
+      "options": {
+        "a": {
+          "en": "100 Mbps stationary and 10 Mbps moving",
+          "hi": "स्थिर के लिए 100 Mbps और चलते हुए 10 Mbps"
+        },
+        "b": {
+          "en": "20 Gbps stationary and 1 Gbps moving",
+          "hi": "स्थिर के लिए 20 Gbps और चलते हुए 1 Gbps"
+        },
+        "c": {
+          "en": "About 2 Mbps stationary and 384 kbps moving",
+          "hi": "स्थिर के लिए लगभग 2 Mbps और चलते हुए 384 kbps"
+        },
+        "d": {
+          "en": "56 kbps stationary and 9.6 kbps moving",
+          "hi": "स्थिर के लिए 56 kbps और चलते हुए 9.6 kbps"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "3G made video calling practical for the first time, stepping up from 2.5G GPRS (~171 kbps) to low megabits when standing still.",
+        "hi": "3G ने पहली बार वीडियो कॉलिंग को व्यावहारिक बनाया और 2.5G GPRS (~171 kbps) से आगे बढ़कर स्थिर रहने पर कुछ मेगाबिट्स की गति दी।"
+      },
+      "explanation": {
+        "en": "The ITU's IMT-2000 framework set 3G targets at roughly 2 Mbps for stationary users and 384 kbps for moving users, with HSPA later boosting speeds further.",
+        "hi": "ITU के IMT-2000 ढाँचे ने 3G के लक्ष्य स्थिर उपयोगकर्ताओं के लिए लगभग 2 Mbps और चलते हुए उपयोगकर्ताओं के लिए 384 kbps तय किए थे।"
+      },
+      "key_takeaway": {
+        "en": "3G IMT-2000 Targets = ~2 Mbps (Stationary) | 384 kbps (Moving).",
+        "hi": "3G IMT-2000 लक्ष्य = ~2 Mbps (स्थिर) | 384 kbps (चलते हुए)।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: Think About It | Domain 1] In the 1980s, making a long-distance trunk call often meant booking through an operator and waiting hours, whereas today a video call connects in seconds. Which combination of shifts made this possible?",
+        "hi": "[पुस्तिका: विचार करें | डोमेन 1] 1980 के दशक में लंबी दूरी की ट्रंक कॉल के लिए ऑपरेटर से बुकिंग कर घंटों इंतज़ार करना पड़ता था, जबकि आज वीडियो कॉल सेकंडों में जुड़ जाती है। किन बदलावों ने यह संभव बनाया?"
+      },
+      "options": {
+        "a": {
+          "en": "Manual switchboards and copper-only telegraph lines",
+          "hi": "मैनुअल स्विचबोर्ड और केवल तांबे की टेलीग्राफ लाइनें"
+        },
+        "b": {
+          "en": "Limiting calls strictly to 1G analog towers",
+          "hi": "कॉल को केवल 1G एनालॉग टावरों तक सीमित करना"
+        },
+        "c": {
+          "en": "Replacing all undersea cables with Morse code relays",
+          "hi": "सभी समुद्री केबलों को मोर्स कोड रिले से बदलना"
+        },
+        "d": {
+          "en": "Automatic digital exchanges, optical fibre backbones, and packet-switched 4G/5G",
+          "hi": "स्वचालित डिजिटल एक्सचेंज, ऑप्टिकल फाइबर बैकबोन और पैकेट-स्विच्ड 4G/5G"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of the three pillars that replaced manual operators: automated switching (C-DOT), high-capacity glass cables, and high-speed wireless data.",
+        "hi": "उन तीन स्तंभों के बारे में सोचें जिन्होंने मैनुअल ऑपरेटरों की जगह ली: स्वचालित स्विचिंग (C-DOT), उच्च क्षमता वाली फाइबर केबल और तेज़ वायरलेस डेटा।"
+      },
+      "explanation": {
+        "en": "India's leap from manual trunk calls to instant HD video calls was driven by C-DOT's digital automatic exchanges, optical fibre networks, and 4G/5G mobile broadband.",
+        "hi": "मैनुअल ट्रंक कॉल से तुरंत HD वीडियो कॉल तक की छलांग C-DOT के डिजिटल स्वचालित एक्सचेंज, ऑप्टिकल फाइबर नेटवर्क और 4G/5G मोबाइल ब्रॉडबैंड से संभव हुई।"
+      },
+      "key_takeaway": {
+        "en": "Instant Video Calls = Digital Exchanges + Optical Fibre + 4G/5G Broadband.",
+        "hi": "तुरंत वीडियो कॉल = डिजिटल एक्सचेंज + ऑप्टिकल फाइबर + 4G/5G ब्रॉडबैंड।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: 1G vs 2G | Domain 1] What was the primary limitation of First Generation (1G) cellular networks compared to 2G?",
+        "hi": "[पुस्तिका: 1G बनाम 2G | डोमेन 1] 2G की तुलना में पहली पीढ़ी (1G) के सेलुलर नेटवर्क की मुख्य सीमा क्या थी?"
+      },
+      "options": {
+        "a": {
+          "en": "1G supported 4K video streaming but no voice calls",
+          "hi": "1G में 4K वीडियो चलता था लेकिन वॉयस कॉल नहीं होती थी"
+        },
+        "b": {
+          "en": "1G was analog and supported voice calls only, without digital SMS or data",
+          "hi": "1G एनालॉग था और डिजिटल SMS या डेटा के बिना केवल वॉयस कॉल का समर्थन करता था"
+        },
+        "c": {
+          "en": "1G used quantum encryption for every call",
+          "hi": "1G हर कॉल के लिए क्वांटम एन्क्रिप्शन का उपयोग करता था"
+        },
+        "d": {
+          "en": "1G worked only via LEO satellites",
+          "hi": "1G केवल LEO उपग्रहों से काम करता था"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Every generation added a major capability: 1G was purely analog voice before digital GSM arrived.",
+        "hi": "हर पीढ़ी ने एक बड़ी क्षमता जोड़ी: डिजिटल GSM आने से पहले 1G पूरी तरह से एनालॉग वॉयस पर आधारित था।"
+      },
+      "explanation": {
+        "en": "1G cellular networks used analog radio signals strictly for voice calls, making them prone to noise and eavesdropping, unlike digital 2G which introduced SMS and encryption.",
+        "hi": "1G नेटवर्क केवल वॉयस कॉल के लिए एनालॉग सिग्नल का उपयोग करते थे, जबकि डिजिटल 2G ने SMS और बेहतर सुरक्षा की शुरुआत की।"
+      },
+      "key_takeaway": {
+        "en": "1G = Analog Voice Only | 2G = Digital Voice + SMS.",
+        "hi": "1G = केवल एनालॉग वॉयस | 2G = डिजिटल वॉयस + SMS।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: Switching Evolution | Domain 1] Why does modern 4G VoLTE carry voice calls differently from older 2G/3G circuit-switched calls?",
+        "hi": "[पुस्तिका: स्विचिंग का विकास | डोमेन 1] आधुनिक 4G VoLTE पुराने 2G/3G सर्किट-स्विच्ड कॉल से अलग तरीके से वॉयस कॉल कैसे ले जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "It converts voice into IP data packets over a packet-switched core",
+          "hi": "यह पैकेट-स्विच्ड कोर पर आवाज़ को IP डेटा पैकेट में बदलकर भेजता है"
+        },
+        "b": {
+          "en": "It reserves a dedicated physical copper wire for each caller",
+          "hi": "यह प्रत्येक कॉलर के लिए एक समर्पित तांबे का तार आरक्षित करता है"
+        },
+        "c": {
+          "en": "It transmits voice using Morse code pulses",
+          "hi": "यह मोर्स कोड पल्स का उपयोग करके आवाज़ भेजता है"
+        },
+        "d": {
+          "en": "It routes all voice calls through telegraph offices",
+          "hi": "यह सभी वॉयस कॉल को टेलीग्राफ कार्यालयों से रूट करता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "4G's defining feature is an all-IP core where voice travels just like internet data.",
+        "hi": "4G की मुख्य विशेषता पूरी तरह IP-आधारित कोर है जहाँ आवाज़ भी इंटरनेट डेटा की तरह यात्रा करती है।"
+      },
+      "explanation": {
+        "en": "In 4G LTE, Voice over LTE (VoLTE) converts speech into digital IP data packets over a fully packet-switched core, instead of dedicating an exclusive voice circuit.",
+        "hi": "4G LTE में, VoLTE आवाज़ को पूरी तरह से पैकेट-स्विच्ड कोर पर डिजिटल IP डेटा पैकेट के रूप में भेजता है, न कि एक अलग समर्पित सर्किट पर।"
+      },
+      "key_takeaway": {
+        "en": "VoLTE = Voice carried as IP data packets on 4G.",
+        "hi": "VoLTE = 4G पर IP डेटा पैकेट के रूप में वॉयस कॉल।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: 2.5G Upgrades | Domain 1] Which '2.5G' technologies bridged 2G voice networks and 3G broadband by introducing packet-based mobile data?",
+        "hi": "[पुस्तिका: 2.5G उन्नयन | डोमेन 1] किन '2.5G' तकनीकों ने पैकेट-आधारित मोबाइल डेटा की शुरुआत कर 2G और 3G के बीच की कड़ी का काम किया?"
+      },
+      "options": {
+        "a": {
+          "en": "NFC and Li-Fi",
+          "hi": "NFC और Li-Fi"
+        },
+        "b": {
+          "en": "GPRS and EDGE",
+          "hi": "GPRS और EDGE"
+        },
+        "c": {
+          "en": "5G NR and mmWave",
+          "hi": "5G NR और mmWave"
+        },
+        "d": {
+          "en": "VSAT and NavIC",
+          "hi": "VSAT और NavIC"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember the small 'G' or 'E' icon that appeared on early mobile phones before 3G arrived.",
+        "hi": "3G आने से पहले पुराने मोबाइल फ़ोन की स्क्रीन पर दिखने वाले 'G' या 'E' आइकन को याद करें।"
+      },
+      "explanation": {
+        "en": "The 2.5G upgrades—GPRS (General Packet Radio Service) and EDGE—introduced packet-based mobile data much faster than basic 2G circuit data.",
+        "hi": "2.5G उन्नयन—GPRS और EDGE—ने पैकेट-आधारित मोबाइल डेटा की शुरुआत की, जो साधारण 2G से काफी तेज़ था।"
+      },
+      "key_takeaway": {
+        "en": "2.5G Packet Data Bridge = GPRS and EDGE.",
+        "hi": "2.5G पैकेट डेटा = GPRS और EDGE।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: 3G Evolution | Domain 1] Which enhanced 3G technology significantly boosted mobile data speeds beyond basic 3G before 4G arrived?",
+        "hi": "[पुस्तिका: 3G विकास | डोमेन 1] 4G आने से पहले किस उन्नत 3G तकनीक ने सामान्य 3G की तुलना में मोबाइल डेटा की गति को काफी बढ़ाया?"
+      },
+      "options": {
+        "a": {
+          "en": "HSPA (High Speed Packet Access)",
+          "hi": "HSPA (हाई स्पीड पैकेट एक्सेस)"
+        },
+        "b": {
+          "en": "Dial-up Modem",
+          "hi": "डायल-अप मॉडेम"
+        },
+        "c": {
+          "en": "Morse Telegraph",
+          "hi": "मोर्स टेलीग्राफ"
+        },
+        "d": {
+          "en": "Fixed Landline PCO",
+          "hi": "फिक्स्ड लैंडलाइन PCO"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Remember the 'H' or 'H+' symbol on phones—an upgraded faster form of 3G.",
+        "hi": "फ़ोन की स्क्रीन पर दिखने वाले 'H' या 'H+' चिह्न को याद करें—यह 3G का एक तेज़ उन्नत रूप था।"
+      },
+      "explanation": {
+        "en": "HSPA (High Speed Packet Access) was a faster evolved form of 3G that dramatically improved mobile internet browsing and video streaming before 4G LTE.",
+        "hi": "HSPA (हाई स्पीड पैकेट एक्सेस) 3G का एक तेज़ उन्नत रूप था जिसने 4G LTE से पहले मोबाइल इंटरनेट गति को काफी बढ़ाया।"
+      },
+      "key_takeaway": {
+        "en": "Faster Evolved 3G = HSPA ('H' / 'H+' icon).",
+        "hi": "उन्नत तेज़ 3G = HSPA ('H' / 'H+' आइकन)।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: Early Telegraph & Morse | Domain 1] In the 1850s electric telegraph, how were letters and words transmitted along copper wires?",
+        "hi": "[पुस्तिका: प्रारंभिक टेलीग्राफ | डोमेन 1] 1850 के दशक के इलेक्ट्रिक टेलीग्राफ में तांबे के तारों पर अक्षर और शब्द कैसे भेजे जाते थे?"
+      },
+      "options": {
+        "a": {
+          "en": "As high-definition video packets",
+          "hi": "हाई-डेफिनिशन वीडियो पैकेट के रूप में"
+        },
+        "b": {
+          "en": "As coded electrical pulses of dots and dashes (Morse code)",
+          "hi": "डॉट और डैश के कोडित विद्युत स्पंदनों (मोर्स कोड) के रूप में"
+        },
+        "c": {
+          "en": "As FM stereo radio broadcasts",
+          "hi": "FM स्टीरियो रेडियो प्रसारण के रूप में"
+        },
+        "d": {
+          "en": "As laser beams inside plastic tubes",
+          "hi": "प्लास्टिक ट्यूबों के अंदर लेज़र किरणों के रूप में"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of the short and long clicks tapped out by telegraph operators.",
+        "hi": "टेलीग्राफ ऑपरेटरों द्वारा टैप की जाने वाली छोटी और लंबी ध्वनियों (डॉट और डैश) के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "Early electric telegraphs converted text into electrical pulses of short dots and long dashes (Morse code) sent over overhead wires.",
+        "hi": "प्रारंभिक इलेक्ट्रिक टेलीग्राफ पाठ को छोटे डॉट और लंबे डैश (मोर्स कोड) के विद्युत स्पंदनों में बदलकर तारों के माध्यम से भेजते थे।"
+      },
+      "key_takeaway": {
+        "en": "Electric Telegraph = Text encoded as Dots & Dashes (Morse Code).",
+        "hi": "इलेक्ट्रिक टेलीग्राफ = डॉट और डैश (मोर्स कोड) के रूप में संदेश।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 7,
+    "domain_number": 7,
+    "part": 3,
+    "chapter_title": "5G and Next-Generation Telecommunications",
+    "domain_title": "5G and Next-Generation Telecommunications",
+    "chapter_title_hindi": "5G और अगली पीढ़ी का दूरसंचार",
+    "domain_title_hindi": "5G और अगली पीढ़ी का दूरसंचार",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 7 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Style | Domain 7] Why are 5G networks well suited for smart factories using connected robots and automated assembly lines?",
+        "hi": "[वास्तविक क्विज़ शैली | डोमेन 7] कनेक्टेड रोबोट और स्वचालित असेंबली लाइनों वाले स्मार्ट कारखानों के लिए 5G नेटवर्क क्यों उपयुक्त हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Because 5G only allows one robot per city",
+          "hi": "क्योंकि 5G एक शहर में केवल एक ही रोबोट की अनुमति देता है"
+        },
+        "b": {
+          "en": "Because 5G replaces electricity in factory motors",
+          "hi": "क्योंकि 5G कारखाने की मोटरों में बिजली की जगह ले लेता है"
+        },
+        "c": {
+          "en": "Because 5G works without any radio waves",
+          "hi": "क्योंकि 5G बिना किसी रेडियो तरंग के काम करता है"
+        },
+        "d": {
+          "en": "Because 5G provides ultra-low latency (~1 ms), high reliability, and massive device connectivity",
+          "hi": "क्योंकि 5G अत्यंत कम विलंब (लगभग 1 ms लेटेंसी), उच्च विश्वसनीयता और विशाल डिवाइस कनेक्टिविटी देता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Industrial robots need instant split-second coordination without wires—think of URLLC's millisecond response.",
+        "hi": "औद्योगिक रोबोटों को बिना तारों के पलक झपकते तालमेल की जरूरत होती है—URLLC के मिलीसेकंड रिस्पॉन्स के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "5G supports Ultra-Reliable Low-Latency Communication (~1 ms) and massive sensor density, allowing factory robots and automated machines to coordinate safely in real time.",
+        "hi": "5G की अत्यंत कम लेटेंसी (~1 ms) और उच्च विश्वसनीयता स्मार्ट कारखानों में रोबोट और स्वचालित मशीनों को रियल-टाइम में सटीक तालमेल बिठाने में सक्षम बनाती है।"
+      },
+      "key_takeaway": {
+        "en": "Smart Factories with 5G = Ultra-Low Latency (~1 ms) + High Reliability.",
+        "hi": "स्मार्ट कारखानों में 5G = अत्यंत कम लेटेंसी (~1 ms) + उच्च विश्वसनीयता।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Booklet: Why Is My 5G Slow? | Domain 7] Your phone displays a '5G' icon, yet your download is no faster than 4G. According to the booklet, what are the two most likely reasons?",
+        "hi": "[पुस्तिका: मेरा 5G धीमा क्यों है? | डोमेन 7] आपके फ़ोन पर '5G' दिखता है, फिर भी डाउनलोड गति 4G से तेज़ नहीं है। पुस्तिका के अनुसार इसके दो सबसे संभावित कारण क्या हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Your SIM card is too old to receive emails",
+          "hi": "आपका सिम कार्ड ईमेल के लिए बहुत पुराना है"
+        },
+        "b": {
+          "en": "Your phone battery is at 100%",
+          "hi": "आपके फ़ोन की बैटरी 100% चार्ज है"
+        },
+        "c": {
+          "en": "You are in a weak 5G coverage area or connected to a crowded cell",
+          "hi": "आप कमज़ोर 5G कवरेज वाले क्षेत्र में हैं या किसी भीड़ भरे सेल से जुड़े हैं"
+        },
+        "d": {
+          "en": "5G is slower than 2G by design",
+          "hi": "5G की डिज़ाइन गति 2G से कम है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Just like a sports car on a busy or narrow road, 5G only hits top speed when signal quality is strong and network capacity is free.",
+        "hi": "भीड़ वाली सड़क पर स्पोर्ट्स कार की तरह, 5G तभी तेज़ चलता है जब सिग्नल मजबूत हो और सेल पर भीड़ न हो।"
+      },
+      "explanation": {
+        "en": "From the 'Why is my 5G slow?' box: 5G achieves peak speeds only when signal is strong and cell capacity is free; weak 5G coverage or a crowded cell slows downloads.",
+        "hi": "'मेरा 5G धीमा क्यों है?' बॉक्स के अनुसार: जब सिग्नल अच्छा हो और क्षमता खाली हो, तभी 5G तेज़ होता है; कमज़ोर कवरेज या भीड़ भरे सेल पर गति कम हो जाती है।"
+      },
+      "key_takeaway": {
+        "en": "Slow 5G Causes = Weak 5G Coverage Area or Crowded Cell.",
+        "hi": "धीमे 5G के कारण = कमज़ोर 5G कवरेज या भीड़ भरा सेल।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Booklet: 5G Testbed Institutes | Domain 7] India's indigenous 5G Testbed (dedicated in May 2022) was led by IIT Madras along with which two specialized telecom research bodies besides other IITs and IISc?",
+        "hi": "[पुस्तिका: 5G टेस्टबेड संस्थान | डोमेन 7] मई 2022 में राष्ट्र को समर्पित भारत के स्वदेशी 5G टेस्टबेड का नेतृत्व IIT मद्रास ने अन्य IIT/IISc के अलावा किन दो विशेष दूरसंचार अनुसंधान संस्थानों के साथ किया?"
+      },
+      "options": {
+        "a": {
+          "en": "SAMEER and CEWiT",
+          "hi": "SAMEER और CEWiT"
+        },
+        "b": {
+          "en": "TRAI and TDSAT",
+          "hi": "TRAI और TDSAT"
+        },
+        "c": {
+          "en": "NPCI and UIDAI",
+          "hi": "NPCI और UIDAI"
+        },
+        "d": {
+          "en": "ISRO and NDMA",
+          "hi": "ISRO और NDMA"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Both are autonomous R&D centres focused on microwave electronics and wireless technology, partnering with 6 IITs/IISc.",
+        "hi": "ये दोनों माइक्रोवेव इलेक्ट्रॉनिक्स और वायरलेस तकनीक पर केंद्रित विशेष शोध संस्थान हैं जिन्होंने 6 IIT/IISc के साथ काम किया।"
+      },
+      "explanation": {
+        "en": "Funded by DoT, the indigenous 5G Testbed was built by eight institutions led by IIT Madras—including IIT Delhi, Hyderabad, Bombay, Kanpur, IISc Bengaluru, SAMEER, and CEWiT.",
+        "hi": "DoT द्वारा वित्तपोषित स्वदेशी 5G टेस्टबेड IIT मद्रास के नेतृत्व में आठ संस्थानों (IIT दिल्ली, हैदराबाद, बॉम्बे, कानपुर, IISc बेंगलुरु, SAMEER और CEWiT) ने बनाया।"
+      },
+      "key_takeaway": {
+        "en": "5G Testbed (8 Institutes) = IIT Madras + 4 IITs + IISc + SAMEER + CEWiT.",
+        "hi": "5G टेस्टबेड (8 संस्थान) = IIT मद्रास + अन्य IIT/IISc + SAMEER + CEWiT।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Booklet: 5G Slicing Real-Life Analogy | Domain 7] How does 5G 'Network Slicing' ensure a remote surgical robot or ambulance video link never slows down even when thousands of fans are streaming a cricket match nearby?",
+        "hi": "[पुस्तिका: नेटवर्क स्लाइसिंग | डोमेन 7] 5G 'नेटवर्क स्लाइसिंग' यह कैसे सुनिश्चित करती है कि पास में हजारों लोगों के क्रिकेट मैच देखने पर भी एम्बुलेंस या सर्जरी रोबोट का लिंक धीमा न हो?"
+      },
+      "options": {
+        "a": {
+          "en": "It reserves an isolated virtual network slice with guaranteed latency and bandwidth on the same physical infrastructure",
+          "hi": "यह एक ही भौतिक नेटवर्क पर गारंटीकृत लेटेंसी और बैंडविड्थ वाला एक अलग वर्चुअल नेटवर्क स्लाइस आरक्षित करती है"
+        },
+        "b": {
+          "en": "It disconnects all stadium fans' phones",
+          "hi": "यह स्टेडियम के सभी दर्शकों के फ़ोन बंद कर देती है"
+        },
+        "c": {
+          "en": "It switches the ambulance to 1G analog radio",
+          "hi": "यह एम्बुलेंस को 1G एनालॉग रेडियो पर भेज देती है"
+        },
+        "d": {
+          "en": "It lays a temporary submarine cable on the road",
+          "hi": "यह सड़क पर अस्थायी समुद्री केबल बिछाती है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of a dedicated emergency ambulance lane painted on an existing highway—other traffic cannot block it.",
+        "hi": "इसे एक व्यस्त हाईवे पर एम्बुलेंस के लिए बनी एक अलग सुरक्षित लेन की तरह समझें—बाकी ट्रैफिक इसे नहीं रोक सकता।"
+      },
+      "explanation": {
+        "en": "Network Slicing creates multiple isolated virtual networks over one physical 5G infrastructure, giving critical applications like emergency healthcare guaranteed speed and low latency.",
+        "hi": "नेटवर्क स्लाइसिंग एक ही भौतिक 5G नेटवर्क पर कई अलग-अलग वर्चुअल नेटवर्क बनाती है, जिससे आपातकालीन सेवाओं को हमेशा सुरक्षित गति और कम लेटेंसी मिलती है।"
+      },
+      "key_takeaway": {
+        "en": "Network Slicing = Dedicated Virtual Lanes on One Physical 5G Network.",
+        "hi": "नेटवर्क स्लाइसिंग = एक भौतिक 5G नेटवर्क पर अलग-अलग समर्पित वर्चुअल लेन।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: 6G Philosophy | Domain 7] What is the core goal of India's 'Bharat 6G Vision' document released in 2023?",
+        "hi": "[पुस्तिका: भारत 6G विज़न | डोमेन 7] 2023 में जारी 'भारत 6G विज़न' दस्तावेज़ का मुख्य लक्ष्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "To ban all 4G and 5G smartphones immediately",
+          "hi": "सभी 4G और 5G स्मार्टफोन पर तुरंत प्रतिबंध लगाना"
+        },
+        "b": {
+          "en": "To make India a frontline contributor that designs, develops, and deploys 6G by 2030 rather than just buying it",
+          "hi": "भारत को केवल तकनीक खरीदने वाला देश नहीं, बल्कि 2030 तक 6G के डिज़ाइन, विकास और तैनाती में अग्रणी बनाना"
+        },
+        "c": {
+          "en": "To replace optical fibres with Morse code by 2030",
+          "hi": "2030 तक ऑप्टिकल फाइबर को मोर्स कोड से बदलना"
+        },
+        "d": {
+          "en": "To restrict mobile internet to metro cities only",
+          "hi": "मोबाइल इंटरनेट को केवल महानगरों तक सीमित करना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of moving from a technology 'importer/buyer' to a global technology 'designer and patent creator'.",
+        "hi": "केवल तकनीक के खरीदार से वैश्विक तकनीक डिज़ाइनर और पेटेंट निर्माता बनने की सोच पर ध्यान दें।"
+      },
+      "explanation": {
+        "en": "Released in 2023, the Bharat 6G Vision aims for India to lead in designing, developing, and deploying 6G by 2030—so India designs the next generation instead of only buying it.",
+        "hi": "2023 में जारी भारत 6G विज़न का लक्ष्य 2030 तक 6G के डिज़ाइन, विकास और तैनाती में भारत को अग्रणी बनाना है ताकि भारत अगली पीढ़ी को खरीदे नहीं, बल्कि खुद डिज़ाइन करे।"
+      },
+      "key_takeaway": {
+        "en": "Bharat 6G Vision (2023) = Design, Develop & Lead 6G by 2030.",
+        "hi": "भारत 6G विज़न (2023) = 2030 तक 6G का स्वदेशी डिज़ाइन व नेतृत्व।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: 5G Band Trade-offs | Domain 7] Why do 26 GHz mmWave 5G signals require much denser 'small cells' compared to 700 MHz low-band 5G?",
+        "hi": "[पुस्तिका: 5G बैंड तुलना | डोमेन 7] 700 MHz लो-बैंड 5G की तुलना में 26 GHz mmWave 5G सिग्नलों के लिए बहुत अधिक घने 'स्मॉल सेल्स' की आवश्यकता क्यों होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "26 GHz signals travel around the entire Earth without towers",
+          "hi": "26 GHz सिग्नल बिना टावरों के पूरी पृथ्वी का चक्कर लगाते हैं"
+        },
+        "b": {
+          "en": "High frequencies carry huge capacity but have shorter range and weaker penetration through walls",
+          "hi": "उच्च आवृत्तियाँ बहुत अधिक क्षमता देती हैं, लेकिन उनकी रेंज कम होती है और दीवारों को भेदने की क्षमता कमज़ोर होती है"
+        },
+        "c": {
+          "en": "700 MHz cannot carry any data",
+          "hi": "700 MHz कोई डेटा नहीं ले जा सकता"
+        },
+        "d": {
+          "en": "Small cells run only on landline copper wires",
+          "hi": "स्मॉल सेल केवल लैंडलाइन तांबे के तारों पर चलते हैं"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember the golden rule of radio physics: Higher frequency = More speed/bandwidth, but shorter reach and poorer wall penetration.",
+        "hi": "रेडियो भौतिकी का नियम याद रखें: अधिक आवृत्ति = अधिक गति, लेकिन कम दूरी और दीवारों से कमज़ोर पारगमन।"
+      },
+      "explanation": {
+        "en": "Millimetre-wave (26 GHz) bands offer massive bandwidth and ultra-high speeds, but high frequencies have short range and weak obstacle penetration, requiring dense small cells.",
+        "hi": "26 GHz जैसे मिलीमीटर-तरंग (mmWave) बैंड बहुत तेज़ गति देते हैं, लेकिन इनकी रेंज कम और दीवारों को भेदने की क्षमता कमज़ोर होने से अधिक घने स्मॉल सेल लगाने पड़ते हैं।"
+      },
+      "key_takeaway": {
+        "en": "mmWave (26 GHz) = Huge Capacity, Short Range → Needs Dense Small Cells.",
+        "hi": "mmWave (26 GHz) = भारी क्षमता, कम रेंज → घने स्मॉल सेल जरूरी।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: 5G Use-Case Matching | Domain 7] A municipal corporation wants to connect 50,000 low-power smart water meters across a district using 5G. Which 5G service family fits best?",
+        "hi": "[पुस्तिका: 5G उपयोग मिलान | डोमेन 7] एक नगर निगम 5G का उपयोग करके पूरे जिले में 50,000 कम बिजली खपत वाले स्मार्ट वॉटर मीटर जोड़ना चाहता है। कौन-सी 5G श्रेणी सबसे उपयुक्त है?"
+      },
+      "options": {
+        "a": {
+          "en": "mMTC (Massive Machine-Type Communication)",
+          "hi": "mMTC (मैसिव मशीन-टाइप कम्युनिकेशन)"
+        },
+        "b": {
+          "en": "eMBB (Enhanced Mobile Broadband)",
+          "hi": "eMBB (एन्हांस्ड मोबाइल ब्रॉडबैंड)"
+        },
+        "c": {
+          "en": "Analog 1G Voice",
+          "hi": "एनालॉग 1G वॉयस"
+        },
+        "d": {
+          "en": "Direct-to-Home TV",
+          "hi": "डायरेक्ट-टू-होम (DTH) टीवी"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The key clue is '50,000 low-power smart meters'—connecting massive numbers of IoT machines per square kilometre.",
+        "hi": "यहाँ मुख्य संकेत '50,000 स्मार्ट मीटर' है—प्रति वर्ग किमी लाखों IoT मशीनों को जोड़ना।"
+      },
+      "explanation": {
+        "en": "mMTC (Massive Machine-Type Communication) is designed to connect up to 1 million low-power IoT devices/sensors per sq. km, ideal for smart meters and smart cities.",
+        "hi": "mMTC को प्रति वर्ग किमी 10 लाख तक कम बिजली खपत वाले IoT सेंसर व स्मार्ट मीटर जोड़ने के लिए डिज़ाइन किया गया है।"
+      },
+      "key_takeaway": {
+        "en": "Smart Meters / Massive IoT Sensors = mMTC.",
+        "hi": "स्मार्ट मीटर / विशाल IoT सेंसर = mMTC।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: 6G Sensing Capability | Domain 7] In upcoming 6G networks, what does 'ISAC' (Integrated Sensing and Communication) allow a telecom network to do?",
+        "hi": "[पुस्तिका: 6G ISAC | डोमेन 7] आगामी 6G नेटवर्कों में 'ISAC' (इंटीग्रेटेड सेंसिंग एंड कम्युनिकेशन) दूरसंचार नेटवर्क को क्या करने में सक्षम बनाएगा?"
+      },
+      "options": {
+        "a": {
+          "en": "Only print paper bills for landline users",
+          "hi": "केवल लैंडलाइन उपयोगकर्ताओं के लिए कागजी बिल छापना"
+        },
+        "b": {
+          "en": "Sense its physical surroundings (like radar) while simultaneously carrying communication data",
+          "hi": "डेटा संचार करते हुए साथ ही अपने आसपास के वातावरण को महसूस करना (रडार की तरह)"
+        },
+        "c": {
+          "en": "Block all emergency 112 calls",
+          "hi": "सभी आपातकालीन 112 कॉल को ब्लॉक करना"
+        },
+        "d": {
+          "en": "Convert optical fibre into copper wires",
+          "hi": "ऑप्टिकल फाइबर को तांबे के तार में बदलना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look at the two words in ISAC: 'Sensing' + 'Communication'—radio waves bounce off objects to detect motion or weather.",
+        "hi": "ISAC के दोनों शब्दों को देखें: 'सेंसिंग' (महसूस करना) + 'कम्युनिकेशन' (संचार)।"
+      },
+      "explanation": {
+        "en": "ISAC (Integrated Sensing and Communication) in 6G will enable radio networks to sense objects, motion, and environmental conditions around them while transmitting data.",
+        "hi": "6G में ISAC नेटवर्क को डेटा भेजने के साथ-साथ अपने आसपास के वातावरण, वस्तुओं और हलचल को महसूस करने की क्षमता देगा।"
+      },
+      "key_takeaway": {
+        "en": "ISAC in 6G = Network Acts Like Radar While Communicating.",
+        "hi": "6G में ISAC = संचार के साथ-साथ आसपास के वातावरण की सेंसिंग।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: Key Terms - Latency | Domain 7] In 5G and online gaming/telemedicine, what does 'latency' measure?",
+        "hi": "[पुस्तिका: प्रमुख शब्दावली - लेटेंसी | डोमेन 7] 5G, ऑनलाइन गेमिंग और टेलीमेडिसिन में 'लेटेंसी' (Latency) क्या मापती है?"
+      },
+      "options": {
+        "a": {
+          "en": "The height of a cell tower in metres",
+          "hi": "मोबाइल टावर की मीटर में ऊँचाई"
+        },
+        "b": {
+          "en": "The physical weight of a 5G smartphone",
+          "hi": "5G स्मार्टफोन का भौतिक वजन"
+        },
+        "c": {
+          "en": "The time delay for data to travel from source to destination",
+          "hi": "डेटा को स्रोत से गंतव्य तक पहुँचने में लगने वाला समय-विलंब (Delay)"
+        },
+        "d": {
+          "en": "The total number of SIM cards in India",
+          "hi": "भारत में सिम कार्ड की कुल संख्या"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of lag or delay between pressing a button and seeing the action happen on screen.",
+        "hi": "बटन दबाने और स्क्रीन पर प्रतिक्रिया दिखने के बीच लगने वाले समय (Lag/Delay) के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "Latency is the time delay taken for a data packet to travel from its source to its destination; 5G URLLC brings this delay down to roughly 1 millisecond.",
+        "hi": "लेटेंसी वह समय-विलंब है जो डेटा को स्रोत से गंतव्य तक जाने में लगता है; 5G URLLC इसे लगभग 1 मिलीसेकंड तक कम कर देता है।"
+      },
+      "key_takeaway": {
+        "en": "Latency = Travel Delay from Source to Destination (~1 ms in 5G URLLC).",
+        "hi": "लेटेंसी = डेटा के पहुँचने में लगने वाला विलंब (5G URLLC में ~1 ms)।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: 5G Voice Architecture | Domain 7] What is 'VoNR' in a pure Standalone (SA) 5G network?",
+        "hi": "[पुस्तिका: VoNR | डोमेन 7] शुद्ध स्टैंडअलोन (SA) 5G नेटवर्क में 'VoNR' क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Voltage on Network Router",
+          "hi": "नेटवर्क राउटर पर वोल्टेज"
+        },
+        "b": {
+          "en": "Video over Narrowband Radio",
+          "hi": "वीडियो ओवर नैरोबैंड रेडियो"
+        },
+        "c": {
+          "en": "Virtual Offline Number Registry",
+          "hi": "वर्चुअल ऑफलाइन नंबर रजिस्ट्री"
+        },
+        "d": {
+          "en": "Voice over New Radio—high-definition voice calls carried natively over the 5G network without falling back to 4G",
+          "hi": "वॉयस ओवर न्यू रेडियो—4G पर वापस जाए बिना सीधे 5G नेटवर्क पर होने वाली HD वॉयस कॉल"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Just as 4G LTE had VoLTE (Voice over LTE), 5G New Radio (NR) has its own native voice standard.",
+        "hi": "जैसे 4G LTE में VoLTE था, वैसे ही 5G न्यू रेडियो (NR) के लिए VoNR होता है।"
+      },
+      "explanation": {
+        "en": "VoNR (Voice over New Radio) allows voice calls to run directly on Standalone 5G networks with faster call setup and crystal-clear audio, without dropping back to 4G VoLTE.",
+        "hi": "VoNR (वॉयस ओवर न्यू रेडियो) स्टैंडअलोन 5G नेटवर्क पर सीधे 5G के माध्यम से तेज़ और स्पष्ट वॉयस कॉल करने की सुविधा देता है।"
+      },
+      "key_takeaway": {
+        "en": "4G Voice = VoLTE | Native Standalone 5G Voice = VoNR.",
+        "hi": "4G वॉयस = VoLTE | स्टैंडअलोन 5G वॉयस = VoNR।"
+      }
+    }
+  ]
+}

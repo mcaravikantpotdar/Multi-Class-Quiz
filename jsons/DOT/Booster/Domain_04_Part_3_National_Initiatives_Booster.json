@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "domain_number": 4,
+    "part": 3,
+    "chapter_title": "Important National Initiatives and Achievements",
+    "domain_title": "Important National Initiatives and Achievements",
+    "chapter_title_hindi": "महत्वपूर्ण राष्ट्रीय पहल और उपलब्धियाँ",
+    "domain_title_hindi": "महत्वपूर्ण राष्ट्रीय पहल और उपलब्धियाँ",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 4 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 4] What does the JAM Trinity, a key pillar of India's Digital India and financial inclusion efforts, consist of?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 4] JAM त्रिमूर्ति, जो भारत के डिजिटल इंडिया और वित्तीय समावेशन प्रयासों का एक महत्त्वपूर्ण स्तंभ है, में क्या-क्या शामिल है?"
+      },
+      "options": {
+        "a": {
+          "en": "Jan Dhan, Aadhaar, and Mobile",
+          "hi": "जन धन, आधार और मोबाइल"
+        },
+        "b": {
+          "en": "Aadhaar, UPI, and Mobile",
+          "hi": "आधार, UPI और मोबाइल"
+        },
+        "c": {
+          "en": "Jan Dhan, ATM, and Mobile Banking",
+          "hi": "जन धन, ATM और मोबाइल बैंकिंग"
+        },
+        "d": {
+          "en": "Jan Dhan, DBT, and UPI",
+          "hi": "जन धन, DBT और UPI"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Match each letter of J-A-M: Bank account for all (J), unique biometric ID (A), and the phone in your hand (M).",
+        "hi": "J-A-M के हर अक्षर को मिलाएँ: सबके लिए बैंक खाता (J), विशिष्ट पहचान पत्र (A), और हाथ में मोबाइल (M)।"
+      },
+      "explanation": {
+        "en": "The JAM Trinity stands for Jan Dhan (bank accounts), Aadhaar (digital identity), and Mobile (connectivity), enabling Direct Benefit Transfers without middlemen.",
+        "hi": "JAM त्रिमूर्ति का अर्थ जन धन (बैंक खाते), आधार (डिजिटल पहचान) और मोबाइल (कनेक्टिविटी) है, जिससे बिचौलियों के बिना सीधे लाभ हस्तांतरण संभव हुआ।"
+      },
+      "key_takeaway": {
+        "en": "JAM Trinity = Jan Dhan + Aadhaar + Mobile.",
+        "hi": "JAM त्रिमूर्ति = जन धन + आधार + मोबाइल।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Booklet: CBuD App | Domain 4] Why should a municipal contractor or road-digging agency use the 'Call Before u Dig' (CBuD) mobile app before excavating?",
+        "hi": "[पुस्तिका: CBuD ऐप | डोमेन 4] सड़क खुदाई करने वाली एजेंसी या ठेकेदार को खुदाई से पहले 'Call Before u Dig' (CBuD) ऐप का उपयोग क्यों करना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "To check weather forecasts for farming",
+          "hi": "खेती के लिए मौसम का हाल जानने हेतु"
+        },
+        "b": {
+          "en": "To coordinate with asset owners and prevent accidental cuts to underground optical fibre, gas, and power lines",
+          "hi": "भूमिगत ऑप्टिकल फाइबर, गैस और बिजली लाइनों के मालिकों से समन्वय कर उन्हें कटने से बचाने के लिए"
+        },
+        "c": {
+          "en": "To register a new 5G SIM card",
+          "hi": "नया 5G सिम कार्ड पंजीकृत करने के लिए"
+        },
+        "d": {
+          "en": "To report cyberbullying on social media",
+          "hi": "सोशल मीडिया पर साइबरबुलिंग की रिपोर्ट करने के लिए"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Accidental JCB digging often snaps underground broadband cables and causes hours of internet blackouts.",
+        "hi": "अचानक खुदाई से जमीन के नीचे बिछी ब्रॉडबैंड फाइबर केबल कट जाती है जिससे इंटरनेट बंद हो जाता है।"
+      },
+      "explanation": {
+        "en": "DoT's CBuD app connects excavators with underground utility owners (telecom fibre, water, gas, power) before digging starts, preventing costly damage and service outages.",
+        "hi": "DoT का CBuD ऐप खुदाई शुरू करने से पहले भूमिगत उपयोगिता (ऑप्टिकल फाइबर, गैस, बिजली) के मालिकों से संपर्क कराता है ताकि केबल कटने और नेटवर्क बंद होने से बचा जा सके।"
+      },
+      "key_takeaway": {
+        "en": "CBuD App = Prevents accidental cutting of underground telecom & utility cables.",
+        "hi": "CBuD ऐप = खुदाई में भूमिगत फाइबर व केबल कटने से बचाता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Booklet: PM-WANI Ecosystem | Domain 4] Under the PM-WANI public Wi-Fi framework, what is the biggest incentive for a small local shopkeeper (PDO) to share Wi-Fi?",
+        "hi": "[पुस्तिका: PM-WANI पारिस्थितिकी | डोमेन 4] PM-WANI पब्लिक वाई-फाई ढाँचे के तहत एक छोटे स्थानीय दुकानदार (PDO) को वाई-फाई साझा करने के लिए सबसे बड़ा प्रोत्साहन क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "They must pay a ₹50 lakh telecom licence fee",
+          "hi": "उन्हें ₹50 लाख की लाइसेंस फीस देनी होती है"
+        },
+        "b": {
+          "en": "They can only serve government offices",
+          "hi": "वे केवल सरकारी दफ्तरों को सेवा दे सकते हैं"
+        },
+        "c": {
+          "en": "They must launch their own satellite",
+          "hi": "उन्हें अपना उपग्रह प्रक्षेपित करना होता है"
+        },
+        "d": {
+          "en": "They need NO licence, NO registration, and NO fee to DoT",
+          "hi": "उन्हें DoT से न कोई लाइसेंस, न पंजीकरण और न ही कोई शुल्क देना होता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "PM-WANI was specifically designed to remove red tape so any tea stall or kirana store can sell affordable Wi-Fi.",
+        "hi": "PM-WANI को इसलिए बनाया गया ताकि कोई भी चाय की दुकान या किराना स्टोर बिना किसी कागजी झंझट के सस्ता वाई-फाई दे सके।"
+      },
+      "explanation": {
+        "en": "Under PM-WANI (approved Dec 2020), a Public Data Office (PDO) such as a small shopkeeper needs no licence, no registration, and pays zero fee to DoT.",
+        "hi": "PM-WANI के तहत, एक छोटे दुकानदार (PDO) को पब्लिक वाई-फाई हॉटस्पॉट चलाने के लिए DoT से कोई लाइसेंस, पंजीकरण या शुल्क की आवश्यकता नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "PM-WANI PDO = Zero Licence, Zero Registration, Zero Fee to DoT.",
+        "hi": "PM-WANI PDO = कोई लाइसेंस नहीं, कोई पंजीकरण नहीं, कोई शुल्क नहीं।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Booklet: SACHET Alerts | Domain 4] Which national disaster platform, built with NDMA, uses telecom Cell Broadcast to send instant location-based emergency alerts to phones?",
+        "hi": "[पुस्तिका: SACHET अलर्ट | डोमेन 4] NDMA के साथ मिलकर बनाया गया कौन-सा राष्ट्रीय आपदा प्लेटफॉर्म सेल ब्रॉडकास्ट से फ़ोन पर तुरंत स्थान-आधारित आपातकालीन अलर्ट भेजता है?"
+      },
+      "options": {
+        "a": {
+          "en": "DIKSHA",
+          "hi": "दीक्षा (DIKSHA)"
+        },
+        "b": {
+          "en": "TAFCOP",
+          "hi": "TAFCOP"
+        },
+        "c": {
+          "en": "SACHET",
+          "hi": "सचेत (SACHET)"
+        },
+        "d": {
+          "en": "UMANG",
+          "hi": "उमंग (UMANG)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The Hindi word literally means 'alert' or 'vigilant'—and it warns citizens ahead of cyclones or floods.",
+        "hi": "इस हिंदी शब्द का शाब्दिक अर्थ ही 'सतर्क' या 'जागरूक' होता है—जो चक्रवात या बाढ़ से पहले चेतावनी देता है।"
+      },
+      "explanation": {
+        "en": "SACHET, developed by C-DOT and NDMA using the Common Alerting Protocol (CAP), broadcasts geo-targeted disaster warnings via SMS and Cell Broadcast.",
+        "hi": "C-DOT और NDMA द्वारा विकसित SACHET (सचेत) प्लेटफॉर्म आपदाओं की स्थिति में क्षेत्र-विशिष्ट चेतावनी SMS और सेल ब्रॉडकास्ट के माध्यम से भेजता है।"
+      },
+      "key_takeaway": {
+        "en": "SACHET = NDMA + C-DOT Disaster Early Warning System.",
+        "hi": "SACHET = NDMA + C-DOT आपदा पूर्व चेतावनी प्रणाली।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: Sanchar Mitra | Domain 4] Who are 'Sanchar Mitras' in DoT's citizen awareness initiative?",
+        "hi": "[पुस्तिका: संचार मित्र | डोमेन 4] DoT की नागरिक जागरूकता पहल में 'संचार मित्र' (Sanchar Mitras) कौन हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Student volunteers who spread awareness on telecom safety, EMF facts, and cyber hygiene in their communities",
+          "hi": "छात्र स्वयंसेवक जो अपने समुदायों में टेलीकॉम सुरक्षा, EMF तथ्यों और साइबर स्वच्छता के प्रति जागरूकता फैलाते हैं"
+        },
+        "b": {
+          "en": "Telecom tower crane operators",
+          "hi": "मोबाइल टावर क्रेन ऑपरेटर"
+        },
+        "c": {
+          "en": "International satellite astronauts",
+          "hi": "अंतरराष्ट्रीय उपग्रह अंतरिक्ष यात्री"
+        },
+        "d": {
+          "en": "Private SIM card manufacturers",
+          "hi": "निजी सिम कार्ड निर्माता"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "'Mitra' means friend—young college/school ambassadors helping citizens understand Sanchar Saathi and safe telecom use.",
+        "hi": "'मित्र' का अर्थ है दोस्त—युवा छात्र जो नागरिकों को संचार साथी और सुरक्षित टेलीकॉम उपयोग समझाते हैं।"
+      },
+      "explanation": {
+        "en": "Sanchar Mitra engages student volunteers as ambassadors of telecom awareness, educating citizens on cyber safety, Sanchar Saathi tools, and EMF myths.",
+        "hi": "संचार मित्र पहल के तहत छात्र स्वयंसेवकों को टेलीकॉम जागरूकता दूत बनाया जाता है जो लोगों को साइबर सुरक्षा और संचार साथी के बारे में बताते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Sanchar Mitra = Student Volunteers for Telecom & Cyber Awareness.",
+        "hi": "संचार मित्र = टेलीकॉम व साइबर जागरूकता फैलाने वाले छात्र स्वयंसेवक।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: Offline UPI | Domain 4] How can a farmer using a basic non-internet feature phone still make instant UPI bank payments?",
+        "hi": "[पुस्तिका: ऑफलाइन UPI | डोमेन 4] बिना इंटरनेट वाले साधारण फीचर फोन का उपयोग करने वाला किसान भी तुरंत UPI बैंक भुगतान कैसे कर सकता है?"
+      },
+      "options": {
+        "a": {
+          "en": "By sending PORT to 1900",
+          "hi": "1900 पर PORT भेजकर"
+        },
+        "b": {
+          "en": "By dialling *#06#",
+          "hi": "*#06# डायल करके"
+        },
+        "c": {
+          "en": "By dialling the USSD code *99#",
+          "hi": "USSD कोड *99# डायल करके"
+        },
+        "d": {
+          "en": "By dialling *401#",
+          "hi": "*401# डायल करके"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "It is a two-digit USSD short code between * and # specifically built for offline/feature-phone UPI.",
+        "hi": "यह * और # के बीच दो अंकों का USSD कोड है जो विशेष रूप से बिना इंटरनेट वाले फोन से UPI भुगतान के लिए बनाया गया है।"
+      },
+      "explanation": {
+        "en": "Dialling *99# uses the mobile network's USSD channel to let any feature phone user check balances and send UPI payments without mobile internet.",
+        "hi": "*99# डायल करने से मोबाइल नेटवर्क के USSD चैनल के जरिए बिना इंटरनेट वाले साधारण फोन से भी UPI भुगतान किया जा सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Feature-Phone / Offline UPI = Dial *99#.",
+        "hi": "फीचर फोन / ऑफलाइन UPI = *99# डायल करें।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: UPI Golden Safety Rule | Domain 4] A buyer on an online marketplace says, 'Scan this QR code or enter your UPI PIN to receive ₹5,000 from me.' What should you know?",
+        "hi": "[पुस्तिका: UPI सुरक्षा नियम | डोमेन 4] ऑनलाइन खरीदार कहता है, 'मुझसे ₹5,000 प्राप्त करने के लिए यह QR कोड स्कैन करें या अपना UPI पिन डालें।' आपको क्या पता होना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Entering a UPI PIN is always required to receive money",
+          "hi": "पैसे प्राप्त करने के लिए हमेशा UPI पिन डालना जरूरी होता है"
+        },
+        "b": {
+          "en": "Only 5G users need to enter a PIN to receive money",
+          "hi": "केवल 5G उपयोगकर्ताओं को पैसे लेने के लिए पिन डालना होता है"
+        },
+        "c": {
+          "en": "Scanning a QR code doubles the money received",
+          "hi": "QR कोड स्कैन करने से मिलने वाले पैसे दोगुने हो जाते हैं"
+        },
+        "d": {
+          "en": "It is a scam—you NEVER need to enter a UPI PIN or scan a QR code to RECEIVE money",
+          "hi": "यह एक घोटाला है—पैसे प्राप्त करने के लिए कभी भी UPI पिन डालने या QR स्कैन करने की जरूरत नहीं होती"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of UPI PIN like the key to open your wallet—you only unlock it when money goes OUT, never when money comes IN.",
+        "hi": "UPI पिन को अपने बटुए की चाबी समझें—इसे केवल तब खोलना होता है जब पैसे बाहर जा रहे हों, पैसे आने पर कभी नहीं।"
+      },
+      "explanation": {
+        "en": "UPI PINs and QR scans authorize outgoing payments. You never need to enter your UPI PIN to receive money into your bank account.",
+        "hi": "UPI पिन और QR स्कैन केवल पैसे भेजने (भुगतान करने) के लिए होते हैं। खाते में पैसे प्राप्त करने के लिए कभी भी UPI पिन की आवश्यकता नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "UPI Golden Rule = PIN is ONLY for sending money, NEVER for receiving.",
+        "hi": "UPI का सुनहरा नियम = पिन केवल पैसे भेजने के लिए है, पाने के लिए कभी नहीं।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: Digital Education & Healthcare | Domain 4] Which pair of national platforms respectively provides free online courses/QR-coded school textbooks and free remote doctor consultations?",
+        "hi": "[पुस्तिका: डिजिटल शिक्षा और स्वास्थ्य | डोमेन 4] कौन-से दो राष्ट्रीय प्लेटफॉर्म क्रमशः मुफ्त ऑनलाइन पाठ्यक्रम/स्कूली किताबें और मुफ्त ऑनलाइन डॉक्टर परामर्श प्रदान करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "CEIR and TAFCOP",
+          "hi": "CEIR और TAFCOP"
+        },
+        "b": {
+          "en": "DIKSHA / SWAYAM and e-Sanjeevani",
+          "hi": "दीक्षा (DIKSHA) / स्वयं (SWAYAM) और ई-संजीवनी (e-Sanjeevani)"
+        },
+        "c": {
+          "en": "CBuD and Tarang Sanchar",
+          "hi": "CBuD और तरंग संचार"
+        },
+        "d": {
+          "en": "WPC and SACFA",
+          "hi": "WPC और SACFA"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "'Sanjeevani' relates to life/medicine, while 'DIKSHA' and 'SWAYAM' are India's flagship digital education portals.",
+        "hi": "'संजीवनी' स्वास्थ्य व चिकित्सा से जुड़ा है, जबकि 'दीक्षा' और 'स्वयं' भारत के प्रमुख डिजिटल शिक्षा पोर्टल हैं।"
+      },
+      "explanation": {
+        "en": "DIKSHA and SWAYAM power digital education and QR-coded NCERT textbooks across India, while e-Sanjeevani delivers national telemedicine consultations.",
+        "hi": "दीक्षा (DIKSHA) और स्वयं (SWAYAM) डिजिटल शिक्षा व किताबें प्रदान करते हैं, जबकि ई-संजीवनी (e-Sanjeevani) राष्ट्रीय टेलीमेडिसिन सेवा प्रदान करता है।"
+      },
+      "key_takeaway": {
+        "en": "Education = DIKSHA / SWAYAM | Telemedicine = e-Sanjeevani.",
+        "hi": "शिक्षा = DIKSHA / SWAYAM | टेलीमेडिसिन = e-Sanjeevani।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: India Stack | Domain 4] What three core digital layers together form 'India Stack', enabling paperless, cashless, and presence-less services?",
+        "hi": "[पुस्तिका: इंडिया स्टैक | डोमेन 4] कौन-सी तीन प्रमुख डिजिटल परतें मिलकर 'इंडिया स्टैक' (India Stack) बनाती हैं, जिससे पेपरलेस और कैशलेस सेवाएँ संभव हुई हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Telegram, Fax, and PCO booths",
+          "hi": "टेलीग्राम, फैक्स और PCO बूथ"
+        },
+        "b": {
+          "en": "Aadhaar (Identity), UPI (Payments), and DigiLocker (Verifiable Documents)",
+          "hi": "आधार (पहचान), UPI (भुगतान) और डिजिलॉकर (सत्यापित दस्तावेज़)"
+        },
+        "c": {
+          "en": "1G, 2G, and 3G towers",
+          "hi": "1G, 2G और 3G टावर"
+        },
+        "d": {
+          "en": "Radio, TV, and Newspapers",
+          "hi": "रेडियो, टीवी और अखबार"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of the three open digital building blocks you use to prove who you are, pay instantly, and show your driving licence or marksheet.",
+        "hi": "उन तीन डिजिटल स्तंभों को याद करें जिनसे आप पहचान साबित करते हैं, तुरंत भुगतान करते हैं और डिजिटल मार्कशीट दिखाते हैं।"
+      },
+      "explanation": {
+        "en": "India Stack combines open APIs built around Aadhaar (identity), UPI (real-time payments), and DigiLocker (authentic digital documents).",
+        "hi": "इंडिया स्टैक में आधार (पहचान), UPI (त्वरित भुगतान) और डिजिलॉकर (सत्यापित डिजिटल दस्तावेज़) शामिल हैं।"
+      },
+      "key_takeaway": {
+        "en": "India Stack = Aadhaar + UPI + DigiLocker.",
+        "hi": "इंडिया स्टैक = आधार + UPI + डिजिलॉकर।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: 100 Crore Broadband Milestone | Domain 4] What historic connectivity milestone did India cross in November 2025?",
+        "hi": "[पुस्तिका: 100 करोड़ ब्रॉडबैंड पड़ाव | डोमेन 4] नवंबर 2025 में भारत ने कनेक्टिविटी का कौन-सा ऐतिहासिक पड़ाव पार किया?"
+      },
+      "options": {
+        "a": {
+          "en": "100 crore PCO booths",
+          "hi": "100 करोड़ PCO बूथ"
+        },
+        "b": {
+          "en": "100 crore landline telegram machines",
+          "hi": "100 करोड़ लैंडलाइन टेलीग्राम मशीनें"
+        },
+        "c": {
+          "en": "100 crore GEO satellites",
+          "hi": "100 करोड़ GEO उपग्रह"
+        },
+        "d": {
+          "en": "100 crore (1 billion) broadband connections",
+          "hi": "100 करोड़ (1 बिलियन) ब्रॉडबैंड कनेक्शन"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "India already had 100 crore total internet connections in 2025, and in November 2025 broadband alone crossed that same 1-billion mark.",
+        "hi": "2025 में भारत में कुल इंटरनेट कनेक्शन 100 करोड़ हुए और नवंबर 2025 में अकेले ब्रॉडबैंड कनेक्शन ने भी यह 1 अरब का आंकड़ा पार कर लिया।"
+      },
+      "explanation": {
+        "en": "In November 2025, India crossed 100 crore (1 billion) broadband connections, making it the world's second-largest telecom market with some of the lowest data tariffs.",
+        "hi": "नवंबर 2025 में भारत ने 100 करोड़ ब्रॉडबैंड कनेक्शन का आंकड़ा पार किया, जिससे भारत दुनिया का दूसरा सबसे बड़ा टेलीकॉम बाजार बना।"
+      },
+      "key_takeaway": {
+        "en": "November 2025 = India Crossed 100 Crore Broadband Connections.",
+        "hi": "नवंबर 2025 = भारत में 100 करोड़ ब्रॉडबैंड कनेक्शन पार।"
+      }
+    }
+  ]
+}

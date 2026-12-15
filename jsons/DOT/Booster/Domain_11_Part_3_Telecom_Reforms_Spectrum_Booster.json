@@ -1,0 +1,407 @@
+{
+  "metadata": {
+    "chapter_number": 11,
+    "domain_number": 11,
+    "part": 3,
+    "chapter_title": "Telecom Reforms and Spectrum Management",
+    "domain_title": "Telecom Reforms and Spectrum Management",
+    "chapter_title_hindi": "दूरसंचार सुधार और स्पेक्ट्रम प्रबंधन",
+    "domain_title_hindi": "दूरसंचार सुधार और स्पेक्ट्रम प्रबंधन",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 10,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-15T01:35:00Z",
+    "version": "2.0",
+    "note": "Domain 11 Part 3 Booster (10 Questions): Includes actual uploaded quiz questions verbatim plus special-box & glossary questions from the official DoT Study Material."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-15T01:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and actual quiz screenshots (telecom quiz.pdf)."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 11] What does Wi-Fi at home generally use?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 11] घर पर वाई-फ़ाई आमतौर पर किसका उपयोग करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Only satellite spectrum",
+          "hi": "केवल सैटेलाइट स्पेक्ट्रम"
+        },
+        "b": {
+          "en": "Licence-exempt frequency bands",
+          "hi": "लाइसेंस-मुक्त आवृत्ति बैंड (फ़्रीक्वेंसी बैंड)"
+        },
+        "c": {
+          "en": "Spectrum purchased by each household",
+          "hi": "हर परिवार द्वारा खरीदा गया स्पेक्ट्रम"
+        },
+        "d": {
+          "en": "A special licence for every user",
+          "hi": "हर उपयोगकर्ता के लिए एक विशेष लाइसेंस"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "You do not have to bid in a government spectrum auction to turn on a Wi-Fi router in your living room.",
+        "hi": "घर में वाई-फ़ाई राउटर चलाने के लिए आपको सरकार से स्पेक्ट्रम खरीदने या विशेष लाइसेंस लेने की जरूरत नहीं पड़ती।"
+      },
+      "explanation": {
+        "en": "Home Wi-Fi routers operate in licence-exempt (unlicensed) frequency bands such as 2.4 GHz and 5 GHz, allowing anyone to set up local wireless networks freely within power limits.",
+        "hi": "घर का वाई-फ़ाई आमतौर पर 2.4 GHz और 5 GHz जैसे लाइसेंस-मुक्त आवृत्ति बैंड का उपयोग करता है, जिससे उपयोगकर्ता बिना किसी लाइसेंस के राउटर चला सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Home Wi-Fi = Licence-Exempt (Unlicensed) Frequency Bands.",
+        "hi": "घर का वाई-फ़ाई = लाइसेंस-मुक्त आवृत्ति बैंड।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 11] Who is the sovereign owner and manager of radio frequency spectrum in India?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 11] भारत में रेडियो आवृत्ति स्पेक्ट्रम का संप्रभु स्वामी और प्रबंधक कौन है?"
+      },
+      "options": {
+        "a": {
+          "en": "Social media companies",
+          "hi": "सोशल मीडिया कंपनियाँ"
+        },
+        "b": {
+          "en": "Government of India (managed by DoT)",
+          "hi": "भारत सरकार (जिसका प्रबंधन DoT करता है)"
+        },
+        "c": {
+          "en": "Private mobile phone manufacturers",
+          "hi": "निजी मोबाइल फ़ोन निर्माता"
+        },
+        "d": {
+          "en": "Individual smartphone buyers",
+          "hi": "स्मार्टफोन के अलग-अलग खरीदार"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Spectrum is a scarce public national resource—operators only win a temporary 'right to use' it, while sovereignty stays with the nation.",
+        "hi": "स्पेक्ट्रम एक दुर्लभ राष्ट्रीय संसाधन है—निजी कंपनियाँ इसे केवल सीमित समय के लिए किराए/उपयोग पर लेती हैं, मालिक भारत सरकार ही है।"
+      },
+      "explanation": {
+        "en": "Radio spectrum is a sovereign natural resource owned by the Government of India and managed by the Department of Telecommunications (DoT).",
+        "hi": "भारत में रेडियो आवृत्ति स्पेक्ट्रम का संप्रभु स्वामी भारत सरकार है और इसका प्रबंधन दूरसंचार विभाग (DoT) करता है।"
+      },
+      "key_takeaway": {
+        "en": "Sovereign Owner & Manager of Spectrum = Government of India (DoT).",
+        "hi": "स्पेक्ट्रम का संप्रभु स्वामी व प्रबंधक = भारत सरकार (DoT)।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Booklet: Why Spectrum Is Scarce | Domain 11] Why must the government strictly coordinate and regulate radio spectrum instead of letting anyone transmit on any frequency?",
+        "hi": "[पुस्तिका: स्पेक्ट्रम क्यों दुर्लभ है | डोमेन 11] किसी को भी किसी भी आवृत्ति पर प्रसारण करने की छूट देने के बजाय सरकार द्वारा स्पेक्ट्रम का कड़ा प्रबंधन क्यों आवश्यक है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because smartphones only work at night",
+          "hi": "क्योंकि स्मार्टफोन केवल रात में काम करते हैं"
+        },
+        "b": {
+          "en": "Because radio waves run out of battery",
+          "hi": "क्योंकि रेडियो तरंगों की बैटरी खत्म हो जाती है"
+        },
+        "c": {
+          "en": "Because spectrum is made of solid copper",
+          "hi": "क्योंकि स्पेक्ट्रम ठोस तांबे का बना होता है"
+        },
+        "d": {
+          "en": "Because only a limited range is suitable, and two transmitters using the same frequency in the same place interfere with each other",
+          "hi": "क्योंकि केवल सीमित आवृत्तियाँ ही उपयुक्त हैं, और एक ही जगह एक ही आवृत्ति पर दो ट्रांसमीटर एक-दूसरे में व्यवधान (Interference) डालते हैं"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Imagine two people shouting into the same megaphone at the exact same time—nobody can hear either message.",
+        "hi": "सोचें कि दो लोग एक ही समय पर एक ही माइक में बोलें—तो किसी की भी आवाज़ साफ सुनाई नहीं देगी।"
+      },
+      "explanation": {
+        "en": "Only a limited band of radio frequencies is usable for wireless communication, and overlapping transmissions on the same frequency cause harmful interference.",
+        "hi": "वायरलेस संचार के लिए केवल सीमित आवृत्तियाँ उपयुक्त हैं और एक ही स्थान पर एक ही आवृत्ति का उपयोग करने से सिग्नल आपस में टकराकर व्यवधान पैदा करते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Spectrum Regulation Needed = Prevents Harmful Frequency Interference.",
+        "hi": "स्पेक्ट्रम प्रबंधन = आवृत्ति टकराव और व्यवधान को रोकने के लिए।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Booklet: Think About It | Domain 11] Why does India auction spectrum for commercial mobile services, while assigning spectrum administratively for certain satellite services?",
+        "hi": "[पुस्तिका: विचार करें | डोमेन 11] भारत में वाणिज्यिक मोबाइल सेवाओं के लिए स्पेक्ट्रम की नीलामी क्यों की जाती है, जबकि कुछ उपग्रह सेवाओं के लिए इसे प्रशासनिक रूप से क्यों दिया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Because satellites operate underground",
+          "hi": "क्योंकि उपग्रह जमीन के नीचे चलते हैं"
+        },
+        "b": {
+          "en": "Because satellites do not use radio frequencies",
+          "hi": "क्योंकि उपग्रह रेडियो आवृत्तियों का उपयोग नहीं करते"
+        },
+        "c": {
+          "en": "Because mobile auctions are held every 100 years",
+          "hi": "क्योंकि मोबाइल नीलामी हर 100 साल में होती है"
+        },
+        "d": {
+          "en": "Mobile spectrum is exclusive per operator in a circle (suited to auction), whereas satellite spectrum is shared globally across constellations under ITU coordination",
+          "hi": "मोबाइल स्पेक्ट्रम एक क्षेत्र में एक ऑपरेटर के लिए विशिष्ट होता है (नीलामी हेतु उपयुक्त), जबकि उपग्रह स्पेक्ट्रम ITU समन्वय से वैश्विक स्तर पर साझा किया जाता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think about sharing: a terrestrial tower band belongs exclusively to Jio or Airtel in a circle, whereas multiple satellites share sky beams.",
+        "hi": "साझाकरण पर ध्यान दें: मोबाइल टावर का बैंड एक कंपनी के पास विशेष होता है, जबकि उपग्रह स्पेक्ट्रम अंतरिक्ष में साझा किया जाता है।"
+      },
+      "explanation": {
+        "en": "Commercial mobile bands are assigned exclusively per LSA via transparent auctions, whereas satellite spectrum is shared non-exclusively across global constellations under ITU rules.",
+        "hi": "मोबाइल स्पेक्ट्रम पारदर्शी नीलामी से विशेष उपयोग के लिए दिया जाता है, जबकि उपग्रह स्पेक्ट्रम ITU नियमों के तहत वैश्विक स्तर पर साझा होने के कारण प्रशासनिक रूप से आवंटित होता है।"
+      },
+      "key_takeaway": {
+        "en": "Mobile Spectrum = Exclusive (Auction) | Satellite Spectrum = Shared Global Resource (Administrative).",
+        "hi": "मोबाइल स्पेक्ट्रम = नीलामी | उपग्रह स्पेक्ट्रम = प्रशासनिक आवंटन।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Booklet: Telecom Act 2023 Repeals | Domain 11] Under Section 60 of the Telecommunications Act, 2023, which two colonial-era telecom laws were repealed?",
+        "hi": "[पुस्तिका: टेलीकॉम एक्ट 2023 निरसन | डोमेन 11] दूरसंचार अधिनियम, 2023 की धारा 60 के तहत किन दो पुराने औपनिवेशिक कानूनों को निरस्त (Repeal) किया गया?"
+      },
+      "options": {
+        "a": {
+          "en": "The Indian Telegraph Act, 1885 and the Indian Wireless Telegraphy Act, 1933",
+          "hi": "भारतीय तार अधिनियम, 1885 और भारतीय बेतार तार अधिनियम, 1933"
+        },
+        "b": {
+          "en": "The IT Act, 2000 and DPDP Act, 2023",
+          "hi": "आईटी अधिनियम, 2000 और DPDP अधिनियम, 2023"
+        },
+        "c": {
+          "en": "The TRAI Act, 1997 and Consumer Protection Act, 2019",
+          "hi": "TRAI अधिनियम, 1997 और उपभोक्ता संरक्षण अधिनियम, 2019"
+        },
+        "d": {
+          "en": "The Companies Act, 2013 and RBI Act, 1934",
+          "hi": "कंपनी अधिनियम, 2013 और RBI अधिनियम, 1934"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look at the Quick Revision note: 1885 and 1933 were repealed by Section 60 (while the 1950 Act was repealed separately).",
+        "hi": "त्वरित पुनरावृत्ति याद करें: धारा 60 ने 1885 और 1933 के कानूनों की जगह ली।"
+      },
+      "explanation": {
+        "en": "Section 60 of the Telecommunications Act, 2023 repealed the Indian Telegraph Act (1885) and the Indian Wireless Telegraphy Act (1933); the 1950 Act was repealed separately.",
+        "hi": "दूरसंचार अधिनियम, 2023 की धारा 60 ने 1885 के भारतीय तार अधिनियम और 1933 के भारतीय बेतार तार अधिनियम को निरस्त किया।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Act 2023 (Section 60) Repealed = 1885 & 1933 Acts.",
+        "hi": "टेलीकॉम एक्ट 2023 (धारा 60) ने निरस्त किए = 1885 और 1933 के अधिनियम।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Booklet: Regulatory Sandbox | Domain 11] Which section of the Telecommunications Act, 2023 provides for 'Regulatory Sandboxes' to test new technologies under relaxed rules?",
+        "hi": "[पुस्तिका: रेगुलेटरी सैंडबॉक्स | डोमेन 11] दूरसंचार अधिनियम, 2023 की कौन-सी धारा शिथिल नियमों के तहत नई तकनीकों के परीक्षण के लिए 'रेगुलेटरी सैंडबॉक्स' का प्रावधान करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Section 27",
+          "hi": "धारा 27 (Section 27)"
+        },
+        "b": {
+          "en": "Section 66A",
+          "hi": "धारा 66A"
+        },
+        "c": {
+          "en": "Section 140",
+          "hi": "धारा 140"
+        },
+        "d": {
+          "en": "Section 1900",
+          "hi": "धारा 1900"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "It is a two-digit section number in the twenties—specifically empowering innovation testing.",
+        "hi": "यह बीस की दशक की एक दो-अंकीय धारा संख्या है (27)।"
+      },
+      "explanation": {
+        "en": "Section 27 of the Telecommunications Act, 2023 empowers the Central Government to create Regulatory Sandboxes for live, controlled testing of innovative telecom technologies.",
+        "hi": "दूरसंचार अधिनियम, 2023 की धारा 27 केंद्र सरकार को नई दूरसंचार तकनीकों के परीक्षण हेतु रेगुलेटरी सैंडबॉक्स बनाने का अधिकार देती है।"
+      },
+      "key_takeaway": {
+        "en": "Regulatory Sandboxes in Telecom Act 2023 = Section 27.",
+        "hi": "टेलीकॉम एक्ट 2023 में रेगुलेटरी सैंडबॉक्स = धारा 27।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Booklet: Cyber Security Rules 2024 | Domain 11] Under the Telecom Cyber Security Rules, 2024, within how many hours must a telecom entity report a cybersecurity incident after becoming aware of it?",
+        "hi": "[पुस्तिका: साइबर सुरक्षा नियम 2024 | डोमेन 11] दूरसंचार साइबर सुरक्षा नियम, 2024 के तहत, किसी दूरसंचार इकाई को साइबर घटना की जानकारी मिलने के कितने घंटे के भीतर रिपोर्ट करनी होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Within 90 days",
+          "hi": "90 दिनों के भीतर"
+        },
+        "b": {
+          "en": "Within 30 days",
+          "hi": "30 दिनों के भीतर"
+        },
+        "c": {
+          "en": "Within 6 hours",
+          "hi": "6 घंटे के भीतर"
+        },
+        "d": {
+          "en": "Within 1 year",
+          "hi": "1 वर्ष के भीतर"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Speed is critical when a national telecom network is attacked—the rule gives a quarter of a day.",
+        "hi": "राष्ट्रीय नेटवर्क पर हमले के समय तुरंत कार्रवाई जरूरी होती है—यह समय एक दिन के चौथाई हिस्से (6 घंटे) के बराबर है।"
+      },
+      "explanation": {
+        "en": "Under the Telecom Cyber Security Rules, 2024, telecom entities must report security incidents to the Central Government within 6 hours of becoming aware of them.",
+        "hi": "दूरसंचार साइबर सुरक्षा नियम, 2024 के तहत दूरसंचार कंपनियों को किसी साइबर सुरक्षा घटना का पता चलने के 6 घंटे के भीतर रिपोर्ट करना अनिवार्य है।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Cyber Security Incident Reporting = Within 6 Hours.",
+        "hi": "साइबर सुरक्षा घटना की रिपोर्टिंग = 6 घंटे के भीतर।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Booklet: Lawful Investigation Records | Domain 11] What two types of telecom records do operators maintain under rules to support lawful security and criminal investigations?",
+        "hi": "[पुस्तिका: जांच रिकॉर्ड | डोमेन 11] कानूनी सुरक्षा और जांच में सहायता के लिए टेलीकॉम ऑपरेटर नियमों के तहत कौन-से दो प्रमुख रिकॉर्ड रखते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Passwords and ATM PINs",
+          "hi": "पासवर्ड और ATM पिन"
+        },
+        "b": {
+          "en": "School Report Cards and Grocery Bills",
+          "hi": "स्कूल रिपोर्ट कार्ड और किराना बिल"
+        },
+        "c": {
+          "en": "Call Detail Records (CDRs) and IP Detail Records (IPDRs)",
+          "hi": "कॉल डिटेल रिकॉर्ड (CDR) और IP डिटेल रिकॉर्ड (IPDR)"
+        },
+        "d": {
+          "en": "Personal WhatsApp chat screenshots",
+          "hi": "निजी व्हाट्सएप चैट के स्क्रीनशॉट"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "One logs who called whom and when (voice); the other logs internet session metadata (IP).",
+        "hi": "एक कॉल की समय-सारणी (CDR) रखता है और दूसरा इंटरनेट सेशन का मेटाडेटा (IPDR)।"
+      },
+      "explanation": {
+        "en": "Operators retain Call Detail Records (CDRs) and IP Detail Records (IPDRs) under strict legal safeguards to assist authorised security and law enforcement investigations.",
+        "hi": "कानूनी जांच और राष्ट्रीय सुरक्षा के लिए ऑपरेटर नियमों के तहत कॉल डिटेल रिकॉर्ड (CDR) और IP डिटेल रिकॉर्ड (IPDR) सुरक्षित रखते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Lawful Telecom Metadata Logs = CDRs & IPDRs.",
+        "hi": "कानूनी जांच हेतु टेलीकॉम लॉग = CDR और IPDR।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Booklet: Band n78 & Spectrum Roles | Domain 11] Which mid-band frequency range (designated Band n78) serves as the primary workhorse for 5G across India, balancing speed and coverage?",
+        "hi": "[पुस्तिका: बैंड n78 | डोमेन 11] भारत में 5G के लिए कौन-सा मिड-बैंड (बैंड n78) गति और कवरेज के बीच संतुलन बनाने वाला मुख्य आधार है?"
+      },
+      "options": {
+        "a": {
+          "en": "700 MHz",
+          "hi": "700 MHz"
+        },
+        "b": {
+          "en": "88 to 108 MHz",
+          "hi": "88 से 108 MHz"
+        },
+        "c": {
+          "en": "26 GHz",
+          "hi": "26 GHz"
+        },
+        "d": {
+          "en": "3.3 to 3.6 GHz",
+          "hi": "3.3 से 3.6 GHz"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "700 MHz is the low band (coverage), 26 GHz is the high mmWave band (capacity), and the sweet-spot mid-band sits right in the 3 GHz range.",
+        "hi": "700 MHz लो-बैंड है और 26 GHz हाई-बैंड है—संतुलन वाला मिड-बैंड 3 GHz की सीमा में आता है।"
+      },
+      "explanation": {
+        "en": "The 3.3–3.6 GHz mid-band (Band n78) is India's primary 5G spectrum layer, delivering high speeds while still covering reasonable urban and semi-urban distances.",
+        "hi": "3.3 से 3.6 GHz (बैंड n78) भारत का मुख्य 5G मिड-बैंड है, जो तेज़ गति और अच्छे कवरेज के बीच संतुलन बनाता है।"
+      },
+      "key_takeaway": {
+        "en": "Primary 5G Mid-Band (n78) = 3.3–3.6 GHz.",
+        "hi": "मुख्य 5G मिड-बैंड (n78) = 3.3–3.6 GHz।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Booklet: NDCP 2018 & 2021 Reforms | Domain 11] What were the three core missions of the National Digital Communications Policy (NDCP) 2018, and what FDI limit was permitted in telecom in 2021?",
+        "hi": "[पुस्तिका: NDCP 2018 व 2021 सुधार | डोमेन 11] राष्ट्रीय डिजिटल संचार नीति (NDCP) 2018 के तीन मुख्य मिशन क्या थे, और 2021 के सुधारों में टेलीकॉम में कितनी FDI सीमा की अनुमति दी गई?"
+      },
+      "options": {
+        "a": {
+          "en": "Connect India, Propel India, Secure India; 100% FDI via automatic route",
+          "hi": "कनेक्ट इंडिया, प्रोपेल इंडिया, सिक्योर इंडिया; ऑटोमैटिक रूट से 100% FDI"
+        },
+        "b": {
+          "en": "Stop India, Block India; 10% FDI",
+          "hi": "स्टॉप इंडिया, ब्लॉक इंडिया; 10% FDI"
+        },
+        "c": {
+          "en": "Only Voice, Only SMS; 26% FDI",
+          "hi": "ओनली वॉयस, ओनली SMS; 26% FDI"
+        },
+        "d": {
+          "en": "Wire India, Cable India; 49% FDI",
+          "hi": "वायर इंडिया, केबल इंडिया; 49% FDI"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of the three action verbs: Connect (infrastructure), Propel (innovation), Secure (cybersecurity)—plus full foreign investment.",
+        "hi": "तीन मिशन याद करें: जोड़ना (Connect), आगे बढ़ाना (Propel), सुरक्षित करना (Secure)—और 2021 में पूर्ण 100% FDI।"
+      },
+      "explanation": {
+        "en": "NDCP 2018 was built around Connect India, Propel India, and Secure India; in 2021, the government also approved 100% Foreign Direct Investment (FDI) via the automatic route alongside AGR reforms.",
+        "hi": "NDCP 2018 के तीन मिशन कनेक्ट इंडिया, प्रोपेल इंडिया और सिक्योर इंडिया थे; और 2021 के सुधारों में ऑटोमैटिक रूट से 100% FDI को मंजूरी दी गई।"
+      },
+      "key_takeaway": {
+        "en": "NDCP 2018 = Connect, Propel, Secure India | 2021 Reform = 100% FDI.",
+        "hi": "NDCP 2018 = कनेक्ट, प्रोपेल, सिक्योर इंडिया | 2021 सुधार = 100% FDI।"
+      }
+    }
+  ]
+}
