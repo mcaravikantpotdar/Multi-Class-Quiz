@@ -1,0 +1,1926 @@
+{
+  "metadata": {
+    "chapter_number": 4,
+    "chapter_title": "Moral Values, Life Skills & Mental Well-Being (Classes 10-12)",
+    "chapter_title_hindi": "नैतिक मूल्य, जीवन कौशल एवं मानसिक कल्याण (कक्षा 10-12)",
+    "subject": "Moral Values, Life Skills & Mental Well-Being",
+    "target_class": "Classes 10-12",
+    "total_questions": 50,
+    "question_range": "Q1 to Q50",
+    "source_language": "hi",
+    "target_language": "en",
+    "version": "1.0",
+    "note": "50 bilingual MCQs for Group 4 (Classes 10-12) covering ethical dilemmas, boundaries, exam stress, leadership, and civic & digital ethics. Balanced option lengths, uniform punctuation, and even A/B/C/D answer distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Curriculum & JSON Schema Validator",
+    "corrections": [
+      "Balanced option lengths across all 4 choices in Hindi and English",
+      "Evenly distributed correct_option across A/B/C/D (13/13/12/12)"
+    ],
+    "notes": "Verified 50 items from Group 4."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "hi": "क्या करेंगे आप? सोशल मीडिया पर एक सनसनीखेज़ वीडियो वायरल हो रहा है जो किसी समुदाय के विरुद्ध तनाव बढ़ा सकता है।",
+        "en": "What would you do? A sensational video goes viral on social media that could stir tension against a community."
+      },
+      "options": {
+        "a": {
+          "hi": "जाँचे बिना साझा न करें।",
+          "en": "Do not reshare unverified."
+        },
+        "b": {
+          "hi": "प्रतिक्रिया देखने साझा करें।",
+          "en": "Share to see reactions."
+        },
+        "c": {
+          "hi": "खाता बंद कर भूल जाएँ।",
+          "en": "Deactivate and forget it."
+        },
+        "d": {
+          "hi": "कड़ी भाषा में टिप्पणी करें।",
+          "en": "Post harsh angry comments."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "संवेदनशील जानकारी की पहले विश्वसनीय स्रोत से पुष्टि करें।",
+        "en": "Verify sensitive claims before sharing."
+      },
+      "explanation": {
+        "hi": "असत्यापित संवेदनशील सामग्री साझा करने से तनाव बढ़ सकता है।",
+        "en": "Verifying claims before sharing prevents harm and promotes calm conduct."
+      },
+      "key_takeaway": {
+        "hi": "संवेदनशील वीडियो बिना पुष्टि साझा न करें।",
+        "en": "Verify sensitive clips before sharing."
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "hi": "एक करीबी मित्र कई दिनों से अलग-थलग और निराश दिखता है, पर खुलकर कुछ नहीं कह रहा। आप क्या करेंगे?",
+        "en": "A close friend seems withdrawn and low for days, yet avoids opening up. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "ज़बरदस्ती कारण पूछें।",
+          "en": "Force them to explain."
+        },
+        "b": {
+          "hi": "कमज़ोर मान दूरी बनाएँ।",
+          "en": "Treat weak, pull away."
+        },
+        "c": {
+          "hi": "बिना दबाव भरोसा दिलाएँ।",
+          "en": "Support without pressure."
+        },
+        "d": {
+          "hi": "समय संग ठीक मान लें।",
+          "en": "Assume time fixes all."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "धैर्य और शांत समर्थन मित्र को सुरक्षित महसूस कराता है।",
+        "en": "Gentle reassurance helps friends feel safe."
+      },
+      "explanation": {
+        "hi": "दबाव डाले बिना साथ निभाने का भरोसा मित्र को हिम्मत देता है।",
+        "en": "Gentle reassurance helps distressed friends feel safe opening up."
+      },
+      "key_takeaway": {
+        "hi": "उदास मित्र को बिना दबाव सहारा दें।",
+        "en": "Offer gentle support without pressure."
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "hi": "बोर्ड परीक्षा और करियर के चुनाव को लेकर परिवार की अपेक्षाओं और आपकी रुचि में अंतर है। आप क्या करेंगे?",
+        "en": "Your interest differs from family expectations regarding board exams and career choice. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "इच्छा छिपा भीतर कुढ़ें।",
+          "en": "Hide wish, stay bitter."
+        },
+        "b": {
+          "hi": "शांत रह रुचि व कारण कहें।",
+          "en": "Calmly explain interest."
+        },
+        "c": {
+          "hi": "अचानक बड़ा फ़ैसला लें।",
+          "en": "Decide suddenly unplan."
+        },
+        "d": {
+          "hi": "परिवार से बात बंद करें।",
+          "en": "Cut off family talks."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "खुला और शांत संवाद दोनों पक्षों की समझ बढ़ाता है।",
+        "en": "Calm dialogue bridges expectations and goals."
+      },
+      "explanation": {
+        "hi": "शांत और तर्कपूर्ण बातचीत से परिवार के साथ समझ बढ़ती है।",
+        "en": "Calm, honest dialogue bridges expectations and personal goals."
+      },
+      "key_takeaway": {
+        "hi": "परिवार संग शांत व तर्कपूर्ण संवाद करें।",
+        "en": "Discuss career choices calmly and openly."
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "hi": "कार्यस्थल या विद्यालय में नैतिक नेतृत्व का मुख्य गुण किसे माना जाता है?",
+        "en": "What is a key trait of ethical leadership at school or in a workplace?"
+      },
+      "options": {
+        "a": {
+          "hi": "नियम दूसरों पर लगाना।",
+          "en": "Apply rules only others."
+        },
+        "b": {
+          "hi": "गलती मान टीम साथ देना।",
+          "en": "Own error, back team."
+        },
+        "c": {
+          "hi": "श्रेय अकेले नाम करना।",
+          "en": "Take all credit alone."
+        },
+        "d": {
+          "hi": "गलती दूसरों पर डालना।",
+          "en": "Shift blame to others."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "जवाबदेही और सहयोग विश्वसनीय नेतृत्व की नींव हैं।",
+        "en": "Accountability defines trustworthy leadership."
+      },
+      "explanation": {
+        "hi": "अपनी गलती मानकर टीम का साथ देना सच्चा नेतृत्व है।",
+        "en": "Accountability and support define trustworthy leadership."
+      },
+      "key_takeaway": {
+        "hi": "नैतिक नेतृत्व में जवाबदेही व सहयोग ज़रूरी है।",
+        "en": "Ethical leaders own mistakes and support teams."
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "hi": "क्या करेंगे आप? स्कूल की परियोजना में एक सहपाठी अपनी पृष्ठभूमि के कारण उपेक्षित महसूस कर रहा है।",
+        "en": "What would you do? A teammate feels left out of a school project because of their background."
+      },
+      "options": {
+        "a": {
+          "hi": "विचार शामिल सम्मान दें।",
+          "en": "Include ideas, respect."
+        },
+        "b": {
+          "hi": "केवल छोटा काम अलग दें।",
+          "en": "Give tiny task apart."
+        },
+        "c": {
+          "hi": "विषय बदल दूसरा चुनें।",
+          "en": "Pick someone else now."
+        },
+        "d": {
+          "hi": "मानें समझ नहीं आएगा।",
+          "en": "Assume they won't get."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "हर सदस्य को समान सम्मान देना सशक्त टीम बनाता है।",
+        "en": "Inclusion ensures fairness and stronger teamwork."
+      },
+      "explanation": {
+        "hi": "हर सदस्य को समान सम्मान देना सशक्त टीम बनाता है।",
+        "en": "Including diverse voices ensures fairness and better teamwork."
+      },
+      "key_takeaway": {
+        "hi": "हर साथी को समान सम्मान और अवसर दें।",
+        "en": "Include diverse voices as equals."
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "hi": "क्या करेंगे आप? छात्र परिषद के चुनाव में आपका मित्र दूसरे उम्मीदवार के बारे में झूठी अफवाह फैलाने का सुझाव देता है।",
+        "en": "What would you do? In student council elections, a friend suggests spreading a false rumour about a rival."
+      },
+      "options": {
+        "a": {
+          "hi": "जीतने चुपचाप मान लें।",
+          "en": "Agree quietly to win."
+        },
+        "b": {
+          "hi": "मना कर काम बल लड़ें।",
+          "en": "Refuse, run on merit."
+        },
+        "c": {
+          "hi": "छोड़ सबसे बहस करें।",
+          "en": "Quit and argue all."
+        },
+        "d": {
+          "hi": "बिना नाम पर्चे बाँटें।",
+          "en": "Spread unnamed notes."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "अफवाहों से दूर रहकर निष्पक्ष चुनाव लड़ना नैतिक है।",
+        "en": "Fair campaigning builds genuine credibility."
+      },
+      "explanation": {
+        "hi": "अफवाहों से दूर रहकर अपने काम पर जीत हासिल करना नैतिक है।",
+        "en": "Fair campaigning builds genuine credibility and trust."
+      },
+      "key_takeaway": {
+        "hi": "अफवाह नहीं, अपने कार्य के बल आगे बढ़ें।",
+        "en": "Campaign fairly on your own merit."
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "hi": "प्रयोगशाला में रसायन का उपकरण आपसे अनजाने में टूट गया और कोई मौजूद नहीं था। आप क्या करेंगे?",
+        "en": "You accidentally break a glass instrument in the lab when nobody is watching. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "अगले छात्र पर दोष दें।",
+          "en": "Let next student blame."
+        },
+        "b": {
+          "hi": "शिक्षक को सच बता दें।",
+          "en": "Tell teacher truthfully."
+        },
+        "c": {
+          "hi": "बिना बताए नया ले आएँ।",
+          "en": "Replace without telling."
+        },
+        "d": {
+          "hi": "टुकड़े छिपा निकल जाएँ।",
+          "en": "Hide pieces and leave."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "अनजाने में हुई चूक स्वीकार करना परिपक्वता है।",
+        "en": "Truthfulness protects fairness in shared labs."
+      },
+      "explanation": {
+        "hi": "अनजाने में हुई चूक स्वीकार करना परिपक्वता है।",
+        "en": "Telling the truth protects fairness for everyone in the lab."
+      },
+      "key_takeaway": {
+        "hi": "अकेले में भी सच बोलकर ज़िम्मेदारी लें।",
+        "en": "Tell the truth and take responsibility."
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "hi": "नैतिक दुविधा (ethical dilemma) की स्थिति में सबसे परिपक्व दृष्टिकोण क्या होता है?",
+        "en": "What is the most mature approach when facing an ethical dilemma?"
+      },
+      "options": {
+        "a": {
+          "hi": "निर्णय दूसरों पर डालें।",
+          "en": "Pass choice to others."
+        },
+        "b": {
+          "hi": "सबसे आसान विकल्प लें।",
+          "en": "Pick easiest option."
+        },
+        "c": {
+          "hi": "केवल निजी लाभ देखें।",
+          "en": "Focus on quick gain."
+        },
+        "d": {
+          "hi": "परिणाम व निष्पक्षता परखें।",
+          "en": "Weigh fairness, impact."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "दूरगामी परिणाम और निष्पक्षता देखना सही निर्णय दिलाता है।",
+        "en": "Long-term fairness guides wise choices."
+      },
+      "explanation": {
+        "hi": "दूरगामी परिणाम व निष्पक्षता परखना सही निर्णय दिलाता है।",
+        "en": "Considering long-term fairness guides wise ethical choices."
+      },
+      "key_takeaway": {
+        "hi": "नैतिक दुविधा में निष्पक्षता व परिणाम सोचें।",
+        "en": "Weigh long-term impact and fairness."
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "hi": "शिक्षक ने गलती से आपकी उत्तर पुस्तिका में अधिक अंक जोड़ दिए हैं। आपका सही कदम क्या होगा?",
+        "en": "A teacher accidentally adds extra marks while totalling your answer sheet. What is right?"
+      },
+      "options": {
+        "a": {
+          "hi": "अगली बार कम पढ़ें।",
+          "en": "Study less next time."
+        },
+        "b": {
+          "hi": "शालीनता से त्रुटि बताएँ।",
+          "en": "Politely note error."
+        },
+        "c": {
+          "hi": "दोस्तों दिखा हँसी उड़ाएँ।",
+          "en": "Show friends and laugh."
+        },
+        "d": {
+          "hi": "चुप रह अंक स्वीकारें।",
+          "en": "Keep extra marks quiet."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "त्रुटि सुधारकर सही अंक लेना आत्मसम्मान बढ़ाता है।",
+        "en": "Reporting grading errors reflects integrity."
+      },
+      "explanation": {
+        "hi": "त्रुटि सुधारकर सही अंक लेना आत्मसम्मान बढ़ाता है।",
+        "en": "Reporting grading errors reflects true personal integrity."
+      },
+      "key_takeaway": {
+        "hi": "अंकों की त्रुटि ईमानदारी से बताएँ।",
+        "en": "Politely report accidental extra marks."
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "hi": "अपने सिद्धांतों के विरुद्ध जाकर समूह में स्वीकार्यता पाने का परिणाम सामान्यतः क्या होता है?",
+        "en": "What is usually the result of abandoning your core values just to fit into a group?"
+      },
+      "options": {
+        "a": {
+          "hi": "दूसरों को सही बनाना।",
+          "en": "Makes others right."
+        },
+        "b": {
+          "hi": "तुरंत नेतृत्व मिलना।",
+          "en": "Instant leadership."
+        },
+        "c": {
+          "hi": "तनाव व आत्मविश्वास कमी।",
+          "en": "Discomfort, less trust."
+        },
+        "d": {
+          "hi": "गहरे सम्मान की वृद्धि।",
+          "en": "Deeper inner peace."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "मूल्यों से समझौता मानसिक असहजता लाता है।",
+        "en": "Living against values harms self-respect."
+      },
+      "explanation": {
+        "hi": "मूल्यों से समझौता मानसिक असहजता लाता है।",
+        "en": "Living by your values sustains confidence and inner peace."
+      },
+      "key_takeaway": {
+        "hi": "अपने मूल्यों पर अडिग रहना शांति देता है।",
+        "en": "Stay true to your core values."
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "hi": "शोध पत्र में किसी अन्य लेखक के विचार का उपयोग करते समय नैतिक नियम क्या कहता है?",
+        "en": "What does academic ethics require when using another author's idea in a research paper?"
+      },
+      "options": {
+        "a": {
+          "hi": "मूल स्रोत को श्रेय दें।",
+          "en": "Credit original source."
+        },
+        "b": {
+          "hi": "इंटरनेट सबका मान लें।",
+          "en": "Assume web is free."
+        },
+        "c": {
+          "hi": "शब्द बदल नाम हटाएँ।",
+          "en": "Alter words, drop name."
+        },
+        "d": {
+          "hi": "बेमेल सूची अंत जोड़ें।",
+          "en": "Add unmatched list."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "उचित श्रेय देना बौद्धिक ईमानदारी है।",
+        "en": "Proper citation prevents plagiarism."
+      },
+      "explanation": {
+        "hi": "मूल स्रोत का उल्लेख बौद्धिक ईमानदारी है।",
+        "en": "Proper citation respects original authors and prevents plagiarism."
+      },
+      "key_takeaway": {
+        "hi": "अन्य लेखकों के विचार पर स्रोत अवश्य दें।",
+        "en": "Always cite original sources properly."
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "hi": "क्या करेंगे आप? बोर्ड परीक्षा के दौरान आपका सीनियर प्रश्नपत्र लीक होने का संदेश भेजता है।",
+        "en": "What would you do? During board exams, a senior forwards a message claiming a leaked paper."
+      },
+      "options": {
+        "a": {
+          "hi": "पैसे दे खरीदने सोचें।",
+          "en": "Offer cash to buy."
+        },
+        "b": {
+          "hi": "देखकर चुपचाप रख लें।",
+          "en": "Open and keep quiet."
+        },
+        "c": {
+          "hi": "अनदेखा कर प्रधानाचार्य बताएँ।",
+          "en": "Ignore, tell principal."
+        },
+        "d": {
+          "hi": "डाउनलोड कर साझा करें।",
+          "en": "Download and forward."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "लीक संदेश की सूचना देना परीक्षा की निष्पक्षता बचाता है।",
+        "en": "Reporting leaks protects honest effort."
+      },
+      "explanation": {
+        "hi": "लीक संदेश की सूचना देना परीक्षा की निष्पक्षता बचाता है।",
+        "en": "Reporting leaks safeguards honest effort across students."
+      },
+      "key_takeaway": {
+        "hi": "पेपर लीक संदेश तुरंत प्रधानाचार्य को बताएँ।",
+        "en": "Report exam leak messages immediately."
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "hi": "सच्ची विनम्रता (humility) सफलता प्राप्त करने वाले व्यक्ति में कैसे दिखती है?",
+        "en": "How is genuine humility visible in a high-achieving student?"
+      },
+      "options": {
+        "a": {
+          "hi": "कम अंक कमतर आँकना।",
+          "en": "Look down on peers."
+        },
+        "b": {
+          "hi": "योगदान मान सीखते रहना।",
+          "en": "Credit help, keep learn."
+        },
+        "c": {
+          "hi": "मेहनत पूरी नकारना।",
+          "en": "Deny all hard work."
+        },
+        "d": {
+          "hi": "अपनी तारीफ़ गिनाना।",
+          "en": "Boast in every talk."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "कृतज्ञता और सीखने की ललक सच्ची विनम्रता है।",
+        "en": "Gratitude and openness show real humility."
+      },
+      "explanation": {
+        "hi": "सफलता में दूसरों का योगदान मानना और सीखते रहना विनम्रता है।",
+        "en": "Gratitude and openness to learning reflect real humility."
+      },
+      "key_takeaway": {
+        "hi": "सफलता में विनम्र और कृतज्ञ रहें।",
+        "en": "Stay grateful and eager to learn."
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "hi": "क्लब के फंड का हिसाब रखते समय आपसे एक रसीद खो गई है। ईमानदार कदम क्या होगा?",
+        "en": "While managing a school club budget, you misplace one receipt. What is the honest step?"
+      },
+      "options": {
+        "a": {
+          "hi": "नकली रसीद लगा दें।",
+          "en": "Make fake receipt."
+        },
+        "b": {
+          "hi": "खर्च दूसरे मद छिपाएँ।",
+          "en": "Hide under other head."
+        },
+        "c": {
+          "hi": "शिक्षक को सच बताएँ।",
+          "en": "Report loss honestly."
+        },
+        "d": {
+          "hi": "बिना बताए पद छोड़ें।",
+          "en": "Resign without word."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "वित्तीय मामलों में पारदर्शिता विश्वास बनाए रखती है।",
+        "en": "Transparency builds lasting trust."
+      },
+      "explanation": {
+        "hi": "खोई रसीद की सच सूचना देना विश्वास बनाए रखता है।",
+        "en": "Honesty in finances builds lasting institutional trust."
+      },
+      "key_takeaway": {
+        "hi": "लेन-देन में हमेशा पारदर्शिता रखें।",
+        "en": "Be transparent about missing receipts."
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "hi": "औपचारिक वाद-विवाद में विरोधी टीम आपकी विचारधारा से पूरी तरह असहमत है। आप कैसे जवाब देंगे?",
+        "en": "In a formal debate, the opposing team strongly disagrees with your view. How do you respond?"
+      },
+      "options": {
+        "a": {
+          "hi": "निजी जीवन टिप्पणी।",
+          "en": "Mock personal life."
+        },
+        "b": {
+          "hi": "आवाज़ तेज़ चुप कराएँ।",
+          "en": "Shout to silence."
+        },
+        "c": {
+          "hi": "हर बिंदु व्यंग्य करें।",
+          "en": "Reply with sarcasm."
+        },
+        "d": {
+          "hi": "शांत तर्क तथ्य रखें।",
+          "en": "Use calm logic, facts."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "तथ्यों और शांत स्वर से असहमति रखना परिपक्वता है।",
+        "en": "Reasoned logic keeps debates respectful."
+      },
+      "explanation": {
+        "hi": "तथ्यों और शांत स्वर से असहमति रखना परिपक्वता है।",
+        "en": "Reasoned arguments keep debates constructive and respectful."
+      },
+      "key_takeaway": {
+        "hi": "वाद-विवाद में शांत तर्क का प्रयोग करें।",
+        "en": "Use calm facts during disagreements."
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "hi": "रचनात्मक प्रतिक्रिया (constructive feedback) देने का सबसे प्रभावी तरीका कौन-सा है?",
+        "en": "What is the most effective way to give constructive feedback to a peer?"
+      },
+      "options": {
+        "a": {
+          "hi": "सराहना संग सुधार सुझाव।",
+          "en": "Strengths plus tips."
+        },
+        "b": {
+          "hi": "सामने कमियाँ गिनाना।",
+          "en": "List flaws in public."
+        },
+        "c": {
+          "hi": "कमज़ोर छात्र तुलना।",
+          "en": "Compare weaker peers."
+        },
+        "d": {
+          "hi": "बिना कारण खारिज।",
+          "en": "Reject with no reason."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "संतुलित प्रतिक्रिया मनोबल गिराए बिना सुधार लाती है।",
+        "en": "Balanced feedback encourages growth."
+      },
+      "explanation": {
+        "hi": "सराहना के साथ ठोस सुझाव सुधार में सहायक हैं।",
+        "en": "Balanced feedback encourages growth without lowering morale."
+      },
+      "key_takeaway": {
+        "hi": "सराहना के साथ ठोस सुधार सुझाव दें।",
+        "en": "Pair praise with specific growth tips."
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "hi": "साक्षात्कार या औपचारिक बैठक में पेशेवर शिष्टाचार क्या दर्शाता है?",
+        "en": "What reflects professional etiquette during a college interview or formal meeting?"
+      },
+      "options": {
+        "a": {
+          "hi": "प्रश्न पहले जवाब देना।",
+          "en": "Answer mid-question."
+        },
+        "b": {
+          "hi": "बात बीच फ़ोन देखना।",
+          "en": "Check phone mid-talk."
+        },
+        "c": {
+          "hi": "समय पहुँच शालीन संवाद।",
+          "en": "On time, polite talk."
+        },
+        "d": {
+          "hi": "देर से बिना खेद आएँ।",
+          "en": "Arrive late, no sorry."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "समय पालन और शालीनता सकारात्मक प्रभाव डालते हैं।",
+        "en": "Punctuality and courtesy show respect."
+      },
+      "explanation": {
+        "hi": "समय पालन और शालीनता सकारात्मक प्रभाव डालते हैं।",
+        "en": "Punctuality and courtesy show respect in formal settings."
+      },
+      "key_takeaway": {
+        "hi": "औपचारिक बैठकों में समय व शालीनता रखें।",
+        "en": "Be punctual and courteous in interviews."
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "hi": "क्या करेंगे आप? सार्वजनिक कार्यक्रम में आपसे अनजाने में किसी मेहमान का पेय छलक जाता है।",
+        "en": "What would you do? You accidentally bump into a guest and spill their drink at an event."
+      },
+      "options": {
+        "a": {
+          "hi": "हँसकर आगे बढ़ें।",
+          "en": "Laugh it off fast."
+        },
+        "b": {
+          "hi": "भीड़ में हट जाएँ।",
+          "en": "Slip into crowd."
+        },
+        "c": {
+          "hi": "उन्हीं पर दोष दें।",
+          "en": "Blame their spot."
+        },
+        "d": {
+          "hi": "क्षमा माँग मदद करें।",
+          "en": "Apologise, help clean."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "तुरंत ज़िम्मेदारी लेना परिपक्व व्यवहार है।",
+        "en": "Quick responsibility defuses accidents."
+      },
+      "explanation": {
+        "hi": "तुरंत क्षमा माँगकर मदद करना परिपक्व व्यवहार है।",
+        "en": "Taking quick responsibility defuses awkward accidents gracefully."
+      },
+      "key_takeaway": {
+        "hi": "गलती से नुकसान होने पर तुरंत मदद करें।",
+        "en": "Apologise quickly and help clean up."
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "hi": "आपका सहपाठी निजी बातचीत में साझा की गई बात को किसी और को न बताने का अनुरोध करता है।",
+        "en": "A classmate shares a personal matter in confidence and asks you to keep it private."
+      },
+      "options": {
+        "a": {
+          "hi": "सुरक्षा खतरा न हो गुप्त।",
+          "en": "Keep private if safe."
+        },
+        "b": {
+          "hi": "नाम बिना चर्चा करें।",
+          "en": "Talk without naming."
+        },
+        "c": {
+          "hi": "दो दोस्तों को बताएँ।",
+          "en": "Whisper to two pals."
+        },
+        "d": {
+          "hi": "चैट स्क्रीनशॉट रखें।",
+          "en": "Save chat screenshot."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "सुरक्षा खतरा न हो तो विश्वास और गोपनीयता बनाए रखें।",
+        "en": "Keeping confidences builds safe friendships."
+      },
+      "explanation": {
+        "hi": "सुरक्षा खतरा न होने तक निजी बात गोपनीय रखें।",
+        "en": "Keeping confidences builds safe, dependable friendships."
+      },
+      "key_takeaway": {
+        "hi": "मित्रों की गोपनीय बात सुरक्षित रखें।",
+        "en": "Respect trust unless safety is at risk."
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "hi": "डिजिटल और आमने-सामने के संवाद में व्यक्तिगत सहमति (consent) का क्या अर्थ है?",
+        "en": "What does personal consent mean in both in-person and digital interactions?"
+      },
+      "options": {
+        "a": {
+          "hi": "पुरानी अनुमति सदा।",
+          "en": "Past consent forever."
+        },
+        "b": {
+          "hi": "स्पष्ट, स्वैच्छिक अनुमति।",
+          "en": "Clear, free consent."
+        },
+        "c": {
+          "hi": "चुप्पी सहमति मानें।",
+          "en": "Silence as agreement."
+        },
+        "d": {
+          "hi": "दोस्तों कह सीमा लाँघें।",
+          "en": "Cross if pals push."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "स्पष्ट और दबाव-रहित अनुमति हर रिश्ते की नींव है।",
+        "en": "Voluntary consent protects dignity."
+      },
+      "explanation": {
+        "hi": "स्पष्ट और दबाव-रहित अनुमति हर रिश्ते की नींव है।",
+        "en": "Voluntary consent protects dignity and personal autonomy."
+      },
+      "key_takeaway": {
+        "hi": "हमेशा स्पष्ट और स्वैच्छिक सहमति लें।",
+        "en": "Always respect clear, voluntary consent."
+      }
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "hi": "प्रतियोगी परीक्षा की तैयारी में लगातार बर्नआउट (मानसिक थकान) महसूस होने पर क्या करना सही है?",
+        "en": "When experiencing persistent burnout during entrance exam prep, what is the healthiest step?"
+      },
+      "options": {
+        "a": {
+          "hi": "परिवार संपर्क तोड़ दें।",
+          "en": "Cut off all contact."
+        },
+        "b": {
+          "hi": "कैफीन से घंटे बढ़ाएँ।",
+          "en": "Extra caffeine hours."
+        },
+        "c": {
+          "hi": "विश्राम, नींद व व्यायाम।",
+          "en": "Rest, sleep, exercise."
+        },
+        "d": {
+          "hi": "खुद को कोस पढ़ें।",
+          "en": "Blame self and push."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "आराम और सक्रिय दिनचर्या फोकस लौटाती है।",
+        "en": "Rest and movement restore balance."
+      },
+      "explanation": {
+        "hi": "पर्याप्त नींद व व्यायाम बर्नआउट से उबरने में सहायक हैं।",
+        "en": "Rest and movement restore focus and emotional balance."
+      },
+      "key_takeaway": {
+        "hi": "बर्नआउट से बचने को नींद व व्यायाम रखें।",
+        "en": "Prioritise rest, sleep, and exercise."
+      }
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "hi": "आपका मित्र निराशा में बार-बार खुद को नुकसान पहुँचाने जैसी गंभीर बातें करता है। आप क्या करेंगे?",
+        "en": "A friend talks repeatedly about harming themselves out of distress. What should you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "गुप्त रख न बताएँ।",
+          "en": "Keep secret to all."
+        },
+        "b": {
+          "hi": "साथ रह बड़ों बताएँ।",
+          "en": "Support, tell adults."
+        },
+        "c": {
+          "hi": "अकेले सलाह देते रहें।",
+          "en": "Counsel alone only."
+        },
+        "d": {
+          "hi": "नाटक मान अनदेखा करें।",
+          "en": "Dismiss as drama."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "गंभीर खतरे में गोपनीयता से ऊपर जीवन सुरक्षा होती है।",
+        "en": "Safety always comes before secrecy."
+      },
+      "explanation": {
+        "hi": "गंभीर खतरे में गोपनीयता से ऊपर सुरक्षा होती है।",
+        "en": "Alerting a trusted adult or professional saves lives safely."
+      },
+      "key_takeaway": {
+        "hi": "खुद को नुकसान की बात पर तुरंत बड़े बताएँ।",
+        "en": "Alert trusted adults immediately in crisis."
+      }
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "hi": "भावनात्मक बुद्धिमत्ता (emotional intelligence) में आत्म-नियमन (self-regulation) का क्या अर्थ है?",
+        "en": "What does self-regulation mean as part of emotional intelligence?"
+      },
+      "options": {
+        "a": {
+          "hi": "नाराज़गी तुरंत निकालें।",
+          "en": "Vent anger instantly."
+        },
+        "b": {
+          "hi": "दुख का दिखावा न हो।",
+          "en": "Pretend never sad."
+        },
+        "c": {
+          "hi": "भावना भीतर दबा दें।",
+          "en": "Suppress all feelings."
+        },
+        "d": {
+          "hi": "आवेग से पहले सोचें।",
+          "en": "Manage impulses well."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "प्रतिक्रिया देने से पहले थोड़ा सोचना आत्म-नियमन है।",
+        "en": "Pausing before acting builds wisdom."
+      },
+      "explanation": {
+        "hi": "आवेग पर विचारशील नियंत्रण भावनात्मक परिपक्वता है।",
+        "en": "Pausing before reacting leads to wiser, calmer choices."
+      },
+      "key_takeaway": {
+        "hi": "भावनाओं के आवेग को सोचकर नियंत्रित करें।",
+        "en": "Think thoughtfully before reacting."
+      }
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "hi": "यदि आपकी पसंदीदा कॉलेज सीट पहली सूची में नहीं मिलती, तो संतुलित मानसिकता क्या होगी?",
+        "en": "If you miss your preferred college seat in the first round, what shows resilience?"
+      },
+      "options": {
+        "a": {
+          "hi": "शिक्षा ही छोड़ दें।",
+          "en": "Drop out completely."
+        },
+        "b": {
+          "hi": "साथियों से ईर्ष्या करें।",
+          "en": "Grow bitter at peers."
+        },
+        "c": {
+          "hi": "निराशा मान राह खोजें।",
+          "en": "Explore new options."
+        },
+        "d": {
+          "hi": "भविष्य अंधकार मानें।",
+          "en": "Assume future ruined."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "वैकल्पिक रास्ते खोजना लचीलेपन की पहचान है।",
+        "en": "Adaptability creates new opportunities."
+      },
+      "explanation": {
+        "hi": "वैकल्पिक रास्ते खोजना निराशा से आगे बढ़ाता है।",
+        "en": "Adaptability turns setbacks into new opportunities."
+      },
+      "key_takeaway": {
+        "hi": "एक असफलता पर वैकल्पिक राहें खोजें।",
+        "en": "Explore alternatives with resilience."
+      }
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "hi": "क्या करेंगे आप? किसी रिश्ते में दूसरा व्यक्ति बार-बार आपकी निजी सीमाओं का सम्मान नहीं कर रहा।",
+        "en": "What would you do? Someone in a close relationship repeatedly ignores your personal boundaries."
+      },
+      "options": {
+        "a": {
+          "hi": "सह दूसरों से शिकायत।",
+          "en": "Endure, complain else."
+        },
+        "b": {
+          "hi": "स्पष्ट कह दूरी तय करें।",
+          "en": "Speak clear, step back."
+        },
+        "c": {
+          "hi": "ऑनलाइन हमला लिखें।",
+          "en": "Post attacks online."
+        },
+        "d": {
+          "hi": "खुश रखने सीमा छोड़ें।",
+          "en": "Drop limits to please."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "सम्मान के बिना स्वस्थ संबंध संभव नहीं है।",
+        "en": "Clear limits protect your well-being."
+      },
+      "explanation": {
+        "hi": "सम्मान के बिना स्वस्थ संबंध संभव नहीं है।",
+        "en": "Asserting clear limits protects emotional well-being."
+      },
+      "key_takeaway": {
+        "hi": "निजी सीमाएँ स्पष्ट रखें व सम्मान चाहें।",
+        "en": "Assert clear boundaries calmly."
+      }
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "hi": "पढ़ाई में कठिनाई आने पर मानसिक स्वास्थ्य विशेषज्ञ या स्कूल काउंसलर से मिलना कैसा कदम है?",
+        "en": "How should meeting a school counsellor or mental health professional be viewed?"
+      },
+      "options": {
+        "a": {
+          "hi": "सक्रिय स्वास्थ्य कदम।",
+          "en": "Proactive care step."
+        },
+        "b": {
+          "hi": "परिवार के विरुद्ध।",
+          "en": "Against family trust."
+        },
+        "c": {
+          "hi": "केवल गंभीर संकट।",
+          "en": "Only extreme crisis."
+        },
+        "d": {
+          "hi": "शर्मनाक छिपाने योग्य।",
+          "en": "Shameful to hide."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "काउंसलर से मिलना सक्रिय आत्म-देखभाल है।",
+        "en": "Professional guidance supports growth."
+      },
+      "explanation": {
+        "hi": "काउंसलर से मिलना सक्रिय आत्म-देखभाल है।",
+        "en": "Professional guidance normalises healthy mental care."
+      },
+      "key_takeaway": {
+        "hi": "काउंसलर की सलाह लेना स्वस्थ कदम है।",
+        "en": "View counselling as proactive self-care."
+      }
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "hi": "अपनी कमज़ोरियों को स्वीकार करते हुए आत्म-स्वीकृति (self-compassion) कैसे दिखती है?",
+        "en": "How does healthy self-compassion look when you fall short of a personal goal?"
+      },
+      "options": {
+        "a": {
+          "hi": "दूसरों पर दोष मढ़ें।",
+          "en": "Blame outside factors."
+        },
+        "b": {
+          "hi": "कठोरता से आत्मविश्वास।",
+          "en": "Harsh self-criticism."
+        },
+        "c": {
+          "hi": "दयालुता संग सुधार।",
+          "en": "Kind effort to grow."
+        },
+        "d": {
+          "hi": "सबसे तुलना करते रहें।",
+          "en": "Compare to top peers."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "स्वयं के प्रति दयालुता सुधार की ऊर्जा देती है।",
+        "en": "Self-kindness fuels healthy motivation."
+      },
+      "explanation": {
+        "hi": "स्वयं के प्रति दयालु रहकर सुधार करना स्वस्थ है।",
+        "en": "Self-kindness fuels motivation better than harsh blame."
+      },
+      "key_takeaway": {
+        "hi": "खुद से दयालुता रख सुधार की कोशिश करें।",
+        "en": "Practise self-compassion while growing."
+      }
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "hi": "किसी नए माहौल या कॉलेज की शुरुआत में अकेलापन महसूस हो रहा है। कौन-सा उपाय सहायक है?",
+        "en": "Starting in a new environment or college makes you feel lonely. What helps most?"
+      },
+      "options": {
+        "a": {
+          "hi": "बंद रह स्क्रीन बढ़ाएँ।",
+          "en": "Stay indoors on screen."
+        },
+        "b": {
+          "hi": "क्लब जुड़ संवाद बढ़ाएँ।",
+          "en": "Join clubs, meet peers."
+        },
+        "c": {
+          "hi": "सहपाठियों से नाराज़।",
+          "en": "Resent new classmates."
+        },
+        "d": {
+          "hi": "मानें कोई मित्र नहीं।",
+          "en": "Assume none befriend."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "सकारात्मक गतिविधियों से जुड़ना अकेलापन घटाता है।",
+        "en": "Joining activities builds new networks."
+      },
+      "explanation": {
+        "hi": "गतिविधियों में भाग लेना अकेलापन कम करता है।",
+        "en": "Engaging with peers builds supportive new networks."
+      },
+      "key_takeaway": {
+        "hi": "नए माहौल में गतिविधियों से जुड़ें।",
+        "en": "Join clubs to build new connections."
+      }
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "hi": "स्वस्थ और विषाक्त (unhealthy) रिश्ते के बीच सबसे स्पष्ट अंतर क्या है?",
+        "en": "What is the clearest difference between a healthy and an unhealthy relationship?"
+      },
+      "options": {
+        "a": {
+          "hi": "एक पक्ष समझौता।",
+          "en": "One side sacrifices."
+        },
+        "b": {
+          "hi": "सुरक्षा, सम्मान, आज़ादी।",
+          "en": "Safety, respect, space."
+        },
+        "c": {
+          "hi": "शक व नियंत्रण भाव।",
+          "en": "Suspicion and control."
+        },
+        "d": {
+          "hi": "परिवार से अलगाव।",
+          "en": "Cut off from family."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "स्वस्थ रिश्ते दोनों को समान रूप से सम्मान देते हैं।",
+        "en": "Healthy bonds empower both equally."
+      },
+      "explanation": {
+        "hi": "सुरक्षा, सम्मान और स्वतंत्रता मुख्य पहचान हैं।",
+        "en": "Healthy bonds empower both individuals equally."
+      },
+      "key_takeaway": {
+        "hi": "स्वस्थ रिश्ते में सम्मान व स्वतंत्रता होती है।",
+        "en": "Value safety, respect, and personal space."
+      }
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "hi": "माता-पिता की आर्थिक या स्वास्थ्य संबंधी चिंता का प्रभाव घर पर दिख रहा है। आपकी परिपक्व भूमिका क्या होगी?",
+        "en": "Your family is going through financial or health stress. What is a mature response?"
+      },
+      "options": {
+        "a": {
+          "hi": "संवेदनशील हो सहयोग।",
+          "en": "Empathy and help."
+        },
+        "b": {
+          "hi": "पढ़ाई छोड़ निराश।",
+          "en": "Quit study worried."
+        },
+        "c": {
+          "hi": "महँगी माँगों पर ज़िद।",
+          "en": "Insist on wants."
+        },
+        "d": {
+          "hi": "नाराज़ हो बाहर घूमें।",
+          "en": "Avoid being home."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "कठिन समय में परिवार का साथ देना परिपक्वता है।",
+        "en": "Empathy strengthens families in hard times."
+      },
+      "explanation": {
+        "hi": "कठिन समय में सहयोग देना परिपक्वता है।",
+        "en": "Empathy strengthens families during stressful phases."
+      },
+      "key_takeaway": {
+        "hi": "परिवार के कठिन समय में सहयोग दें।",
+        "en": "Support family with empathy during stress."
+      }
+    },
+    {
+      "question_id": 31,
+      "question": {
+        "hi": "अंशकालिक कार्य या इंटर्नशिप और पढ़ाई के बीच समय प्रबंधन करने का सबसे अच्छा तरीका क्या है?",
+        "en": "What is the best way to manage time between studies and an internship or project?"
+      },
+      "options": {
+        "a": {
+          "hi": "नींद छोड़ काम करें।",
+          "en": "Skip sleep every day."
+        },
+        "b": {
+          "hi": "अचानक एक छोड़ दें।",
+          "en": "Quit one suddenly."
+        },
+        "c": {
+          "hi": "अंतिम क्षण टालना।",
+          "en": "Delay till last day."
+        },
+        "d": {
+          "hi": "साप्ताहिक प्राथमिकता।",
+          "en": "Plan weekly priorities."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "योजनाबद्ध प्राथमिकता तनाव घटाती है।",
+        "en": "Realistic planning supports success."
+      },
+      "explanation": {
+        "hi": "प्राथमिकता और संतुलन से तनाव कम होता है।",
+        "en": "Realistic planning supports academic and project success."
+      },
+      "key_takeaway": {
+        "hi": "सप्ताह की प्राथमिकता तय कर समय बाँटें।",
+        "en": "Use weekly priorities for balance."
+      }
+    },
+    {
+      "question_id": 32,
+      "question": {
+        "hi": "क्या करेंगे आप? आपको एक ही समय में दो अच्छे करियर विकल्पों में से एक चुनना है।",
+        "en": "What would you do? You must choose between two promising career paths after school."
+      },
+      "options": {
+        "a": {
+          "hi": "सिक्का उछाल तय।",
+          "en": "Flip a coin to pick."
+        },
+        "b": {
+          "hi": "दोस्तों के पीछे चलें।",
+          "en": "Copy friends' path."
+        },
+        "c": {
+          "hi": "रुचि व क्षमता तुलना।",
+          "en": "Compare strengths, fit."
+        },
+        "d": {
+          "hi": "लोकप्रिय विकल्प चुनें।",
+          "en": "Pick trendiest blind."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "अपनी क्षमता और रुचि की तुलना सही रास्ता दिखाती है।",
+        "en": "Align choices with your strengths."
+      },
+      "explanation": {
+        "hi": "रुचि व क्षमता का मूल्यांकन सही दिशा देता है।",
+        "en": "Thoughtful comparison aligns choices with strengths."
+      },
+      "key_takeaway": {
+        "hi": "करियर चुनाव में रुचि व क्षमता देखें।",
+        "en": "Match career choices to your strengths."
+      }
+    },
+    {
+      "question_id": 33,
+      "question": {
+        "hi": "व्यक्तिगत वित्तीय साक्षरता (financial literacy) में बजट बनाने का मुख्य लाभ क्या है?",
+        "en": "What is the primary benefit of budgeting in personal financial literacy?"
+      },
+      "options": {
+        "a": {
+          "hi": "आय, बचत, खर्च संतुलन।",
+          "en": "Balance needs, saving."
+        },
+        "b": {
+          "hi": "बचत रोक देना।",
+          "en": "Stop all saving."
+        },
+        "c": {
+          "hi": "संपत्ति छिपाना।",
+          "en": "Hide income details."
+        },
+        "d": {
+          "hi": "बिना सोचे अधिक खर्च।",
+          "en": "Careless extra spend."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "बजट से बचत और खर्च का सही संतुलन बनता है।",
+        "en": "Budgeting prepares you for independence."
+      },
+      "explanation": {
+        "hi": "बजट से बचत और खर्च का संतुलन बनता है।",
+        "en": "Planning finances prepares students for independence."
+      },
+      "key_takeaway": {
+        "hi": "बचत व खर्च संतुलन को बजट बनाएँ।",
+        "en": "Budget to balance needs and savings."
+      }
+    },
+    {
+      "question_id": 34,
+      "question": {
+        "hi": "समूह प्रस्तुति से एक दिन पहले एक मुख्य सदस्य बीमार पड़ गया। एक लीडर के रूप में आप क्या करेंगे?",
+        "en": "One key member falls ill a day before a group presentation. How should you lead?"
+      },
+      "options": {
+        "a": {
+          "hi": "अपना हिस्सा बोल हटें।",
+          "en": "Do only own slide."
+        },
+        "b": {
+          "hi": "प्रस्तुति रद्द करें।",
+          "en": "Cancel whole event."
+        },
+        "c": {
+          "hi": "बीमार साथी को दोष।",
+          "en": "Blame sick teammate."
+        },
+        "d": {
+          "hi": "काम पुनः बाँट तैयारी।",
+          "en": "Reallocate tasks fair."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "संकट में शांत रहकर काम बाँटना कुशल नेतृत्व है।",
+        "en": "Calm reallocation keeps teams united."
+      },
+      "explanation": {
+        "hi": "संकट में कार्य बाँटना प्रभावी प्रबंधन है।",
+        "en": "Calm reallocation keeps teams resilient and united."
+      },
+      "key_takeaway": {
+        "hi": "संकट में टीम संग काम पुनः बाँटें।",
+        "en": "Reallocate tasks calmly in a crisis."
+      }
+    },
+    {
+      "question_id": 35,
+      "question": {
+        "hi": "ऑनलाइन या समाचार में किसी जटिल मुद्दे पर दो विपरीत राय दिख रही हैं। सही विश्लेषण क्या है?",
+        "en": "You read two sharply opposing views on a complex public issue. What shows critical thinking?"
+      },
+      "options": {
+        "a": {
+          "hi": "भावुक शीर्षक भेजें।",
+          "en": "Share dramatic title."
+        },
+        "b": {
+          "hi": "अपनी पसंद सच मानें।",
+          "en": "Trust matching bias."
+        },
+        "c": {
+          "hi": "दोनों पक्ष साक्ष्य जाँचें।",
+          "en": "Check both evidence."
+        },
+        "d": {
+          "hi": "बिना पढ़े नकारें।",
+          "en": "Dismiss without read."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "दोनों पक्षों के साक्ष्य जाँचना निष्पक्ष सोच है।",
+        "en": "Credible evidence avoids biased views."
+      },
+      "explanation": {
+        "hi": "दोनों पक्षों के साक्ष्य जाँचना निष्पक्षता है।",
+        "en": "Evaluating credible evidence avoids biased conclusions."
+      },
+      "key_takeaway": {
+        "hi": "निष्कर्ष से पहले दोनों पक्ष के तथ्य जाँचें।",
+        "en": "Check evidence on both sides."
+      }
+    },
+    {
+      "question_id": 36,
+      "question": {
+        "hi": "क्या करेंगे आप? दो सहपाठियों के बीच व्यक्तिगत टकराव के कारण पूरे प्रोजेक्ट का काम रुक गया है।",
+        "en": "What would you do? Personal conflict between two teammates stalls an entire project."
+      },
+      "options": {
+        "a": {
+          "hi": "एक पक्ष विवाद बढ़ाएँ।",
+          "en": "Back one, divide."
+        },
+        "b": {
+          "hi": "समूह भंग अकेले।",
+          "en": "Dissolve, go alone."
+        },
+        "c": {
+          "hi": "मूकदर्शक बने रहें।",
+          "en": "Stay passive now."
+        },
+        "d": {
+          "hi": "साझा लक्ष्य समाधान।",
+          "en": "Focus shared goals."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "साझा उद्देश्य पर ध्यान देना विवाद सुलझाता है।",
+        "en": "Shared goals resolve team friction."
+      },
+      "explanation": {
+        "hi": "साझा लक्ष्य पर ध्यान देना समाधान लाता है।",
+        "en": "Refocusing on shared purpose resolves team friction."
+      },
+      "key_takeaway": {
+        "hi": "टकराव में साझा लक्ष्य पर केंद्रित हों।",
+        "en": "Refocus on shared team goals."
+      }
+    },
+    {
+      "question_id": 37,
+      "question": {
+        "hi": "आत्म-अनुशासन (self-discipline) और प्रेरणा (motivation) में सबसे बड़ा अंतर क्या है?",
+        "en": "What distinguishes self-discipline from temporary motivation?"
+      },
+      "options": {
+        "a": {
+          "hi": "केवल सज़ा का डर।",
+          "en": "Fear of punishment."
+        },
+        "b": {
+          "hi": "प्रेरणा नहीं घटती।",
+          "en": "Mood never fades."
+        },
+        "c": {
+          "hi": "मूड बिन निरंतरता।",
+          "en": "Steady without mood."
+        },
+        "d": {
+          "hi": "लक्ष्य संबंध नहीं।",
+          "en": "No link to goals."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "अनुशासन तब भी काम कराता है जब मन न हो।",
+        "en": "Discipline drives progress when mood dips."
+      },
+      "explanation": {
+        "hi": "निरंतर अभ्यास दीर्घकालिक सफलता देता है।",
+        "en": "Discipline carries progress forward when energy dips."
+      },
+      "key_takeaway": {
+        "hi": "दीर्घकालिक सफलता को अनुशासन अपनाएँ।",
+        "en": "Build discipline for lasting progress."
+      }
+    },
+    {
+      "question_id": 38,
+      "question": {
+        "hi": "प्रभावी निर्णय लेने की प्रक्रिया का पहला महत्वपूर्ण चरण कौन-सा है?",
+        "en": "What is the first crucial step in an effective decision-making process?"
+      },
+      "options": {
+        "a": {
+          "hi": "समस्या व लक्ष्य पहचान।",
+          "en": "Define problem, goal."
+        },
+        "b": {
+          "hi": "पहला विकल्प तुरंत लें।",
+          "en": "Pick first instantly."
+        },
+        "c": {
+          "hi": "भीड़ पीछे चलें।",
+          "en": "Follow loudest view."
+        },
+        "d": {
+          "hi": "परिणाम परवाह छोड़ें।",
+          "en": "Ignore all outcomes."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "स्पष्ट लक्ष्य होने पर सही विकल्प चुनना आसान है।",
+        "en": "Defining the problem anchors sound choices."
+      },
+      "explanation": {
+        "hi": "लक्ष्य स्पष्ट होने पर सही विकल्प मिलते हैं।",
+        "en": "Defining the problem clearly anchors sound decisions."
+      },
+      "key_takeaway": {
+        "hi": "पहले समस्या और लक्ष्य स्पष्ट करें।",
+        "en": "Clearly define the problem first."
+      }
+    },
+    {
+      "question_id": 39,
+      "question": {
+        "hi": "डीपफ़ेक या एआई-जनित (AI-generated) भ्रामक सामग्री से बचने का सर्वोत्तम उपाय क्या है?",
+        "en": "What is the best safeguard against deepfakes or AI-generated misinformation?"
+      },
+      "options": {
+        "a": {
+          "hi": "टिप्पणी देख मानें।",
+          "en": "Trust comment count."
+        },
+        "b": {
+          "hi": "चौंकाने क्लिप भेजें।",
+          "en": "Share shocking clips."
+        },
+        "c": {
+          "hi": "स्पष्ट वीडियो सच मानें।",
+          "en": "Trust clear videos."
+        },
+        "d": {
+          "hi": "कई स्रोतों पुष्टि करें।",
+          "en": "Cross-check sources."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "एकाधिक विश्वसनीय स्रोतों से जाँच करना ज़रूरी है।",
+        "en": "Cross-verification stops misinformation."
+      },
+      "explanation": {
+        "hi": "एकाधिक स्रोतों से जाँच भ्रम रोकती है।",
+        "en": "Cross-verification protects against synthetic misinformation."
+      },
+      "key_takeaway": {
+        "hi": "AI सामग्री को कई स्रोतों से जाँचें।",
+        "en": "Cross-check viral media carefully."
+      }
+    },
+    {
+      "question_id": 40,
+      "question": {
+        "hi": "क्या करेंगे आप? कोई अनजान व्यक्ति ऑनलाइन मित्रता कर आपसे निजी फ़ोटो साझा करने का दबाव डालता है।",
+        "en": "What would you do? An online contact pressures you to share private photos after befriending you."
+      },
+      "options": {
+        "a": {
+          "hi": "जल्दी फ़ोटो भेज दें।",
+          "en": "Send photo quickly."
+        },
+        "b": {
+          "hi": "चेहरा छिपा भेजें।",
+          "en": "Hide face and send."
+        },
+        "c": {
+          "hi": "चुपचाप मान जाएँ।",
+          "en": "Quietly agree now."
+        },
+        "d": {
+          "hi": "मना, ब्लॉक, बड़े बताएँ।",
+          "en": "Refuse, block, tell."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "तुरंत मना कर ब्लॉक करना व बड़ों को बताना सुरक्षित है।",
+        "en": "Refusal and adult help stop exploitation."
+      },
+      "explanation": {
+        "hi": "ब्लॉक कर बड़ों को बताना सबसे सुरक्षित कदम है।",
+        "en": "Immediate refusal and adult support stop online exploitation."
+      },
+      "key_takeaway": {
+        "hi": "ऑनलाइन दबाव पर ब्लॉक कर बड़े बताएँ।",
+        "en": "Refuse, block, and alert trusted adults."
+      }
+    },
+    {
+      "question_id": 41,
+      "question": {
+        "hi": "कॉलेज या नौकरी में आवेदन करते समय आपके डिजिटल फुटप्रिंट (digital footprint) की क्या भूमिका है?",
+        "en": "How does your digital footprint affect future college or job applications?"
+      },
+      "options": {
+        "a": {
+          "hi": "छवि व प्रतिष्ठा बनाता।",
+          "en": "Shapes public image."
+        },
+        "b": {
+          "hi": "कटु टिप्पणी सुधारती।",
+          "en": "Harsh posts help."
+        },
+        "c": {
+          "hi": "पुरानी पोस्ट कोई देखे।",
+          "en": "None sees old posts."
+        },
+        "d": {
+          "hi": "केवल ईमेल सुरक्षित।",
+          "en": "Only emails stay."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "सार्वजनिक ऑनलाइन व्यवहार दीर्घकालिक छवि बनाता है।",
+        "en": "Mindful posting protects reputation."
+      },
+      "explanation": {
+        "hi": "सार्वजनिक पोस्ट भविष्य के अवसर प्रभावित करती हैं।",
+        "en": "Mindful posting protects long-term reputation."
+      },
+      "key_takeaway": {
+        "hi": "सोच-समझकर ऑनलाइन पोस्ट साझा करें।",
+        "en": "Maintain a respectful digital footprint."
+      }
+    },
+    {
+      "question_id": 42,
+      "question": {
+        "hi": "एक ऑनलाइन खाते में संदिग्ध लॉगिन अलर्ट मिलने पर पहला सुरक्षित कदम क्या होगा?",
+        "en": "What is the safest first step after receiving a suspicious login alert on your account?"
+      },
+      "options": {
+        "a": {
+          "hi": "अलर्ट अनदेखा करें।",
+          "en": "Ignore the alert."
+        },
+        "b": {
+          "hi": "पासवर्ड बदल 2FA लें।",
+          "en": "Reset pass, add 2FA."
+        },
+        "c": {
+          "hi": "ग्रुप में जाँच कराएँ।",
+          "en": "Share in group chat."
+        },
+        "d": {
+          "hi": "वही सब जगह रखें।",
+          "en": "Reuse everywhere."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "तुरंत पासवर्ड बदलना और 2FA खाता सुरक्षित करता है।",
+        "en": "Swift action limits account damage."
+      },
+      "explanation": {
+        "hi": "तुरंत पासवर्ड बदलना और 2FA खाता बचाता है।",
+        "en": "Swift action limits damage from unauthorised access."
+      },
+      "key_takeaway": {
+        "hi": "संदिग्ध लॉगिन पर पासवर्ड बदल 2FA लगाएँ।",
+        "en": "Change passwords and enable 2FA quickly."
+      }
+    },
+    {
+      "question_id": 43,
+      "question": {
+        "hi": "वोट डालने की उम्र होने पर एक जागरूक और ज़िम्मेदार नागरिक का कर्तव्य क्या है?",
+        "en": "Upon reaching voting age, what is a key duty of an informed citizen?"
+      },
+      "options": {
+        "a": {
+          "hi": "मुद्दे समझ मतदान।",
+          "en": "Study issues, vote."
+        },
+        "b": {
+          "hi": "दूसरों को रोकें।",
+          "en": "Stop others voting."
+        },
+        "c": {
+          "hi": "अफवाह से वोट तय।",
+          "en": "Vote on rumours."
+        },
+        "d": {
+          "hi": "केवल छुट्टी मानें।",
+          "en": "Treat as holiday."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "जागरूक मतदान लोकतंत्र को मज़बूत करता है।",
+        "en": "Informed voting strengthens democracy."
+      },
+      "explanation": {
+        "hi": "जागरूक मतदान स्वस्थ लोकतंत्र की नींव है।",
+        "en": "Informed voting strengthens civic representation."
+      },
+      "key_takeaway": {
+        "hi": "मुद्दे समझकर ज़िम्मेदारी से मतदान करें।",
+        "en": "Vote thoughtfully as an informed citizen."
+      }
+    },
+    {
+      "question_id": 44,
+      "question": {
+        "hi": "सतत विकास (sustainable development) की मूल भावना क्या है?",
+        "en": "What is the core principle of sustainable development?"
+      },
+      "options": {
+        "a": {
+          "hi": "नियम अनदेखा करें।",
+          "en": "Ignore green rules."
+        },
+        "b": {
+          "hi": "आर्थिक विकास रोकें।",
+          "en": "Halt all progress."
+        },
+        "c": {
+          "hi": "बिना सोच संसाधन खर्च।",
+          "en": "Spend with no plan."
+        },
+        "d": {
+          "hi": "आज व कल सुरक्षित।",
+          "en": "Needs met, future safe."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "वर्तमान ज़रूरतें और भविष्य की सुरक्षा साथ चलती हैं।",
+        "en": "Sustainable choices protect tomorrow."
+      },
+      "explanation": {
+        "hi": "संसाधनों का संतुलित उपयोग भविष्य सुरक्षित करता है।",
+        "en": "Sustainable choices protect generations to come."
+      },
+      "key_takeaway": {
+        "hi": "सतत विकास से वर्तमान व भविष्य सहेजें।",
+        "en": "Balance today's needs with future care."
+      }
+    },
+    {
+      "question_id": 45,
+      "question": {
+        "hi": "सार्वजनिक स्थान पर किसी महिला या बुजुर्ग के साथ असुरक्षित व्यवहार होता देख आप क्या करेंगे?",
+        "en": "You witness harassment of a woman or elderly person in a public place. What is safe and right?"
+      },
+      "options": {
+        "a": {
+          "hi": "वीडियो मनोरंजन डालें।",
+          "en": "Record for views."
+        },
+        "b": {
+          "hi": "आँख फेर निकलें।",
+          "en": "Look away, pass."
+        },
+        "c": {
+          "hi": "पीड़ित को दोष दें।",
+          "en": "Blame the victim."
+        },
+        "d": {
+          "hi": "सुरक्षित मदद बुलाएँ।",
+          "en": "Alert help safely."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "सुरक्षित रहते हुए अधिकारियों को बुलाना ज़िम्मेदारी है।",
+        "en": "Alerting authorities helps safely."
+      },
+      "explanation": {
+        "hi": "सुरक्षित ढंग से मदद बुलाना ज़िम्मेदार कदम है।",
+        "en": "Alerting authorities ensures timely help safely."
+      },
+      "key_takeaway": {
+        "hi": "सुरक्षित रहते हुए मदद या पुलिस बुलाएँ।",
+        "en": "Stay safe and alert help promptly."
+      }
+    },
+    {
+      "question_id": 46,
+      "question": {
+        "hi": "स्कूल या शहर में ई-कचरे (पुराने फ़ोन, बैटरी, चार्जर) का सुरक्षित निपटान कैसे करना चाहिए?",
+        "en": "How should e-waste like old batteries, chargers, and phones be disposed of?"
+      },
+      "options": {
+        "a": {
+          "hi": "खुले में जला दें।",
+          "en": "Burn in open field."
+        },
+        "b": {
+          "hi": "गीले कचरे फेंकें।",
+          "en": "Wet kitchen bin."
+        },
+        "c": {
+          "hi": "नाली पास छोड़ दें।",
+          "en": "Leave near drain."
+        },
+        "d": {
+          "hi": "रीसाइक्लिंग केंद्र दें।",
+          "en": "E-waste recyclers."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "अधिकृत रीसाइक्लिंग से ज़हरीले तत्व मिट्टी से दूर रहते हैं।",
+        "en": "Proper recycling stops toxic leaks."
+      },
+      "explanation": {
+        "hi": "अधिकृत रीसाइक्लिंग से प्रदूषण रुकता है।",
+        "en": "Proper recycling keeps toxic materials out of soil."
+      },
+      "key_takeaway": {
+        "hi": "ई-कचरा अधिकृत रीसाइक्लिंग केंद्र दें।",
+        "en": "Recycle e-waste responsibly."
+      }
+    },
+    {
+      "question_id": 47,
+      "question": {
+        "hi": "क्या करेंगे आप? आपके क्षेत्र में ज़रूरतमंद बच्चों के लिए सप्ताहांत शिक्षण अभियान शुरू हुआ है।",
+        "en": "What would you do? A weekend tutoring drive starts for underprivileged children nearby."
+      },
+      "options": {
+        "a": {
+          "hi": "केवल सरकार काम।",
+          "en": "Only state's duty."
+        },
+        "b": {
+          "hi": "बैठे आलोचना करें।",
+          "en": "Criticise unhelped."
+        },
+        "c": {
+          "hi": "समय दे योगदान करें।",
+          "en": "Contribute time well."
+        },
+        "d": {
+          "hi": "समय बर्बादी कहें।",
+          "en": "Mock as time waste."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "क्षमता अनुसार सेवा समाज को सशक्त बनाती है।",
+        "en": "Volunteering builds real social impact."
+      },
+      "explanation": {
+        "hi": "समय का योगदान समाज को सशक्त बनाता है।",
+        "en": "Volunteering builds empathy and social impact."
+      },
+      "key_takeaway": {
+        "hi": "सामुदायिक सेवा में यथासंभव योगदान दें।",
+        "en": "Contribute time to community drives."
+      }
+    },
+    {
+      "question_id": 48,
+      "question": {
+        "hi": "ऑनलाइन या ऑफ़लाइन बहस में किसी के धर्म, जाति या भाषा के आधार पर पूर्वाग्रह दिखता है।",
+        "en": "You notice bias against someone's religion, caste, or language in a discussion."
+      },
+      "options": {
+        "a": {
+          "hi": "समानता सम्मान कहें।",
+          "en": "Advocate equality."
+        },
+        "b": {
+          "hi": "संदेश आगे भेजें।",
+          "en": "Forward bias text."
+        },
+        "c": {
+          "hi": "विवाद डर मान लें।",
+          "en": "Agree to avoid."
+        },
+        "d": {
+          "hi": "समुदाय अपमान करें।",
+          "en": "Insult right back."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "शांत स्वर में समानता का पक्ष लेना साहस है।",
+        "en": "Advocating respect builds inclusion."
+      },
+      "explanation": {
+        "hi": "शांत स्वर में पूर्वाग्रह टोकना साहसी कार्य है।",
+        "en": "Standing up for equality fosters inclusive communities."
+      },
+      "key_takeaway": {
+        "hi": "पूर्वाग्रह के विरुद्ध शांत स्वर में बोलें।",
+        "en": "Stand up calmly for equality."
+      }
+    },
+    {
+      "question_id": 49,
+      "question": {
+        "hi": "क्या करेंगे आप? सड़क दुर्घटना देखने पर घायल व्यक्ति की मदद के लिए लोग झिझक रहे हैं।",
+        "en": "What would you do? Bystanders hesitate to help an injured person after a road accident."
+      },
+      "options": {
+        "a": {
+          "hi": "केवल बहस देखें।",
+          "en": "Watch argument."
+        },
+        "b": {
+          "hi": "कॉल कर मदद दें।",
+          "en": "Call help, assist."
+        },
+        "c": {
+          "hi": "डर से लौट जाएँ।",
+          "en": "Leave out of fear."
+        },
+        "d": {
+          "hi": "तस्वीर ले बढ़ें।",
+          "en": "Snap and walk off."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "तुरंत आपातकालीन सेवा बुलाना जीवन बचा सकता है।",
+        "en": "Prompt calls make a life-saving impact."
+      },
+      "explanation": {
+        "hi": "तुरंत आपातकालीन सेवा बुलाना जीवन बचाता है।",
+        "en": "Prompt, calm action makes a life-saving difference."
+      },
+      "key_takeaway": {
+        "hi": "दुर्घटना में तुरंत आपातकालीन सेवा बुलाएँ।",
+        "en": "Call emergency services promptly."
+      }
+    },
+    {
+      "question_id": 50,
+      "question": {
+        "hi": "संविधान प्रदत्त अधिकारों के साथ नागरिकों के कर्तव्यों का संबंध कैसा है?",
+        "en": "How are citizens' rights connected to their civic duties?"
+      },
+      "options": {
+        "a": {
+          "hi": "एक-दूसरे के पूरक।",
+          "en": "Go hand in hand."
+        },
+        "b": {
+          "hi": "आज़ादी छीनने छूट।",
+          "en": "Limit others' right."
+        },
+        "c": {
+          "hi": "केवल अधिकार प्रमुख।",
+          "en": "Only rights count."
+        },
+        "d": {
+          "hi": "केवल अफसर कर्तव्य।",
+          "en": "Only officials do."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "अधिकार और कर्तव्य दोनों के संतुलन से समाज चलता है।",
+        "en": "Shared duties sustain rights fairly."
+      },
+      "explanation": {
+        "hi": "दोनों के संतुलन से ही न्यायपूर्ण समाज बनता है।",
+        "en": "Shared duties sustain everyone's rights fairly."
+      },
+      "key_takeaway": {
+        "hi": "अधिकारों संग नागरिक कर्तव्य भी निभाएँ।",
+        "en": "Balance rights with civic duties."
+      }
+    }
+  ]
+}
