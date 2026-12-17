@@ -1,0 +1,1927 @@
+{
+  "metadata": {
+    "chapter_number": 2,
+    "chapter_title": "Moral Values, Life Skills & Mental Well-Being (Classes 4-6)",
+    "chapter_title_hindi": "नैतिक मूल्य, जीवन कौशल एवं मानसिक कल्याण (कक्षा 4-6)",
+    "subject": "Moral Values, Life Skills & Mental Well-Being",
+    "target_class": "Classes 4-6",
+    "total_questions": 50,
+    "question_range": "Q1 to Q50",
+    "source_language": "hi",
+    "target_language": "en",
+    "version": "1.0",
+    "note": "50 freshly crafted, age-appropriate bilingual MCQs tailored specifically for Group 2 (Classes 4-6) covering friendship, responsibility, fairness, anger management, and early digital habits. Balanced option lengths, uniform punctuation, and even A/B/C/D answer distribution."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Curriculum & JSON Schema Validator",
+    "corrections": [
+      "Replaced duplicated Group 3 items in PDF with 50 distinct age-appropriate MCQs for Classes 4-6",
+      "Balanced option lengths across all 4 choices in Hindi and English",
+      "Evenly distributed correct_option across A/B/C/D (13/13/12/12)"
+    ],
+    "notes": "Verified 50 distinct items: 10 Moral values, 7 Etiquettes, 10 Mental health, 10 Life skills, 5 Digital citizenship, 8 Social responsibility."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "hi": "स्कूल में समूह कार्य के दौरान आपके दोस्त ने अपना काम नहीं किया। आप क्या करेंगे?",
+        "en": "During a group task at school, your friend did not do their part. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "प्यार से बात कर मदद करेंगे।",
+          "en": "Talk kindly and offer help."
+        },
+        "b": {
+          "hi": "उनकी कॉपी बाहर फेंक देंगे।",
+          "en": "Throw their notebook outside."
+        },
+        "c": {
+          "hi": "चुपचाप सारा काम छोड़ देंगे।",
+          "en": "Quit the whole task quietly."
+        },
+        "d": {
+          "hi": "पूरी कक्षा में डाँट लगाएंगे।",
+          "en": "Scold them in front of all."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "मित्रता में समझदारी और सहयोग ज़रूरी है।",
+        "en": "Understanding and cooperation matter in friendship."
+      },
+      "explanation": {
+        "hi": "मदद और संवाद से दोस्त को ज़िम्मेदारी निभाने की प्रेरणा मिलती है।",
+        "en": "Kind dialogue encourages a friend to share responsibility."
+      },
+      "key_takeaway": {
+        "hi": "समूह कार्य में मिलकर सहयोग करें।",
+        "en": "Cooperate and support teammates kindly."
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "hi": "खेल में आपकी टीम के एक खिलाड़ी ने गलती से आउट कर दिया। अच्छा व्यवहार क्या है?",
+        "en": "In a game, a teammate accidentally gets your team out. What is good behaviour?"
+      },
+      "options": {
+        "a": {
+          "hi": "हिम्मत देकर खेल जारी रखें।",
+          "en": "Encourage and keep playing."
+        },
+        "b": {
+          "hi": "मैदान छोड़कर घर भाग जाएँ।",
+          "en": "Leave the ground right away."
+        },
+        "c": {
+          "hi": "उन्हें सबके सामने दोष दें।",
+          "en": "Blame them before everyone."
+        },
+        "d": {
+          "hi": "उनसे फिर कभी न खेलेंगे।",
+          "en": "Stop playing with them ever."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "अच्छे खिलाड़ी एक-दूसरे का हौसला बढ़ाते हैं।",
+        "en": "Good players cheer and encourage each other."
+      },
+      "explanation": {
+        "hi": "खेल में गलतियाँ होती हैं; हौसला बढ़ाना सच्ची खेल भावना है।",
+        "en": "Mistakes happen in games; encouragement shows sportsmanship."
+      },
+      "key_takeaway": {
+        "hi": "खेल में साथी का हौसला बढ़ाएँ।",
+        "en": "Encourage teammates after honest mistakes."
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "hi": "आपको खेल के मैदान में एक कीमती घड़ी मिली है। आप क्या करेंगे?",
+        "en": "You find an expensive watch on the school playground. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "प्रधानाचार्य कार्यालय में दें।",
+          "en": "Hand it to the school office."
+        },
+        "b": {
+          "hi": "दोस्त को बेचने दे देंगे।",
+          "en": "Give it to a friend to sell."
+        },
+        "c": {
+          "hi": "इसे अपने बस्ते में रखेंगे।",
+          "en": "Keep it inside your own bag."
+        },
+        "d": {
+          "hi": "मिट्टी में दबाकर छिपा देंगे।",
+          "en": "Hide it beneath the dirt."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "ईमानदारी से खोई हुई वस्तु लौटाना सही है।",
+        "en": "Returning lost valuables is the honest choice."
+      },
+      "explanation": {
+        "hi": "खोई हुई वस्तु कार्यालय या शिक्षक को सौंपने से मालिक को मिल जाती है।",
+        "en": "Submitting lost items helps them reach their rightful owner."
+      },
+      "key_takeaway": {
+        "hi": "खोई हुई चीज़ें कार्यालय में जमा करें।",
+        "en": "Turn in lost items to the office."
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "hi": "कक्षा में परीक्षा के दौरान एक दोस्त आपसे उत्तर पूछ रहा है। आप क्या करेंगे?",
+        "en": "During a class test, a friend asks you for an answer. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "ज़ोर से चिल्लाकर सबको बताएँगे।",
+          "en": "Shout loudly to tell everyone."
+        },
+        "b": {
+          "hi": "सिर हिलाकर मना कर देंगे।",
+          "en": "Politely refuse to share."
+        },
+        "c": {
+          "hi": "चुपचाप पर्ची आगे बढ़ाएँगे।",
+          "en": "Pass a cheat slip quietly."
+        },
+        "d": {
+          "hi": "जानबूझकर गलत उत्तर देंगे।",
+          "en": "Give a wrong answer on purpose."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "परीक्षा में ईमानदारी बनाए रखना ज़रूरी है।",
+        "en": "Maintaining honesty during exams is important."
+      },
+      "explanation": {
+        "hi": "नकल कराने से नुकसान होता है; ईमानदारी से परीक्षा देना सही है।",
+        "en": "Refusing to cheat keeps exams fair and builds integrity."
+      },
+      "key_takeaway": {
+        "hi": "परीक्षा में हमेशा ईमानदारी बरतें।",
+        "en": "Stay honest and do not share answers."
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "hi": "आपसे अनजाने में दोस्त का टिफ़िन बॉक्स गिरकर टूट गया। सही कदम क्या है?",
+        "en": "You accidentally dropped and cracked your friend's tiffin box. What is the right step?"
+      },
+      "options": {
+        "a": {
+          "hi": "कहें किसी और ने तोड़ा।",
+          "en": "Say someone else broke it."
+        },
+        "b": {
+          "hi": "दोस्त से बात बंद करें।",
+          "en": "Stop talking to the friend."
+        },
+        "c": {
+          "hi": "सच कहकर माफ़ी माँगें।",
+          "en": "Tell the truth and sorry."
+        },
+        "d": {
+          "hi": "टूटा बॉक्स कोने में छिपाएँ।",
+          "en": "Hide the box in a corner."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "गलती मानना सच्चे मित्र की पहचान है।",
+        "en": "Admitting a mistake shows true friendship."
+      },
+      "explanation": {
+        "hi": "सच बोलने और माफ़ी माँगने से विश्वास मजबूत होता है।",
+        "en": "Honesty and apologies protect lasting trust."
+      },
+      "key_takeaway": {
+        "hi": "नुकसान होने पर सच बोलें व क्षमा माँगें।",
+        "en": "Own accidental damage and apologise."
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "hi": "टीम प्रोजेक्ट में सबसे कम मेहनत करके भी आप पूरा श्रेय चाहें, तो यह कैसा है?",
+        "en": "Wanting full credit for a group project after doing the least work is:"
+      },
+      "options": {
+        "a": {
+          "hi": "निष्पक्षता के विरुद्ध है।",
+          "en": "Against true fairness."
+        },
+        "b": {
+          "hi": "दोस्ती बढ़ाने का उपाय।",
+          "en": "A way to grow bonds."
+        },
+        "c": {
+          "hi": "अच्छे नेता का गुण है।",
+          "en": "A good leader quality."
+        },
+        "d": {
+          "hi": "बहुत चतुर तरीका है।",
+          "en": "A very clever method."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "सबकी मेहनत का बराबर सम्मान होना चाहिए।",
+        "en": "Everyone's hard work deserves fair credit."
+      },
+      "explanation": {
+        "hi": "निष्पक्षता का अर्थ है हर सदस्य के योगदान का सम्मान करना।",
+        "en": "Fairness means recognising every teammate's real effort."
+      },
+      "key_takeaway": {
+        "hi": "सभी साथियों के काम को बराबर श्रेय दें।",
+        "en": "Share credit fairly in group work."
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "hi": "क्या करेंगे आप? आपका छोटा भाई आपकी पेंसिल बिना पूछे ले गया है।",
+        "en": "What would you do? Your younger brother took your pencil without asking."
+      },
+      "options": {
+        "a": {
+          "hi": "गुस्से में सामान बिखेर देंगे।",
+          "en": "Scatter his things in anger."
+        },
+        "b": {
+          "hi": "माता-पिता से झूठी शिकायत।",
+          "en": "Make a false complaint home."
+        },
+        "c": {
+          "hi": "उसे चुपचाप थप्पड़ मार देंगे।",
+          "en": "Slap him quietly right away."
+        },
+        "d": {
+          "hi": "प्यार से पूछने को कहेंगे।",
+          "en": "Calmly ask him to ask first."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "छोटों को प्यार और समझदारी से सिखाएँ।",
+        "en": "Teach younger siblings calmly and kindly."
+      },
+      "explanation": {
+        "hi": "शांत संवाद से छोटे भाई को अनुमति लेने की अच्छी आदत आएगी।",
+        "en": "Calm reminders teach younger siblings respect for belongings."
+      },
+      "key_takeaway": {
+        "hi": "छोटों को शांत भाव से सही आदत सिखाएँ।",
+        "en": "Guide younger siblings with calm patience."
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "hi": "सच्ची ज़िम्मेदारी का सबसे अच्छा उदाहरण कौन-सा है?",
+        "en": "Which is the best example of true responsibility?"
+      },
+      "options": {
+        "a": {
+          "hi": "केवल मन होने पर पढ़ना।",
+          "en": "Studying only when happy."
+        },
+        "b": {
+          "hi": "गलती होने पर दूसरों कहना।",
+          "en": "Blaming others for errors."
+        },
+        "c": {
+          "hi": "बहाने बनाकर काम टालना।",
+          "en": "Making excuses to delay."
+        },
+        "d": {
+          "hi": "अपना काम समय पर पूरा करना।",
+          "en": "Finishing tasks on time."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "ज़िम्मेदार बच्चे अपने कर्तव्य समय पर निभाते हैं।",
+        "en": "Responsible students do their duties on time."
+      },
+      "explanation": {
+        "hi": "अपना काम समय पर और बिना टाले पूरा करना ज़िम्मेदारी है।",
+        "en": "Completing duties reliably reflects personal responsibility."
+      },
+      "key_takeaway": {
+        "hi": "अपना काम समय पर और मन से करें।",
+        "en": "Take ownership and finish work on time."
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "hi": "दो दोस्तों के बीच किसी खिलौने को लेकर बहस हो रही है। निष्पक्ष हल क्या है?",
+        "en": "Two friends argue over sharing one toy. What is a fair solution?"
+      },
+      "options": {
+        "a": {
+          "hi": "दोनों से लड़ने को कहें।",
+          "en": "Tell both to keep fighting."
+        },
+        "b": {
+          "hi": "ताकतवर दोस्त को खिलौना दें।",
+          "en": "Give it to the stronger."
+        },
+        "c": {
+          "hi": "बारी-बारी से समय बाँट दें।",
+          "en": "Take turns using a timer."
+        },
+        "d": {
+          "hi": "खिलौना तोड़कर फेंक दें।",
+          "en": "Break the toy and throw."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "निष्पक्ष हल में दोनों को बराबर मौका मिलता है।",
+        "en": "A fair solution gives both friends equal turns."
+      },
+      "explanation": {
+        "hi": "बारी-बारी से खेलने पर दोनों खुश रहते हैं और न्याय होता है।",
+        "en": "Taking turns keeps play fair and peaceful."
+      },
+      "key_takeaway": {
+        "hi": "विवाद सुलझाने को बारी-बारी का नियम अपनाएँ।",
+        "en": "Share fairly by taking equal turns."
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "hi": "जब कोई नया छात्र कक्षा में कमजोर हो, तो आप क्या करेंगे?",
+        "en": "When a new student struggles with classwork, what will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "उनसे दूरी बनाकर रहेंगे।",
+          "en": "Stay far away from them."
+        },
+        "b": {
+          "hi": "उनकी धीमी गति पर हँसेंगे।",
+          "en": "Laugh at their slow pace."
+        },
+        "c": {
+          "hi": "उन्हें पढ़ाने में मदद करेंगे।",
+          "en": "Help them understand lessons."
+        },
+        "d": {
+          "hi": "शिक्षक से झूठी शिकायत।",
+          "en": "Complain falsely to teacher."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "सहानुभूति और मदद से सब आगे बढ़ते हैं।",
+        "en": "Empathy and help lift everyone up."
+      },
+      "explanation": {
+        "hi": "नए साथी की मदद करने से कक्षा में सहयोग का माहौल बनता है।",
+        "en": "Helping struggling peers builds a supportive classroom."
+      },
+      "key_takeaway": {
+        "hi": "जरूरतमंद सहपाठी की सहायता करें।",
+        "en": "Support classmates who need extra help."
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "hi": "दोस्त के घर जाने पर सबसे अच्छा शिष्टाचार क्या है?",
+        "en": "What is the best etiquette when visiting a friend's house?"
+      },
+      "options": {
+        "a": {
+          "hi": "बड़ों को नमस्ते कहें।",
+          "en": "Greet elders politely."
+        },
+        "b": {
+          "hi": "हर कमरे में भागते रहें।",
+          "en": "Run inside every room."
+        },
+        "c": {
+          "hi": "ज़ोर-ज़ोर से टीवी चलाएँ।",
+          "en": "Play TV very loudly."
+        },
+        "d": {
+          "hi": "बिना पूछे चीज़ें उठाएँ।",
+          "en": "Take things unasked."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "दूसरों के घर में विनम्रता और सम्मान दिखाएँ।",
+        "en": "Show politeness and respect in others' homes."
+      },
+      "explanation": {
+        "hi": "बड़ों का अभिवादन करना अच्छा अतिथि शिष्टाचार है।",
+        "en": "Greeting hosts shows good manners and respect."
+      },
+      "key_takeaway": {
+        "hi": "दूसरों के घर में विनम्रता रखें।",
+        "en": "Be polite and respectful as a guest."
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "hi": "कक्षा में किसी साथी के बोलते समय हमें क्या करना चाहिए?",
+        "en": "What should we do while a classmate is speaking in class?"
+      },
+      "options": {
+        "a": {
+          "hi": "बीच में टोककर बोलें।",
+          "en": "Interrupt and speak."
+        },
+        "b": {
+          "hi": "कागज़ के गोले फेंकें।",
+          "en": "Throw paper balls."
+        },
+        "c": {
+          "hi": "पीछे मुड़कर हँसें।",
+          "en": "Turn back and laugh."
+        },
+        "d": {
+          "hi": "ध्यान से बात सुनें।",
+          "en": "Listen attentively."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "अच्छे श्रोता दूसरों का सम्मान करते हैं।",
+        "en": "Good listeners show respect to speakers."
+      },
+      "explanation": {
+        "hi": "ध्यान से सुनना संवाद और सम्मान दोनों को बेहतर बनाता है।",
+        "en": "Attentive listening builds mutual respect."
+      },
+      "key_takeaway": {
+        "hi": "जब कोई बोले, तो ध्यान से सुनें।",
+        "en": "Listen carefully when others speak."
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "hi": "भोजन करते समय कौन-सी आदत सही मानी जाती है?",
+        "en": "Which habit is considered polite while eating meals?"
+      },
+      "options": {
+        "a": {
+          "hi": "मुँह खोलकर आवाज़ करना।",
+          "en": "Chew loudly open mouth."
+        },
+        "b": {
+          "hi": "शांति से चबाकर खाना।",
+          "en": "Chew quietly and well."
+        },
+        "c": {
+          "hi": "थाली में खाना फेंकना।",
+          "en": "Waste food on plate."
+        },
+        "d": {
+          "hi": "फ़ोन देख-देखकर खाना।",
+          "en": "Eat while on phone."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "मेज़ पर शांत और साफ़ तरीके से खाना चाहिए।",
+        "en": "Eat neatly and quietly at the table."
+      },
+      "explanation": {
+        "hi": "शांति से चबाकर खाना अच्छा स्वास्थ्य व शिष्टाचार है।",
+        "en": "Chewing politely shows good table manners."
+      },
+      "key_takeaway": {
+        "hi": "खाना शांति और स्वच्छता से खाएँ।",
+        "en": "Practice clean and polite table manners."
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "hi": "जब कोई गलती से आपसे टकरा जाए और माफ़ी माँगे, तो क्या कहेंगे?",
+        "en": "When someone bumps into you by mistake and says sorry, what will you say?"
+      },
+      "options": {
+        "a": {
+          "hi": "अब मैं तुम्हें मारूँगा।",
+          "en": "I will hit you back."
+        },
+        "b": {
+          "hi": "कोई बात नहीं, ठीक है।",
+          "en": "It is okay, no issue."
+        },
+        "c": {
+          "hi": "गुस्से से मुँह फुलाएँगे।",
+          "en": "Stay mad and silent."
+        },
+        "d": {
+          "hi": "तुम अंधे हो क्या?",
+          "en": "Are you blind or what?"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "विनम्र उत्तर से वातावरण शांत रहता है।",
+        "en": "A polite reply keeps things peaceful."
+      },
+      "explanation": {
+        "hi": "अनजाने में हुई गलती पर क्षमा करना बड़प्पन है।",
+        "en": "Graciously accepting apologies prevents conflict."
+      },
+      "key_takeaway": {
+        "hi": "माफ़ी स्वीकार कर विनम्रता दिखाएँ।",
+        "en": "Accept honest apologies politely."
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "hi": "सार्वजनिक स्थान जैसे बस स्टॉप पर लाइन में खड़े होने का लाभ क्या है?",
+        "en": "What is the benefit of standing in a queue at a public place?"
+      },
+      "options": {
+        "a": {
+          "hi": "धक्का-मुक्की बढ़ जाती है।",
+          "en": "Pushing increases more."
+        },
+        "b": {
+          "hi": "समय बहुत बर्बाद होता।",
+          "en": "Time gets wasted all."
+        },
+        "c": {
+          "hi": "बड़े लोग नाराज़ होते।",
+          "en": "Elders get very mad."
+        },
+        "d": {
+          "hi": "सबको सुरक्षित बारी मिलती।",
+          "en": "All get safe turns."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "कतार में रहने से व्यवस्था बनी रहती है।",
+        "en": "Queues keep order and fairness."
+      },
+      "explanation": {
+        "hi": "कतार अनुशासन और सबके प्रति समान सम्मान दर्शाती है।",
+        "en": "Waiting in line ensures fairness and safety."
+      },
+      "key_takeaway": {
+        "hi": "भीड़ वाली जगहों पर कतार का पालन करें।",
+        "en": "Stand patiently in queues in public."
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "hi": "किसी का नाम लेने या पुकारने का सही तरीका क्या है?",
+        "en": "What is the respectful way to address classmates and elders?"
+      },
+      "options": {
+        "a": {
+          "hi": "अंगुली से इशारा करें।",
+          "en": "Point fingers rudely."
+        },
+        "b": {
+          "hi": "उनका मज़ाकिया नाम रखें।",
+          "en": "Use mocking nicknames."
+        },
+        "c": {
+          "hi": "ज़ोर से सीटी बजाएँ।",
+          "en": "Whistle loudly at them."
+        },
+        "d": {
+          "hi": "सही व सम्मानजनक नाम लें।",
+          "en": "Use respectful names."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "सम्मानजनक शब्द दोस्ती और प्यार बढ़ाते हैं।",
+        "en": "Respectful words strengthen friendships."
+      },
+      "explanation": {
+        "hi": "किसी का मज़ाकिया उपनाम रखना दुख पहुँचा सकता है।",
+        "en": "Using real, respectful names preserves dignity."
+      },
+      "key_takeaway": {
+        "hi": "दूसरों को हमेशा सम्मानजनक नाम से बुलाएँ।",
+        "en": "Address everyone with respect."
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "hi": "दोस्त ने आपके साथ अपनी नई कहानी साझा की है। अच्छी प्रतिक्रिया क्या है?",
+        "en": "Your friend shares a new story they wrote. What is a kind response?"
+      },
+      "options": {
+        "a": {
+          "hi": "दूसरों से बुराई करें।",
+          "en": "Speak badly to others."
+        },
+        "b": {
+          "hi": "तुरंत मज़ाक उड़ाएँ।",
+          "en": "Mock it right away."
+        },
+        "c": {
+          "hi": "बिना पढ़े फेंक दें।",
+          "en": "Throw without reading."
+        },
+        "d": {
+          "hi": "मेहनत की सराहना करें।",
+          "en": "Praise their good effort."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "प्रोत्साहन देने से आत्मविश्वास बढ़ता है।",
+        "en": "Encouragement helps friends feel confident."
+      },
+      "explanation": {
+        "hi": "सच्ची सराहना और सभ्य सुझाव मित्र को आगे बढ़ने में मदद करते हैं।",
+        "en": "Kind feedback encourages creativity and effort."
+      },
+      "key_takeaway": {
+        "hi": "दूसरों के प्रयासों की सराहना करें।",
+        "en": "Encourage friends' creative efforts."
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "hi": "खेल में हार जाने पर बहुत गुस्सा आ रहा है। शांत होने का सही तरीका क्या है?",
+        "en": "You feel very angry after losing a game. What is a healthy way to calm down?"
+      },
+      "options": {
+        "a": {
+          "hi": "दस तक गिनकर साँस लें।",
+          "en": "Count ten and breathe."
+        },
+        "b": {
+          "hi": "साथी से झगड़ा करें।",
+          "en": "Fight with teammates."
+        },
+        "c": {
+          "hi": "दो दिन खाना छोड़ दें।",
+          "en": "Skip meals two days."
+        },
+        "d": {
+          "hi": "गेंद ज़ोर से फेंक दें।",
+          "en": "Throw ball hard away."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "प्रतिक्रिया देने से पहले थोड़ा रुकना मदद करता है।",
+        "en": "Pausing before reacting helps calm anger."
+      },
+      "explanation": {
+        "hi": "दस तक गिनकर गहरी साँस लेने से गुस्सा नियंत्रित होता है।",
+        "en": "Counting to ten with deep breaths cools anger safely."
+      },
+      "key_takeaway": {
+        "hi": "गुस्सा आने पर रुकें और गहरी साँस लें।",
+        "en": "Pause and breathe deeply when angry."
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "hi": "परीक्षा के परिणाम को लेकर मन में घबराहट हो रही है। आप क्या करेंगे?",
+        "en": "You feel nervous about your exam results. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "माता-पिता से बात करें।",
+          "en": "Talk calmly to parents."
+        },
+        "b": {
+          "hi": "अकेले रोते ही रहें।",
+          "en": "Keep crying all alone."
+        },
+        "c": {
+          "hi": "सबको गुस्से से डाँटें।",
+          "en": "Scold everyone angrily."
+        },
+        "d": {
+          "hi": "किताबें फाड़कर फेंक दें।",
+          "en": "Tear up all books."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "अपनी चिंता साझा करने से मन हल्का होता है।",
+        "en": "Sharing worries lightens your mind."
+      },
+      "explanation": {
+        "hi": "बड़ों से बात करने पर सही मार्गदर्शन और सहारा मिलता है।",
+        "en": "Talking to parents brings comfort and perspective."
+      },
+      "key_takeaway": {
+        "hi": "घबराहट होने पर बड़ों से साझा करें।",
+        "en": "Share worries with trusted adults."
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "hi": "दोस्त ने आज कक्षा में आपसे ठीक से बात नहीं की। स्वस्थ सोच क्या है?",
+        "en": "A friend did not talk much to you in class today. What is a healthy thought?"
+      },
+      "options": {
+        "a": {
+          "hi": "अब वे मेरे दुश्मन हैं।",
+          "en": "Now they are enemies."
+        },
+        "b": {
+          "hi": "शायद वे किसी चिंता हों।",
+          "en": "Maybe they feel stressed."
+        },
+        "c": {
+          "hi": "मैं भी लड़ाई कर लूँगा।",
+          "en": "I will fight them too."
+        },
+        "d": {
+          "hi": "कोई मुझे पसंद नहीं करता।",
+          "en": "Nobody likes me ever."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "निर्णय लेने से पहले दूसरा पहलू भी सोचें।",
+        "en": "Consider the other side before jumping to conclusions."
+      },
+      "explanation": {
+        "hi": "हर बार बात न होने का कारण नाराजगी नहीं होता; पूछ लेना बेहतर है।",
+        "en": "Checking kindly avoids unnecessary misunderstandings."
+      },
+      "key_takeaway": {
+        "hi": "गलतफहमी से पहले दोस्त का हाल पूछें।",
+        "en": "Check in kindly instead of assuming anger."
+      }
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "hi": "अच्छा महसूस करने और तनाव कम करने के लिए कौन-सी गतिविधि मदद करती है?",
+        "en": "Which activity helps you feel good and reduce daily stress?"
+      },
+      "options": {
+        "a": {
+          "hi": "बाहर खेलना व व्यायाम करना।",
+          "en": "Outdoor play and exercise."
+        },
+        "b": {
+          "hi": "सबसे बात बंद कर देना।",
+          "en": "Stop talking to everyone."
+        },
+        "c": {
+          "hi": "देर रात तक जागते रहना।",
+          "en": "Staying awake till late."
+        },
+        "d": {
+          "hi": "घंटों फ़ोन पर गेम खेलना।",
+          "en": "Playing phone games long."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "शारीरिक गतिविधि मन को तरोताज़ा रखती है।",
+        "en": "Physical activity refreshes your mind."
+      },
+      "explanation": {
+        "hi": "बाहर खेलने और व्यायाम करने से शरीर और मन दोनों स्वस्थ रहते हैं।",
+        "en": "Active play boosts mood and relieves stress."
+      },
+      "key_takeaway": {
+        "hi": "रोज़ थोड़ा समय बाहर खेलें और व्यायाम करें।",
+        "en": "Play outdoors daily to stay cheerful."
+      }
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "hi": "जब आप किसी नए विषय में लगातार गलती कर रहे हों, तो क्या कहेंगे?",
+        "en": "When you keep making mistakes in a new subject, what should you tell yourself?"
+      },
+      "options": {
+        "a": {
+          "hi": "यह विषय बिल्कुल बेकार है।",
+          "en": "This subject is useless."
+        },
+        "b": {
+          "hi": "अभ्यास से मैं सीख जाऊँगा।",
+          "en": "Practice helps me learn."
+        },
+        "c": {
+          "hi": "मैं यह कभी न सीख पाऊँगा।",
+          "en": "I can not learn this."
+        },
+        "d": {
+          "hi": "मुझे अब स्कूल नहीं आना।",
+          "en": "I will skip school now."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "सकारात्मक आत्म-संवाद आगे बढ़ने में मदद करता है।",
+        "en": "Positive self-talk helps you grow."
+      },
+      "explanation": {
+        "hi": "गलतियाँ सीखने का हिस्सा हैं; धैर्य और अभ्यास से सुधार होता है।",
+        "en": "Mistakes are part of learning and improve with practice."
+      },
+      "key_takeaway": {
+        "hi": "खुद पर विश्वास रखें और अभ्यास करें।",
+        "en": "Believe in practice and keep trying."
+      }
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "hi": "कोई दोस्त बार-बार आपके रंग या लंबाई का मज़ाक उड़ा रहा है। आप क्या करेंगे?",
+        "en": "A peer repeatedly jokes about your height or looks. What should you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "चुपचाप मन में रोएँ।",
+          "en": "Cry silently all alone."
+        },
+        "b": {
+          "hi": "उसे मना कर शिक्षक बताएँ।",
+          "en": "Say stop, tell teacher."
+        },
+        "c": {
+          "hi": "खुद को कमतर मान लें।",
+          "en": "Think less of yourself."
+        },
+        "d": {
+          "hi": "उसे भी बुरे नाम बोलें।",
+          "en": "Call them bad names."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "मज़ाक या बुलींग को चुपचाप न सहें।",
+        "en": "Do not tolerate teasing or bullying silently."
+      },
+      "explanation": {
+        "hi": "सीमा तय करना और शिक्षक को बताना आत्मसम्मान की रक्षा करता है।",
+        "en": "Speaking up protects your dignity and stops bullying."
+      },
+      "key_takeaway": {
+        "hi": "असहज मज़ाक पर मना करें व बड़ों को बताएँ।",
+        "en": "Stand up politely and tell a teacher."
+      }
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "hi": "अच्छे स्वास्थ्य के लिए रोज़ पर्याप्त नींद लेना क्यों ज़रूरी है?",
+        "en": "Why is getting enough sleep every night important for children?"
+      },
+      "options": {
+        "a": {
+          "hi": "नींद से समय बर्बाद होता।",
+          "en": "Sleep wastes all time."
+        },
+        "b": {
+          "hi": "ध्यान व मूड अच्छा रहता।",
+          "en": "Focus and mood improve."
+        },
+        "c": {
+          "hi": "पढ़ाई बिल्कुल भूल जाती।",
+          "en": "Studies get forgotten."
+        },
+        "d": {
+          "hi": "गुस्सा बहुत बढ़ जाता।",
+          "en": "Anger rises very fast."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "पूरी नींद दिमाग को तरोताज़ा करती है।",
+        "en": "Good sleep refreshes the brain."
+      },
+      "explanation": {
+        "hi": "पर्याप्त नींद लेने से एकाग्रता, सीखने की क्षमता और मूड अच्छा रहता है।",
+        "en": "Proper sleep improves memory, mood, and focus."
+      },
+      "key_takeaway": {
+        "hi": "हर रात समय पर पूरी नींद लें।",
+        "en": "Get proper sleep every night."
+      }
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "hi": "मन की बात लिखने या चित्र बनाने से क्या फ़ायदा होता है?",
+        "en": "How does drawing or writing your feelings in a diary help?"
+      },
+      "options": {
+        "a": {
+          "hi": "दोस्ती टूट जाती है।",
+          "en": "Friendships break apart."
+        },
+        "b": {
+          "hi": "भावनाएँ समझना आसान होता।",
+          "en": "Easier to understand mood."
+        },
+        "c": {
+          "hi": "तनाव और बढ़ जाता है।",
+          "en": "Stress rises even more."
+        },
+        "d": {
+          "hi": "पढ़ाई रुक जाती है।",
+          "en": "Studies stop completely."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "सकारात्मक अभिव्यक्ति मन शांत करती है।",
+        "en": "Healthy expression calms the mind."
+      },
+      "explanation": {
+        "hi": "लिखने या चित्र बनाने से अपनी भावनाओं को बेहतर समझ मिलती है।",
+        "en": "Journaling or drawing helps process emotions calmly."
+      },
+      "key_takeaway": {
+        "hi": "मन की बात लिखकर या चित्र बनाकर बाँटें।",
+        "en": "Express feelings creatively to feel calm."
+      }
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "hi": "आपका सहपाठी आज अचानक बहुत शांत और उदास दिख रहा है। आप क्या करेंगे?",
+        "en": "Your classmate suddenly looks quiet and sad today. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "उसे अकेला छोड़ भागें।",
+          "en": "Leave alone and run."
+        },
+        "b": {
+          "hi": "पास बैठ प्यार से पूछें।",
+          "en": "Sit close and ask kind."
+        },
+        "c": {
+          "hi": "सबको बताकर हँसी उड़ाएँ।",
+          "en": "Tell all and laugh loud."
+        },
+        "d": {
+          "hi": "उसे गुस्से से घूरें।",
+          "en": "Stare at them angrily."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "छोटी-सी सहानुभूति बड़ा सहारा बनती है।",
+        "en": "Small kindness offers big comfort."
+      },
+      "explanation": {
+        "hi": "दयालुता से पूछने पर उदास दोस्त को अकेलापन नहीं लगता।",
+        "en": "Checking in warmly helps classmates feel supported."
+      },
+      "key_takeaway": {
+        "hi": "उदास साथी का प्यार से हाल पूछें।",
+        "en": "Offer a kind ear to sad classmates."
+      }
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "hi": "क्या हर समय खुश रहना ज़रूरी है?",
+        "en": "Is it necessary to feel happy every single moment?"
+      },
+      "options": {
+        "a": {
+          "hi": "नहीं, सब भावनाएँ सामान्य।",
+          "en": "No, all feelings normal."
+        },
+        "b": {
+          "hi": "हाँ, दुखी होना अपराध।",
+          "en": "Yes, sadness is bad."
+        },
+        "c": {
+          "hi": "हाँ, रोना कमज़ोरी है।",
+          "en": "Yes, crying is weak."
+        },
+        "d": {
+          "hi": "नहीं, गुस्सा ठीक नहीं।",
+          "en": "No, anger is wrong."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "दुख, डर या खुशी—सभी मानवीय भावनाएँ हैं।",
+        "en": "Sadness, fear, and joy are all human feelings."
+      },
+      "explanation": {
+        "hi": "सभी भावनाओं को समझना और सही तरह व्यक्त करना स्वस्थ है।",
+        "en": "All emotions are valid when expressed safely."
+      },
+      "key_takeaway": {
+        "hi": "अपनी सभी भावनाओं को स्वस्थ रूप से समझें।",
+        "en": "Accept all feelings and handle them kindly."
+      }
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "hi": "कल स्कूल का टेस्ट है, पर आज घर में मेहमान आए हैं। आप क्या करेंगे?",
+        "en": "You have a test tomorrow, but guests are visiting home today. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "बहाना बनाकर छुट्टी लें।",
+          "en": "Skip school tomorrow."
+        },
+        "b": {
+          "hi": "किताबें बंद रख दें।",
+          "en": "Keep books closed all."
+        },
+        "c": {
+          "hi": "समय बाँटकर पढ़ाई करें।",
+          "en": "Plan time and study."
+        },
+        "d": {
+          "hi": "मेहमान संग खेलते रहें।",
+          "en": "Play with guests all."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "काम और मनोरंजन में संतुलन ज़रूरी है।",
+        "en": "Balancing fun and study is important."
+      },
+      "explanation": {
+        "hi": "समय प्रबंधन से आप मेहमानों से मिल भी सकते हैं और पढ़ाई भी हो जाएगी।",
+        "en": "Planning time helps balance guests and test prep."
+      },
+      "key_takeaway": {
+        "hi": "समय की योजना बनाकर पढ़ाई पूरी करें।",
+        "en": "Manage time wisely around family events."
+      }
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "hi": "बस्ते को रोज़ रात को ही सजाकर रखने से क्या लाभ होता है?",
+        "en": "What is the benefit of packing your school bag the night before?"
+      },
+      "options": {
+        "a": {
+          "hi": "सुबह कोई हड़बड़ी नहीं।",
+          "en": "No rush in morning."
+        },
+        "b": {
+          "hi": "किताबें फट जाती हैं।",
+          "en": "Books get torn up."
+        },
+        "c": {
+          "hi": "देर से उठना पड़ता।",
+          "en": "Have to wake late."
+        },
+        "d": {
+          "hi": "बस्ता भारी हो जाता।",
+          "en": "Bag gets too heavy."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "अच्छी तैयारी से दिन की शुरुआत शांत होती है।",
+        "en": "Good preparation makes mornings calm."
+      },
+      "explanation": {
+        "hi": "रात को तैयारी करने से कुछ भूलने का डर नहीं रहता।",
+        "en": "Packing ahead avoids forgetting books in the morning."
+      },
+      "key_takeaway": {
+        "hi": "रात को ही अगले दिन की तैयारी करें।",
+        "en": "Prepare your school bag each night."
+      }
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "hi": "आपको एक कहानी की किताब और पेंसिल बॉक्स में से एक चुनना है। समझदारी क्या है?",
+        "en": "You have to choose between a needed pencil box and an extra toy. What is wise?"
+      },
+      "options": {
+        "a": {
+          "hi": "रोकर ज़मीन पर बैठें।",
+          "en": "Cry on the floor."
+        },
+        "b": {
+          "hi": "जो रंगीन हो वही लें।",
+          "en": "Pick the bright one."
+        },
+        "c": {
+          "hi": "जो ज़्यादा ज़रूरी हो लें।",
+          "en": "Pick what you need."
+        },
+        "d": {
+          "hi": "ज़िद कर दोनों माँगें।",
+          "en": "Demand both angrily."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "जरूरत और इच्छा में अंतर समझना ज़रूरी है।",
+        "en": "Know the difference between needs and wants."
+      },
+      "explanation": {
+        "hi": "पहले आवश्यक चीज़ चुनना अच्छी समझ और बजट की आदत है।",
+        "en": "Choosing needs over wants shows smart judgment."
+      },
+      "key_takeaway": {
+        "hi": "इच्छा से पहले ज़रूरत को प्राथमिकता दें।",
+        "en": "Prioritise needs before extra wants."
+      }
+    },
+    {
+      "question_id": 31,
+      "question": {
+        "hi": "यदि कोई काम बहुत बड़ा लग रहा हो, तो उसे आसान कैसे बनाएँ?",
+        "en": "If a school task feels too big, how can you make it easier?"
+      },
+      "options": {
+        "a": {
+          "hi": "उसे अधूरा छोड़ दें।",
+          "en": "Leave it unfinished."
+        },
+        "b": {
+          "hi": "दूसरों से कॉपी करें।",
+          "en": "Copy from a friend."
+        },
+        "c": {
+          "hi": "डरकर बैठ ही जाएँ।",
+          "en": "Sit back in fear."
+        },
+        "d": {
+          "hi": "छोटे हिस्सों में बाँटें।",
+          "en": "Break into small parts."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "एक समय में एक छोटा कदम उठाएँ।",
+        "en": "Take one small step at a time."
+      },
+      "explanation": {
+        "hi": "बड़े काम को छोटे भागों में बाँटने से वह जल्दी पूरा होता है।",
+        "en": "Splitting big tasks reduces stress and boosts focus."
+      },
+      "key_takeaway": {
+        "hi": "बड़े काम को छोटे चरणों में पूरा करें।",
+        "en": "Break large tasks into smaller steps."
+      }
+    },
+    {
+      "question_id": 32,
+      "question": {
+        "hi": "सड़क पर चलते समय सबसे सुरक्षित नियम कौन-सा है?",
+        "en": "Which is the safest rule to follow while walking on a road?"
+      },
+      "options": {
+        "a": {
+          "hi": "तेज़ दौड़ खेल खेलें।",
+          "en": "Play racing games."
+        },
+        "b": {
+          "hi": "बीच सड़क पर दौड़ें।",
+          "en": "Run on middle road."
+        },
+        "c": {
+          "hi": "फुटपाथ के बाईं ओर चलें।",
+          "en": "Walk on the footpath."
+        },
+        "d": {
+          "hi": "फ़ोन देख सड़क पार।",
+          "en": "Cross using phone."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "सड़क पर सतर्कता दुर्घटना से बचाती है।",
+        "en": "Alertness on roads prevents accidents."
+      },
+      "explanation": {
+        "hi": "फुटपाथ और ज़ेब्रा क्रॉसिंग का उपयोग हमेशा सुरक्षित है।",
+        "en": "Using footpaths and crossings keeps walkers safe."
+      },
+      "key_takeaway": {
+        "hi": "सड़क पर हमेशा फुटपाथ का उपयोग करें।",
+        "en": "Stay safe by walking on footpaths."
+      }
+    },
+    {
+      "question_id": 33,
+      "question": {
+        "hi": "घर में किसी छोटे कार्य में माता-पिता की मदद करने से क्या सीखते हैं?",
+        "en": "What do you learn by helping parents with small chores at home?"
+      },
+      "options": {
+        "a": {
+          "hi": "पढ़ाई खराब होती है।",
+          "en": "Studies get ruined."
+        },
+        "b": {
+          "hi": "खेलना बंद हो जाता।",
+          "en": "Play stops forever."
+        },
+        "c": {
+          "hi": "आत्मनिर्भरता और सहयोग।",
+          "en": "Self-reliance and care."
+        },
+        "d": {
+          "hi": "केवल थकान बढ़ती है।",
+          "en": "Only tiredness grows."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "घर के काम जीवन कौशल सिखाते हैं।",
+        "en": "Home chores teach lifelong skills."
+      },
+      "explanation": {
+        "hi": "छोटी मदद से हम ज़िम्मेदार और आत्मनिर्भर बनते हैं।",
+        "en": "Helping at home builds responsibility and teamwork."
+      },
+      "key_takeaway": {
+        "hi": "घर के छोटे कार्यों में हाथ बँटाएँ।",
+        "en": "Help with small chores at home."
+      }
+    },
+    {
+      "question_id": 34,
+      "question": {
+        "hi": "समस्या आने पर पहला सही कदम क्या होना चाहिए?",
+        "en": "What should be the first step when facing a small problem?"
+      },
+      "options": {
+        "a": {
+          "hi": "दूसरों पर चिल्लाएँ।",
+          "en": "Shout at other people."
+        },
+        "b": {
+          "hi": "शांत रहकर कारण समझें।",
+          "en": "Stay calm, check cause."
+        },
+        "c": {
+          "hi": "वहाँ से भाग जाएँ।",
+          "en": "Run away from there."
+        },
+        "d": {
+          "hi": "तुरंत रोने लग जाएँ।",
+          "en": "Start crying right now."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "शांत दिमाग बेहतर समाधान ढूँढता है।",
+        "en": "A calm mind finds better solutions."
+      },
+      "explanation": {
+        "hi": "समस्या को शांत मन से समझने पर सही हल जल्दी मिलता है।",
+        "en": "Understanding a problem calmly leads to smart fixes."
+      },
+      "key_takeaway": {
+        "hi": "समस्या में शांत रहकर हल सोचें।",
+        "en": "Stay calm and think through problems."
+      }
+    },
+    {
+      "question_id": 35,
+      "question": {
+        "hi": "अच्छी संगति (friends) चुनते समय क्या देखना चाहिए?",
+        "en": "What should we look for when choosing good friends?"
+      },
+      "options": {
+        "a": {
+          "hi": "जो झूठ सिखाते हैं।",
+          "en": "Who teach to lie."
+        },
+        "b": {
+          "hi": "जो झगड़ते रहते हैं।",
+          "en": "Who fight every day."
+        },
+        "c": {
+          "hi": "जो मज़ाक उड़ाते हैं।",
+          "en": "Who mock everyone."
+        },
+        "d": {
+          "hi": "जो सच व सम्मान करें।",
+          "en": "Who are kind, honest."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "अच्छे दोस्त हमारी अच्छी आदतें बढ़ाते हैं।",
+        "en": "Good friends encourage positive habits."
+      },
+      "explanation": {
+        "hi": "ईमानदार और सम्मानजनक दोस्त हमें बेहतर इंसान बनाते हैं।",
+        "en": "Honest, respectful friends help us grow well."
+      },
+      "key_takeaway": {
+        "hi": "हमेशा अच्छी और सच्ची संगति चुनें।",
+        "en": "Choose honest and caring friends."
+      }
+    },
+    {
+      "question_id": 36,
+      "question": {
+        "hi": "साइकिल चलाते समय सुरक्षा के लिए क्या पहनना अच्छा है?",
+        "en": "What is important to wear for safety while riding a bicycle?"
+      },
+      "options": {
+        "a": {
+          "hi": "ढीली चप्पल पहनें।",
+          "en": "Wear loose slippers."
+        },
+        "b": {
+          "hi": "सुरक्षा हेलमेट पहनें।",
+          "en": "Wear a safety helmet."
+        },
+        "c": {
+          "hi": "आँख पर पट्टी बाँधें।",
+          "en": "Tie cloth on eyes."
+        },
+        "d": {
+          "hi": "कान में तेज़ गाने सुनें।",
+          "en": "Play loud earphones."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "सिर की सुरक्षा सबसे ज़रूरी है।",
+        "en": "Protecting your head is most important."
+      },
+      "explanation": {
+        "hi": "हेलमेट दुर्घटना में गंभीर चोट से बचाव करता है।",
+        "en": "A helmet protects against serious head injuries."
+      },
+      "key_takeaway": {
+        "hi": "साइकिल चलाते समय हेलमेट पहनें।",
+        "en": "Always wear a helmet while cycling."
+      }
+    },
+    {
+      "question_id": 37,
+      "question": {
+        "hi": "नए कौशल जैसे चित्रकारी या खेल सीखने के लिए क्या ज़रूरी है?",
+        "en": "What helps most when learning a new skill like drawing or a sport?"
+      },
+      "options": {
+        "a": {
+          "hi": "दूसरों से जलन रखना।",
+          "en": "Feel jealous of others."
+        },
+        "b": {
+          "hi": "केवल बातें करते रहना।",
+          "en": "Only keep talking long."
+        },
+        "c": {
+          "hi": "नियमित अभ्यास व धैर्य।",
+          "en": "Regular practice, patience."
+        },
+        "d": {
+          "hi": "एक बार देख छोड़ देना।",
+          "en": "Try once and quit."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "किसी भी कला में निपुणता अभ्यास से आती है।",
+        "en": "Mastery comes from steady practice."
+      },
+      "explanation": {
+        "hi": "लगातार अभ्यास करने से कठिन काम भी आसान हो जाता है।",
+        "en": "Regular practice builds real skill and confidence."
+      },
+      "key_takeaway": {
+        "hi": "नियमित अभ्यास और धैर्य से सीखें।",
+        "en": "Keep practising patiently to improve."
+      }
+    },
+    {
+      "question_id": 38,
+      "question": {
+        "hi": "ऑनलाइन गेम खेलते समय कोई अनजान दोस्त आपसे घर का पता पूछे तो क्या करें?",
+        "en": "While playing an online game, a stranger asks for your home address. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "पता न दें, बड़ों बताएँ।",
+          "en": "Refuse and tell adults."
+        },
+        "b": {
+          "hi": "तुरंत पता लिख भेजें।",
+          "en": "Type address right now."
+        },
+        "c": {
+          "hi": "फ़ोन नंबर साझा करें।",
+          "en": "Share phone number."
+        },
+        "d": {
+          "hi": "घर की फ़ोटो भेज दें।",
+          "en": "Send photo of home."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "ऑनलाइन निजी जानकारी कभी साझा न करें।",
+        "en": "Never share personal details online."
+      },
+      "explanation": {
+        "hi": "पता या नंबर अनजान को देना असुरक्षित है; बड़ों को तुरंत बताएँ।",
+        "en": "Keeping address private prevents online risks."
+      },
+      "key_takeaway": {
+        "hi": "ऑनलाइन अनजान को निजी जानकारी न दें।",
+        "en": "Keep personal details private online."
+      }
+    },
+    {
+      "question_id": 39,
+      "question": {
+        "hi": "पासवर्ड बनाने का सबसे सुरक्षित तरीका कौन-सा है?",
+        "en": "Which is the safest way to keep your password?"
+      },
+      "options": {
+        "a": {
+          "hi": "कॉपी के कवर लिख दें।",
+          "en": "Write on book cover."
+        },
+        "b": {
+          "hi": "सभी दोस्तों को बताएँ।",
+          "en": "Tell all your friends."
+        },
+        "c": {
+          "hi": "अपना नाम ही रख लें।",
+          "en": "Use your own name."
+        },
+        "d": {
+          "hi": "मज़बूत रख गुप्त रखें।",
+          "en": "Make strong, keep private."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "पासवर्ड ताले की चाबी जैसा होता है।",
+        "en": "A password is like a key to your account."
+      },
+      "explanation": {
+        "hi": "मज़बूत और गुप्त पासवर्ड आपके खाते को सुरक्षित रखता है।",
+        "en": "Strong, private passwords protect your accounts."
+      },
+      "key_takeaway": {
+        "hi": "पासवर्ड मज़बूत बनाएँ व किसी को न बताएँ।",
+        "en": "Keep passwords strong and private."
+      }
+    },
+    {
+      "question_id": 40,
+      "question": {
+        "hi": "पढ़ाई के बीच फ़ोन पर बार-बार नोटिफ़िकेशन आ रहे हैं। आप क्या करेंगे?",
+        "en": "Phone notifications keep buzzing while you study. What will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "पढ़ाई बिल्कुल बंद करें।",
+          "en": "Stop studying right now."
+        },
+        "b": {
+          "hi": "ज़ोर से गुस्सा करें।",
+          "en": "Get very angry loudly."
+        },
+        "c": {
+          "hi": "फ़ोन साइलेंट कर दूर रखें।",
+          "en": "Silence and keep away."
+        },
+        "d": {
+          "hi": "हर मैसेज तुरंत पढ़ें।",
+          "en": "Read every text fast."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "एकाग्रता के लिए ध्यान भटकाने वाली चीज़ें हटाएँ।",
+        "en": "Remove distractions to stay focused."
+      },
+      "explanation": {
+        "hi": "नोटिफ़िकेशन बंद करने से पढ़ाई तेज़ और बेहतर होती है।",
+        "en": "Silencing alerts improves focus and learning."
+      },
+      "key_takeaway": {
+        "hi": "पढ़ते समय फ़ोन साइलेंट और दूर रखें।",
+        "en": "Keep phones silent while studying."
+      }
+    },
+    {
+      "question_id": 41,
+      "question": {
+        "hi": "दोस्त की मज़ेदार फ़ोटो बिना पूछे ग्रुप में भेजना कैसा है?",
+        "en": "Sharing a funny photo of a friend in a chat group without asking is:"
+      },
+      "options": {
+        "a": {
+          "hi": "नियमों के अनुसार है।",
+          "en": "Allowed by all rules."
+        },
+        "b": {
+          "hi": "सबको खुश करता है।",
+          "en": "Makes everyone happy."
+        },
+        "c": {
+          "hi": "गलत, पहले अनुमति लें।",
+          "en": "Wrong, ask permission."
+        },
+        "d": {
+          "hi": "बहुत अच्छा मज़ाक है।",
+          "en": "A very funny joke."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "किसी की भी तस्वीर साझा करने से पहले सहमति ज़रूरी है।",
+        "en": "Consent is needed before sharing anyone's photo."
+      },
+      "explanation": {
+        "hi": "बिना अनुमति फ़ोटो साझा करने से दोस्त को बुरा लग सकता है।",
+        "en": "Respecting privacy protects friendships online."
+      },
+      "key_takeaway": {
+        "hi": "बिना पूछे किसी की फ़ोटो साझा न करें।",
+        "en": "Always ask before sharing others' photos."
+      }
+    },
+    {
+      "question_id": 42,
+      "question": {
+        "hi": "किसी वेबसाइट पर मुफ्त खिलौना या इनाम का पॉप-अप दिखे तो क्या करें?",
+        "en": "If a pop-up promises a free toy or prize on a website, what should you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "बंद कर बड़ों को दिखाएँ।",
+          "en": "Close and show adults."
+        },
+        "b": {
+          "hi": "दोस्त को लिंक भेजें।",
+          "en": "Send link to friends."
+        },
+        "c": {
+          "hi": "तुरंत क्लिक कर दें।",
+          "en": "Click it right away."
+        },
+        "d": {
+          "hi": "नाम व पता भर दें।",
+          "en": "Fill name and address."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "ललचाने वाले पॉप-अप असुरक्षित हो सकते हैं।",
+        "en": "Too-good-to-be-true pop-ups can be unsafe."
+      },
+      "explanation": {
+        "hi": "बड़ों को दिखाकर सुरक्षित निर्णय लेना सही डिजिटल आदत है।",
+        "en": "Closing suspicious pop-ups keeps devices safe."
+      },
+      "key_takeaway": {
+        "hi": "इनाम वाले पॉप-अप पर क्लिक न करें।",
+        "en": "Avoid clicking free-prize pop-ups."
+      }
+    },
+    {
+      "question_id": 43,
+      "question": {
+        "hi": "स्कूल या घर में गीले और सूखे कचरे को अलग रखने का क्या लाभ है?",
+        "en": "What is the benefit of separating wet and dry waste at school or home?"
+      },
+      "options": {
+        "a": {
+          "hi": "गंदगी ज़्यादा फैलती है।",
+          "en": "Dirt spreads faster."
+        },
+        "b": {
+          "hi": "रीसाइक्लिंग आसान होती है।",
+          "en": "Recycling gets easier."
+        },
+        "c": {
+          "hi": "समय बर्बाद होता है।",
+          "en": "Time gets wasted all."
+        },
+        "d": {
+          "hi": "कूड़ादान भर जाता है।",
+          "en": "Bin fills too quickly."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "कचरा अलग रखने से पर्यावरण साफ़ रहता है।",
+        "en": "Segregating waste helps keep Earth clean."
+      },
+      "explanation": {
+        "hi": "गीला व सूखा कचरा अलग करने से खाद और रीसाइक्लिंग आसान होती है।",
+        "en": "Waste segregation supports composting and recycling."
+      },
+      "key_takeaway": {
+        "hi": "गीला और सूखा कचरा अलग डालें।",
+        "en": "Separate wet and dry waste daily."
+      }
+    },
+    {
+      "question_id": 44,
+      "question": {
+        "hi": "मोहल्ले में बिजली बचाने के लिए आप क्या छोटा कदम उठा सकते हैं?",
+        "en": "What small step can you take to save electricity at home?"
+      },
+      "options": {
+        "a": {
+          "hi": "दिन भर पंखे चलाएँ।",
+          "en": "Run fans all day long."
+        },
+        "b": {
+          "hi": "सब लाइटें चालू रखें।",
+          "en": "Keep all bulbs glowing."
+        },
+        "c": {
+          "hi": "फ़्रिज खुला छोड़ दें।",
+          "en": "Leave fridge door open."
+        },
+        "d": {
+          "hi": "उपयोग बाद स्विच बंद करें।",
+          "en": "Turn off unused lights."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "हर बचाई गई यूनिट देश और प्रकृति की मदद करती है।",
+        "en": "Every unit saved helps nature."
+      },
+      "explanation": {
+        "hi": "खाली कमरे की लाइट-पंखा बंद करना अच्छी नागरिक आदत है।",
+        "en": "Switching off unused appliances conserves energy."
+      },
+      "key_takeaway": {
+        "hi": "बिजली की बचत कर प्रकृति की रक्षा करें।",
+        "en": "Save electricity whenever you can."
+      }
+    },
+    {
+      "question_id": 45,
+      "question": {
+        "hi": "पानी की टंकी भरकर बह रही हो, तो आप क्या करेंगे?",
+        "en": "If you notice a water tank overflowing, what will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "बड़ों बताकर बंद कराएँ।",
+          "en": "Tell adults to turn off."
+        },
+        "b": {
+          "hi": "उसमें कागज़ की नाव।",
+          "en": "Float paper boats there."
+        },
+        "c": {
+          "hi": "और पानी बहाने लगें।",
+          "en": "Splash more water out."
+        },
+        "d": {
+          "hi": "बहता देख निकल जाएँ।",
+          "en": "Walk away ignoring it."
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "साफ़ पानी अमूल्य संसाधन है।",
+        "en": "Clean water is a precious resource."
+      },
+      "explanation": {
+        "hi": "टंकी बंद कराने से बहुत सारा पानी बर्बाद होने से बच जाता है।",
+        "en": "Reporting leaks saves valuable drinking water."
+      },
+      "key_takeaway": {
+        "hi": "पानी बर्बाद होते देख तुरंत रोकें।",
+        "en": "Stop water wastage right away."
+      }
+    },
+    {
+      "question_id": 46,
+      "question": {
+        "hi": "स्कूल की पुस्तकालय की किताब लौटाते समय हमें क्या ध्यान रखना चाहिए?",
+        "en": "What should we care about when returning a school library book?"
+      },
+      "options": {
+        "a": {
+          "hi": "पन्नों पर चित्र बनाएँ।",
+          "en": "Draw inside the pages."
+        },
+        "b": {
+          "hi": "पन्ने मोड़कर छोड़ दें।",
+          "en": "Fold all page corners."
+        },
+        "c": {
+          "hi": "साफ़ रख समय पर लौटाएँ।",
+          "en": "Keep clean, return on time."
+        },
+        "d": {
+          "hi": "घर में छिपाकर रखें।",
+          "en": "Hide it away at home."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "ताकि दूसरे बच्चे भी उसे अच्छे से पढ़ सकें।",
+        "en": "So other students can read it cleanly too."
+      },
+      "explanation": {
+        "hi": "साझा किताबों की देखभाल करना सामाजिक ज़िम्मेदारी है।",
+        "en": "Caring for library books helps everyone learn."
+      },
+      "key_takeaway": {
+        "hi": "पुस्तकालय की किताबें सुरक्षित व समय पर लौटाएँ।",
+        "en": "Care for shared library books."
+      }
+    },
+    {
+      "question_id": 47,
+      "question": {
+        "hi": "समुदाय में सभी काम (सफ़ाईकर्मी, किसान, डॉक्टर) कैसे हैं?",
+        "en": "How should we view all jobs like cleaners, farmers, and doctors in society?"
+      },
+      "options": {
+        "a": {
+          "hi": "सफ़ाई का काम छोटा है।",
+          "en": "Cleaning is a small job."
+        },
+        "b": {
+          "hi": "केवल दफ़्तर काम बड़ा।",
+          "en": "Only desk work matters."
+        },
+        "c": {
+          "hi": "सभी समान सम्माननीय हैं।",
+          "en": "All deserve equal respect."
+        },
+        "d": {
+          "hi": "किसान काम ज़रूरी नहीं।",
+          "en": "Farming is not needed."
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "हर ईमानदार काम हमारे जीवन को बेहतर बनाता है।",
+        "en": "Every honest job supports our daily lives."
+      },
+      "explanation": {
+        "hi": "श्रम की गरिमा का अर्थ है हर कार्य को समान सम्मान देना।",
+        "en": "Dignity of labour means respecting every honest work."
+      },
+      "key_takeaway": {
+        "hi": "हर ईमानदार काम का सम्मान करें।",
+        "en": "Respect all honest work equally."
+      }
+    },
+    {
+      "question_id": 48,
+      "question": {
+        "hi": "पार्क की बेंच या दीवार पर किसी को नाम लिखते देख आप क्या करेंगे?",
+        "en": "If you see someone writing on a park bench or wall, what is right?"
+      },
+      "options": {
+        "a": {
+          "hi": "तालियाँ बजाकर देखें।",
+          "en": "Clap and watch them."
+        },
+        "b": {
+          "hi": "बेंच तोड़कर भागें।",
+          "en": "Break bench and run."
+        },
+        "c": {
+          "hi": "आप भी नाम लिख दें।",
+          "en": "Write your name too."
+        },
+        "d": {
+          "hi": "विनम्रता से मना करें।",
+          "en": "Politely ask to stop."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "सार्वजनिक संपत्ति हम सबकी साझी है।",
+        "en": "Public property belongs to all of us."
+      },
+      "explanation": {
+        "hi": "पार्क और दीवारें साफ रखना सभी नागरिकों का कर्तव्य है।",
+        "en": "Protecting shared spaces keeps towns clean."
+      },
+      "key_takeaway": {
+        "hi": "सार्वजनिक संपत्ति को नुकसान न पहुँचाएँ।",
+        "en": "Protect public benches and walls."
+      }
+    },
+    {
+      "question_id": 49,
+      "question": {
+        "hi": "यदि कोई दिव्यांग साथी खेल में शामिल होना चाहे, तो आप क्या करेंगे?",
+        "en": "If a classmate with a disability wants to join a game, what will you do?"
+      },
+      "options": {
+        "a": {
+          "hi": "कहें बाहर बैठकर देखो।",
+          "en": "Tell them to watch only."
+        },
+        "b": {
+          "hi": "अनुकूल नियम रख शामिल।",
+          "en": "Adapt rules, include them."
+        },
+        "c": {
+          "hi": "मज़ाक में मना कर दें।",
+          "en": "Refuse while laughing."
+        },
+        "d": {
+          "hi": "दूर भागकर छिप जाएँ।",
+          "en": "Run away and hide fast."
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "समावेशन से सबको खेलने का बराबर सुख मिलता है।",
+        "en": "Inclusion lets everyone enjoy play equally."
+      },
+      "explanation": {
+        "hi": "खेल के नियम थोड़ा बदलकर सबको शामिल करना संवेदनशीलता है।",
+        "en": "Adapting games shows kindness and inclusion."
+      },
+      "key_takeaway": {
+        "hi": "सभी साथियों को खेल में शामिल करें।",
+        "en": "Include every classmate in games."
+      }
+    },
+    {
+      "question_id": 50,
+      "question": {
+        "hi": "जन्मदिन पर पर्यावरण बचाने का सबसे अच्छा तरीका कौन-सा है?",
+        "en": "What is a thoughtful eco-friendly way to celebrate a birthday?"
+      },
+      "options": {
+        "a": {
+          "hi": "खूब कचरा फैला दें।",
+          "en": "Litter the whole street."
+        },
+        "b": {
+          "hi": "प्लास्टिक गुब्बारे उड़ाएँ।",
+          "en": "Release plastic balloons."
+        },
+        "c": {
+          "hi": "तेज़ आवाज़ में शोर।",
+          "en": "Make loud noise late."
+        },
+        "d": {
+          "hi": "एक पौधा लगाकर पालें।",
+          "en": "Plant and care a sapling."
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "ऐसा उपहार चुनें जो प्रकृति को खुश रखे।",
+        "en": "Choose a gift that helps nature."
+      },
+      "explanation": {
+        "hi": "पौधा लगाना और उसकी देखभाल करना आने वाले कल की सेवा है।",
+        "en": "Planting trees keeps the environment green."
+      },
+      "key_takeaway": {
+        "hi": "विशेष दिनों पर पौधे लगाकर प्रकृति सहेजें।",
+        "en": "Celebrate special days by planting trees."
+      }
+    }
+  ]
+}
