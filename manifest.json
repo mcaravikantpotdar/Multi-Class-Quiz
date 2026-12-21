@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T07:54:32.248Z",
-  "count": 117,
+  "updatedAt": "2026-12-21T07:54:53.183Z",
+  "count": 118,
   "files": [
     "jsons/Class-10/Comp. Sc./10-CS-01-Digital Literacy (Advanced).json",
     "jsons/Class-10/Comp. Sc./10-CS-02-Network and Internet Concepts.json",
@@ -117,6 +117,7 @@
     "jsons/DOT/Telecom-Quiz/Domain_11_Part_2_Telecom_Reforms_Spectrum.json",
     "jsons/DOT/Telecom-Quiz/Domain_12_Part_1_Satellite_Communications.json",
     "jsons/DOT/Telecom-Quiz/Domain_12_Part_2_Satellite_Communications.json",
+    "jsons/ELC/2026/Part1.json",
     "jsons/ELC/2026/Part2.json",
     "jsons/ELC/2026/Part3.json",
     "jsons/ELC/2026/Part4.json"
