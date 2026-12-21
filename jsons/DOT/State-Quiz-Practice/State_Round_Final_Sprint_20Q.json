@@ -1,0 +1,787 @@
+{
+  "metadata": {
+    "chapter_number": 0,
+    "domain_number": 0,
+    "part": 7,
+    "chapter_title": "State Round Final Sprint Pack (Untouched & Situation MCQs)",
+    "domain_title": "State Round Final Sprint Pack (Untouched & Situation MCQs)",
+    "chapter_title_hindi": "राज्य स्तर अंतिम अभ्यास पैक (अछूते व परिस्थितिजन्य प्रश्न)",
+    "domain_title_hindi": "राज्य स्तर अंतिम अभ्यास पैक (अछूते व परिस्थितिजन्य प्रश्न)",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 20,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-21T00:45:00Z",
+    "version": "1.0",
+    "note": "Final 20-question State Round practice JSON covering the remaining untouched micro-topics (IVR, Missed Call Alert, Prepaid/Postpaid, Golden Hour 1930, Screen-sharing/Romance traps, PoE, Digital by Design, 4G LTE Bands 3/5/40, Packet loss/Latency) plus 10 smartly designed situation-based MCQs (HLR/VLR/MSC, SIP/TCP, Speed Ladder, SMS Suffixes, 6/9 SIM limits, Shared PC HTTPS, Cyberbullying 3-step, Leased Line/CDN, Telecom Act 2023 Serious Offences, Radio vs Sound Physics), with zero overlap against all 540 existing questions and full forms of every abbreviation in all explanations."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-21T00:45:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and cross-checked against 540 existing questions across 39 JSON files with 0 overlaps. Balanced option distribution: a=5, b=5, c=5, d=5."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Untouched Topic | Domain 2 — Everyday Telecom Services] When a student calls their telecom operator's helpline, an automated voice says 'Press 1 for balance, Press 2 for data plans'. Which everyday telecom service is this?",
+        "hi": "[अछूता विषय | डोमेन 2 — रोज़मर्रा की दूरसंचार सेवाएँ] जब एक छात्र अपने टेलीकॉम ऑपरेटर की हेल्पलाइन पर कॉल करता है, तो एक स्वचालित आवाज़ कहती है 'बैलेंस के लिए 1 दबाएँ, डेटा प्लान के लिए 2 दबाएँ'। यह कौन सी रोज़मर्रा की दूरसंचार सेवा है?"
+      },
+      "options": {
+        "a": {
+          "en": "IVR (Interactive Voice Response)",
+          "hi": "IVR (इंटरैक्टिव वॉयस रिस्पॉन्स)"
+        },
+        "b": {
+          "en": "Caller Tune",
+          "hi": "कॉलर ट्यून (Caller Tune)"
+        },
+        "c": {
+          "en": "VoWiFi (Voice over Wi-Fi)",
+          "hi": "VoWiFi (वॉयस ओवर वाई-फाई)"
+        },
+        "d": {
+          "en": "Missed Call Alert",
+          "hi": "मिस्ड कॉल अलर्ट (Missed Call Alert)"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The name literally describes an automated system that interacts with callers through voice and keypad inputs.",
+        "hi": "इसके नाम का शाब्दिक अर्थ एक ऐसी स्वचालित प्रणाली है जो आवाज़ और कीपैड इनपुट के ज़रिए कॉल करने वाले से संवाद (Interact) करती है।"
+      },
+      "explanation": {
+        "en": "IVR (Interactive Voice Response) is an automated telephony system that interacts with callers through pre-recorded voice prompts or keypad inputs. By contrast, a Caller Tune plays a chosen audio clip while someone waits for you to answer, VoWiFi (Voice over Wi-Fi) lets you make normal calls over Wi-Fi (Wireless Fidelity), and a Missed Call Alert notifies you of calls received while your phone was off or unreachable.",
+        "hi": "IVR (Interactive Voice Response / इंटरैक्टिव वॉयस रिस्पॉन्स) एक स्वचालित प्रणाली है जो आवाज़ या कीपैड इनपुट के माध्यम से कॉल करने वालों से बात करती है। इसके विपरीत, कॉलर ट्यून उत्तर देने तक चुनी हुई ऑडियो क्लिप सुनाती है, VoWiFi (Voice over Wi-Fi / वॉयस ओवर वाई-फाई) वाई-फाई पर सामान्य कॉल करने की सुविधा है, और मिस्ड कॉल अलर्ट फ़ोन बंद रहने के दौरान आई कॉल की जानकारी देता है।"
+      },
+      "key_takeaway": {
+        "en": "IVR = automated voice/keypad helpline menu; Caller Tune = waiting audio; Missed Call Alert = offline call log.",
+        "hi": "IVR = स्वचालित आवाज़/कीपैड मेन्यू; कॉलर ट्यून = प्रतीक्षा ऑडियो; मिस्ड कॉल अलर्ट = बंद फ़ोन की कॉल सूचना।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Untouched Topic | Domain 2 — Everyday Telecom Services] A parent's mobile phone battery dies for two hours during travel. As soon as they recharge and switch it back on, they receive an SMS listing the numbers that tried calling while the phone was off. Which service provided this?",
+        "hi": "[अछूता विषय | डोमेन 2 — रोज़मर्रा की दूरसंचार सेवाएँ] यात्रा के दौरान एक अभिभावक के मोबाइल फ़ोन की बैटरी दो घंटे के लिए खत्म हो जाती है। फ़ोन चार्ज करके चालू करते ही उन्हें एक SMS मिलता है जिसमें फ़ोन बंद रहने के दौरान कॉल करने वाले नंबरों की सूची होती है। यह किस सेवा के कारण मिला?"
+      },
+      "options": {
+        "a": {
+          "en": "Call Forwarding",
+          "hi": "कॉल फॉरवर्डिंग (Call Forwarding)"
+        },
+        "b": {
+          "en": "Missed Call Alert",
+          "hi": "मिस्ड कॉल अलर्ट (Missed Call Alert)"
+        },
+        "c": {
+          "en": "Roaming",
+          "hi": "रोमिंग (Roaming)"
+        },
+        "d": {
+          "en": "Toll-Free Number",
+          "hi": "टोल-फ्री नंबर (Toll-Free Number)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "It specifically alerts you about calls that arrived when your phone was switched off or out of reach.",
+        "hi": "यह विशेष रूप से उन कॉल्स की सूचना देता है जो आपका फ़ोन बंद या पहुँच से बाहर होने पर आई थीं।"
+      },
+      "explanation": {
+        "en": "A Missed Call Alert service tells you about calls that came while your phone was switched off or unreachable, usually via SMS (Short Message Service). Call Forwarding redirects incoming calls to another number, Roaming lets you use mobile services outside your home network area, and a Toll-Free number shifts call charges to the called business or office.",
+        "hi": "मिस्ड कॉल अलर्ट (Missed Call Alert) सेवा आपको उन कॉल की जानकारी देती है जो आपका फ़ोन बंद या पहुँच से बाहर रहने के दौरान आईं, आमतौर पर SMS (Short Message Service / शॉर्ट मैसेज सर्विस) के माध्यम से। कॉल फॉरवर्डिंग कॉल को दूसरे नंबर पर भेजती है, रोमिंग होम नेटवर्क क्षेत्र से बाहर सेवा उपयोग करने देती है, और टोल-फ्री नंबर में शुल्क कॉल प्राप्त करने वाला पक्ष वहन करता है।"
+      },
+      "key_takeaway": {
+        "en": "Missed Call Alert notifies you about calls that came while your phone was off or unreachable.",
+        "hi": "मिस्ड कॉल अलर्ट फ़ोन बंद या नेटवर्क से बाहर रहने के दौरान आई कॉल की जानकारी देता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Untouched Topic | Domain 2 — Everyday Telecom Services] Which statement accurately distinguishes Prepaid, Postpaid, and Toll-Free telecom services?",
+        "hi": "[अछूता विषय | डोमेन 2 — रोज़मर्रा की दूरसंचार सेवाएँ] कौन सा कथन प्रीपेड (Prepaid), पोस्टपेड (Postpaid) और टोल-फ्री (Toll-Free) दूरसंचार सेवाओं के बीच सटीक अंतर बताता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Prepaid bills at month-end; Postpaid requires advance recharge; Toll-Free charges the caller double",
+          "hi": "प्रीपेड में महीने के अंत में बिल आता है; पोस्टपेड में अग्रिम रिचार्ज होता है; टोल-फ्री में कॉल करने वाले से दोगुना शुल्क लिया जाता है"
+        },
+        "b": {
+          "en": "Prepaid and Postpaid both require advance payment, while Toll-Free works only without a SIM",
+          "hi": "प्रीपेड और पोस्टपेड दोनों में अग्रिम भुगतान आवश्यक है, जबकि टोल-फ्री केवल बिना SIM के काम करता है"
+        },
+        "c": {
+          "en": "Prepaid means pay before using; Postpaid means use first and pay a bill afterwards; in a Toll-Free number, the called party bears the charge",
+          "hi": "प्रीपेड का अर्थ उपयोग से पहले भुगतान है; पोस्टपेड का अर्थ पहले उपयोग कर बाद में बिल भरना है; टोल-फ्री नंबर में शुल्क कॉल प्राप्त करने वाला पक्ष वहन करता है"
+        },
+        "d": {
+          "en": "Postpaid works only on landline phones, whereas Prepaid works only on 5G smartphones",
+          "hi": "पोस्टपेड केवल लैंडलाइन फ़ोन पर काम करता है, जबकि प्रीपेड केवल 5G स्मार्टफोन पर काम करता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Pay attention to the prefixes 'Pre-' (before) and 'Post-' (after), and who pays on a 1800 toll-free helpline.",
+        "hi": "'Pre-' (पहले) और 'Post-' (बाद में) शब्दों पर ध्यान दें, और सोचें कि 1800 टोल-फ्री हेल्पलाइन पर पैसा कौन भरता है।"
+      },
+      "explanation": {
+        "en": "In Prepaid mobile service, you pay before using calls or data; in Postpaid, you use the service first and pay a bill afterwards. In a Toll-Free number, the called party (usually a business or government office) bears the call charge so the caller pays nothing. SIM stands for Subscriber Identity Module, and 5G stands for Fifth Generation.",
+        "hi": "प्रीपेड (Prepaid) सेवा में आप उपयोग से पहले भुगतान करते हैं; पोस्टपेड (Postpaid) में आप पहले सेवा का उपयोग करते हैं और बाद में बिल का भुगतान करते हैं। टोल-फ्री (Toll-Free) नंबर में कॉल का शुल्क वह पक्ष (आमतौर पर कोई व्यवसाय या कार्यालय) वहन करता है जिसे कॉल की जाती है। SIM का पूर्ण रूप Subscriber Identity Module (सब्सक्राइबर आइडेंटिटी मॉड्यूल) और 5G का अर्थ Fifth Generation (पाँचवीं पीढ़ी) है।"
+      },
+      "key_takeaway": {
+        "en": "Prepaid = pay first; Postpaid = bill later; Toll-Free = called organisation pays the charge.",
+        "hi": "प्रीपेड = पहले भुगतान; पोस्टपेड = बाद में बिल; टोल-फ्री = कॉल पाने वाली संस्था शुल्क भरती है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Untouched Topic | Domain 6 — Golden Hour & Evidence] A victim loses ₹25,000 in an online UPI scam at 10:15 AM. Why does the DoT booklet emphasise calling 1930 immediately during the 'golden hour', and which three pieces of evidence should be kept ready?",
+        "hi": "[अछूता विषय | डोमेन 6 — गोल्डन ऑवर और सबूत] एक पीड़ित सुबह 10:15 बजे ऑनलाइन UPI घोटाले में ₹25,000 गँवा देता है। DoT पुस्तिका 'गोल्डन ऑवर' (पहले घंटे) में तुरंत 1930 पर कॉल करने पर ज़ोर क्यों देती है, और कौन से तीन सबूत तैयार रखने चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Because banks can only reverse cash after 30 days; keep your ATM PIN, CVV, and Aadhaar OTP",
+          "hi": "क्योंकि बैंक केवल 30 दिनों के बाद नकद वापस कर सकते हैं; अपना ATM PIN, CVV और आधार OTP रखें"
+        },
+        "b": {
+          "en": "Because 1930 is only open for one hour a day; keep only your mobile IMEI number",
+          "hi": "क्योंकि 1930 दिन में केवल एक घंटे खुलता है; केवल अपना मोबाइल IMEI नंबर रखें"
+        },
+        "c": {
+          "en": "Because 1930 issues a new SIM card within 60 minutes; keep your electricity bill and PAN card",
+          "hi": "क्योंकि 1930 60 मिनट में नया SIM कार्ड जारी करता है; अपना बिजली बिल और PAN कार्ड रखें"
+        },
+        "d": {
+          "en": "Because rapid reporting in the first hour helps freeze/trace stolen funds before they are moved; keep message screenshots, transaction ID/UTR number, and the fraudster's phone/account details",
+          "hi": "क्योंकि पहले घंटे में तुरंत शिकायत करने से पैसे आगे भेजे जाने से पहले उन्हें फ्रीज़/ट्रेस करने में मदद मिलती है; संदेशों के स्क्रीनशॉट, लेन-देन ID/UTR नंबर और धोखेबाज़ का फ़ोन/खाता विवरण सहेजें"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The faster you report after money leaves your account, the better the chance of freezing it before fraudsters withdraw it.",
+        "hi": "पैसे कटने के बाद आप जितनी जल्दी रिपोर्ट करते हैं, ठगों द्वारा पैसा निकालने से पहले उसे फ्रीज़ करने की संभावना उतनी ही अधिक होती है।"
+      },
+      "explanation": {
+        "en": "Calling 1930 (the National Cybercrime Helpline) and reporting on cybercrime.gov.in (run by I4C, Indian Cyber Crime Coordination Centre, under MHA, Ministry of Home Affairs) during the 'golden hour' (the first hour) is critical to trace and freeze stolen funds quickly. Keep screenshots of messages, the transaction ID or UTR (Unique Transaction Reference) number, and the fraudster's phone number or account details. Never share ATM (Automated Teller Machine) PIN (Personal Identification Number), CVV (Card Verification Value), or OTP (One Time Password), and DoT stands for Department of Telecommunications while UPI is Unified Payments Interface and IMEI is International Mobile Equipment Identity.",
+        "hi": "पैसे गँवाने के बाद 'गोल्डन ऑवर' (पहले घंटे) में तुरंत 1930 (राष्ट्रीय साइबर अपराध हेल्पलाइन) पर कॉल करना और cybercrime.gov.in (गृह मंत्रालय / MHA के अधीन I4C / Indian Cyber Crime Coordination Centre द्वारा संचालित) पर रिपोर्ट करना बेहद महत्वपूर्ण है ताकि पैसे आगे बढ़ने से पहले फ्रीज़ किए जा सकें। संदेशों के स्क्रीनशॉट, लेन-देन ID या UTR (Unique Transaction Reference) नंबर, और धोखेबाज़ का फ़ोन नंबर या खाता विवरण सहेजें। DoT का अर्थ Department of Telecommunications, UPI का अर्थ Unified Payments Interface, ATM का Automated Teller Machine, PIN का Personal Identification Number, CVV का Card Verification Value, OTP का One Time Password और IMEI का International Mobile Equipment Identity है।"
+      },
+      "key_takeaway": {
+        "en": "Golden hour (first hour) on 1930 helps freeze stolen funds; save screenshots, transaction ID/UTR, and fraudster details.",
+        "hi": "1930 पर गोल्डन ऑवर (पहला घंटा) पैसे फ्रीज़ करने में मदद करता है; स्क्रीनशॉट, ट्रांज़ैक्शन ID/UTR और ठग का विवरण सहेजें।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Untouched Topic | Domain 6 — Fraud Playbook] A caller posing as customer support asks a user to install a screen-sharing app to 'fix a KYC issue', or tells them during a call to 'press a key to confirm a transaction'. What is the real purpose of these traps?",
+        "hi": "[अछूता विषय | डोमेन 6 — धोखाधड़ी के तरीके] कस्टमर सपोर्ट का बहाना बनाकर एक कॉलर उपयोगकर्ता से 'KYC समस्या ठीक करने' के लिए स्क्रीन-शेयरिंग ऐप इंस्टॉल करने को कहता है, या कॉल पर कहता है 'लेन-देन की पुष्टि के लिए कोई कुंजी दबाएँ'। इन जालों का असली उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "To watch your screen/OTPs in real time or trick you into approving an unauthorised payment or call forward",
+          "hi": "आपकी स्क्रीन/OTP को रीयल-टाइम में देखना या आपको अनधिकृत भुगतान/कॉल फॉरवर्डिंग की अनुमति देने के लिए फँसाना"
+        },
+        "b": {
+          "en": "To upgrade your phone's 4G antenna into a 5G base station",
+          "hi": "आपके फ़ोन के 4G एंटीना को 5G बेस स्टेशन में अपग्रेड करना"
+        },
+        "c": {
+          "en": "To register your handset automatically on the Tarang Sanchar portal",
+          "hi": "आपके हैंडसेट को तरंग संचार पोर्टल पर स्वचालित रूप से पंजीकृत करना"
+        },
+        "d": {
+          "en": "To reduce your phone's SAR value below 1.6 W/kg",
+          "hi": "आपके फ़ोन का SAR मान 1.6 W/kg से कम करना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think about what someone can see when they mirror your phone screen, and what IVR keypad presses can authorise.",
+        "hi": "सोचें कि जब कोई आपके फ़ोन की स्क्रीन देख सकता है या कीपैड बटन दबवाता है, तो वह क्या चुरा सकता है।"
+      },
+      "explanation": {
+        "en": "The DoT booklet lists requests to install screen-sharing apps and calls asking you to 'press a key to confirm a transaction' under 'Other traps'. Screen-sharing lets fraudsters view your banking apps, passwords, and OTPs (One Time Passwords) live, while pressing a key can approve an automated bank/IVR (Interactive Voice Response) transaction. KYC stands for Know Your Customer, SAR is Specific Absorption Rate, 4G/5G are Fourth/Fifth Generation, and DoT is Department of Telecommunications.",
+        "hi": "DoT पुस्तिका में स्क्रीन-शेयरिंग ऐप इंस्टॉल करने के अनुरोध और 'लेन-देन की पुष्टि के लिए कोई कुंजी दबाएँ' कहने वाली कॉल को खतरनाक जाल के रूप में बताया गया है। स्क्रीन-शेयरिंग से ठग आपके बैंकिंग ऐप, पासवर्ड और OTP (One Time Password) लाइव देख सकते हैं, जबकि कुंजी दबाने से स्वचालित IVR (Interactive Voice Response) भुगतान को मंजूरी मिल सकती है। KYC का पूर्ण रूप Know Your Customer, SAR का Specific Absorption Rate, 4G/5G का चौथी/पाँचवीं पीढ़ी और DoT का Department of Telecommunications है।"
+      },
+      "key_takeaway": {
+        "en": "Never install screen-sharing apps for strangers or press keys on unknown calls to 'confirm' anything.",
+        "hi": "अजनबियों के कहने पर कभी स्क्रीन-शेयरिंग ऐप इंस्टॉल न करें और न ही अनजान कॉल पर पुष्टि के लिए कोई बटन दबाएँ।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Untouched Topic | Domain 6 — Other Traps] An online acquaintance builds a fake romantic relationship over weeks and then urgently asks for money, or a blackmailer threatens to publish private photos unless paid. What does the DoT study material advise?",
+        "hi": "[अछूता विषय | डोमेन 6 — अन्य जाल] एक ऑनलाइन परिचित हफ्तों तक नकली प्रेम संबंध बनाकर अचानक पैसे माँगता है, या कोई ब्लैकमेलर पैसे न देने पर निजी तस्वीरें प्रकाशित करने की धमकी देता है। DoT अध्ययन सामग्री ऐसे में क्या सलाह देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Pay once so the person deletes the photos and stops contacting you",
+          "hi": "एक बार पैसे दे दें ताकि वह व्यक्ति तस्वीरें मिटा दे और संपर्क करना बंद कर दे"
+        },
+        "b": {
+          "en": "Preserve evidence and report the threat immediately—never pay",
+          "hi": "सबूत सुरक्षित रखें और तुरंत शिकायत करें—कभी भी भुगतान न करें"
+        },
+        "c": {
+          "en": "Delete all chat screenshots and factory-reset your phone right away",
+          "hi": "सभी चैट स्क्रीनशॉट मिटा दें और तुरंत फ़ोन को फ़ैक्टरी-रीसेट कर दें"
+        },
+        "d": {
+          "en": "Lend your bank account to the acquaintance so they can transfer funds themselves",
+          "hi": "परिचित को अपना बैंक खाता उपयोग करने दें ताकि वह खुद पैसे ट्रांसफर कर सके"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Paying a blackmailer only invites more demands, and deleting evidence makes police investigation harder.",
+        "hi": "ब्लैकमेलर को पैसे देने से माँग और बढ़ती है, और सबूत मिटाने से पुलिस जाँच कठिन हो जाती है।"
+      },
+      "explanation": {
+        "en": "The DoT (Department of Telecommunications) booklet warns against romance scams (fake relationships built to extract money) and threats to publish private photos: preserve evidence (screenshots, chats, profiles) and report immediately on cybercrime.gov.in (run by I4C, Indian Cyber Crime Coordination Centre) or 1930, and never pay. Lending your bank account makes you a money mule in money laundering.",
+        "hi": "DoT (Department of Telecommunications / दूरसंचार विभाग) की पुस्तिका रोमांस घोटालों (पैसे ऐंठने के लिए बनाए गए नकली रिश्ते) और निजी तस्वीरें प्रकाशित करने की धमकियों के बारे में स्पष्ट सलाह देती है: सबूत (स्क्रीनशॉट, चैट, प्रोफ़ाइल) सुरक्षित रखें और I4C (Indian Cyber Crime Coordination Centre) द्वारा संचालित cybercrime.gov.in या 1930 पर तुरंत शिकायत करें—कभी भुगतान न करें। अपना बैंक खाता किसी को देने से आप मनी लॉन्ड्रिंग में 'मनी म्यूल' बन सकते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Against romance scams and photo extortion: never pay, preserve all evidence, and report immediately.",
+        "hi": "रोमांस घोटाले या फोटो ब्लैकमेल में कभी भुगतान न करें—सबूत संभालकर तुरंत रिपोर्ट करें।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Lightly Touched | Domain 3 & Appendix B] A school installs ceiling-mounted Wi-Fi access points and security cameras in corridors without running separate electrical power sockets to every ceiling point. Which technology allows a single cable to carry both electricity and network data?",
+        "hi": "[कम स्पर्शित विषय | डोमेन 3 और परिशिष्ट B] एक स्कूल गलियारों में छत पर लगे वाई-फाई एक्सेस पॉइंट और सुरक्षा कैमरे लगाता है, बिना हर छत बिंदु पर अलग बिजली सॉकेट लगाए। कौन सी तकनीक एक ही केबल पर बिजली और नेटवर्क डेटा दोनों ले जाने की अनुमति देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "DHCP (Dynamic Host Configuration Protocol)",
+          "hi": "DHCP (डायनेमिक होस्ट कॉन्फ़िगरेशन प्रोटोकॉल)"
+        },
+        "b": {
+          "en": "NAT (Network Address Translation)",
+          "hi": "NAT (नेटवर्क एड्रेस ट्रांसलेशन)"
+        },
+        "c": {
+          "en": "PoE (Power over Ethernet)",
+          "hi": "PoE (पावर ओवर ईथरनेट)"
+        },
+        "d": {
+          "en": "OPGW (Optical Ground Wire)",
+          "hi": "OPGW (ऑप्टिकल ग्राउंड वायर)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look at the words: 'Power' (electricity) sent 'over' a wired local network ('Ethernet') cable.",
+        "hi": "शब्दों पर ध्यान दें: तार वाले लोकल नेटवर्क ('Ethernet') केबल के ऊपर 'Power' (बिजली) भेजना।"
+      },
+      "explanation": {
+        "en": "PoE (Power over Ethernet) carries both electrical power and network data on a single Ethernet cable, making it ideal for ceiling Wi-Fi (Wireless Fidelity) access points and cameras. By contrast, DHCP (Dynamic Host Configuration Protocol) assigns IP (Internet Protocol) addresses automatically, NAT (Network Address Translation) lets devices share one public IP address, and OPGW (Optical Ground Wire) combines power-line grounding with optical fibre for BharatNet.",
+        "hi": "PoE (Power over Ethernet / पावर ओवर ईथरनेट) एक ही ईथरनेट केबल पर बिजली और डेटा दोनों ले जाता है, जो छत पर लगे Wi-Fi (Wireless Fidelity) उपकरणों और कैमरों के लिए उपयोगी है। इसके विपरीत, DHCP (Dynamic Host Configuration Protocol) स्वचालित रूप से IP (Internet Protocol) पते देता है, NAT (Network Address Translation) एक सार्वजनिक IP पता साझा करने देता है, और OPGW (Optical Ground Wire) बिजली लाइनों के साथ ऑप्टिकल फाइबर को जोड़ता है।"
+      },
+      "key_takeaway": {
+        "en": "PoE (Power over Ethernet) delivers both electrical power and data over a single Ethernet cable.",
+        "hi": "PoE (पावर ओवर ईथरनेट) एक ही ईथरनेट केबल से बिजली और डेटा दोनों की आपूर्ति करता है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Lightly Touched | Domain 11 — Telecommunications Act, 2023] Under the Telecommunications Act, 2023, what does the principle 'Digital by Design' mean, and who decides breaches of authorisation terms and imposes penalties?",
+        "hi": "[कम स्पर्शित विषय | डोमेन 11 — दूरसंचार अधिनियम, 2023] दूरसंचार अधिनियम, 2023 के तहत 'डिजिटल बाय डिज़ाइन' (Digital by Design) सिद्धांत का क्या अर्थ है, और प्राधिकार की शर्तों के उल्लंघन पर निर्णय व दंड कौन लगाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Only handwritten paper applications are valid; penalties are decided by local Panchayats",
+          "hi": "केवल हस्तलिखित कागज़ी आवेदन मान्य हैं; दंड का निर्णय स्थानीय पंचायतें करती हैं"
+        },
+        "b": {
+          "en": "All telecom towers must be solar-powered; penalties are decided by BIS",
+          "hi": "सभी टेलीकॉम टावर सौर ऊर्जा से चलने चाहिए; दंड का निर्णय BIS करता है"
+        },
+        "c": {
+          "en": "Only 6G equipment is permitted; penalties are decided by ICANN",
+          "hi": "केवल 6G उपकरण की अनुमति है; दंड का निर्णय ICANN करता है"
+        },
+        "d": {
+          "en": "The Act is implemented through online, digital processes; an Adjudicating Officer decides breaches and imposes penalties",
+          "hi": "अधिनियम को ऑनलाइन, डिजिटल प्रक्रियाओं के माध्यम से लागू किया जाना है; एक न्याय निर्णायक अधिकारी (Adjudicating Officer) उल्लंघन पर निर्णय और दंड लगाता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of paperless online portals for implementation and a dedicated legal officer named for adjudication.",
+        "hi": "कागज़-रहित ऑनलाइन प्रक्रियाओं और न्यायिक निर्णय (Adjudication) करने वाले अधिकारी के पद के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "Under the Telecommunications Act, 2023, 'Digital by Design' means the Act is implemented through online, digital processes (such as digital RoW, Right of Way, and authorisation portals), and an Adjudicating Officer decides breaches of authorisation terms and can impose penalties. BIS stands for Bureau of Indian Standards, ICANN is Internet Corporation for Assigned Names and Numbers, and 6G is Sixth Generation.",
+        "hi": "दूरसंचार अधिनियम, 2023 के तहत 'डिजिटल बाय डिज़ाइन' (Digital by Design) का अर्थ है कि अधिनियम को ऑनलाइन, डिजिटल प्रक्रियाओं (जैसे डिजिटल RoW / Right of Way और प्राधिकार पोर्टल) के माध्यम से लागू किया जाता है, और एक न्याय निर्णायक अधिकारी (Adjudicating Officer) प्राधिकार की शर्तों के उल्लंघन पर निर्णय लेता है और दंड लगा सकता है। BIS का पूर्ण रूप Bureau of Indian Standards, ICANN का Internet Corporation for Assigned Names and Numbers और 6G का Sixth Generation है।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Act 2023 is 'Digital by Design' (online processes) with an Adjudicating Officer handling breaches.",
+        "hi": "दूरसंचार अधिनियम 2023 'डिजिटल बाय डिज़ाइन' है और शर्तों के उल्लंघन का निर्णय न्याय निर्णायक अधिकारी करता है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Lightly Touched | Domain 11 — 4G LTE Spectrum Bands] While 3.3–3.6 GHz (Band n78) is India's main 5G mid-band, which three frequency bands are commonly used for 4G LTE in India?",
+        "hi": "[कम स्पर्शित विषय | डोमेन 11 — 4G LTE स्पेक्ट्रम बैंड] जहाँ 3.3–3.6 GHz (बैंड n78) भारत का मुख्य 5G मिड-बैंड है, वहीं भारत में 4G LTE के लिए आमतौर पर किन तीन आवृत्ति बैंड का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Band 3 (1800 MHz), Band 5 (850 MHz), and Band 40 (2300 MHz)",
+          "hi": "बैंड 3 (1800 MHz), बैंड 5 (850 MHz), और बैंड 40 (2300 MHz)"
+        },
+        "b": {
+          "en": "Band 1 (88–108 MHz), Band 2 (26 GHz), and Band 99 (300 GHz)",
+          "hi": "बैंड 1 (88–108 MHz), बैंड 2 (26 GHz), और बैंड 99 (300 GHz)"
+        },
+        "c": {
+          "en": "Only 2.4 GHz and 5 GHz licence-exempt Wi-Fi bands",
+          "hi": "केवल 2.4 GHz और 5 GHz लाइसेंस-मुक्त वाई-फाई बैंड"
+        },
+        "d": {
+          "en": "Only sub-terahertz (THz) bands above 100 GHz",
+          "hi": "केवल 100 GHz से ऊपर के सब-टेराहर्ट्ज़ (THz) बैंड"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the classic trio between 850 MHz and 2300 MHz; 88–108 MHz is FM radio and 26 GHz is 5G mmWave.",
+        "hi": "850 MHz और 2300 MHz के बीच के तीन बैंड चुनें; 88–108 MHz FM रेडियो है और 26 GHz 5G mmWave है।"
+      },
+      "explanation": {
+        "en": "As stated in Domain 11 of the DoT booklet, 4G (Fourth Generation) LTE (Long Term Evolution) in India commonly uses Band 3 (1800 MHz, Megahertz), Band 5 (850 MHz), and Band 40 (2300 MHz). By contrast, 88–108 MHz is FM (Frequency Modulation) radio, 26 GHz (Gigahertz) is 5G (Fifth Generation) mmWave (Millimetre Wave), 2.4 GHz is licence-exempt Wi-Fi (Wireless Fidelity), and THz (Terahertz) is proposed for 6G (Sixth Generation).",
+        "hi": "DoT पुस्तिका के डोमेन 11 के अनुसार, भारत में 4G (Fourth Generation) LTE (Long Term Evolution) आमतौर पर बैंड 3 (1800 MHz / मेगाहर्ट्ज़), बैंड 5 (850 MHz) और बैंड 40 (2300 MHz) का उपयोग करता है। इसके विपरीत, 88–108 MHz FM (Frequency Modulation) रेडियो है, 26 GHz (Gigahertz) 5G mmWave (Millimetre Wave) है, 2.4 GHz लाइसेंस-मुक्त Wi-Fi (Wireless Fidelity) है और THz (Terahertz) 6G के लिए है।"
+      },
+      "key_takeaway": {
+        "en": "India's common 4G LTE bands are Band 3 (1800 MHz), Band 5 (850 MHz), and Band 40 (2300 MHz).",
+        "hi": "भारत में 4G LTE के मुख्य बैंड: बैंड 3 (1800 MHz), बैंड 5 (850 MHz) और बैंड 40 (2300 MHz)।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Untouched Topic | Domain 3 — Speed Is Not Everything] A home broadband speed test shows high download speed (80 Mbps), yet a student's live video call keeps stuttering and dropping audio. According to the DoT booklet, what two network issues should they check beyond raw download speed?",
+        "hi": "[अछूता विषय | डोमेन 3 — गति ही सब कुछ नहीं है] घर के ब्रॉडबैंड स्पीड टेस्ट में डाउनलोड गति (80 Mbps) बहुत अच्छी दिखती है, फिर भी एक छात्र की लाइव वीडियो कॉल बार-बार अटक रही है और आवाज़ कट रही है। DoT पुस्तिका के अनुसार, केवल डाउनलोड गति के अलावा उन्हें किन दो समस्याओं की जाँच करनी चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "SIM card thickness and phone screen brightness",
+          "hi": "SIM कार्ड की मोटाई और फ़ोन स्क्रीन की चमक"
+        },
+        "b": {
+          "en": "Latency (delay) and packet loss",
+          "hi": "लेटेंसी (विलंब) और पैकेट लॉस (Latency and packet loss)"
+        },
+        "c": {
+          "en": "Only the caller tune and DND registration",
+          "hi": "केवल कॉलर ट्यून और DND पंजीकरण"
+        },
+        "d": {
+          "en": "Whether the router uses a 15-digit IMEI number",
+          "hi": "क्या राउटर 15 अंकों के IMEI नंबर का उपयोग करता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Real-time voice and video need data packets to arrive promptly and without getting dropped along the route.",
+        "hi": "रीयल-टाइम वॉयस और वीडियो के लिए डेटा पैकेट का बिना देरी और बिना रास्ते में खोए पहुँचना ज़रूरी है।"
+      },
+      "explanation": {
+        "en": "Under 'Speed is not everything', the DoT (Department of Telecommunications) booklet explains that if a video call lags despite high download speed in Mbps (Megabits per second), you should check latency (delay) and packet loss, because real-time calls need low delay as well as bandwidth. DND stands for Do Not Disturb, SIM is Subscriber Identity Module, and IMEI is International Mobile Equipment Identity.",
+        "hi": "'गति ही सब कुछ नहीं है' खंड में DoT (Department of Telecommunications) पुस्तिका बताती है कि यदि Mbps (Megabits per second) में अच्छी डाउनलोड गति के बावजूद वीडियो कॉल अटके, तो लेटेंसी (विलंब / Latency) और पैकेट लॉस (Packet Loss) की जाँच करनी चाहिए, क्योंकि रीयल-टाइम कॉल के लिए कम विलंब आवश्यक है। DND का अर्थ Do Not Disturb, SIM का Subscriber Identity Module और IMEI का International Mobile Equipment Identity है।"
+      },
+      "key_takeaway": {
+        "en": "High Mbps alone isn't enough for live video calls—low latency and minimal packet loss are essential.",
+        "hi": "लाइव वीडियो कॉल के लिए केवल अधिक Mbps पर्याप्त नहीं है—कम लेटेंसी और न्यूनतम पैकेट लॉस भी ज़रूरी हैं।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Situation MCQ | Domain 1 — Classic GSM Network] When a subscriber from Mumbai travels to Jaipur and turns on their phone, the local Mobile Switching Centre (MSC) needs a temporary record of their current location while their permanent profile stays with their home operator. Which pair of databases handles these two roles?",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 1 — पारंपरिक GSM नेटवर्क] जब मुंबई का कोई ग्राहक जयपुर जाता है और अपना फ़ोन चालू करता है, तो स्थानीय मोबाइल स्विचिंग सेंटर (MSC) को उसके वर्तमान स्थान का अस्थायी रिकॉर्ड चाहिए होता है, जबकि उसका स्थायी प्रोफ़ाइल होम ऑपरेटर के पास रहता है। कौन सा डेटाबेस युग्म ये दोनों भूमिकाएँ निभाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "CEIR holds the permanent profile; TAFCOP holds the temporary visitor record",
+          "hi": "CEIR स्थायी प्रोफ़ाइल रखता है; TAFCOP अस्थायी विज़िटर रिकॉर्ड रखता है"
+        },
+        "b": {
+          "en": "DNS holds the permanent profile; DHCP holds the temporary visitor record",
+          "hi": "DNS स्थायी प्रोफ़ाइल रखता है; DHCP अस्थायी विज़िटर रिकॉर्ड रखता है"
+        },
+        "c": {
+          "en": "HLR (Home Location Register) holds the permanent record; VLR (Visitor Location Register) temporarily holds the visiting subscriber's info",
+          "hi": "HLR (होम लोकेशन रजिस्टर) स्थायी रिकॉर्ड रखता है; VLR (विज़िटर लोकेशन रजिस्टर) आने वाले ग्राहक की अस्थायी जानकारी रखता है"
+        },
+        "d": {
+          "en": "ONT holds the permanent profile; OPGW holds the temporary visitor record",
+          "hi": "ONT स्थायी प्रोफ़ाइल रखता है; OPGW अस्थायी विज़िटर रिकॉर्ड रखता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of 'Home' for your permanent record and 'Visitor' for when you travel to another city's MSC.",
+        "hi": "स्थायी रिकॉर्ड के लिए 'Home' और दूसरे शहर के MSC क्षेत्र में जाने पर 'Visitor' शब्द को जोड़कर देखें।"
+      },
+      "explanation": {
+        "en": "In a classic GSM (Global System for Mobile Communications) network, the HLR (Home Location Register) stores a subscriber's permanent operator record, while the VLR (Visitor Location Register) temporarily holds information about subscribers visiting the area served by an MSC (Mobile Switching Centre). CEIR is Central Equipment Identity Register, TAFCOP is Telecom Analytics for Fraud management and Consumer Protection, DNS is Domain Name System, DHCP is Dynamic Host Configuration Protocol, ONT is Optical Network Terminal, and OPGW is Optical Ground Wire.",
+        "hi": "पारंपरिक GSM (Global System for Mobile Communications) नेटवर्क में HLR (Home Location Register) ग्राहक की स्थायी जानकारी संग्रहीत करता है, जबकि VLR (Visitor Location Register) किसी MSC (Mobile Switching Centre) के क्षेत्र में आए हुए ग्राहकों की जानकारी अस्थायी रूप से रखता है। CEIR का पूर्ण रूप Central Equipment Identity Register, TAFCOP का Telecom Analytics for Fraud management and Consumer Protection, DNS का Domain Name System, DHCP का Dynamic Host Configuration Protocol, ONT का Optical Network Terminal और OPGW का Optical Ground Wire है।"
+      },
+      "key_takeaway": {
+        "en": "HLR = permanent subscriber record; VLR = temporary record in a visited MSC area.",
+        "hi": "HLR = ग्राहक का स्थायी रिकॉर्ड; VLR = किसी दूसरे MSC क्षेत्र में जाने पर अस्थायी रिकॉर्ड।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Situation MCQ | Domain 3 — Network Protocols] During an online video conference, one protocol sets up, modifies, and ends the voice/video call session, while another ensures reliable, connection-oriented delivery of data packets. Identify both protocols in order.",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 3 — नेटवर्क प्रोटोकॉल] एक ऑनलाइन वीडियो कॉन्फ्रेंस के दौरान, एक प्रोटोकॉल वॉयस/वीडियो कॉल सत्र को स्थापित करता है, बदलता है और समाप्त करता है, जबकि दूसरा डेटा पैकेट की विश्वसनीय, कनेक्शन-आधारित डिलीवरी सुनिश्चित करता है। क्रमशः दोनों प्रोटोकॉल पहचानें।"
+      },
+      "options": {
+        "a": {
+          "en": "VPN for session setup; URL for packet delivery",
+          "hi": "सत्र स्थापना के लिए VPN; पैकेट डिलीवरी के लिए URL"
+        },
+        "b": {
+          "en": "VoWiFi for session setup; SAR for packet delivery",
+          "hi": "सत्र स्थापना के लिए VoWiFi; पैकेट डिलीवरी के लिए SAR"
+        },
+        "c": {
+          "en": "SMS for session setup; MMS for packet delivery",
+          "hi": "सत्र स्थापना के लिए SMS; पैकेट डिलीवरी के लिए MMS"
+        },
+        "d": {
+          "en": "SIP (Session Initiation Protocol) for voice/video sessions; TCP (Transmission Control Protocol) for reliable delivery",
+          "hi": "वॉयस/वीडियो सत्रों के लिए SIP (सेशन इनिशिएशन प्रोटोकॉल); विश्वसनीय डिलीवरी के लिए TCP (ट्रांसमिशन कंट्रोल प्रोटोकॉल)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "One protocol literally starts with 'Session Initiation', and the other is the core 'Transmission Control' protocol of the internet.",
+        "hi": "एक प्रोटोकॉल के नाम में ही 'Session Initiation' (सत्र आरंभ) है, और दूसरा इंटरनेट का मुख्य 'Transmission Control' प्रोटोकॉल है।"
+      },
+      "explanation": {
+        "en": "SIP (Session Initiation Protocol) sets up, changes, and ends voice and video sessions over IP (Internet Protocol) networks, while TCP (Transmission Control Protocol) provides reliable, connection-oriented delivery of data. VPN stands for Virtual Private Network, URL is Uniform Resource Locator, VoWiFi is Voice over Wi-Fi, SAR is Specific Absorption Rate, SMS is Short Message Service, and MMS is Multimedia Messaging Service.",
+        "hi": "SIP (Session Initiation Protocol / सेशन इनिशिएशन प्रोटोकॉल) वॉयस और वीडियो सत्रों को स्थापित करता है, बदलता है और समाप्त करता है, जबकि TCP (Transmission Control Protocol / ट्रांसमिशन कंट्रोल प्रोटोकॉल) डेटा की विश्वसनीय, कनेक्शन-आधारित डिलीवरी प्रदान करता है। VPN का पूर्ण रूप Virtual Private Network, URL का Uniform Resource Locator, VoWiFi का Voice over Wi-Fi, SAR का Specific Absorption Rate, SMS का Short Message Service और MMS का Multimedia Messaging Service है।"
+      },
+      "key_takeaway": {
+        "en": "SIP manages voice/video call sessions; TCP ensures reliable, connection-oriented data delivery.",
+        "hi": "SIP वॉयस/वीडियो कॉल सत्र संभालता है; TCP डेटा की विश्वसनीय, कनेक्शन-आधारित डिलीवरी सुनिश्चित करता है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Situation MCQ | Domain 1 & 3 — Speed Ladder & Broadband] A student compares four mobile data technologies from slowest to fastest typical peak speed and checks which ones qualify as 'mobile broadband'. Which sequence and rule are correct?",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 1 और 3 — गति की सीढ़ी और ब्रॉडबैंड] एक छात्र चार मोबाइल डेटा प्रौद्योगिकियों की तुलना सबसे धीमी से सबसे तेज़ सामान्य अधिकतम गति के क्रम में करता है और जाँचता है कि किन्हें 'मोबाइल ब्रॉडबैंड' माना जाता है। कौन सा क्रम और नियम सही है?"
+      },
+      "options": {
+        "a": {
+          "en": "GPRS → HSPA → LTE → 5G; older 2.5G (like GPRS) is too slow to count as broadband",
+          "hi": "GPRS → HSPA → LTE → 5G; पुरानी 2.5G (जैसे GPRS) इतनी धीमी है कि उसे ब्रॉडबैंड नहीं माना जाता"
+        },
+        "b": {
+          "en": "LTE → GPRS → 5G → HSPA; every 2G network qualifies as broadband",
+          "hi": "LTE → GPRS → 5G → HSPA; हर 2G नेटवर्क ब्रॉडबैंड माना जाता है"
+        },
+        "c": {
+          "en": "HSPA → GPRS → LTE → 5G; only wired DSL counts as broadband",
+          "hi": "HSPA → GPRS → LTE → 5G; केवल तार वाला DSL ही ब्रॉडबैंड कहलाता है"
+        },
+        "d": {
+          "en": "5G → LTE → HSPA → GPRS; 2.5G was faster than 3G HSPA",
+          "hi": "5G → LTE → HSPA → GPRS; 2.5G, 3G HSPA से तेज़ था"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Follow the generations chronologically from 2.5G up to 5G, remembering that mobile broadband starts from 3G onwards.",
+        "hi": "2.5G से 5G तक पीढ़ियों के क्रम को देखें—मोबाइल ब्रॉडबैंड की शुरुआत 3G से मानी जाती है।"
+      },
+      "explanation": {
+        "en": "The DoT booklet's 'Speed Ladder' from slowest to fastest typical peak speed is GPRS (General Packet Radio Service, 2.5G, ~171 kbps) → HSPA (High Speed Packet Access, upgraded 3G) → LTE (Long Term Evolution, 4G) → 5G (Fifth Generation). Mobile broadband covers 3G, 4G, and 5G, while older 2.5G is too slow to count as broadband. DSL stands for Digital Subscriber Line and DoT is Department of Telecommunications.",
+        "hi": "DoT पुस्तिका की 'गति की सीढ़ी' में सबसे धीमे से सबसे तेज़ क्रम है: GPRS (General Packet Radio Service, 2.5G, ~171 kbps) → HSPA (High Speed Packet Access, उन्नत 3G) → LTE (Long Term Evolution, 4G) → 5G (Fifth Generation)। मोबाइल ब्रॉडबैंड में 3G, 4G और 5G आते हैं; पुरानी 2.5G इतनी धीमी है कि इसे ब्रॉडबैंड नहीं माना जाता। DSL का अर्थ Digital Subscriber Line और DoT का Department of Telecommunications है।"
+      },
+      "key_takeaway": {
+        "en": "Speed ladder: GPRS → HSPA → LTE → 5G; 2.5G is too slow to count as broadband.",
+        "hi": "गति की सीढ़ी: GPRS → HSPA → LTE → 5G; पुरानी 2.5G तकनीक ब्रॉडबैंड नहीं मानी जाती।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Situation MCQ | Domain 6 & 11 — SMS Header Suffixes] A student receives an SMS claiming to be an urgent bank transaction alert, but its sender header ends with '-P' instead of '-S' or '-T'. Why is this a red flag under TRAI's blockchain-based DLT rules?",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 6 और 11 — SMS हेडर प्रत्यय] एक छात्र को तत्काल बैंक लेन-देन अलर्ट होने का दावा करने वाला SMS मिलता है, लेकिन उसका सेंडर हेडर '-S' या '-T' के बजाय '-P' पर समाप्त होता है। TRAI के ब्लॉकचेन-आधारित DLT नियमों के तहत यह खतरे का संकेत क्यों है?"
+      },
+      "options": {
+        "a": {
+          "en": "'-P' means a private international call from a satellite phone",
+          "hi": "'-P' का अर्थ सैटेलाइट फ़ोन से आई निजी अंतरराष्ट्रीय कॉल है"
+        },
+        "b": {
+          "en": "'-P' stands for Promotional marketing SMS, whereas genuine bank alerts carry '-S' (Service) or '-T' (Transactional)",
+          "hi": "'-P' का अर्थ प्रचार (Promotional) SMS है, जबकि असली बैंक अलर्ट में '-S' (सेवा) या '-T' (लेन-देन) होता है"
+        },
+        "c": {
+          "en": "'-P' means the message was sent by Police under Section 66C",
+          "hi": "'-P' का अर्थ है कि संदेश धारा 66C के तहत पुलिस द्वारा भेजा गया है"
+        },
+        "d": {
+          "en": "'-P' stands for Postpaid billing confirmation only from BSNL",
+          "hi": "'-P' केवल BSNL के पोस्टपेड बिल की पुष्टि दर्शाता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember the four suffixes: -P (Promotional), -S (Service), -T (Transactional), -G (Government).",
+        "hi": "चार प्रत्यय याद रखें: -P (Promotional), -S (Service), -T (Transactional), -G (Government)।"
+      },
+      "explanation": {
+        "en": "Under TRAI's (Telecom Regulatory Authority of India) TCCCPR 2018 (Telecom Commercial Communications Customer Preference Regulations) blockchain DLT (Distributed Ledger Technology) system, commercial SMS (Short Message Service) headers end with -P (Promotional), -S (Service), -T (Transactional), or -G (Government). A genuine bank alert carries -S or -T, never -P or a strange letter. BSNL stands for Bharat Sanchar Nigam Limited.",
+        "hi": "TRAI (Telecom Regulatory Authority of India) के TCCCPR 2018 (Telecom Commercial Communications Customer Preference Regulations) ब्लॉकचेन DLT (Distributed Ledger Technology) नियमों के तहत हर वाणिज्यिक SMS (Short Message Service) हेडर के अंत में -P (Promotional / प्रचार), -S (Service / सेवा), -T (Transactional / लेन-देन) या -G (Government / सरकारी) होता है। असली बैंक अलर्ट में हमेशा -S या -T होता है, -P या कोई अजीब अक्षर नहीं। BSNL का पूर्ण रूप Bharat Sanchar Nigam Limited है।"
+      },
+      "key_takeaway": {
+        "en": "SMS suffixes: -P Promotional, -S Service, -T Transactional, -G Government; real bank alerts use -S or -T.",
+        "hi": "SMS प्रत्यय: -P प्रचार, -S सेवा, -T लेन-देन, -G सरकारी; असली बैंक अलर्ट में -S या -T होता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Situation MCQ | Domain 6 — SIM Limits & Corporate Transfers] A resident of Assam already holds 6 active mobile connections in their name, and simultaneously a company transfers a corporate SIM from an outgoing employee to a new employee. Which rule applies to each case?",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 6 — SIM सीमा और व्यावसायिक हस्तांतरण] असम के एक निवासी के नाम पर पहले से 6 सक्रिय मोबाइल कनेक्शन हैं, और साथ ही एक कंपनी किसी पुराने कर्मचारी का कॉर्पोरेट SIM नए कर्मचारी को सौंपती है। दोनों मामलों में कौन सा नियम लागू होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Assam allows up to 9 SIMs like all states, and companies never need to inform operators",
+          "hi": "असम में सभी राज्यों की तरह 9 SIM की अनुमति है, और कंपनियों को ऑपरेटर को सूचित करने की आवश्यकता नहीं है"
+        },
+        "b": {
+          "en": "Assam has a maximum limit of 12 SIMs, and employees can sell company SIMs privately",
+          "hi": "असम में अधिकतम 12 SIM की सीमा है, और कर्मचारी कंपनी का SIM निजी तौर पर बेच सकते हैं"
+        },
+        "c": {
+          "en": "Assam, J&K, and the North-East have a 6-SIM cap (vs. 9 elsewhere), and the company must inform the operator when a business connection passes to a new employee",
+          "hi": "असम, जम्मू-कश्मीर और पूर्वोत्तर में 6 SIM की सीमा है (अन्य जगह 9), और नए कर्मचारी को कनेक्शन सौंपने पर कंपनी को ऑपरेटर को सूचित करना अनिवार्य है"
+        },
+        "d": {
+          "en": "Every individual is limited to 2 SIMs across India, and corporate SIMs are permanently deactivated on employee exit",
+          "hi": "पूरे भारत में प्रत्येक व्यक्ति केवल 2 SIM रख सकता है, और कर्मचारी के जाने पर कॉर्पोरेट SIM स्थायी रूप से बंद हो जाता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Recall the special 6-SIM regional cap for J&K, Assam, and the North-East, and the accountability rule for business SIMs.",
+        "hi": "जम्मू-कश्मीर, असम और पूर्वोत्तर की विशेष 6-SIM सीमा तथा व्यावसायिक कनेक्शन की सूचना देने के नियम को याद करें।"
+      },
+      "explanation": {
+        "en": "Normally one person can hold up to 9 mobile connections across all operators, but in J&K (Jammu & Kashmir), Assam, and the North-East the maximum limit is 6 SIMs (Subscriber Identity Modules). Also, a company with business connections must inform the operator whenever a connection passes to a new employee, and personal SIMs must never be sold or lent to others.",
+        "hi": "सामान्यतः एक व्यक्ति सभी ऑपरेटरों को मिलाकर अधिकतम 9 मोबाइल कनेक्शन रख सकता है, लेकिन जम्मू-कश्मीर (J&K), असम और पूर्वोत्तर में यह सीमा 6 SIM (Subscriber Identity Module) है। इसके अलावा, व्यावसायिक कनेक्शन वाली कंपनी को किसी नए कर्मचारी को कनेक्शन सौंपे जाने पर ऑपरेटर को सूचित करना अनिवार्य होता है।"
+      },
+      "key_takeaway": {
+        "en": "Max SIMs: 9 across India (6 in J&K, Assam, NE); companies must notify operators when reassigning business SIMs.",
+        "hi": "अधिकतम SIM: 9 (जम्मू-कश्मीर, असम, पूर्वोत्तर में 6); नए कर्मचारी को बिज़नेस SIM देने पर ऑपरेटर को बताना ज़रूरी है।"
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "[Situation MCQ | Domain 5 — Shared Lab Computers & HTTPS] A student finishes checking their email on a shared school computer lab PC and notices the website address starts with 'https://'. What does the 's' guarantee, and what two lab habits must the student follow before leaving?",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 5 — साझा लैब कंप्यूटर और HTTPS] एक छात्र स्कूल की साझा कंप्यूटर लैब के PC पर अपना ईमेल चेक करने के बाद देखता है कि वेबसाइट का पता 'https://' से शुरू होता है। इसमें 's' क्या सुनिश्चित करता है, और जाने से पहले छात्र को किन दो आदतों का पालन करना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "'s' means the site is run by DoT; leave the account signed in and choose 'remember password' for faster login next week",
+          "hi": "'s' का अर्थ है कि साइट DoT द्वारा चलाई जाती है; खाता लॉग-इन छोड़ दें और अगले हफ्ते के लिए 'पासवर्ड याद रखें' चुनें"
+        },
+        "b": {
+          "en": "'s' means the PC has no antivirus; unplug the Ethernet cable and delete the browser",
+          "hi": "'s' का अर्थ है कि PC में एंटीवायरस नहीं है; ईथरनेट केबल निकाल दें और ब्राउज़र डिलीट कर दें"
+        },
+        "c": {
+          "en": "'s' means super-fast speed; only close the browser tab without logging out",
+          "hi": "'s' का अर्थ सुपर-फास्ट गति है; बिना लॉग आउट किए केवल ब्राउज़र टैब बंद कर दें"
+        },
+        "d": {
+          "en": "'s' stands for secure (encrypted connection between browser and website); log out of every account and never choose 'remember password'",
+          "hi": "'s' का अर्थ सुरक्षित/एन्क्रिप्टेड कनेक्शन (Secure) है; हर खाते से लॉग आउट करें और कभी 'रिमेम्बर पासवर्ड' न चुनें"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "'https://' encrypts data in transit, but on a shared PC the next student can still open your session if you stay logged in.",
+        "hi": "'https://' डेटा को एन्क्रिप्ट करता है, लेकिन साझा कंप्यूटर पर लॉग आउट न करने से अगला छात्र आपका खाता खोल सकता है।"
+      },
+      "explanation": {
+        "en": "In HTTPS (Hypertext Transfer Protocol Secure), the 's' stands for secure—meaning the connection between your browser and the website is encrypted. On any shared school lab PC (Personal Computer), always log out of every account and never choose 'remember password'. DoT stands for Department of Telecommunications.",
+        "hi": "HTTPS (Hypertext Transfer Protocol Secure) में 's' का अर्थ सुरक्षित (Secure) है, यानी आपके ब्राउज़र और वेबसाइट के बीच का कनेक्शन एन्क्रिप्टेड है। किसी भी साझा स्कूल लैब PC (Personal Computer) पर हमेशा हर खाते से लॉग आउट करें और कभी 'रिमेम्बर पासवर्ड' न चुनें। DoT का पूर्ण रूप Department of Telecommunications है।"
+      },
+      "key_takeaway": {
+        "en": "HTTPS = encrypted browser-to-site connection; on shared PCs, always log out and never save passwords.",
+        "hi": "HTTPS = सुरक्षित एन्क्रिप्टेड कनेक्शन; साझा कंप्यूटर पर हमेशा लॉग आउट करें और पासवर्ड सेव न करें।"
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "[Situation MCQ | Domain 5 — Netiquette & Cyberbullying Response] A classmate shares humiliating edited photos of another student in a school chat group. According to the DoT booklet's rules on cyberbullying and netiquette, what is the right three-step response?",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 5 — नेटिकेट और साइबर बुलिंग प्रतिक्रिया] एक सहपाठी स्कूल चैट ग्रुप में दूसरे छात्र की अपमानजनक संपादित तस्वीरें साझा करता है। साइबर बुलिंग और नेटिकेट पर DoT पुस्तिका के नियमों के अनुसार, सही तीन-चरणीय प्रतिक्रिया क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Do not join in or forward it; save the evidence, report it, and tell a trusted adult or teacher",
+          "hi": "इसमें शामिल न हों और न ही आगे भेजें; सबूत सहेजें, इसकी रिपोर्ट करें, और किसी भरोसेमंद बड़े या शिक्षक को बताएँ"
+        },
+        "b": {
+          "en": "Forward it to another group to warn friends, then delete all screenshots",
+          "hi": "दोस्तों को चेतावनी देने के लिए इसे दूसरे ग्रुप में फॉरवर्ड करें, फिर सभी स्क्रीनशॉट मिटा दें"
+        },
+        "c": {
+          "en": "Reply with an equally rude photo so the bully backs down",
+          "hi": "बदमाशी करने वाले को रोकने के लिए उतनी ही अभद्र तस्वीर से जवाब दें"
+        },
+        "d": {
+          "en": "Ignore it completely without informing any adult or saving evidence",
+          "hi": "किसी बड़े को बताए बिना और बिना सबूत सहेजे इसे पूरी तरह नज़रअंदाज़ करें"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Do not amplify the harm by forwarding; preserve proof and involve a responsible adult or teacher.",
+        "hi": "आगे भेजकर नुकसान को न बढ़ाएँ; सबूत सुरक्षित रखकर ज़िम्मेदार बड़े या शिक्षक को शामिल करें।"
+      },
+      "explanation": {
+        "en": "The DoT (Department of Telecommunications) booklet defines Netiquette as respectful online behaviour and states clearly for cyberbullying: do not join in or forward it—save the evidence, report it, and tell a trusted adult or teacher. If a social media account is hacked, recover it, change passwords, turn on 2FA (Two-Factor Authentication), and report the incident.",
+        "hi": "DoT (Department of Telecommunications) पुस्तिका नेटिकेट को सम्मानजनक ऑनलाइन व्यवहार के रूप में परिभाषित करती है और साइबर बुलिंग के लिए स्पष्ट कहती है: इसमें शामिल न हों और न आगे भेजें—सबूत सहेजें, रिपोर्ट करें, और किसी भरोसेमंद बड़े या शिक्षक को बताएँ। यदि सोशल मीडिया खाता हैक हो जाए, तो पासवर्ड बदलें, 2FA (Two-Factor Authentication) चालू करें और रिपोर्ट करें।"
+      },
+      "key_takeaway": {
+        "en": "If you see cyberbullying: never join or forward—save evidence, report it, and tell a trusted adult/teacher.",
+        "hi": "साइबर बुलिंग दिखने पर कभी शामिल न हों और न आगे भेजें—सबूत सहेजें, रिपोर्ट करें और बड़े/शिक्षक को बताएँ।"
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "[Situation MCQ | Domain 3 — Dedicated Links & Content Caching] A hospital branch needs a dedicated, unshared wired link to its main lab, while an educational video portal wants its lectures to load quickly across every Indian state without fetching each video from one central server. Which two technologies solve these two needs?",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 3 — समर्पित लिंक और कंटेंट कैशिंग] एक अस्पताल की शाखा को अपनी मुख्य लैब के लिए एक समर्पित (Dedicated), बिना बँटा हुआ तार वाला लिंक चाहिए, जबकि एक शैक्षिक वीडियो पोर्टल चाहता है कि उसके लेक्चर एक केंद्रीय सर्वर के बजाय हर राज्य में तेज़ी से लोड हों। कौन सी दो तकनीकें इन दोनों ज़रूरतों को पूरा करती हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Public Wi-Fi for the hospital; 2.5G GPRS for the video portal",
+          "hi": "अस्पताल के लिए पब्लिक वाई-फाई; वीडियो पोर्टल के लिए 2.5G GPRS"
+        },
+        "b": {
+          "en": "Leased line for the hospital's dedicated link; CDN (Content Delivery Network) for regional video caching",
+          "hi": "अस्पताल के समर्पित लिंक के लिए लीज़्ड लाइन; क्षेत्रीय वीडियो लोडिंग के लिए CDN (कंटेंट डिलीवरी नेटवर्क)"
+        },
+        "c": {
+          "en": "Caller Tune for the hospital; Bluetooth for the video portal",
+          "hi": "अस्पताल के लिए कॉलर ट्यून; वीडियो पोर्टल के लिए ब्लूटूथ"
+        },
+        "d": {
+          "en": "SIM box for the hospital; TYPOSQUATTING for the video portal",
+          "hi": "अस्पताल के लिए SIM बॉक्स; वीडियो पोर्टल के लिए टाइपोस्क्वैटिंग"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "One term means a private connection leased to a single customer; the other places copies of content on servers across regions.",
+        "hi": "एक शब्द का अर्थ किसी एक ग्राहक को दिया गया समर्पित कनेक्शन है; दूसरा सामग्री की प्रतियाँ विभिन्न क्षेत्रों के सर्वरों पर रखता है।"
+      },
+      "explanation": {
+        "en": "A leased line is a dedicated connection provided to one customer (ideal for critical hospital/enterprise links), while a CDN (Content Delivery Network) stores copies of content on servers spread across regions so pages and videos load quickly. Wi-Fi stands for Wireless Fidelity, GPRS is General Packet Radio Service, and SIM is Subscriber Identity Module.",
+        "hi": "लीज़्ड लाइन (Leased line) किसी एक ग्राहक को दिया गया समर्पित कनेक्शन है (अस्पताल/उद्यम के लिए उपयुक्त), जबकि CDN (Content Delivery Network / कंटेंट डिलीवरी नेटवर्क) सामग्री की प्रतियाँ विभिन्न क्षेत्रों में फैले सर्वरों पर रखता है ताकि वीडियो जल्दी लोड हों। Wi-Fi का अर्थ Wireless Fidelity, GPRS का General Packet Radio Service और SIM का Subscriber Identity Module है।"
+      },
+      "key_takeaway": {
+        "en": "Leased line = dedicated connection for one customer; CDN = regional servers caching content for fast loading.",
+        "hi": "लीज़्ड लाइन = एक ग्राहक के लिए समर्पित कनेक्शन; CDN = तेज़ लोडिंग के लिए क्षेत्रीय सर्वरों पर सामग्री की प्रतियाँ।"
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "[Situation MCQ | Domain 11 — Serious Offences in Telecom Act 2023] Under the Telecommunications Act, 2023, why is tampering with a mobile phone's IMEI punishable, and what is the legal classification of unauthorised interception of messages?",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 11 — दूरसंचार अधिनियम 2023 के गंभीर अपराध] दूरसंचार अधिनियम, 2023 के तहत मोबाइल फ़ोन के IMEI से छेड़छाड़ करना दंडनीय क्यों है, और संदेशों के अनधिकृत अवरोधन (इंटरसेप्शन) की कानूनी श्रेणी क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "IMEI tampering improves 5G speed; unauthorised interception is a minor traffic fine",
+          "hi": "IMEI छेड़छाड़ से 5G गति बढ़ती है; अनधिकृत अवरोधन केवल एक मामूली ट्रैफ़िक जुर्माना है"
+        },
+        "b": {
+          "en": "IMEI tampering is allowed for second-hand phones; interception is legal for private companies",
+          "hi": "पुराने फ़ोनों के लिए IMEI छेड़छाड़ की अनुमति है; निजी कंपनियों के लिए अवरोधन वैध है"
+        },
+        "c": {
+          "en": "Criminals reprogram IMEIs of stolen phones to escape tracking; unauthorised interception is a cognizable and non-bailable offence",
+          "hi": "अपराधी ट्रैकिंग से बचने के लिए चोरी के फ़ोनों के IMEI फिर से प्रोग्राम करते हैं; अनधिकृत अवरोधन एक संज्ञेय और गैर-ज़मानती अपराध है"
+        },
+        "d": {
+          "en": "IMEI tampering only affects FM radio; interception is handled by TRAI DND app",
+          "hi": "IMEI छेड़छाड़ केवल FM रेडियो को प्रभावित करती है; अवरोधन को TRAI DND ऐप संभालता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think about why thieves try to change a stolen phone's 15-digit hardware ID, and how severely the law treats illegal wiretapping.",
+        "hi": "सोचें कि चोर चोरी के फ़ोन की 15 अंकों की हार्डवेयर पहचान क्यों बदलते हैं, और कानून अवैध जासूसी को कितना गंभीर मानता है।"
+      },
+      "explanation": {
+        "en": "Under the 'Serious Offences' section of the Telecommunications Act, 2023, tampering with a phone's IMEI (International Mobile Equipment Identity) is punishable because criminals reprogram stolen phones' IMEIs to escape tracking (like CEIR, Central Equipment Identity Register). Unauthorised interception of messages is a cognizable and non-bailable offence, and giving false info for a SIM (Subscriber Identity Module) carries up to 3 years' imprisonment and/or ₹50 lakh fine. 5G is Fifth Generation, FM is Frequency Modulation, and TRAI DND is Telecom Regulatory Authority of India Do Not Disturb.",
+        "hi": "दूरसंचार अधिनियम, 2023 के 'गंभीर अपराध' खंड के अनुसार, अपराधी ट्रैकिंग (जैसे CEIR / Central Equipment Identity Register) से बचने के लिए चोरी किए गए फ़ोनों के IMEI (International Mobile Equipment Identity) को फिर से प्रोग्राम करते हैं, इसलिए यह दंडनीय है। संदेशों का अनधिकृत अवरोधन एक संज्ञेय और गैर-ज़मानती अपराध है, तथा SIM (Subscriber Identity Module) के लिए झूठी जानकारी देने पर 3 वर्ष तक कारावास और/या ₹50 लाख तक का जुर्माना हो सकता है। 5G का अर्थ Fifth Generation, FM का Frequency Modulation और TRAI DND का Telecom Regulatory Authority of India Do Not Disturb है।"
+      },
+      "key_takeaway": {
+        "en": "IMEI tampering is punishable (evades stolen-phone tracking); unauthorised interception is cognizable & non-bailable.",
+        "hi": "IMEI छेड़छाड़ दंडनीय है (चोरी के फ़ोन की ट्रैकिंग से बचने के लिए); अनधिकृत अवरोधन संज्ञेय और गैर-ज़मानती अपराध है।"
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "[Situation MCQ | Domain 2 — Radio Wave Physics vs. Sound] During a science quiz, a student claims that mobile tower signals and FM radio travel slowly like sound waves and need air to reach a satellite. Why is this claim scientifically wrong according to the DoT booklet?",
+        "hi": "[परिस्थितिजन्य MCQ | डोमेन 2 — रेडियो तरंग भौतिकी बनाम ध्वनि] एक विज्ञान प्रश्नोत्तरी में एक छात्र दावा करता है कि मोबाइल टावर के सिग्नल और FM रेडियो ध्वनि तरंगों की तरह धीमे चलते हैं और उपग्रह तक पहुँचने के लिए उन्हें हवा की आवश्यकता होती है। DoT पुस्तिका के अनुसार यह दावा वैज्ञानिक रूप से गलत क्यों है?"
+      },
+      "options": {
+        "a": {
+          "en": "Mobile phones use sound waves in space, whereas FM radio uses optical fibre",
+          "hi": "मोबाइल फ़ोन अंतरिक्ष में ध्वनि तरंगों का उपयोग करते हैं, जबकि FM रेडियो ऑप्टिकल फाइबर का उपयोग करता है"
+        },
+        "b": {
+          "en": "Radio waves are only used underwater in submarine cables",
+          "hi": "रेडियो तरंगों का उपयोग केवल समुद्र के नीचे केबल में होता है"
+        },
+        "c": {
+          "en": "Electromagnetic waves travel slower than sound waves in air",
+          "hi": "विद्युतचुंबकीय तरंगें हवा में ध्वनि तरंगों से धीमी चलती हैं"
+        },
+        "d": {
+          "en": "Mobile phones, Wi-Fi, FM radio, and satellites use electromagnetic radio waves that travel at the speed of light (even through space), whereas sound is not an electromagnetic wave and needs a medium like air",
+          "hi": "मोबाइल फ़ोन, वाई-फाई, FM रेडियो और उपग्रह विद्युतचुंबकीय रेडियो तरंगों का उपयोग करते हैं जो प्रकाश की गति से (अंतरिक्ष में भी) चलती हैं, जबकि ध्वनि विद्युतचुंबकीय तरंग नहीं है और उसे हवा जैसे माध्यम की आवश्यकता होती है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Satellites operate in the vacuum of space—only electromagnetic waves travelling at the speed of light can reach them.",
+        "hi": "उपग्रह अंतरिक्ष के निर्वात में काम करते हैं—केवल प्रकाश की गति से चलने वाली विद्युतचुंबकीय तरंगें ही उन तक पहुँच सकती हैं।"
+      },
+      "explanation": {
+        "en": "As explained in Domain 2 of the DoT (Department of Telecommunications) booklet, mobile phones, Wi-Fi (Wireless Fidelity), FM (Frequency Modulation) radio, and satellites all use radio waves—a type of electromagnetic wave that travels at the speed of light and does not need air. By contrast, sound is not an electromagnetic wave and requires air or another medium to travel.",
+        "hi": "DoT (Department of Telecommunications / दूरसंचार विभाग) पुस्तिका के डोमेन 2 के अनुसार, मोबाइल फ़ोन, Wi-Fi (Wireless Fidelity), FM (Frequency Modulation) रेडियो और उपग्रह सभी रेडियो तरंगों का उपयोग करते हैं, जो विद्युतचुंबकीय तरंगें हैं और प्रकाश की गति से (बिना हवा के भी) चलती हैं। इसके विपरीत, ध्वनि विद्युतचुंबकीय तरंग नहीं है और उसे चलने के लिए हवा या किसी अन्य माध्यम की आवश्यकता होती है।"
+      },
+      "key_takeaway": {
+        "en": "Radio waves are electromagnetic waves travelling at the speed of light; sound is NOT an electromagnetic wave.",
+        "hi": "रेडियो तरंगें प्रकाश की गति से चलने वाली विद्युतचुंबकीय तरंगें हैं; ध्वनि विद्युतचुंबकीय तरंग नहीं है।"
+      }
+    }
+  ]
+}
