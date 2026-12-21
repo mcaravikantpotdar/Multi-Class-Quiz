@@ -1,0 +1,787 @@
+{
+  "metadata": {
+    "chapter_number": 0,
+    "domain_number": 0,
+    "part": 5,
+    "chapter_title": "State Round Upgraded Heuristics Pack (All 12 Domains)",
+    "domain_title": "State Round Upgraded Heuristics Pack (All 12 Domains)",
+    "chapter_title_hindi": "राज्य स्तर उन्नत अनुमान पैक (सभी 12 डोमेन)",
+    "domain_title_hindi": "राज्य स्तर उन्नत अनुमान पैक (सभी 12 डोमेन)",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 20,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-20T22:00:00Z",
+    "version": "1.0",
+    "note": "20 completely unique State/Zonal-level questions built with upgraded heuristics (agency traps, legal precision, technical band precision, and unasked Did You Know / Glossary scenarios), with zero overlap against the existing 500 questions and full forms of every short form in all explanations."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-20T22:00:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and cross-checked for zero overlap against all 500 existing questions across 37 JSON files. Balanced option distribution: a=5, b=5, c=5, d=5."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 5 — Privacy & Metadata] A student clicks a photo on their smartphone at home and sends the original image file to a stranger on an online marketplace. Why does the DoT booklet warn against sharing original photo files with strangers?",
+        "hi": "[उन्नत अनुमान | डोमेन 5 — गोपनीयता और मेटाडेटा] एक छात्र घर पर अपने स्मार्टफोन से एक फोटो खींचता है और मूल (ओरिजिनल) इमेज फाइल किसी अनजान व्यक्ति को ऑनलाइन मार्केटप्लेस पर भेज देता है। DoT पुस्तिका अजनबियों के साथ मूल फोटो फाइल साझा करने के खिलाफ चेतावनी क्यों देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Original photo files automatically transfer the sender's UPI PIN to the receiver",
+          "hi": "मूल फोटो फाइलें भेजने वाले का UPI PIN स्वचालित रूप से प्राप्तकर्ता को भेज देती हैं"
+        },
+        "b": {
+          "en": "Photo files carry hidden EXIF metadata that can reveal exact GPS coordinates and the phone model",
+          "hi": "फोटो फाइलों में छिपा हुआ EXIF मेटाडेटा होता है जो सटीक GPS निर्देशांक (लोकेशन) और फोन का मॉडल उजागर कर सकता है"
+        },
+        "c": {
+          "en": "Sending original photos permanently disables the phone's IMEI number",
+          "hi": "मूल फोटो भेजने से फोन का IMEI नंबर स्थायी रूप से बंद हो जाता है"
+        },
+        "d": {
+          "en": "Mobile operators charge extra international roaming fees for uncompressed photos",
+          "hi": "मोबाइल ऑपरेटर अनकंप्रेस्ड फोटो के लिए अतिरिक्त अंतरराष्ट्रीय रोमिंग शुल्क लेते हैं"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think about the invisible technical details embedded inside a digital image file when it is captured by a camera.",
+        "hi": "कैमरे से फोटो खींचते समय डिजिटल इमेज फाइल के अंदर छिपे अदृश्य तकनीकी विवरणों के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "Original smartphone photos contain hidden EXIF (Exchangeable Image File Format) metadata, which can expose exact GPS (Global Positioning System) location coordinates, date, time, and the device model. As warned by DoT (Department of Telecommunications), sharing original files with strangers compromises physical privacy, whereas UPI (Unified Payments Interface) PIN (Personal Identification Number) and IMEI (International Mobile Equipment Identity) are unaffected.",
+        "hi": "स्मार्टफोन से खींची गई मूल तस्वीरों में छिपा हुआ EXIF (एक्सचेंजेबल इमेज फाइल फॉर्मेट) मेटाडेटा होता है, जो सटीक GPS (ग्लोबल पोजिशनिंग सिस्टम) लोकेशन, तारीख, समय और फोन मॉडल को उजागर कर सकता है। DoT (दूरसंचार विभाग / Department of Telecommunications) के अनुसार, इससे व्यक्तिगत गोपनीयता को खतरा होता है, जबकि UPI (यूनिफाइड पेमेंट्स इंटरफेस) PIN (पर्सनल आइडेंटिफिकेशन नंबर) या IMEI (इंटरनेशनल मोबाइल इक्विपमेंट आइडेंटिटी) पर इसका कोई असर नहीं पड़ता।"
+      },
+      "key_takeaway": {
+        "en": "Original photos carry hidden EXIF metadata (GPS coordinates + phone model) — strip metadata or avoid sending originals to strangers.",
+        "hi": "मूल फोटो में छिपा EXIF मेटाडेटा (सटीक GPS लोकेशन और फोन मॉडल) होता है — अजनबियों को मूल फाइल भेजने से बचें।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 6 — Agency Trap] Which Government of India initiative acts as a 'device cleanliness drive' offering free tools to citizens to detect and remove bots and malware from their computers and phones?",
+        "hi": "[उन्नत अनुमान | डोमेन 6 — एजेंसी भेद] भारत सरकार की कौन सी पहल 'डिवाइस स्वच्छता अभियान' के रूप में कार्य करती है, जो नागरिकों को उनके कंप्यूटर और फोन से बॉट्स और मैलवेयर हटाने के लिए मुफ्त टूल प्रदान करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "NCIIPC (National Critical Information Infrastructure Protection Centre)",
+          "hi": "NCIIPC (राष्ट्रीय महत्वपूर्ण सूचना अवसंरचना संरक्षण केंद्र)"
+        },
+        "b": {
+          "en": "I4C (Indian Cyber Crime Coordination Centre)",
+          "hi": "I4C (भारतीय साइबर अपराध समन्वय केंद्र)"
+        },
+        "c": {
+          "en": "Cyber Swachhta Kendra",
+          "hi": "साइबर स्वच्छता केंद्र (Cyber Swachhta Kendra)"
+        },
+        "d": {
+          "en": "NCCS (National Centre for Communication Security)",
+          "hi": "NCCS (राष्ट्रीय संचार सुरक्षा केंद्र)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Look for the name that literally translates to a 'cyber cleanliness centre' for citizen devices, distinct from law-enforcement coordination or critical-infrastructure protection.",
+        "hi": "उस नाम पर ध्यान दें जिसका शाब्दिक अर्थ नागरिक उपकरणों के लिए 'साइबर स्वच्छता केंद्र' है, जो कानून प्रवर्तन या महत्वपूर्ण बुनियादी ढांचे की सुरक्षा से अलग है।"
+      },
+      "explanation": {
+        "en": "Cyber Swachhta Kendra (Botnet Cleaning and Malware Analysis Centre) is the Government's device cleanliness drive providing free tools to remove bots and malware. In contrast, NCIIPC (National Critical Information Infrastructure Protection Centre) protects critical infrastructure like power grids, I4C (Indian Cyber Crime Coordination Centre) coordinates law enforcement and runs helpline 1930, and NCCS (National Centre for Communication Security) sets telecom equipment security standards.",
+        "hi": "साइबर स्वच्छता केंद्र (बॉटनेट क्लीनिंग एंड मैलवेयर एनालिसिस सेंटर) सरकार का डिवाइस स्वच्छता अभियान है जो बॉट्स और मैलवेयर हटाने के लिए मुफ्त टूल देता है। इसके विपरीत, NCIIPC (राष्ट्रीय महत्वपूर्ण सूचना अवसंरचना संरक्षण केंद्र) पावर ग्रिड जैसे महत्वपूर्ण ढांचे की रक्षा करता है, I4C (भारतीय साइबर अपराध समन्वय केंद्र) पुलिस समन्वय और 1930 हेल्पलाइन चलाता है, और NCCS (राष्ट्रीय संचार सुरक्षा केंद्र) टेलीकॉम सुरक्षा मानक तय करता है।"
+      },
+      "key_takeaway": {
+        "en": "Cyber Swachhta Kendra = Free government tools for citizens to clean bots and malware from devices.",
+        "hi": "साइबर स्वच्छता केंद्र = नागरिकों के डिवाइस से बॉट्स और मैलवेयर हटाने के लिए मुफ्त सरकारी टूल।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 — Consumer Transparency] To help citizens check network availability before choosing an operator, what has TRAI mandated all telecom operators to publish on their websites?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 — उपभोक्ता पारदर्शिता] किसी ऑपरेटर को चुनने से पहले नागरिकों को नेटवर्क उपलब्धता की जांच करने में मदद करने के लिए, TRAI ने सभी टेलीकॉम ऑपरेटरों को अपनी वेबसाइटों पर क्या प्रकाशित करना अनिवार्य किया है?"
+      },
+      "options": {
+        "a": {
+          "en": "Searchable mobile coverage maps by location, showing the date of last update",
+          "hi": "स्थान के अनुसार खोजने योग्य मोबाइल कवरेज मानचित्र, जिसमें अंतिम अपडेट की तारीख दिखाई गई हो"
+        },
+        "b": {
+          "en": "Complete personal call logs of all subscribers in that circle",
+          "hi": "उस सर्कल के सभी ग्राहकों के संपूर्ण व्यक्तिगत कॉल लॉग"
+        },
+        "c": {
+          "en": "Exact passwords of nearby public Wi-Fi routers",
+          "hi": "आस-पास के सार्वजनिक Wi-Fi राउटर के सटीक पासवर्ड"
+        },
+        "d": {
+          "en": "Confidential defence frequency allocations",
+          "hi": "गोपनीय रक्षा आवृत्ति (स्पेक्ट्रम) आवंटन"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of a visual, geography-based tool that lets a consumer verify 4G/5G signal availability in their specific neighbourhood.",
+        "hi": "एक ऐसे दृश्य और भूगोल-आधारित टूल के बारे में सोचें जो उपभोक्ता को अपने क्षेत्र में 4G/5G सिग्नल उपलब्धता जांचने की सुविधा देता है।"
+      },
+      "explanation": {
+        "en": "TRAI (Telecom Regulatory Authority of India) has mandated all TSPs (Telecom Service Providers) to publish location-searchable mobile coverage maps on their websites, clearly displaying the date of the last update, so citizens can compare 4G (Fourth Generation) and 5G (Fifth Generation) coverage in their area. Wi-Fi (Wireless Fidelity) passwords, call logs, and defence frequencies are never published.",
+        "hi": "TRAI (भारतीय दूरसंचार विनियामक प्राधिकरण / Telecom Regulatory Authority of India) ने सभी TSPs (टेलीकॉम सर्विस प्रोवाइडर / Telecom Service Providers) के लिए अपनी वेबसाइटों पर स्थान के अनुसार खोजने योग्य मोबाइल कवरेज मानचित्र (अंतिम अपडेट की तारीख सहित) प्रकाशित करना अनिवार्य किया है, ताकि नागरिक 4G (चौथी पीढ़ी) और 5G (पांचवीं पीढ़ी) कवरेज की जांच कर सकें। Wi-Fi (वायरलेस फिडेलिटी) पासवर्ड, कॉल लॉग या रक्षा आवृत्तियां कभी सार्वजनिक नहीं की जातीं।"
+      },
+      "key_takeaway": {
+        "en": "TRAI Mandate = Operators must publish location-searchable mobile coverage maps with last-updated dates.",
+        "hi": "TRAI नियम = ऑपरेटरों को अपनी वेबसाइट पर अंतिम अपडेट की तारीख के साथ मोबाइल कवरेज मैप दिखाना अनिवार्य है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 11 — Technical Band Precision] In India, which set of frequency bands is most commonly used for commercial 4G LTE mobile networks?",
+        "hi": "[उन्नत अनुमान | डोमेन 11 — तकनीकी बैंड सटीकता] भारत में वाणिज्यिक 4G LTE मोबाइल नेटवर्क के लिए आमतौर पर आवृत्ति बैंड का कौन सा समूह उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "88–108 MHz (FM band) and 2.4 GHz (Wi-Fi band)",
+          "hi": "88–108 MHz (FM बैंड) और 2.4 GHz (Wi-Fi बैंड)"
+        },
+        "b": {
+          "en": "26 GHz (mmWave) and 300 GHz (Terahertz)",
+          "hi": "26 GHz (mmWave) और 300 GHz (टेराहर्ट्ज़)"
+        },
+        "c": {
+          "en": "3 kHz to 30 kHz (Very Low Frequency)",
+          "hi": "3 kHz से 30 kHz (अति निम्न आवृत्ति)"
+        },
+        "d": {
+          "en": "Band 3 (1800 MHz), Band 5 (850 MHz), and Band 40 (2300 MHz)",
+          "hi": "बैंड 3 (1800 MHz), बैंड 5 (850 MHz), और बैंड 40 (2300 MHz)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Eliminate the FM radio band (88–108 MHz) and the 5G high-band mmWave (26 GHz); look for the classic cellular bands between 850 MHz and 2300 MHz.",
+        "hi": "FM रेडियो बैंड (88–108 MHz) और 5G हाई-बैंड mmWave (26 GHz) को हटा दें; 850 MHz से 2300 MHz के बीच के सेलुलर बैंड चुनें।"
+      },
+      "explanation": {
+        "en": "In India, 4G (Fourth Generation) LTE (Long Term Evolution) commonly operates on Band 3 (1800 MHz - Megahertz), Band 5 (850 MHz), and Band 40 (2300 MHz). By contrast, 88–108 MHz is used by FM (Frequency Modulation) radio, 2.4 GHz (Gigahertz) by licence-exempt Wi-Fi (Wireless Fidelity), 26 GHz mmWave (Millimetre Wave) by 5G (Fifth Generation), and kHz (Kilohertz) bands for very low-frequency signals.",
+        "hi": "भारत में 4G (चौथी पीढ़ी) LTE (लॉन्ग टर्म इवोल्यूशन / Long Term Evolution) आमतौर पर बैंड 3 (1800 MHz - मेगाहर्ट्ज़), बैंड 5 (850 MHz), और बैंड 40 (2300 MHz) पर काम करता है। वहीं 88–108 MHz FM (फ्रीक्वेंसी मॉड्यूलेशन) रेडियो के लिए, 2.4 GHz (गीगाहर्ट्ज़) लाइसेंस-मुक्त Wi-Fi (वायरलेस फिडेलिटी) के लिए, 26 GHz mmWave (मिलीमीटर वेव) 5G (पांचवीं पीढ़ी) के लिए और kHz (किलोहर्ट्ज़) अति-निम्न आवृत्तियों के लिए होता है।"
+      },
+      "key_takeaway": {
+        "en": "Common Indian 4G LTE Bands = Band 3 (1800 MHz), Band 5 (850 MHz), and Band 40 (2300 MHz).",
+        "hi": "भारत में प्रमुख 4G LTE बैंड = बैंड 3 (1800 MHz), बैंड 5 (850 MHz), और बैंड 40 (2300 MHz)।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 11 — Legal Precision Trap] Section 60 of the Telecommunications Act, 2023 repealed the 1885 and 1933 Acts. How was the third legacy telecom law—the Telegraph Wires (Unlawful Possession) Act, 1950—repealed?",
+        "hi": "[उन्नत अनुमान | डोमेन 11 — कानूनी सटीकता] दूरसंचार अधिनियम, 2023 की धारा 60 ने 1885 और 1933 के अधिनियमों को निरस्त किया। तीसरा पुराना कानून—टेलीग्राफ वायर्स (अनलॉफुल पजेशन) एक्ट, 1950—किसके माध्यम से निरस्त किया गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "Separately through the Repealing and Amending Act, 2023",
+          "hi": "निरसन और संशोधन अधिनियम, 2023 (Repealing and Amending Act, 2023) के माध्यम से अलग से"
+        },
+        "b": {
+          "en": "Through a directive issued by TRAI in 2024",
+          "hi": "2024 में TRAI द्वारा जारी एक निर्देश के माध्यम से"
+        },
+        "c": {
+          "en": "It was never repealed and remains active alongside the 2023 Act",
+          "hi": "इसे कभी निरस्त नहीं किया गया और यह 2023 अधिनियम के साथ लागू है"
+        },
+        "d": {
+          "en": "By an executive order of the Ministry of Information and Broadcasting",
+          "hi": "सूचना और प्रसारण मंत्रालय के एक कार्यकारी आदेश द्वारा"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Only Parliament can repeal a Central Act, and the 1950 Act was removed via a dedicated 2023 cleanup statute rather than Section 60 itself.",
+        "hi": "केवल संसद ही केंद्रीय अधिनियम को निरस्त कर सकती है, और 1950 के कानून को धारा 60 के बजाय 2023 के एक अलग निरसन कानून से हटाया गया था।"
+      },
+      "explanation": {
+        "en": "Section 60 of the Telecommunications Act, 2023 repealed two legacy laws—the Indian Telegraph Act, 1885 and the Indian Wireless Telegraphy Act, 1933—while the third legacy law, the Telegraph Wires (Unlawful Possession) Act, 1950, was repealed separately through the Repealing and Amending Act, 2023. Neither TRAI (Telecom Regulatory Authority of India) nor MIB (Ministry of Information and Broadcasting) can repeal parliamentary statutes.",
+        "hi": "दूरसंचार अधिनियम, 2023 की धारा 60 ने दो पुराने कानूनों (1885 और 1933) को निरस्त किया, जबकि तीसरा पुराना कानून—टेलीग्राफ वायर्स (अनलॉफुल पजेशन) एक्ट, 1950—संसद द्वारा 'निरसन और संशोधन अधिनियम, 2023' (Repealing and Amending Act, 2023) के माध्यम से अलग से निरस्त किया गया। TRAI (भारतीय दूरसंचार विनियामक प्राधिकरण) या MIB (सूचना और प्रसारण मंत्रालय) संसदीय कानून निरस्त नहीं कर सकते।"
+      },
+      "key_takeaway": {
+        "en": "1885 & 1933 Acts = Repealed by Sec 60 of Telecom Act, 2023 | 1950 Wires Act = Repealed separately by Repealing and Amending Act, 2023.",
+        "hi": "1885 व 1933 के कानून = धारा 60 (टेलीकॉम एक्ट 2023) से निरस्त | 1950 का कानून = निरसन और संशोधन अधिनियम, 2023 से अलग से निरस्त।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 — Concept Boundary] According to the DoT Information Booklet's 'Everyday Telecom Services' guide, which of the following is NOT classified as a telecommunication service?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 — अवधारणा सीमा] DoT सूचना पुस्तिका की 'दैनिक दूरसंचार सेवाएँ' मार्गदर्शिका के अनुसार, निम्नलिखित में से किसे दूरसंचार सेवा (Telecommunication Service) के रूप में वर्गीकृत नहीं किया गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "Voice calling and SMS (Short Message Service)",
+          "hi": "वॉयस कॉलिंग और SMS (शॉर्ट मैसेज सर्विस)"
+        },
+        "b": {
+          "en": "Fixed-line broadband internet",
+          "hi": "फिक्स्ड-लाइन ब्रॉडबैंड इंटरनेट"
+        },
+        "c": {
+          "en": "Mobile data and VoWiFi (Wi-Fi Calling)",
+          "hi": "मोबाइल डेटा और VoWiFi (वाई-फाई कॉलिंग)"
+        },
+        "d": {
+          "en": "Physical postal parcel delivery",
+          "hi": "भौतिक डाक पार्सल डिलीवरी"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Remember that Posts and Telecommunications were split in 1985; physical delivery of goods does not transmit messages via wire, radio, or optical means.",
+        "hi": "याद रखें कि 1985 में डाक और दूरसंचार को अलग किया गया था; भौतिक सामान पहुंचाना तार, रेडियो या ऑप्टिकल माध्यम से संदेश भेजना नहीं है।"
+      },
+      "explanation": {
+        "en": "The DoT (Department of Telecommunications) booklet explicitly clarifies that voice calls, SMS (Short Message Service), internet, broadband, mobile data, and VoWiFi (Voice over Wi-Fi / Wireless Fidelity) are telecommunication services, whereas physical postal parcel delivery is NOT a telecommunication service.",
+        "hi": "DoT (दूरसंचार विभाग / Department of Telecommunications) की पुस्तिका स्पष्ट करती है कि वॉयस कॉल, SMS (शॉर्ट मैसेज सर्विस), इंटरनेट, ब्रॉडबैंड, मोबाइल डेटा और VoWiFi (वॉयस ओवर वाई-फाई / Wireless Fidelity) दूरसंचार सेवाएँ हैं, जबकि भौतिक डाक पार्सल डिलीवरी दूरसंचार सेवा नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "Voice, SMS, internet, broadband & VoWiFi = Telecom services | Physical postal parcel delivery = NOT a telecom service.",
+        "hi": "वॉयस, SMS, इंटरनेट, ब्रॉडबैंड व VoWiFi = दूरसंचार सेवाएँ | डाक पार्सल डिलीवरी = दूरसंचार सेवा नहीं।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 — Identifier Trap] Which specific technical identifier uniquely identifies a mobile network operator's entire network itself—distinct from a user's SIM card or handset hardware?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 — पहचानकर्ता भेद] कौन सा विशिष्ट तकनीकी पहचानकर्ता उपयोगकर्ता के SIM कार्ड या हैंडसेट हार्डवेयर से अलग, पूरे मोबाइल नेटवर्क ऑपरेटर के नेटवर्क की अनूठी पहचान करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "IMEI (International Mobile Equipment Identity)",
+          "hi": "IMEI (अंतरराष्ट्रीय मोबाइल उपकरण पहचान)"
+        },
+        "b": {
+          "en": "PLMN (Public Land Mobile Network) identity",
+          "hi": "PLMN (पब्लिक लैंड मोबाइल नेटवर्क) पहचान"
+        },
+        "c": {
+          "en": "IMSI (International Mobile Subscriber Identity)",
+          "hi": "IMSI (अंतरराष्ट्रीय मोबाइल ग्राहक पहचान)"
+        },
+        "d": {
+          "en": "UPC (Unique Porting Code)",
+          "hi": "UPC (यूनिक पोर्टिंग कोड)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Eliminate handset ID (IMEI), SIM subscriber ID (IMSI), and number-porting code (UPC); look for the identifier with 'Network' in its name.",
+        "hi": "हैंडसेट आईडी (IMEI), SIM ग्राहक आईडी (IMSI), और नंबर पोर्टिंग कोड (UPC) को हटा दें; उस पहचानकर्ता को चुनें जिसके नाम में 'Network' है।"
+      },
+      "explanation": {
+        "en": "Every mobile operator's network has a PLMN (Public Land Mobile Network) identity that uniquely identifies that network. By contrast, IMEI (International Mobile Equipment Identity) identifies the physical handset, IMSI (International Mobile Subscriber Identity) identifies the subscriber on the SIM (Subscriber Identity Module) card, and UPC (Unique Porting Code) is used for MNP (Mobile Number Portability).",
+        "hi": "प्रत्येक मोबाइल ऑपरेटर के नेटवर्क की एक PLMN (पब्लिक लैंड मोबाइल नेटवर्क / Public Land Mobile Network) पहचान होती है जो उस पूरे नेटवर्क की पहचान करती है। इसके विपरीत, IMEI (इंटरनेशनल मोबाइल इक्विपमेंट आइडेंटिटी) हैंडसेट की, IMSI (इंटरनेशनल मोबाइल सब्सक्राइबर आइडेंटिटी) SIM (सब्सक्राइबर आइडेंटिटी मॉड्यूल) पर ग्राहक की, और UPC (यूनिक पोर्टिंग कोड) MNP (मोबाइल नंबर पोर्टेबिलिटी) के लिए उपयोग होता है।"
+      },
+      "key_takeaway": {
+        "en": "PLMN = Identifies the Mobile Network | IMEI = Handset | IMSI = SIM Subscriber | UPC = Porting Code.",
+        "hi": "PLMN = मोबाइल नेटवर्क की पहचान | IMEI = हैंडसेट | IMSI = SIM ग्राहक | UPC = पोर्टिंग कोड।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 — Global Standards] A smartphone manufactured in one country works smoothly on network towers made in another country while its owner roams in a third country. What technical principle makes this possible, and which Geneva-based UN agency coordinates it?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 — वैश्विक मानक] एक देश में बना स्मार्टफोन दूसरे देश में बने नेटवर्क टावरों पर भी सुचारू रूप से काम करता है, जब उसका मालिक तीसरे देश में रोमिंग कर रहा हो। कौन सा तकनीकी सिद्धांत इसे संभव बनाता है, और जिनेवा स्थित कौन सी UN एजेंसी इसका समन्वय करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Interoperability, coordinated globally by the ITU (International Telecommunication Union)",
+          "hi": "अंतर-संचालनीयता (Interoperability), जिसका वैश्विक समन्वय ITU (अंतरराष्ट्रीय दूरसंचार संघ) द्वारा किया जाता है"
+        },
+        "b": {
+          "en": "Typo-squatting, coordinated by ICANN (Internet Corporation for Assigned Names and Numbers)",
+          "hi": "टाइपो-स्क्वाटिंग, जिसका समन्वय ICANN द्वारा किया जाता है"
+        },
+        "c": {
+          "en": "Juice jacking, coordinated by ICNIRP (International Commission on Non-Ionizing Radiation Protection)",
+          "hi": "जूस जैकिंग, जिसका समन्वय ICNIRP द्वारा किया जाता है"
+        },
+        "d": {
+          "en": "Net neutrality, coordinated by IN-SPACe (Indian National Space Promotion and Authorisation Centre)",
+          "hi": "नेट न्यूट्रैलिटी, जिसका समन्वय IN-SPACe द्वारा किया जाता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of the word meaning 'ability of different systems and devices to work together' paired with the UN's telecom agency founded on 17 May.",
+        "hi": "उस शब्द के बारे में सोचें जिसका अर्थ 'विभिन्न उपकरणों और नेटवर्कों का एक साथ काम करना' है, जो 17 मई को स्थापित UN की टेलीकॉम एजेंसी से जुड़ा है।"
+      },
+      "explanation": {
+        "en": "Interoperability ensures that devices and network equipment from different countries and manufacturers work together seamlessly because countries agree on common global standards through the ITU (International Telecommunication Union), the UN (United Nations) agency headquartered in Geneva. ICANN (Internet Corporation for Assigned Names and Numbers) manages domain names/IPs, ICNIRP (International Commission on Non-Ionizing Radiation Protection) sets EMF limits, and IN-SPACe (Indian National Space Promotion and Authorisation Centre) authorises private space activities in India.",
+        "hi": "अंतर-संचालनीयता (Interoperability) सुनिश्चित करती है कि विभिन्न देशों के फोन और नेटवर्क उपकरण एक साथ काम करें, क्योंकि देश जिनेवा स्थित UN (संयुक्त राष्ट्र / United Nations) एजेंसी ITU (अंतरराष्ट्रीय दूरसंचार संघ / International Telecommunication Union) के माध्यम से साझा मानकों पर सहमत होते हैं। ICANN डोमेन व IP प्रबंधन, ICNIRP विकिरण मानक और IN-SPACe निजी अंतरिक्ष गतिविधियों का काम देखता है।"
+      },
+      "key_takeaway": {
+        "en": "Interoperability = Different phones and networks working globally via common ITU (Geneva) standards.",
+        "hi": "अंतर-संचालनीयता (Interoperability) = ITU (जिनेवा) के साझा मानकों से दुनिया भर के उपकरणों का एक साथ काम करना।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 6 — Sanchar Saathi Facility] Before paying for a one-year home broadband plan from a local neighbourhood provider, a family wants to verify whether the provider holds a valid government licence. Which facility on the Sanchar Saathi portal should they use?",
+        "hi": "[उन्नत अनुमान | डोमेन 6 — संचार साथी सेवा] स्थानीय ब्रॉडबैंड प्रदाता से एक साल का होम ब्रॉडबैंड प्लान लेने से पहले, एक परिवार यह जांचना चाहता है कि क्या प्रदाता के पास वैध सरकारी लाइसेंस है। उन्हें संचार साथी पोर्टल की किस सुविधा का उपयोग करना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "CEIR (Central Equipment Identity Register)",
+          "hi": "CEIR (केंद्रीय उपकरण पहचान रजिस्टर)"
+        },
+        "b": {
+          "en": "KYM (Know Your Mobile)",
+          "hi": "KYM (नो योर मोबाइल)"
+        },
+        "c": {
+          "en": "Know Your Wireline ISP",
+          "hi": "नो योर वायरलाइन ISP (Know Your Wireline ISP)"
+        },
+        "d": {
+          "en": "TAFCOP (Telecom Analytics for Fraud management and Consumer Protection)",
+          "hi": "TAFCOP (धोखाधड़ी प्रबंधन और उपभोक्ता संरक्षण के लिए दूरसंचार विश्लेषण)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Notice that CEIR and KYM are for mobile handsets, and TAFCOP is for mobile SIMs in your name—look for the one specifically designed for wired Internet Service Providers.",
+        "hi": "ध्यान दें कि CEIR और KYM मोबाइल हैंडसेट के लिए हैं, और TAFCOP आपके नाम पर मौजूद SIM के लिए है—वायर्ड इंटरनेट सेवा प्रदाता के लिए बनी सुविधा चुनें।"
+      },
+      "explanation": {
+        "en": "On DoT's (Department of Telecommunications) Sanchar Saathi portal, 'Know Your Wireline ISP' (Internet Service Provider) lets citizens check whether a local broadband provider holds a valid government licence. By contrast, CEIR (Central Equipment Identity Register) blocks stolen phones, KYM (Know Your Mobile) verifies handset IMEI (International Mobile Equipment Identity) genuineness, and TAFCOP (Telecom Analytics for Fraud management and Consumer Protection) shows mobile SIMs registered in your name.",
+        "hi": "DoT (दूरसंचार विभाग / Department of Telecommunications) के संचार साथी पोर्टल पर 'नो योर वायरलाइन ISP' (इंटरनेट सर्विस प्रोवाइडर / Internet Service Provider) नागरिकों को यह जांचने की सुविधा देता है कि स्थानीय ब्रॉडबैंड प्रदाता के पास वैध लाइसेंस है या नहीं। वहीं CEIR (सेंट्रल इक्विपमेंट आइडेंटिटी रजिस्टर) चोरी हुए फोन ब्लॉक करने, KYM (नो योर मोबाइल) फोन का IMEI जांचने और TAFCOP आपके नाम पर दर्ज SIM देखने के लिए है।"
+      },
+      "key_takeaway": {
+        "en": "Know Your Wireline ISP (Sanchar Saathi) = Verify if a local broadband provider holds a valid licence.",
+        "hi": "नो योर वायरलाइन ISP (संचार साथी) = स्थानीय ब्रॉडबैंड प्रदाता के वैध लाइसेंस की जांच करें।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 — DoT Wing Trap] Within the Department of Telecommunications (DoT), which specific wing coordinates with the ITU and other countries on international telecom matters—distinct from CCA (state revenue/pensions) and WPC (spectrum planning)?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 — DoT विंग भेद] दूरसंचार विभाग (DoT) के भीतर, कौन सा विशिष्ट विंग ITU और अन्य देशों के साथ अंतरराष्ट्रीय दूरसंचार मामलों में समन्वय करता है—जो CCA (राज्य राजस्व/पेंशन) और WPC (स्पेक्ट्रम योजना) से अलग है?"
+      },
+      "options": {
+        "a": {
+          "en": "LSA (Licensed Service Area) Field Unit",
+          "hi": "LSA (लाइसेंस प्राप्त सेवा क्षेत्र) फील्ड यूनिट"
+        },
+        "b": {
+          "en": "IR (International Relations) Wing",
+          "hi": "IR (अंतरराष्ट्रीय संबंध / International Relations) विंग"
+        },
+        "c": {
+          "en": "TERM (Telecom Enforcement, Resource and Monitoring) Cell",
+          "hi": "TERM (दूरसंचार प्रवर्तन, संसाधन और निगरानी) सेल"
+        },
+        "d": {
+          "en": "TEC (Telecommunication Engineering Centre)",
+          "hi": "TEC (दूरसंचार अभियांत्रिकी केंद्र)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look at the wing whose name directly refers to global diplomacy and cross-border coordination.",
+        "hi": "उस विंग के नाम को देखें जो सीधे वैश्विक कूटनीति और अंतरराष्ट्रीय समन्वय को दर्शाता है।"
+      },
+      "explanation": {
+        "en": "DoT's (Department of Telecommunications) IR (International Relations) Wing coordinates with the ITU (International Telecommunication Union) and foreign countries. Meanwhile, CCA (Controller of Communication Accounts) handles state-level revenue and pensions, WPC (Wireless Planning and Coordination) Wing manages spectrum planning, LSA (Licensed Service Area) units (formerly TERM — Telecom Enforcement, Resource and Monitoring cells) enforce field compliance, and TEC (Telecommunication Engineering Centre) sets technical standards.",
+        "hi": "DoT (दूरसंचार विभाग / Department of Telecommunications) का IR (अंतरराष्ट्रीय संबंध / International Relations) विंग ITU (अंतरराष्ट्रीय दूरसंचार संघ) और अन्य देशों के साथ समन्वय करता है। वहीं CCA (संचार लेखा नियंत्रक) राज्य स्तर पर राजस्व व पेंशन संभालता है, WPC (वायरलेस योजना और समन्वय) विंग स्पेक्ट्रम योजना बनाता है, LSA (लाइसेंस प्राप्त सेवा क्षेत्र, पूर्व में TERM सेल) क्षेत्रीय निगरानी करता है और TEC तकनीकी मानक तय करता है।"
+      },
+      "key_takeaway": {
+        "en": "DoT International Relations (IR) Wing = Coordinates with ITU and other countries.",
+        "hi": "DoT का अंतरराष्ट्रीय संबंध (IR) विंग = ITU और अन्य देशों के साथ समन्वय करता है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 6 — Malware Distinction] A user receives an email attachment named 'Electricity_Invoice.pdf' that appears completely legitimate, but once opened, it secretly installs a keylogger to steal passwords. Which type of malware does this describe?",
+        "hi": "[उन्नत अनुमान | डोमेन 6 — मैलवेयर भेद] एक उपयोगकर्ता को 'Electricity_Invoice.pdf' नाम का एक ईमेल अटैचमेंट मिलता है जो बिल्कुल असली जैसा दिखता है, लेकिन खोलते ही यह पासवर्ड चुराने के लिए चुपचाप एक कीलॉगर इंस्टॉल कर देता है। यह किस प्रकार के मैलवेयर का वर्णन करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Worm",
+          "hi": "वॉर्म (Worm)"
+        },
+        "b": {
+          "en": "Ransomware",
+          "hi": "रैंसमवेयर (Ransomware)"
+        },
+        "c": {
+          "en": "DDoS (Distributed Denial-of-Service)",
+          "hi": "DDoS (डिस्ट्रीब्यूटेड डिनायल-ऑफ-सर्विस)"
+        },
+        "d": {
+          "en": "Trojan horse",
+          "hi": "ट्रोजन हॉर्स (Trojan horse)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Named after a deceptive wooden gift from ancient mythology, this malware hides harmful code inside something that looks safe and useful.",
+        "hi": "प्राचीन पौराणिक कथा के एक भ्रामक उपहार के नाम पर रखा गया यह मैलवेयर सुरक्षित और उपयोगी दिखने वाली फाइल के अंदर खतरनाक कोड छिपाता है।"
+      },
+      "explanation": {
+        "en": "A Trojan horse looks legitimate—such as an innocent invoice PDF (Portable Document Format)—but secretly installs harmful code like a keylogger. By contrast, a Worm spreads across networks automatically by itself, Ransomware locks or encrypts files to demand ransom, and DDoS (Distributed Denial-of-Service) floods a server with traffic from a botnet to knock it offline.",
+        "hi": "ट्रोजन हॉर्स (Trojan horse) देखने में बिल्कुल असली फाइल—जैसे बिजली बिल का PDF (पोर्टेबल डॉक्यूमेंट फॉर्मेट / Portable Document Format)—जैसा लगता है, लेकिन चुपचाप कीलॉगर जैसा खतरनाक कोड इंस्टॉल कर देता है। इसके विपरीत, वॉर्म (Worm) नेटवर्क पर अपने आप फैलता है, रैंसमवेयर (Ransomware) फाइलों को लॉक कर फिरौती मांगता है, और DDoS (डिस्ट्रीब्यूटेड डिनायल-ऑफ-सर्विस) सर्वर पर भारी ट्रैफिक भेजकर उसे ठप करता है।"
+      },
+      "key_takeaway": {
+        "en": "Trojan Horse = Disguised as a legitimate file (like an invoice PDF) to secretly install malware.",
+        "hi": "ट्रोजन हॉर्स = असली फाइल (जैसे इनवॉइस PDF) के रूप में छिपकर गुप्त रूप से मैलवेयर इंस्टॉल करता है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 — Wave Physics Trap] Why can electromagnetic radio waves from satellites travel through the vacuum of space at the speed of light, whereas ordinary sound waves cannot?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 — तरंग भौतिकी] उपग्रहों से आने वाली विद्युतचुंबकीय रेडियो तरंगें अंतरिक्ष के निर्वात (वैक्यूम) में प्रकाश की गति से क्यों चल सकती हैं, जबकि सामान्य ध्वनि तरंगें नहीं चल सकतीं?"
+      },
+      "options": {
+        "a": {
+          "en": "Sound is not an electromagnetic wave and requires a physical medium like air to travel",
+          "hi": "ध्वनि एक विद्युतचुंबकीय तरंग नहीं है और इसे चलने के लिए हवा जैसे भौतिक माध्यम की आवश्यकता होती है"
+        },
+        "b": {
+          "en": "Sound waves have a higher frequency than 300 GHz",
+          "hi": "ध्वनि तरंगों की आवृत्ति 300 GHz से अधिक होती है"
+        },
+        "c": {
+          "en": "Radio waves are mechanical vibrations carried only by optical fibre",
+          "hi": "रेडियो तरंगें केवल ऑप्टिकल फाइबर द्वारा ले जाए जाने वाले यांत्रिक कंपन हैं"
+        },
+        "d": {
+          "en": "Sound travels faster than light and escapes Earth's gravity immediately",
+          "hi": "ध्वनि प्रकाश से तेज चलती है और तुरंत पृथ्वी के गुरुत्वाकर्षण से बाहर निकल जाती है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Compare mechanical waves (which need molecules to vibrate) with electromagnetic waves (which propagate through electric and magnetic fields).",
+        "hi": "यांत्रिक तरंगों (जिन्हें कंपन के लिए अणुओं की आवश्यकता होती है) की तुलना विद्युतचुंबकीय तरंगों से करें।"
+      },
+      "explanation": {
+        "en": "Radio waves used by mobile phones, Wi-Fi (Wireless Fidelity), FM (Frequency Modulation) radio, and satellites are electromagnetic waves that travel at the speed of light even through a vacuum. Sound is NOT an electromagnetic wave; it is a mechanical wave that needs air or another physical medium to travel. For comparison, the RF (Radio Frequency) range spans roughly 3 kHz (Kilohertz) to 300 GHz (Gigahertz).",
+        "hi": "मोबाइल फोन, Wi-Fi (वायरलेस फिडेलिटी), FM (फ्रीक्वेंसी मॉड्यूलेशन) रेडियो और उपग्रहों द्वारा उपयोग की जाने वाली रेडियो तरंगें विद्युतचुंबकीय तरंगें हैं जो निर्वात में भी प्रकाश की गति से चलती हैं। ध्वनि विद्युतचुंबकीय तरंग नहीं है; यह एक यांत्रिक तरंग है जिसे चलने के लिए हवा या किसी माध्यम की जरूरत होती है। RF (रेडियो फ्रीक्वेंसी / Radio Frequency) सीमा लगभग 3 kHz (किलोहर्ट्ज़) से 300 GHz (गीगाहर्ट्ज़) तक होती है।"
+      },
+      "key_takeaway": {
+        "en": "Radio waves = Electromagnetic waves (travel in vacuum at light speed) | Sound = Needs a medium (air/solid/liquid).",
+        "hi": "रेडियो तरंगें = विद्युतचुंबकीय (निर्वात में प्रकाश की गति से चलती हैं) | ध्वनि = माध्यम की आवश्यकता होती है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 12 — Did You Know? Box] A student is trekking in a remote mountain valley where there is zero mobile tower signal and no SIM card inside their smartphone, yet the phone still displays their exact location on an offline map. How is this possible?",
+        "hi": "[उन्नत अनुमान | डोमेन 12 — क्या आप जानते हैं? बॉक्स] एक छात्र एक दूरस्थ पहाड़ी घाटी में ट्रैकिंग कर रहा है जहाँ कोई मोबाइल टावर सिग्नल नहीं है और फोन में SIM कार्ड भी नहीं है, फिर भी फोन ऑफलाइन मैप पर उसकी सटीक लोकेशन दिखाता है। यह कैसे संभव है?"
+      },
+      "options": {
+        "a": {
+          "en": "The phone secretly connects to nearby police walkie-talkies",
+          "hi": "फोन चुपचाप पास के पुलिस वॉकी-टॉकी से जुड़ जाता है"
+        },
+        "b": {
+          "en": "The phone's receiver picks up positioning signals directly from navigation satellites without needing a SIM or mobile data",
+          "hi": "फोन का रिसीवर बिना SIM या मोबाइल डेटा के सीधे नेविगेशन उपग्रहों से स्थिति संकेत प्राप्त करता है"
+        },
+        "c": {
+          "en": "The phone estimates location using its battery temperature sensor",
+          "hi": "फोन अपने बैटरी तापमान सेंसर से लोकेशन का अनुमान लगाता है"
+        },
+        "d": {
+          "en": "Bluetooth beacons installed on mountain trees transmit GPS coordinates",
+          "hi": "पहाड़ी पेड़ों पर लगे ब्लूटूथ बीकन GPS निर्देशांक भेजते हैं"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Navigation satellite constellations broadcast one-way timing signals down to Earth continuously; your phone only needs to listen.",
+        "hi": "नेविगेशन उपग्रह लगातार पृथ्वी पर एक-तरफा संकेत प्रसारित करते हैं; आपके फोन को केवल उन्हें सुनने (रिसीव करने) की आवश्यकता होती है।"
+      },
+      "explanation": {
+        "en": "As highlighted in the DoT (Department of Telecommunications) booklet, a smartphone's GNSS (Global Navigation Satellite System) chip—supporting GPS (Global Positioning System) and India's NavIC (Navigation with Indian Constellation)—receives positioning signals directly from satellites overhead. This requires neither a SIM (Subscriber Identity Module) card nor cellular mobile data.",
+        "hi": "DoT (दूरसंचार विभाग / Department of Telecommunications) की पुस्तिका के अनुसार, स्मार्टफोन की GNSS (ग्लोबल नेविगेशन सैटेलाइट सिस्टम / Global Navigation Satellite System) चिप—जो GPS (ग्लोबल पोजिशनिंग सिस्टम) और भारत के NavIC (नेविगेशन विद इंडियन कॉन्स्टेलेशन) को सपोर्ट करती है—सीधे उपग्रहों से संकेत प्राप्त करती है। इसके लिए SIM (सब्सक्राइबर आइडेंटिटी मॉड्यूल) या मोबाइल डेटा की आवश्यकता नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "GNSS / GPS / NavIC = Works directly via satellite signals without a SIM card or mobile data.",
+        "hi": "GNSS / GPS / NavIC = बिना SIM कार्ड या मोबाइल डेटा के सीधे उपग्रह संकेतों से लोकेशन बताता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 — Spectrum Range Precision] While the overall Radio Frequency (RF) spectrum spans from about 3 kHz to 300 GHz, in which specific frequency range do FM radio stations broadcast in India?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 — स्पेक्ट्रम रेंज सटीकता] जहाँ संपूर्ण रेडियो आवृत्ति (RF) स्पेक्ट्रम लगभग 3 kHz से 300 GHz तक फैला है, वहीं भारत में FM रेडियो स्टेशन किस विशिष्ट आवृत्ति रेंज में प्रसारण करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "700 MHz to 850 MHz",
+          "hi": "700 MHz से 850 MHz"
+        },
+        "b": {
+          "en": "3.3 GHz to 3.6 GHz",
+          "hi": "3.3 GHz से 3.6 GHz"
+        },
+        "c": {
+          "en": "88 MHz to 108 MHz",
+          "hi": "88 MHz से 108 MHz"
+        },
+        "d": {
+          "en": "2.4 GHz to 5.8 GHz",
+          "hi": "2.4 GHz से 5.8 GHz"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the numbers you tune to on a car stereo or FM radio app (like 93.5 or 98.3 or 104.0).",
+        "hi": "कार स्टीरियो या FM रेडियो ऐप पर ट्यून किए जाने वाले नंबरों (जैसे 93.5, 98.3 या 104.0) के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "FM (Frequency Modulation) radio stations broadcast in the 88–108 MHz (Megahertz) band, within the broader RF (Radio Frequency) spectrum of 3 kHz (Kilohertz) to 300 GHz (Gigahertz). By comparison, 700–850 MHz is used for cellular coverage, 3.3–3.6 GHz is 5G (Fifth Generation) mid-band, and 2.4–5.8 GHz is used by Wi-Fi (Wireless Fidelity).",
+        "hi": "FM (फ्रीक्वेंसी मॉड्यूलेशन / Frequency Modulation) रेडियो स्टेशन 3 kHz (किलोहर्ट्ज़) से 300 GHz (गीगाहर्ट्ज़) के व्यापक RF (रेडियो फ्रीक्वेंसी) स्पेक्ट्रम के भीतर 88–108 MHz (मेगाहर्ट्ज़) बैंड में प्रसारण करते हैं। तुलनात्मक रूप से, 700–850 MHz मोबाइल कवरेज, 3.3–3.6 GHz 5G (पांचवीं पीढ़ी) मिड-बैंड और 2.4–5.8 GHz Wi-Fi (वायरलेस फिडेलिटी) के लिए उपयोग होता है।"
+      },
+      "key_takeaway": {
+        "en": "FM Radio Broadcast Band = 88–108 MHz (within the 3 kHz–300 GHz RF spectrum).",
+        "hi": "FM रेडियो प्रसारण बैंड = 88–108 MHz (3 kHz से 300 GHz RF स्पेक्ट्रम के भीतर)।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 — Industry Terminology] In Indian telecom operations, what is the official term for an authorised retail shop or outlet that sells SIM cards and verifies customer KYC on behalf of a Telecom Service Provider (TSP)?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 — उद्योग शब्दावली] भारतीय दूरसंचार संचालन में, किसी दूरसंचार सेवा प्रदाता (TSP) की ओर से SIM कार्ड बेचने और ग्राहक का KYC सत्यापन करने वाली अधिकृत खुदरा दुकान के लिए आधिकारिक शब्द क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "PDOA (Public Data Office Aggregator)",
+          "hi": "PDOA (पब्लिक डेटा ऑफिस एग्रीगेटर)"
+        },
+        "b": {
+          "en": "CSC (Common Services Centre)",
+          "hi": "CSC (कॉमन सर्विसेज सेंटर)"
+        },
+        "c": {
+          "en": "PoS (Point of Sale)",
+          "hi": "PoS (पॉइंट ऑफ सेल / Point of Sale)"
+        },
+        "d": {
+          "en": "IXP (Internet Exchange Point)",
+          "hi": "IXP (इंटरनेट एक्सचेंज पॉइंट)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the standard retail term used at checkout counters—here it stands for the shop selling SIMs for an operator.",
+        "hi": "रिटेल काउंटर पर इस्तेमाल होने वाले मानक शब्द के बारे में सोचें—यहाँ यह ऑपरेटर के लिए SIM बेचने वाली दुकान को दर्शाता है।"
+      },
+      "explanation": {
+        "en": "A shop that sells SIM (Subscriber Identity Module) cards and performs KYC (Know Your Customer) on behalf of a TSP (Telecom Service Provider) is officially called a PoS (Point of Sale). By contrast, a CSC (Common Services Centre) delivers rural G2C (Government-to-Citizen) e-governance services, a PDOA (Public Data Office Aggregator) manages PM-WANI (Prime Minister Wi-Fi Access Network Interface) hotspots, and an IXP (Internet Exchange Point) exchanges ISP (Internet Service Provider) traffic.",
+        "hi": "जो दुकान किसी TSP (टेलीकॉम सर्विस प्रोवाइडर / Telecom Service Provider) की ओर से SIM (सब्सक्राइबर आइडेंटिटी मॉड्यूल) कार्ड बेचती है और KYC (नो योर कस्टमर) करती है, उसे आधिकारिक तौर पर PoS (पॉइंट ऑफ सेल / Point of Sale) कहा जाता है। इसके विपरीत, CSC (कॉमन सर्विसेज सेंटर) ग्रामीण ई-गवर्नेंस सेवाएँ, PDOA (पब्लिक डेटा ऑफिस एग्रीगेटर) PM-WANI (प्रधानमंत्री वाई-फाई एक्सेस नेटवर्क इंटरफेस) हॉटस्पॉट और IXP (इंटरनेट एक्सचेंज पॉइंट) ISP (इंटरनेट सर्विस प्रोवाइडर) ट्रैफिक प्रबंधन संभालते हैं।"
+      },
+      "key_takeaway": {
+        "en": "PoS (Point of Sale) = Authorised shop selling SIM cards on behalf of a Telecom Service Provider.",
+        "hi": "PoS (पॉइंट ऑफ सेल) = किसी टेलीकॉम सेवा प्रदाता की ओर से SIM कार्ड बेचने वाली अधिकृत दुकान।"
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 — Sector Metrics Trap] In TRAI's sector performance reports, which pair of metrics respectively measures (1) average monthly/periodic earnings per customer and (2) telephone connections per 100 people?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 — सेक्टर मापदंड भेद] TRAI की प्रदर्शन रिपोर्ट में, कौन सा युग्म क्रमशः (1) प्रति ग्राहक औसत राजस्व और (2) प्रति 100 लोगों पर टेलीफोन कनेक्शन की संख्या को मापता है?"
+      },
+      "options": {
+        "a": {
+          "en": "CSSR (Call Setup Success Rate) and SAR (Specific Absorption Rate)",
+          "hi": "CSSR (कॉल सेटअप सक्सेस रेट) और SAR (स्पेसिफिक एब्जॉर्प्शन रेट)"
+        },
+        "b": {
+          "en": "MTCTE (Mandatory Testing and Certification) and GPON (Gigabit Passive Optical Network)",
+          "hi": "MTCTE और GPON"
+        },
+        "c": {
+          "en": "AGR (Adjusted Gross Revenue) and QoS (Quality of Service)",
+          "hi": "AGR (समायोजित सकल राजस्व) और QoS (सेवा की गुणवत्ता)"
+        },
+        "d": {
+          "en": "ARPU (Average Revenue Per User) and Tele-density",
+          "hi": "ARPU (प्रति उपयोगकर्ता औसत राजस्व) और टेली-घनत्व (Tele-density)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look directly at the first words: 'Average Revenue Per User' for customer earnings, and 'density' for connections per 100 population.",
+        "hi": "सीधे शब्दों पर ध्यान दें: ग्राहक की कमाई के लिए 'प्रति उपयोगकर्ता औसत राजस्व' और प्रति 100 आबादी पर कनेक्शन के लिए 'घनत्व'।"
+      },
+      "explanation": {
+        "en": "TRAI (Telecom Regulatory Authority of India) tracks ARPU (Average Revenue Per User) for operator earnings per subscriber and Tele-density for telephone connections per 100 people. Meanwhile, CSSR (Call Setup Success Rate) measures QoS (Quality of Service) call connection reliability, SAR (Specific Absorption Rate) measures phone radiation absorption, AGR (Adjusted Gross Revenue) is the revenue base for licence fees, MTCTE (Mandatory Testing and Certification of Telecom Equipment) is equipment testing, and GPON (Gigabit Passive Optical Network) is a fibre standard.",
+        "hi": "TRAI (भारतीय दूरसंचार विनियामक प्राधिकरण) प्रति ग्राहक कमाई मापने के लिए ARPU (एवरेज रेवेन्यू पर यूज़र / Average Revenue Per User) और प्रति 100 लोगों पर फोन कनेक्शन मापने के लिए टेली-घनत्व (Tele-density) का उपयोग करता है। वहीं CSSR (कॉल सेटअप सक्सेस रेट) QoS (क्वालिटी ऑफ सर्विस) मापता है, SAR (स्पेसिफिक एब्जॉर्प्शन रेट) रेडिएशन, AGR (समायोजित सकल राजस्व) लाइसेंस शुल्क आधार, MTCTE उपकरण परीक्षण और GPON (गीगाबिट पैसिव ऑप्टिकल नेटवर्क) फाइबर तकनीक है।"
+      },
+      "key_takeaway": {
+        "en": "ARPU = Average Revenue Per User | Tele-density = Phone connections per 100 people.",
+        "hi": "ARPU = प्रति उपयोगकर्ता औसत राजस्व | टेली-घनत्व = प्रति 100 लोगों पर टेलीफोन कनेक्शन।"
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 11 — Licence Categories] Under India's telecom licensing framework (managed online via the Saral Sanchar portal), which authorisation category allows a company to provide internet services across the entire country?",
+        "hi": "[उन्नत अनुमान | डोमेन 11 — लाइसेंस श्रेणियाँ] भारत के दूरसंचार लाइसेंसिंग ढाँचे (सरल संचार पोर्टल द्वारा प्रबंधित) के तहत, कौन सी श्रेणी किसी कंपनी को पूरे देश में इंटरनेट सेवाएँ प्रदान करने की अनुमति देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "IP-I (Infrastructure Provider Category-I)",
+          "hi": "IP-I (अवसंरचना प्रदाता श्रेणी-I)"
+        },
+        "b": {
+          "en": "ISP Category A (Internet Service Provider — All India)",
+          "hi": "ISP श्रेणी A (इंटरनेट सेवा प्रदाता — अखिल भारतीय)"
+        },
+        "c": {
+          "en": "NLD (National Long Distance) only",
+          "hi": "केवल NLD (राष्ट्रीय लंबी दूरी)"
+        },
+        "d": {
+          "en": "GMPCS (Global Mobile Personal Communication by Satellite)",
+          "hi": "GMPCS (उपग्रह द्वारा वैश्विक मोबाइल व्यक्तिगत संचार)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Look for the top-tier ('Category A') authorisation specifically named for Internet Service Providers.",
+        "hi": "विशेष रूप से इंटरनेट सेवा प्रदाताओं के लिए बनी शीर्ष श्रेणी ('श्रेणी A') चुनें।"
+      },
+      "explanation": {
+        "en": "ISP (Internet Service Provider) Category A authorises internet services throughout India (managed via the Saral Sanchar portal). By contrast, IP-I (Infrastructure Provider Category-I) supplies passive towers and OFC (Optical Fibre Cable), NLD (National Long Distance) carries domestic inter-circle traffic, and GMPCS (Global Mobile Personal Communication by Satellite) covers satellite-based mobile/broadband services.",
+        "hi": "ISP (इंटरनेट सर्विस प्रोवाइडर / Internet Service Provider) श्रेणी A पूरे भारत में इंटरनेट सेवाएँ देने का अधिकार देती है (जिसका प्रबंधन सरल संचार पोर्टल से होता है)। वहीं IP-I (इन्फ्रास्ट्रक्चर प्रोवाइडर श्रेणी-I) टावर व OFC (ऑप्टिकल फाइबर केबल) उपलब्ध कराता है, NLD (नेशनल लॉन्ग डिस्टेंस) घरेलू लंबी दूरी की कॉल/डेटा ले जाता है, और GMPCS (ग्लोबल मोबाइल पर्सनल कम्युनिकेशन बाय सैटेलाइट) उपग्रह सेवाओं के लिए है।"
+      },
+      "key_takeaway": {
+        "en": "ISP Category A = Nationwide internet services across India (managed via Saral Sanchar).",
+        "hi": "ISP श्रेणी A = पूरे भारत में इंटरनेट सेवाएँ (सरल संचार पोर्टल के माध्यम से प्रबंधित)।"
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 11 — Telecom Act 2023 Features] Which two core principles of the Telecommunications Act, 2023 require (1) online, paperless implementation of the Act and (2) strict identity checks before issuing new SIM connections?",
+        "hi": "[उन्नत अनुमान | डोमेन 11 — दूरसंचार अधिनियम 2023 की विशेषताएँ] दूरसंचार अधिनियम, 2023 के कौन से दो प्रमुख सिद्धांत (1) अधिनियम के ऑनलाइन, कागज़-रहित कार्यान्वयन और (2) नए SIM कनेक्शन जारी करने से पहले सख्त पहचान जांच की आवश्यकता रखते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Digital by Design and verifiable biometric-based identification",
+          "hi": "डिजिटल बाय डिज़ाइन (Digital by Design) और सत्यापन योग्य बायोमेट्रिक-आधारित पहचान"
+        },
+        "b": {
+          "en": "Manual paper CAF (Customer Acquisition Form) filing and cash-only spectrum fees",
+          "hi": "मैन्युअल कागज़ी CAF (ग्राहक अधिग्रहण फॉर्म) और केवल नकद स्पेक्ट्रम शुल्क"
+        },
+        "c": {
+          "en": "Licence-exempt commercial auctions and zero KYC (Know Your Customer) checks",
+          "hi": "लाइसेंस-मुक्त वाणिज्यिक नीलामी और बिना KYC जांच के SIM"
+        },
+        "d": {
+          "en": "Mandatory voice-only 2G networks and state-level spectrum ownership",
+          "hi": "अनिवार्य वॉयस-ओनली 2G नेटवर्क और राज्य-स्तरीय स्पेक्ट्रम स्वामित्व"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of the Act's modern digital governance motto and the biometric e-KYC safeguard against fake SIMs.",
+        "hi": "अधिनियम के आधुनिक डिजिटल शासन आदर्श और फर्जी SIM रोकने वाले बायोमेट्रिक सत्यापन के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "The Telecommunications Act, 2023 is built on 'Digital by Design' (online, digital implementation) and mandates verifiable biometric-based identification before issuing new SIM (Subscriber Identity Module) connections—replacing old paper CAF (Customer Acquisition Form) processes with secure KYC (Know Your Customer). Spectrum remains owned by the Central Government, not states.",
+        "hi": "दूरसंचार अधिनियम, 2023 'डिजिटल बाय डिज़ाइन' (Digital by Design - ऑनलाइन डिजिटल प्रक्रिया) पर आधारित है और नए SIM (सब्सक्राइबर आइडेंटिटी मॉड्यूल) कनेक्शन के लिए पुराने कागज़ी CAF (कस्टमर एक्विजिशन फॉर्म) की जगह सत्यापन योग्य बायोमेट्रिक-आधारित KYC (नो योर कस्टमर) पहचान को अनिवार्य बनाता है। स्पेक्ट्रम का स्वामित्व केंद्र सरकार के पास है।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Act 2023 = 'Digital by Design' implementation + Verifiable biometric-based identification for new SIMs.",
+        "hi": "टेलीकॉम एक्ट 2023 = 'डिजिटल बाय डिज़ाइन' कार्यान्वयन + नए SIM के लिए सत्यापन योग्य बायोमेट्रिक पहचान।"
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 6 — Glossary Distinction] In cybersecurity terminology, what distinguishes 'Cyberstalking' from general 'Cyberbullying'?",
+        "hi": "[उन्नत अनुमान | डोमेन 6 — शब्दावली भेद] साइबर सुरक्षा शब्दावली में, 'साइबरस्टॉकिंग' (Cyberstalking) को सामान्य 'साइबरबुलिंग' (Cyberbullying) से क्या अलग करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Cyberstalking is a hardware defect in optical fibre cables",
+          "hi": "साइबरस्टॉकिंग ऑप्टिकल फाइबर केबल में एक हार्डवेयर दोष है"
+        },
+        "b": {
+          "en": "Cyberstalking is the legal term for buying a second-hand phone via KYM",
+          "hi": "साइबरस्टॉकिंग KYM के माध्यम से पुराना फोन खरीदने का कानूनी शब्द है"
+        },
+        "c": {
+          "en": "Cyberstalking specifically involves repeatedly monitoring, tracking, threatening, or harassing someone online",
+          "hi": "साइबरस्टॉकिंग में विशेष रूप से किसी व्यक्ति की ऑनलाइन बार-बार निगरानी करना, पीछा करना, धमकी देना या परेशान करना शामिल है"
+        },
+        "d": {
+          "en": "Cyberstalking only refers to sending promotional SMS from the 140 series",
+          "hi": "साइबरस्टॉकिंग केवल 140 सीरीज़ से प्रचार SMS भेजने को कहते हैं"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Focus on the word 'stalking'—continuous, repeated surveillance and tracking of a specific victim online.",
+        "hi": "'स्टॉकिंग' (पीछा करना) शब्द पर ध्यान दें—किसी व्यक्ति की लगातार ऑनलाइन निगरानी और पीछा करना।"
+      },
+      "explanation": {
+        "en": "According to the DoT (Department of Telecommunications) Cybersecurity Glossary, Cyberstalking means repeatedly monitoring, threatening, or harassing someone online, whereas Cyberbullying refers broadly to using digital platforms to harass, threaten, or humiliate someone. Neither relates to OFC (Optical Fibre Cable) hardware, KYM (Know Your Mobile), or 140-series promotional SMS (Short Message Service).",
+        "hi": "DoT (दूरसंचार विभाग / Department of Telecommunications) की साइबर सुरक्षा शब्दावली के अनुसार, साइबरस्टॉकिंग का अर्थ किसी की ऑनलाइन बार-बार निगरानी करना, पीछा करना, धमकी देना या परेशान करना है, जबकि साइबरबुलिंग डिजिटल प्लेटफॉर्म पर किसी को तंग या अपमानित करने को कहते हैं। इसका OFC (ऑप्टिकल फाइबर केबल), KYM (नो योर मोबाइल) या 140 सीरीज़ के प्रचार SMS (शॉर्ट मैसेज सर्विस) से कोई संबंध नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "Cyberstalking = Repeatedly monitoring, threatening, or harassing a target online.",
+        "hi": "साइबरस्टॉकिंग = किसी व्यक्ति की ऑनलाइन बार-बार निगरानी करना, पीछा करना या धमकाना।"
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "[Upgraded Heuristic | Domain 2 & 11 — Institutional Statute Trap] Both TRAI (set up in 1997) and TDSAT operate under the same parent statute. In which year was the TRAI Act amended to establish TDSAT?",
+        "hi": "[उन्नत अनुमान | डोमेन 2 और 11 — सांविधिक भेद] TRAI (1997 में स्थापित) और TDSAT दोनों एक ही मूल कानून के तहत काम करते हैं। TDSAT की स्थापना के लिए TRAI अधिनियम में किस वर्ष संशोधन किया गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "1985",
+          "hi": "1985"
+        },
+        "b": {
+          "en": "1995",
+          "hi": "1995"
+        },
+        "c": {
+          "en": "2018",
+          "hi": "2018"
+        },
+        "d": {
+          "en": "2000",
+          "hi": "2000"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "It happened three years after TRAI was established in 1997—in the same milestone year that BSNL was formed.",
+        "hi": "यह 1997 में TRAI की स्थापना के तीन साल बाद हुआ—उसी वर्ष जब BSNL का गठन हुआ था।"
+      },
+      "explanation": {
+        "en": "TRAI (Telecom Regulatory Authority of India) was set up under the TRAI Act, 1997, and an amendment to the same Act in the year 2000 created TDSAT (Telecom Disputes Settlement and Appellate Tribunal) to adjudicate telecom disputes and hear appeals. By comparison, DoT (Department of Telecommunications) was formed in 1985, commercial mobile calls began in 1995, BSNL (Bharat Sanchar Nigam Limited) was formed in 2000, and NDCP (National Digital Communications Policy) was launched in 2018.",
+        "hi": "TRAI (भारतीय दूरसंचार विनियामक प्राधिकरण / Telecom Regulatory Authority of India) की स्थापना TRAI अधिनियम, 1997 के तहत हुई थी, और वर्ष 2000 में इसी अधिनियम में संशोधन करके TDSAT (दूरसंचार विवाद समाधान और अपील अधिकरण / Telecom Disputes Settlement and Appellate Tribunal) बनाया गया। तुलनात्मक रूप से, DoT (दूरसंचार विभाग) 1985 में बना, पहली मोबाइल कॉल 1995 में हुई, BSNL (भारत संचार निगम लिमिटेड) 2000 में बना, और NDCP (राष्ट्रीय डिजिटल संचार नीति) 2018 में आई।"
+      },
+      "key_takeaway": {
+        "en": "TRAI = Created by TRAI Act, 1997 | TDSAT = Created by the 2000 amendment to the TRAI Act.",
+        "hi": "TRAI = TRAI अधिनियम 1997 से बना | TDSAT = 2000 में TRAI अधिनियम के संशोधन से बना।"
+      }
+    }
+  ]
+}

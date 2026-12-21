@@ -1,0 +1,787 @@
+{
+  "metadata": {
+    "chapter_number": 0,
+    "domain_number": 0,
+    "part": 4,
+    "chapter_title": "State Round Predictor & Gap Pack (All 12 Domains)",
+    "domain_title": "State Round Predictor & Gap Pack (All 12 Domains)",
+    "chapter_title_hindi": "राज्य स्तर संभावित प्रश्न एवं गैप पैक (सभी 12 डोमेन)",
+    "domain_title_hindi": "राज्य स्तर संभावित प्रश्न एवं गैप पैक (सभी 12 डोमेन)",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 20,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-20T21:55:00Z",
+    "version": "1.0",
+    "note": "20-question State Round Predictor & Gap Pack combining the 7 missing real-exam screenshot questions and 13 high-yield State-level tight-distractor scenarios from the official DoT Study Material, with full forms of every short form in all explanations."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-20T21:55:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf), Updated Terms & Conditions, and real-exam screenshots (telecom quiz.pdf & Adobe Scan 16 Dec 2026). Balanced option distribution: a=5, b=5, c=5, d=5."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 8] From where was the pan-India launch of BSNL's Swadeshi 4G network, along with the saturation project, carried out?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 8] BSNL के स्वदेशी 4G नेटवर्क का, सैचुरेशन परियोजना के साथ, अखिल भारतीय शुभारंभ कहाँ से किया गया?"
+      },
+      "options": {
+        "a": {
+          "en": "Guwahati, Assam",
+          "hi": "गुवाहाटी, असम"
+        },
+        "b": {
+          "en": "Bengaluru, Karnataka",
+          "hi": "बेंगलुरु, कर्नाटक"
+        },
+        "c": {
+          "en": "New Delhi",
+          "hi": "नई दिल्ली"
+        },
+        "d": {
+          "en": "Jharsuguda, Odisha",
+          "hi": "झारसुगुड़ा, ओडिशा"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Think of the industrial town in western Odisha where over 97,500 towers were commissioned on 27 September 2025.",
+        "hi": "पश्चिमी ओडिशा के उस औद्योगिक शहर के बारे में सोचें जहाँ से 27 सितंबर 2025 को 97,500 से अधिक मोबाइल टावर शुरू किए गए थे।"
+      },
+      "explanation": {
+        "en": "On 27 September 2025, the Prime Minister launched BSNL's (Bharat Sanchar Nigam Limited) Swadeshi 4G (Fourth Generation) network—built in India using indigenous technology—along with the 4G Saturation Project from Jharsuguda, Odisha.",
+        "hi": "27 सितंबर 2025 को प्रधानमंत्री ने झारसुगुड़ा, ओडिशा से BSNL (भारत संचार निगम लिमिटेड) के स्वदेशी 4G (चौथी पीढ़ी / Fourth Generation) नेटवर्क और 4G सैचुरेशन परियोजना का अखिल भारतीय शुभारंभ किया।"
+      },
+      "key_takeaway": {
+        "en": "BSNL Swadeshi 4G Pan-India Launch = Jharsuguda, Odisha (27 September 2025).",
+        "hi": "BSNL स्वदेशी 4G का अखिल भारतीय शुभारंभ = झारसुगुड़ा, ओडिशा (27 सितंबर 2025)।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 3] What is 'Digital Inclusion'?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 3] 'डिजिटल समावेशन' (Digital Inclusion) क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Restricting internet access only to urban technology parks",
+          "hi": "इंटरनेट पहुँच को केवल शहरी टेक्नोलॉजी पार्कों तक सीमित करना"
+        },
+        "b": {
+          "en": "Ensuring that all people can access and use digital technologies and services",
+          "hi": "यह सुनिश्चित करना कि सभी लोग डिजिटल तकनीकों और सेवाओं तक पहुँच सकें और उनका उपयोग कर सकें"
+        },
+        "c": {
+          "en": "Replacing all school textbooks with printed newspapers",
+          "hi": "सभी स्कूल की पाठ्यपुस्तकों को मुद्रित समाचार पत्रों से बदलना"
+        },
+        "d": {
+          "en": "Charging higher tariffs for rural mobile users",
+          "hi": "ग्रामीण मोबाइल उपयोगकर्ताओं से अधिक शुल्क वसूलना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Focus on the word 'inclusion'—it means bridging the digital divide so no citizen is left out.",
+        "hi": "'समावेशन' (Inclusion) शब्द पर ध्यान दें—इसका अर्थ है डिजिटल खाई को पाटना ताकि कोई भी नागरिक पीछे न छूटे।"
+      },
+      "explanation": {
+        "en": "Digital Inclusion means ensuring that every citizen, regardless of location, income, or background, can access and effectively use digital technologies, broadband connectivity, and e-governance services.",
+        "hi": "डिजिटल समावेशन (Digital Inclusion) का अर्थ यह सुनिश्चित करना है कि हर नागरिक—चाहे वह किसी भी स्थान, आय या पृष्ठभूमि का हो—डिजिटल तकनीकों, ब्रॉडबैंड कनेक्टिविटी और ई-गवर्नेंस सेवाओं तक पहुँच सके और उनका प्रभावी उपयोग कर सके।"
+      },
+      "key_takeaway": {
+        "en": "Digital Inclusion = Universal access to and ability to use digital technologies and services.",
+        "hi": "डिजिटल समावेशन = सभी के लिए डिजिटल तकनीकों और सेवाओं की सुलभ पहुँच और उपयोग।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 6] You receive an SMS saying: 'Upgrade your SIM to 5G today, click this link or share the OTP, otherwise your mobile service will stop.' What should you do?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 6] आपको एक SMS मिलता है: 'आज ही अपना SIM 5G में अपग्रेड करें, इस लिंक पर क्लिक करें या OTP साझा करें, वरना आपकी मोबाइल सेवा बंद हो जाएगी।' आपको क्या करना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Click the link immediately and enter your bank PIN",
+          "hi": "तुरंत लिंक पर क्लिक करें और अपना बैंक PIN दर्ज करें"
+        },
+        "b": {
+          "en": "Share the OTP quickly so your SIM does not get blocked",
+          "hi": "जल्दी से OTP साझा करें ताकि आपका SIM ब्लॉक न हो"
+        },
+        "c": {
+          "en": "Ignore it; most 4G SIMs already work on 5G, and real SIM changes happen only at the operator's official store or app",
+          "hi": "इसे अनदेखा करें; अधिकांश 4G SIM पहले से ही 5G पर काम करते हैं, और असली SIM बदलाव केवल ऑपरेटर के आधिकारिक स्टोर या ऐप पर होता है"
+        },
+        "d": {
+          "en": "Forward the SMS to all your school WhatsApp groups",
+          "hi": "यह SMS अपने सभी स्कूल व्हाट्सएप ग्रुप में फॉरवर्ड करें"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Ask yourself whether you actually need a new SIM for 5G, and remember that genuine operators never ask for OTPs via random SMS links.",
+        "hi": "सोचें कि क्या 5G के लिए वास्तव में नया SIM चाहिए, और याद रखें कि असली ऑपरेटर कभी अनजान SMS लिंक से OTP नहीं मांगते।"
+      },
+      "explanation": {
+        "en": "This is a classic Smishing (SMS phishing) scam. SMS stands for Short Message Service, SIM stands for Subscriber Identity Module, OTP stands for One Time Password, and 4G/5G stand for Fourth/Fifth Generation. Most 4G SIMs already work on 5G, and any genuine SIM change happens only through your operator's official store or app.",
+        "hi": "यह एक स्मिशिंग (Smishing यानी SMS द्वारा फ़िशिंग) घोटाला है। यहाँ SMS का पूरा रूप Short Message Service (शॉर्ट मैसेज सर्विस), SIM का Subscriber Identity Module (सब्सक्राइबर आइडेंटिटी मॉड्यूल), OTP का One Time Password (वन टाइम पासवर्ड) और 4G/5G का चौथी/पाँचवीं पीढ़ी (Fourth/Fifth Generation) है। अधिकांश 4G SIM पहले से 5G पर काम करते हैं, और असली SIM बदलाव केवल ऑपरेटर के आधिकारिक स्टोर या ऐप से ही होता है।"
+      },
+      "key_takeaway": {
+        "en": "4G SIMs generally support 5G; never click 5G-upgrade links or share OTPs.",
+        "hi": "अधिकांश 4G SIM 5G पर चलते हैं; 5G अपग्रेड के नाम पर आने वाले लिंक न खोलें और न ही OTP साझा करें।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 7] What is MIMO in wireless communication?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 7] वायरलेस संचार में MIMO क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "A method for compressing digital photographs",
+          "hi": "तस्वीरों को संपीड़ित करने की एक विधि"
+        },
+        "b": {
+          "en": "A satellite navigation system",
+          "hi": "उपग्रह नेविगेशन प्रणाली"
+        },
+        "c": {
+          "en": "A type of SIM card",
+          "hi": "सिम कार्ड का एक प्रकार"
+        },
+        "d": {
+          "en": "Using multiple antennas to improve capacity and performance",
+          "hi": "क्षमता और प्रदर्शन बेहतर बनाने के लिए कई एंटीना का उपयोग"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Expand the four letters: 'Multiple Input Multiple Output'—it is an antenna technique used at base stations and devices.",
+        "hi": "इन चार अक्षरों का पूरा रूप याद करें: 'Multiple Input Multiple Output'—यह बेस स्टेशन और डिवाइस में इस्तेमाल होने वाली एंटीना तकनीक है।"
+      },
+      "explanation": {
+        "en": "MIMO stands for Multiple Input Multiple Output. It uses multiple antennas at the transmitter and receiver to send and receive multiple data streams simultaneously, improving network capacity and wireless performance.",
+        "hi": "MIMO का पूरा रूप Multiple Input Multiple Output (मल्टीपल इनपुट मल्टीपल आउटपुट) है। यह एक साथ कई डेटा धाराएँ भेजने और प्राप्त करने के लिए कई एंटीना का उपयोग करता है, जिससे नेटवर्क की क्षमता और वायरलेस प्रदर्शन बेहतर होता है।"
+      },
+      "key_takeaway": {
+        "en": "MIMO (Multiple Input Multiple Output) = Multiple antennas for higher capacity and performance.",
+        "hi": "MIMO (मल्टीपल इनपुट मल्टीपल आउटपुट) = बेहतर क्षमता और प्रदर्शन के लिए कई एंटीना का उपयोग।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 5] Which measure is the best protection to prevent account takeover even if your password is stolen?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 5] यदि आपका पासवर्ड चोरी हो जाए, तो भी खाते पर कब्ज़ा (Account Takeover) रोकने का सबसे अच्छा उपाय कौन-सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Multi-Factor Authentication (MFA)",
+          "hi": "बहु-कारक प्रमाणीकरण (Multi-Factor Authentication / MFA)"
+        },
+        "b": {
+          "en": "Writing the password on a sticky note on the monitor",
+          "hi": "मॉनिटर पर स्टिकी नोट में पासवर्ड लिखकर चिपकाना"
+        },
+        "c": {
+          "en": "Using '1234' as a common password across all apps",
+          "hi": "सभी ऐप्स में '1234' जैसा आसान पासवर्ड रखना"
+        },
+        "d": {
+          "en": "Sharing your login details with friends as a backup",
+          "hi": "बैकअप के लिए दोस्तों के साथ लॉगिन विवरण साझा करना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think of a security layer that requires a second verification factor—like an OTP or biometric—even after the password is entered.",
+        "hi": "ऐसी सुरक्षा परत के बारे में सोचें जिसमें पासवर्ड डालने के बाद भी दूसरे सत्यापन कारक (जैसे OTP या बायोमेट्रिक) की जरूरत होती है।"
+      },
+      "explanation": {
+        "en": "MFA stands for Multi-Factor Authentication (and 2FA stands for Two-Factor Authentication). Even if an attacker steals your password, MFA blocks unauthorized login because they still lack the second factor such as an OTP (One Time Password) or biometric verification.",
+        "hi": "MFA का पूरा रूप Multi-Factor Authentication (बहु-कारक प्रमाणीकरण) है, और 2FA का अर्थ Two-Factor Authentication (दो-कारक प्रमाणीकरण) है। यदि कोई आपका पासवर्ड चुरा भी ले, तो भी MFA उसे लॉगिन करने से रोकता है क्योंकि उसके पास OTP (One Time Password) या बायोमेट्रिक जैसा दूसरा सत्यापन कारक नहीं होता।"
+      },
+      "key_takeaway": {
+        "en": "MFA (Multi-Factor Authentication) protects accounts even when passwords are compromised.",
+        "hi": "MFA (बहु-कारक प्रमाणीकरण) पासवर्ड चोरी होने पर भी खाते को सुरक्षित रखता है।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 1] In mobile communication, what is the full form of '4G'?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 1] मोबाइल संचार में '4G' का पूरा रूप (Full Form) क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Four Gigabytes",
+          "hi": "फोर गीगाबाइट्स (Four Gigabytes)"
+        },
+        "b": {
+          "en": "Fourth Generation",
+          "hi": "चौथी पीढ़ी (Fourth Generation)"
+        },
+        "c": {
+          "en": "Four Gateways",
+          "hi": "फोर गेटवेज़ (Four Gateways)"
+        },
+        "d": {
+          "en": "Fast Global Grid",
+          "hi": "फास्ट ग्लोबल ग्रिड (Fast Global Grid)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "In 1G, 2G, 3G, 4G, and 5G, the letter 'G' always stands for the same word indicating technological era.",
+        "hi": "1G, 2G, 3G, 4G और 5G में 'G' अक्षर हमेशा तकनीकी युग को दर्शाने वाले एक ही शब्द के लिए आता है।"
+      },
+      "explanation": {
+        "en": "In mobile telecommunications, 4G stands for Fourth Generation (just as 5G stands for Fifth Generation). Its core technology is LTE (Long Term Evolution), which carries voice over data packets using VoLTE (Voice over Long Term Evolution).",
+        "hi": "मोबाइल दूरसंचार में 4G का पूरा रूप Fourth Generation (चौथी पीढ़ी) है, ठीक वैसे ही जैसे 5G का अर्थ Fifth Generation (पाँचवीं पीढ़ी) है। इसकी मुख्य तकनीक LTE (Long Term Evolution / लॉन्ग टर्म इवॉल्यूशन) है, जिसमें VoLTE (Voice over LTE) के माध्यम से आवाज़ भी डेटा पैकेट के रूप में जाती है।"
+      },
+      "key_takeaway": {
+        "en": "4G = Fourth Generation of mobile communication.",
+        "hi": "4G = मोबाइल संचार की चौथी पीढ़ी (Fourth Generation)।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Actual Quiz Question | Domain 7] What does the initiative to build smart infrastructure in Indian cities mainly depend on?",
+        "hi": "[वास्तविक क्विज़ प्रश्न | डोमेन 7] भारतीय शहरों में स्मार्ट अवसंरचना बनाने की पहल मुख्य रूप से किस पर निर्भर करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "On analog telephones",
+          "hi": "एनालॉग टेलीफ़ोनों पर"
+        },
+        "b": {
+          "en": "On pagers",
+          "hi": "पेजरों पर"
+        },
+        "c": {
+          "en": "On postal services",
+          "hi": "डाक सेवाओं पर"
+        },
+        "d": {
+          "en": "On strong 5G and IoT telecom infrastructure",
+          "hi": "सशक्त 5G और IoT दूरसंचार अवसंरचना पर"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Smart traffic lights, connected sensors, and automated city grids require high-capacity wireless networks paired with sensor ecosystems.",
+        "hi": "स्मार्ट ट्रैफ़िक लाइट, जुड़े हुए सेंसर और स्वचालित शहरी प्रणालियों के लिए तेज़ वायरलेस नेटवर्क और सेंसर तकनीक दोनों की जरूरत होती है।"
+      },
+      "explanation": {
+        "en": "Building smart infrastructure in Indian cities mainly depends on strong 5G (Fifth Generation) and IoT (Internet of Things) telecom infrastructure, enabling connected vehicles, smart sensors, and real-time urban management.",
+        "hi": "भारतीय शहरों में स्मार्ट अवसंरचना बनाना मुख्य रूप से सशक्त 5G (Fifth Generation / पाँचवीं पीढ़ी) और IoT (Internet of Things / इंटरनेट ऑफ़ थिंग्स) दूरसंचार अवसंरचना पर निर्भर करता है, जो जुड़े हुए वाहनों, स्मार्ट सेंसर और रीयल-टाइम शहरी प्रबंधन को संभव बनाता है।"
+      },
+      "key_takeaway": {
+        "en": "Smart City Infrastructure = Strong 5G (Fifth Generation) + IoT (Internet of Things) networks.",
+        "hi": "स्मार्ट सिटी अवसंरचना = सशक्त 5G (पाँचवीं पीढ़ी) और IoT (इंटरनेट ऑफ़ थिंग्स) नेटवर्क।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[State Predictor | Booklet: Which One When?] A student receives a suspicious WhatsApp message threatening SIM disconnection, while their friend loses ₹4,000 in an online UPI scam. According to DoT's 'Which One When?' guide, which tools should each use respectively?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: कब किसका उपयोग करें?] एक छात्र को SIM बंद होने की धमकी वाला संदिग्ध व्हाट्सएप संदेश मिलता है, जबकि उसके दोस्त के साथ ₹4,000 की ऑनलाइन UPI धोखाधड़ी हो जाती है। DoT की गाइड के अनुसार, दोनों को क्रमशः किसका उपयोग करना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Chakshu for the suspicious message; 1930 and cybercrime.gov.in for the lost money",
+          "hi": "संदिग्ध संदेश के लिए चक्षु (Chakshu); पैसे गँवाने पर 1930 और cybercrime.gov.in"
+        },
+        "b": {
+          "en": "CEIR for the suspicious message; 1909 for the lost money",
+          "hi": "संदिग्ध संदेश के लिए CEIR; पैसे गँवाने पर 1909"
+        },
+        "c": {
+          "en": "1900 for the suspicious message; Tarang Sanchar for the lost money",
+          "hi": "संदिग्ध संदेश के लिए 1900; पैसे गँवाने पर तरंग संचार"
+        },
+        "d": {
+          "en": "TAFCOP for the suspicious message; 14422 for the lost money",
+          "hi": "संदिग्ध संदेश के लिए TAFCOP; पैसे गँवाने पर 14422"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Separate 'suspected fraud before financial loss' from 'actual cybercrime after money is lost'.",
+        "hi": "'पैसे गँवाने से पहले संदिग्ध धोखाधड़ी' और 'पैसे गँवाने के बाद वास्तविक साइबर अपराध' के बीच अंतर करें।"
+      },
+      "explanation": {
+        "en": "DoT (Department of Telecommunications) advises using Chakshu on Sanchar Saathi for suspected fraud calls/SMS/WhatsApp before money is lost, and immediately calling 1930 or reporting on cybercrime.gov.in (run by I4C — Indian Cyber Crime Coordination Centre) if money is lost in a UPI (Unified Payments Interface) scam. CEIR (Central Equipment Identity Register) is for lost phones, 1909 is for DND (Do Not Disturb), 1900 is for MNP (Mobile Number Portability), TAFCOP (Telecom Analytics for Fraud management and Consumer Protection) checks SIMs in your name, and 14422 is for KYM (Know Your Mobile).",
+        "hi": "DoT (Department of Telecommunications / दूरसंचार विभाग) के अनुसार, पैसे गँवाने से पहले संदिग्ध कॉल/SMS/व्हाट्सएप की सूचना संचार साथी के चक्षु (Chakshu) पर दें, और UPI (Unified Payments Interface / यूनिफाइड पेमेंट्स इंटरफेस) धोखाधड़ी में पैसे गँवाने पर तुरंत 1930 या cybercrime.gov.in (I4C यानी Indian Cyber Crime Coordination Centre द्वारा संचालित) पर रिपोर्ट करें। वहीं CEIR (Central Equipment Identity Register) खोए फ़ोन के लिए, 1909 DND (Do Not Disturb) के लिए, 1900 MNP (Mobile Number Portability) के लिए, TAFCOP अपने नाम पर SIM जानने के लिए और 14422 KYM (Know Your Mobile) के लिए है।"
+      },
+      "key_takeaway": {
+        "en": "Suspected fraud = Chakshu | Money lost = 1930 & cybercrime.gov.in | Lost phone = CEIR | Danger = 112.",
+        "hi": "संदिग्ध धोखाधड़ी = चक्षु | पैसे गँवाए = 1930 व cybercrime.gov.in | खोया फ़ोन = CEIR | खतरा = 112।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[State Predictor | Booklet: Scams You Must Recognise] During a phone call, a stranger asks you to 'merge' his call with another incoming call on your phone. What is the hidden danger of this 'call merging trick'?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: घोटालों को पहचानें] फोन कॉल के दौरान एक अजनबी आपसे उसकी कॉल को आपके फोन पर आ रही दूसरी कॉल के साथ 'मर्ज' (Merge) करने को कहता है। इस 'कॉल मर्जिंग ट्रिक' का छिपा खतरा क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "It automatically upgrades your SIM card to 5G",
+          "hi": "यह आपके SIM कार्ड को अपने-आप 5G में अपग्रेड कर देता है"
+        },
+        "b": {
+          "en": "It permanently deletes your phone's IMEI number",
+          "hi": "यह आपके फ़ोन का IMEI नंबर स्थायी रूप से मिटा देता है"
+        },
+        "c": {
+          "en": "The second call may be your bank's automated OTP call, allowing the fraudster to hear your OTP",
+          "hi": "दूसरी कॉल आपके बैंक की स्वचालित OTP कॉल हो सकती है, जिससे धोखेबाज़ आपका OTP सुन सकता है"
+        },
+        "d": {
+          "en": "It registers your phone on the Do Not Disturb (DND) list",
+          "hi": "यह आपके फ़ोन को डू नॉट डिस्टर्ब (DND) सूची में पंजीकृत कर देता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think about what happens when an automated voice call from your bank plays a 6-digit verification code on a conference call.",
+        "hi": "सोचें कि जब कॉन्फ्रेंस कॉल के दौरान आपके बैंक की स्वचालित कॉल 6-अंकों का सत्यापन कोड बोलती है, तो कौन-कौन उसे सुन सकता है।"
+      },
+      "explanation": {
+        "en": "In the call merging trick, the second incoming call may be your bank's automated OTP (One Time Password) voice call; merging the calls lets the fraudster hear the OTP and authorize transactions. Note that SIM stands for Subscriber Identity Module, IMEI stands for International Mobile Equipment Identity, 5G stands for Fifth Generation, and DND stands for Do Not Disturb.",
+        "hi": "कॉल मर्जिंग की चाल में दूसरी आने वाली कॉल आपके बैंक की स्वचालित OTP (One Time Password / वन टाइम पासवर्ड) वॉयस कॉल हो सकती है; कॉल मर्ज करने से धोखेबाज़ आपका OTP सुन लेता है। (नोट: SIM = Subscriber Identity Module, IMEI = International Mobile Equipment Identity, 5G = Fifth Generation, DND = Do Not Disturb)।"
+      },
+      "key_takeaway": {
+        "en": "Never merge an unknown caller's call with an incoming call—it can expose voice OTPs.",
+        "hi": "अजनबी की कॉल को किसी अन्य इनकमिंग कॉल से कभी मर्ज न करें—इससे वॉयस OTP लीक हो सकता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[State Predictor | Booklet: SIM Swap Warning] Your mobile phone suddenly loses all network signal for no reason, and bank transaction alerts begin arriving on your email. Which telecom fraud does this strongly indicate?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: SIM स्वैप चेतावनी] आपके मोबाइल फोन का नेटवर्क सिग्नल अचानक बिना किसी कारण चला जाता है, और आपके ईमेल पर बैंक लेन-देन के अलर्ट आने लगते हैं। यह किस दूरसंचार धोखाधड़ी का स्पष्ट संकेत है?"
+      },
+      "options": {
+        "a": {
+          "en": "Typosquatting",
+          "hi": "टाइपोस्क्वैटिंग (Typosquatting)"
+        },
+        "b": {
+          "en": "SIM Swap fraud",
+          "hi": "SIM स्वैप (SIM Swap) धोखाधड़ी"
+        },
+        "c": {
+          "en": "Cell Broadcast testing",
+          "hi": "सेल ब्रॉडकास्ट परीक्षण"
+        },
+        "d": {
+          "en": "Juice Jacking",
+          "hi": "जूस जैकिंग (Juice Jacking)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "When a fraudster activates a duplicate SIM with your mobile number, your original SIM immediately gets deactivated from the tower.",
+        "hi": "जब कोई धोखेबाज़ आपके नंबर का डुप्लिकेट SIM सक्रिय कर लेता है, तो आपका असली SIM तुरंत टावर से डिस्कनेक्ट हो जाता है।"
+      },
+      "explanation": {
+        "en": "Sudden, unexplained loss of mobile network signal paired with bank alerts is the classic warning sign of a SIM (Subscriber Identity Module) swap attack, where a fraudster fraudulently obtains a duplicate SIM of your number to hijack your SMS (Short Message Service) OTPs (One Time Passwords). By contrast, typosquatting uses look-alike URLs (Uniform Resource Locators), and juice jacking steals data via compromised public USB (Universal Serial Bus) ports.",
+        "hi": "बिना किसी कारण मोबाइल नेटवर्क का अचानक बंद हो जाना और बैंक अलर्ट आना SIM (Subscriber Identity Module / सब्सक्राइबर आइडेंटिटी मॉड्यूल) स्वैप धोखाधड़ी का प्रमुख संकेत है, जिसमें धोखेबाज़ आपके नंबर का डुप्लिकेट SIM हासिल कर आपके SMS (Short Message Service) OTP (One Time Password) प्राप्त कर लेता है। इसके विपरीत, टाइपोस्क्वैटिंग में मिलते-जुलते URL (Uniform Resource Locator) का उपयोग होता है, और जूस जैकिंग सार्वजनिक USB (Universal Serial Bus) पोर्ट से डेटा चुराता है।"
+      },
+      "key_takeaway": {
+        "en": "Sudden no-signal + bank alerts = Possible SIM Swap fraud; contact your operator immediately.",
+        "hi": "अचानक नेटवर्क गायब + बैंक अलर्ट = संभावित SIM स्वैप धोखाधड़ी; तुरंत ऑपरेटर से संपर्क करें।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[State Predictor | Booklet: Behind the Scenes] Fraudsters abroad sometimes fake caller IDs to display a '+91' Indian number, while illegal 'SIM box' setups convert international calls into local-looking calls. What is the technical term for faking the '+91' caller ID?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: पर्दे के पीछे] विदेश में बैठे धोखेबाज़ कभी-कभी '+91' भारतीय नंबर दिखाने के लिए कॉलर ID की नकल करते हैं, जबकि अवैध 'SIM बॉक्स' अंतरराष्ट्रीय कॉल को लोकल कॉल में बदल देते हैं। '+91' कॉलर ID की नकल करने की इस तकनीक को क्या कहते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "CLI (Caller Line Identification) spoofing",
+          "hi": "CLI (Caller Line Identification) स्पूफिंग"
+        },
+        "b": {
+          "en": "Carrier Aggregation",
+          "hi": "कैरियर एग्रीगेशन (Carrier Aggregation)"
+        },
+        "c": {
+          "en": "Intra-Circle Roaming (ICR)",
+          "hi": "इंट्रा-सर्कल रोमिंग (ICR)"
+        },
+        "d": {
+          "en": "Network Slicing",
+          "hi": "नेटवर्क स्लाइसिंग (Network Slicing)"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Look for the abbreviation related to identifying the caller's phone line combined with the word for disguising a source.",
+        "hi": "कॉलर की लाइन की पहचान करने वाले संक्षिप्त रूप और स्रोत को छिपाने (Spoofing) वाले शब्द पर ध्यान दें।"
+      },
+      "explanation": {
+        "en": "Disguising an international call to display a fake '+91' Indian number is called CLI (Caller Line Identification) spoofing. DoT (Department of Telecommunications) blocks such calls and provides helplines 1963 and 1800-110-420 as well as Sanchar Saathi to report them; genuine foreign calls are labelled 'International Call'. (Note: SIM = Subscriber Identity Module; ICR = Intra-Circle Roaming, used during disasters).",
+        "hi": "अंतरराष्ट्रीय कॉल को नकली '+91' भारतीय नंबर के रूप में दिखाना CLI (Caller Line Identification / कॉलर लाइन आइडेंटिफिकेशन) स्पूफिंग कहलाता है। DoT (Department of Telecommunications / दूरसंचार विभाग) ऐसी कॉल को ब्लॉक करता है और इनकी शिकायत के लिए 1963, 1800-110-420 और संचार साथी की सुविधा देता है; असली विदेशी कॉल पर 'International Call' लिखा आता है। (SIM = Subscriber Identity Module; ICR = Intra-Circle Roaming, जो आपदा में उपयोगी है)।"
+      },
+      "key_takeaway": {
+        "en": "Fake +91 calls from abroad = CLI (Caller Line Identification) spoofing; report via 1963 or Sanchar Saathi.",
+        "hi": "विदेश से नकली +91 कॉल = CLI (कॉलर लाइन आइडेंटिफिकेशन) स्पूफिंग; 1963 या संचार साथी पर रिपोर्ट करें।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[State Predictor | Booklet: Behind the Scenes] What is the purpose of CNAP (Calling Name Presentation) in Indian telecommunications?",
+        "hi": "[वास्तविक/राज्य स्तर संभावित | पुस्तिका: पर्दे के पीछे] भारतीय दूरसंचार में CNAP (Calling Name Presentation) का उद्देश्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "To encrypt Wi-Fi passwords on public hotspots",
+          "hi": "सार्वजनिक हॉटस्पॉट पर वाई-फाई पासवर्ड एन्क्रिप्ट करना"
+        },
+        "b": {
+          "en": "To measure EMF radiation from rooftop towers",
+          "hi": "छत के टावरों से EMF विकिरण को मापना"
+        },
+        "c": {
+          "en": "To display the caller's registered name on the receiver's phone screen",
+          "hi": "प्राप्तकर्ता के फोन स्क्रीन पर कॉल करने वाले का पंजीकृत नाम प्रदर्शित करना"
+        },
+        "d": {
+          "en": "To allocate 26 GHz mmWave spectrum to telecom companies",
+          "hi": "टेलीकॉम कंपनियों को 26 GHz mmWave स्पेक्ट्रम आवंटित करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Read the expansion carefully: 'Calling Name Presentation' tells you what appears on your screen when a call rings.",
+        "hi": "इसके पूरे नाम को ध्यान से पढ़ें: 'Calling Name Presentation'—यह बताता है कि कॉल आने पर स्क्रीन पर क्या दिखाई देता है।"
+      },
+      "explanation": {
+        "en": "CNAP stands for Calling Name Presentation, which displays the caller's officially registered name on your phone screen so users can identify who is calling before answering. (Other terms in options: Wi-Fi = Wireless Fidelity, EMF = Electromagnetic Field, GHz = Gigahertz, mmWave = Millimetre-wave).",
+        "hi": "CNAP का पूरा रूप Calling Name Presentation (कॉलिंग नेम प्रेजेंटेशन) है। इसका उद्देश्य कॉल आने पर फोन स्क्रीन पर कॉल करने वाले का आधिकारिक पंजीकृत नाम दिखाना है, ताकि उपयोगकर्ता कॉल उठाने से पहले पहचान कर सके। (अन्य विकल्पों के पूर्ण रूप: Wi-Fi = Wireless Fidelity, EMF = Electromagnetic Field, GHz = Gigahertz, mmWave = Millimetre-wave)।"
+      },
+      "key_takeaway": {
+        "en": "CNAP (Calling Name Presentation) = Displays the caller's registered name on your screen.",
+        "hi": "CNAP (कॉलिंग नेम प्रेजेंटेशन) = स्क्रीन पर कॉल करने वाले का पंजीकृत नाम दिखाना।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[State Predictor | Booklet: EMF Limits Update] India's mobile tower EMF exposure limits were originally set at one-tenth of ICNIRP guidelines in 2012. How were 5G base station EMF limits updated in February 2025 and September 2026?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: EMF सीमा अद्यतन] 2012 में भारत की मोबाइल टावर EMF सीमा ICNIRP दिशानिर्देशों का दसवाँ हिस्सा थी। फरवरी 2025 और सितंबर 2026 में 5G बेस स्टेशन की EMF सीमा को कैसे संशोधित किया गया?"
+      },
+      "options": {
+        "a": {
+          "en": "Reduced to 0.1 W/m² and then banned completely",
+          "hi": "घटाकर 0.1 W/m² किया गया और फिर पूरी तरह प्रतिबंधित किया गया"
+        },
+        "b": {
+          "en": "Raised from 1 W/m² to 5 W/m² in February 2025, and to 10 W/m² from September 2026, aligning with ICNIRP limits",
+          "hi": "फरवरी 2025 में 1 W/m² से बढ़ाकर 5 W/m² और सितंबर 2026 से 10 W/m² किया गया, जो ICNIRP सीमाओं के अनुरूप है"
+        },
+        "c": {
+          "en": "Increased to 100 W/m² with no international guidelines",
+          "hi": "बिना किसी अंतरराष्ट्रीय दिशानिर्देश के 100 W/m² तक बढ़ाया गया"
+        },
+        "d": {
+          "en": "Measured in decibel-milliwatts (dBm) instead of power density",
+          "hi": "पावर डेंसिटी के बजाय डेसिबल-मिलीवाट (dBm) में मापा जाने लगा"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "India stepped up its 5G tower limits twice (to 5, then 10 W/m²) so they now match the international non-ionising radiation body's standard.",
+        "hi": "भारत ने 5G टावर सीमा को दो चरणों में (पहले 5 और फिर 10 W/m²) बढ़ाया ताकि यह अंतरराष्ट्रीय गैर-आयोनाइजिंग विकिरण संस्था के मानक के बराबर हो जाए।"
+      },
+      "explanation": {
+        "en": "For 5G (Fifth Generation) base stations, DoT (Department of Telecommunications) raised India's EMF (Electromagnetic Field) power density limit—measured in W/m² (Watts per square metre)—from 1 W/m² to 5 W/m² in February 2025, and to 10 W/m² from September 2026, aligning India with ICNIRP (International Commission on Non-Ionizing Radiation Protection) guidelines. (Note: dBm stands for decibel-milliwatts, used for signal strength).",
+        "hi": "5G (Fifth Generation / पाँचवीं पीढ़ी) बेस स्टेशनों के लिए DoT (Department of Telecommunications / दूरसंचार विभाग) ने भारत की EMF (Electromagnetic Field / विद्युतचुंबकीय क्षेत्र) पावर डेंसिटी सीमा—जिसे W/m² (Watts per square metre / वाट प्रति वर्ग मीटर) में मापा जाता है—को फरवरी 2025 में 1 W/m² से बढ़ाकर 5 W/m² और सितंबर 2026 से 10 W/m² कर दिया, जो अब ICNIRP (International Commission on Non-Ionizing Radiation Protection) दिशानिर्देशों के अनुरूप है। (dBm = decibel-milliwatts)।"
+      },
+      "key_takeaway": {
+        "en": "5G Tower EMF Limits = 5 W/m² (Feb 2025) → 10 W/m² (Sep 2026), aligned with ICNIRP.",
+        "hi": "5G टावर EMF सीमा = 5 W/m² (फरवरी 2025) → 10 W/m² (सितंबर 2026), ICNIRP के अनुरूप।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[State Predictor | Booklet: Cybersecurity Glossary] How does a 'Digital Signature' differ from a 'Digital Certificate'?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: साइबर सुरक्षा शब्दावली] 'डिजिटल हस्ताक्षर' (Digital Signature) और 'डिजिटल प्रमाणपत्र' (Digital Certificate) में क्या अंतर है?"
+      },
+      "options": {
+        "a": {
+          "en": "A Digital Signature is for Wi-Fi routers, while a Digital Certificate is for SIM cards",
+          "hi": "डिजिटल हस्ताक्षर Wi-Fi राउटर के लिए है, जबकि डिजिटल प्रमाणपत्र SIM कार्ड के लिए है"
+        },
+        "b": {
+          "en": "A Digital Signature only works offline, while a Digital Certificate requires 5G",
+          "hi": "डिजिटल हस्ताक्षर केवल ऑफलाइन काम करता है, जबकि डिजिटल प्रमाणपत्र के लिए 5G जरूरी है"
+        },
+        "c": {
+          "en": "Both are identical terms for a scanned photo of a handwritten signature",
+          "hi": "दोनों हस्तलिखित हस्ताक्षर की स्कैन की गई फोटो के समान नाम हैं"
+        },
+        "d": {
+          "en": "A Digital Signature authenticates electronic records and proves they are unchanged, whereas a Digital Certificate binds a website's identity to its public key",
+          "hi": "डिजिटल हस्ताक्षर इलेक्ट्रॉनिक रिकॉर्ड को प्रमाणित करता है और साबित करता है कि उनमें बदलाव नहीं हुआ है, जबकि डिजिटल प्रमाणपत्र वेबसाइट की पहचान को उसकी पब्लिक की से जोड़ता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "One verifies that a document or record hasn't been tampered with; the other proves that a website actually owns its public encryption key.",
+        "hi": "एक यह साबित करता है कि इलेक्ट्रॉनिक दस्तावेज़ के साथ छेड़छाड़ नहीं हुई है; दूसरा वेबसाइट की पहचान को उसकी पब्लिक की (Public Key) से जोड़ता है।"
+      },
+      "explanation": {
+        "en": "According to the Cybersecurity Glossary, a Digital Signature authenticates electronic records and proves they have not been altered, whereas a Digital Certificate binds a website's identity to its public key (used in HTTPS — Hypertext Transfer Protocol Secure). (Note: Wi-Fi = Wireless Fidelity, SIM = Subscriber Identity Module, 5G = Fifth Generation).",
+        "hi": "साइबर सुरक्षा शब्दावली के अनुसार, डिजिटल हस्ताक्षर (Digital Signature) इलेक्ट्रॉनिक रिकॉर्ड को प्रमाणित करता है और साबित करता है कि उनमें बदलाव नहीं हुआ है, जबकि डिजिटल प्रमाणपत्र (Digital Certificate) किसी वेबसाइट की पहचान को उसकी पब्लिक की (Public Key) से जोड़ता है (जिसका उपयोग HTTPS यानी Hypertext Transfer Protocol Secure में होता है)। (Wi-Fi = Wireless Fidelity, SIM = Subscriber Identity Module, 5G = Fifth Generation)।"
+      },
+      "key_takeaway": {
+        "en": "Digital Signature = Proves electronic records are unchanged | Digital Certificate = Binds website identity to public key.",
+        "hi": "डिजिटल हस्ताक्षर = इलेक्ट्रॉनिक रिकॉर्ड अपरिवर्तित होने का प्रमाण | डिजिटल प्रमाणपत्र = वेबसाइट की पहचान को पब्लिक की से जोड़ना।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[State Predictor | Booklet: Cybersecurity Glossary] An office employee accidentally emails a confidential customer spreadsheet to the wrong recipient. Which cybersecurity risk does this represent, and which principle helps limit the damage?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: साइबर सुरक्षा शब्दावली] एक कार्यालय कर्मचारी गलती से ग्राहकों की गोपनीय स्प्रेडशीट गलत व्यक्ति को ईमेल कर देता है। यह किस साइबर सुरक्षा जोखिम को दर्शाता है, और कौन-सा सिद्धांत नुकसान को सीमित करने में मदद करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Insider threat; mitigated by the Principle of Least Privilege",
+          "hi": "इनसाइडर थ्रेट (Insider threat); 'न्यूनतम विशेषाधिकार' (Least Privilege) सिद्धांत से कम किया जाता है"
+        },
+        "b": {
+          "en": "Zero-day exploit; mitigated by Carrier Aggregation",
+          "hi": "ज़ीरो-डे खामी; कैरियर एग्रीगेशन से कम किया जाता है"
+        },
+        "c": {
+          "en": "DDoS attack; mitigated by Intra-Circle Roaming",
+          "hi": "DDoS हमला; इंट्रा-सर्कल रोमिंग से कम किया जाता है"
+        },
+        "d": {
+          "en": "Trojan horse; mitigated by eMBB",
+          "hi": "ट्रोजन हॉर्स; eMBB से कम किया जाता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "The risk comes from inside the organization rather than an external hacker, and the control ensures employees only have access to what their specific job needs.",
+        "hi": "यह जोखिम किसी बाहरी हैकर के बजाय संगठन के भीतर से आता है, और नियंत्रण यह सुनिश्चित करता है कि कर्मचारियों को केवल उनके काम के लिए जरूरी अनुमति ही मिले।"
+      },
+      "explanation": {
+        "en": "An 'Insider threat' is a risk originating from within the organization—even accidentally, such as emailing a file to the wrong person. Applying 'Least privilege' (giving each user only the permissions their specific task requires) limits how much sensitive data any single employee can access or leak. (Other terms: DDoS = Distributed Denial-of-Service, eMBB = Enhanced Mobile Broadband).",
+        "hi": "'इनसाइडर थ्रेट' (Insider threat) संगठन के भीतर से आने वाला जोखिम है—भले ही वह अनजाने में हो, जैसे किसी फ़ाइल को गलत व्यक्ति को ईमेल करना। 'न्यूनतम विशेषाधिकार' (Least Privilege) का सिद्धांत—अर्थात हर उपयोगकर्ता को केवल उसके काम के लिए जरूरी अनुमतियाँ देना—इस नुकसान को सीमित करता है। (DDoS = Distributed Denial-of-Service, eMBB = Enhanced Mobile Broadband)।"
+      },
+      "key_takeaway": {
+        "en": "Accidental internal leak = Insider Threat | Limiting user permissions = Principle of Least Privilege.",
+        "hi": "अनजाने में आंतरिक डेटा लीक = इनसाइडर थ्रेट | सीमित अनुमतियाँ देना = न्यूनतम विशेषाधिकार का सिद्धांत।"
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "[State Predictor | Booklet: Think About It — Cyclone Restoration] A severe cyclone knocks out regular mobile towers along a coast. Which combination of telecom tools is specifically designed to send congestion-free warnings and restore connectivity within the first 24 hours?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: विचार करें — चक्रवात बहाली] एक भीषण चक्रवात तटीय क्षेत्र के नियमित मोबाइल टावरों को नष्ट कर देता है। बिना भीड़भाड़ के चेतावनी भेजने और पहले 24 घंटों में संपर्क बहाल करने के लिए किन दूरसंचार साधनों का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "140-series telemarketing calls and GPON FTTH",
+          "hi": "140-सीरीज़ टेलीमार्केटिंग कॉल और GPON FTTH"
+        },
+        "b": {
+          "en": "Typosquatting filters and KYC re-verification",
+          "hi": "टाइपोस्क्वैटिंग फ़िल्टर और KYC पुनः सत्यापन"
+        },
+        "c": {
+          "en": "Cell Broadcast / SACHET alerts, COW (Cell on Wheels), Intra-Circle Roaming (ICR), and Ham radio / Satellite links",
+          "hi": "सेल ब्रॉडकास्ट / SACHET अलर्ट, COW (Cell on Wheels), इंट्रा-सर्कल रोमिंग (ICR), और हैम रेडियो / सैटेलाइट लिंक"
+        },
+        "d": {
+          "en": "Public Wi-Fi hotspots and MNP porting codes",
+          "hi": "सार्वजनिक Wi-Fi हॉटस्पॉट और MNP पोर्टिंग कोड"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Combine one-to-many emergency alerts, vehicle-mounted mobile towers, cross-operator roaming, and tower-independent radio/satellite backup.",
+        "hi": "एक-से-अनेक आपातकालीन अलर्ट, वाहन पर लगे मोबाइल टावर, दूसरे ऑपरेटर के नेटवर्क पर रोमिंग और टावर-मुक्त रेडियो/सैटेलाइट विकल्पों को जोड़ें।"
+      },
+      "explanation": {
+        "en": "During cyclones, Cell Broadcast and SACHET (run with NDMA — National Disaster Management Authority) deliver instant, congestion-free alerts; COW (Cell on Wheels) deploys vehicle-mounted towers; ICR (Intra-Circle Roaming) lets users connect via any surviving operator; and Amateur (Ham) radio or satellite links work when ground towers fail (plus 112 works across any available network). (Other terms: GPON = Gigabit Passive Optical Network, FTTH = Fibre To The Home, KYC = Know Your Customer, Wi-Fi = Wireless Fidelity, MNP = Mobile Number Portability).",
+        "hi": "चक्रवात के दौरान सेल ब्रॉडकास्ट और SACHET (NDMA यानी National Disaster Management Authority / राष्ट्रीय आपदा प्रबंधन प्राधिकरण के साथ) बिना नेटवर्क भीड़भाड़ के अलर्ट भेजते हैं; COW (Cell on Wheels) वाहन पर मोबाइल टावर लगाकर कवरेज बहाल करता है; ICR (Intra-Circle Roaming) से लोग किसी भी चालू ऑपरेटर के नेटवर्क का उपयोग कर सकते हैं; और हैम रेडियो व सैटेलाइट लिंक टावर नष्ट होने पर भी काम करते हैं। (GPON = Gigabit Passive Optical Network, FTTH = Fibre To The Home, KYC = Know Your Customer, Wi-Fi = Wireless Fidelity, MNP = Mobile Number Portability)।"
+      },
+      "key_takeaway": {
+        "en": "Disaster Telecom Toolkit = Cell Broadcast / SACHET + COW + ICR + Ham Radio / Satellite + 112.",
+        "hi": "आपदा दूरसंचार साधन = सेल ब्रॉडकास्ट / SACHET + COW + ICR + हैम रेडियो / सैटेलाइट + 112।"
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "[State Predictor | Booklet: Everyday Telecom Services] Inside a thick-walled basement with weak mobile tower signal but a strong home broadband router, which feature allows you to make normal voice calls using your own mobile number?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: रोज़मर्रा की दूरसंचार सेवाएँ] मोटी दीवारों वाले बेसमेंट में, जहाँ मोबाइल टावर का सिग्नल कमज़ोर हो लेकिन घर का ब्रॉडबैंड राउटर मजबूत हो, कौन-सी सुविधा आपको अपने ही मोबाइल नंबर से सामान्य वॉयस कॉल करने देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "DND (Do Not Disturb)",
+          "hi": "DND (डू नॉट डिस्टर्ब)"
+        },
+        "b": {
+          "en": "VoWiFi (Wi-Fi Calling)",
+          "hi": "VoWiFi (वाई-फाई कॉलिंग / Wi-Fi Calling)"
+        },
+        "c": {
+          "en": "NFC (Near Field Communication)",
+          "hi": "NFC (नियर फील्ड कम्युनिकेशन)"
+        },
+        "d": {
+          "en": "M2M (Machine-to-Machine) telemetry",
+          "hi": "M2M (मशीन-से-मशीन) टेलीमेट्री"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Unlike WhatsApp calls, this native phone feature routes regular carrier voice calls over your local wireless internet router.",
+        "hi": "व्हाट्सएप कॉल के विपरीत, यह सुविधा आपके सामान्य मोबाइल नंबर की कॉल को आपके स्थानीय वाई-फाई राउटर के माध्यम से जोड़ती है।"
+      },
+      "explanation": {
+        "en": "VoWiFi stands for Voice over Wi-Fi (Wireless Fidelity), also called Wi-Fi Calling. It lets you make normal voice calls on your own mobile number over a Wi-Fi connection when indoor mobile signal is weak (if supported by your phone and operator), unlike VoLTE (Voice over Long Term Evolution) which uses the cellular LTE network. (Other terms: DND = Do Not Disturb, NFC = Near Field Communication, M2M = Machine to Machine).",
+        "hi": "VoWiFi का पूरा रूप Voice over Wi-Fi (Wireless Fidelity) यानी वाई-फाई कॉलिंग है। यह कमजोर मोबाइल सिग्नल वाले स्थानों में मजबूत वाई-फाई के जरिए आपके अपने नंबर से सामान्य कॉल करने की सुविधा देता है (जबकि VoLTE यानी Voice over Long Term Evolution सेलुलर LTE नेटवर्क का उपयोग करता है)। (DND = Do Not Disturb, NFC = Near Field Communication, M2M = Machine to Machine)।"
+      },
+      "key_takeaway": {
+        "en": "VoWiFi (Voice over Wi-Fi) = Normal calls on your mobile number over Wi-Fi in weak-signal indoors.",
+        "hi": "VoWiFi (वॉयस ओवर वाई-फाई) = कमजोर सिग्नल वाले कमरों में वाई-फाई के जरिए सामान्य नंबर से कॉलिंग।"
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "[State Predictor | Booklet: Behind the Scenes — May 2025] Which government body introduced the Financial Fraud Risk Indicator (FRI) in May 2025 as part of the Digital Intelligence Platform (DIP)?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: पर्दे के पीछे — मई 2025] डिजिटल इंटेलिजेंस प्लेटफॉर्म (DIP) के हिस्से के रूप में मई 2025 में वित्तीय धोखाधड़ी जोखिम संकेतक (FRI) किस सरकारी निकाय द्वारा शुरू किया गया?"
+      },
+      "options": {
+        "a": {
+          "en": "Department of Telecommunications (DoT)",
+          "hi": "दूरसंचार विभाग (Department of Telecommunications / DoT)"
+        },
+        "b": {
+          "en": "Reserve Bank of India (RBI)",
+          "hi": "भारतीय रिज़र्व बैंक (Reserve Bank of India / RBI)"
+        },
+        "c": {
+          "en": "Securities and Exchange Board of India (SEBI)",
+          "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI)"
+        },
+        "d": {
+          "en": "Indian Space Research Organisation (ISRO)",
+          "hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO)"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Do not fall for the banking trap—this indicator integrates Chakshu and I4C telecom-number intelligence and is explicitly noted as NOT an RBI initiative.",
+        "hi": "बैंकिंग के जाल में न फँसें—यह संकेतक चक्षु और I4C के नंबर डेटा का उपयोग करता है और पुस्तिका में स्पष्ट रूप से इसे RBI की पहल नहीं बताया गया है।"
+      },
+      "explanation": {
+        "en": "FRI (Financial Fraud Risk Indicator) was introduced in May 2025 by DoT (Department of Telecommunications)—not RBI (Reserve Bank of India)—as part of its DIP (Digital Intelligence Platform). Using inputs from I4C (Indian Cyber Crime Coordination Centre) and Chakshu, it classifies mobile numbers as Medium, High, or Very High risk so banks and UPI (Unified Payments Interface) apps can delay or decline risky transactions. (Other terms: SEBI = Securities and Exchange Board of India, ISRO = Indian Space Research Organisation).",
+        "hi": "FRI (Financial Fraud Risk Indicator / वित्तीय धोखाधड़ी जोखिम संकेतक) की शुरुआत मई 2025 में DoT (Department of Telecommunications / दूरसंचार विभाग) ने की थी—न कि RBI (Reserve Bank of India / भारतीय रिज़र्व बैंक) ने। यह DIP (Digital Intelligence Platform) का हिस्सा है, जो I4C (Indian Cyber Crime Coordination Centre) और चक्षु के डेटा से नंबरों को मध्यम, उच्च या अति-उच्च जोखिम में वर्गीकृत करता है ताकि बैंक और UPI (Unified Payments Interface) ऐप जोखिम भरे लेन-देन को रोक या विलंबित कर सकें। (SEBI = Securities and Exchange Board of India, ISRO = Indian Space Research Organisation)।"
+      },
+      "key_takeaway": {
+        "en": "FRI (Financial Fraud Risk Indicator, May 2025) = DoT initiative (NOT RBI), part of DIP.",
+        "hi": "FRI (वित्तीय धोखाधड़ी जोखिम संकेतक, मई 2025) = DoT की पहल (RBI की नहीं), DIP का हिस्सा।"
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "[State Predictor | Booklet: Porting & Number Quarantine] After a SIM replacement (swap), for how many days is Mobile Number Portability (MNP) blocked, and what is the minimum cooling-off period before a permanently disconnected number is reissued to a new customer?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: पोर्टिंग और नंबर क्वारंटाइन] SIM बदलने (रप्लेसमेंट) के बाद कितने दिनों तक मोबाइल नंबर पोर्टेबिलिटी (MNP) पर रोक रहती है, और स्थायी रूप से बंद हुए नंबर को किसी नए ग्राहक को दोबारा जारी करने की न्यूनतम अवधि क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "24 hours for porting; 30 days for reissue",
+          "hi": "पोर्टिंग के लिए 24 घंटे; पुनः जारी करने के लिए 30 दिन"
+        },
+        "b": {
+          "en": "15 days for porting; 60 days for reissue",
+          "hi": "पोर्टिंग के लिए 15 दिन; पुनः जारी करने के लिए 60 दिन"
+        },
+        "c": {
+          "en": "7 days for porting; at least 90 days for reissue",
+          "hi": "पोर्टिंग के लिए 7 दिन; पुनः जारी करने के लिए कम से कम 90 दिन"
+        },
+        "d": {
+          "en": "30 days for porting; 180 days for reissue",
+          "hi": "पोर्टिंग के लिए 30 दिन; पुनः जारी करने के लिए 180 दिन"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "One week gives the real owner time to spot a fraudulent SIM swap, while three months protects privacy before recycling an old number.",
+        "hi": "एक सप्ताह असली मालिक को नकली SIM स्वैप पकड़ने का समय देता है, जबकि तीन महीने पुराने नंबर को दोबारा जारी करने से पहले गोपनीयता की रक्षा करते हैं।"
+      },
+      "explanation": {
+        "en": "Under MNP (Mobile Number Portability) rules, porting is blocked for 7 days after a SIM (Subscriber Identity Module) replacement so the genuine owner can detect fraudulent swaps (and an unauthorized PORT request sent to 1900 can be cancelled via CANCEL within 24 hours). Separately, a permanently disconnected number is not reissued to a new customer for at least 90 days.",
+        "hi": "MNP (Mobile Number Portability / मोबाइल नंबर पोर्टेबिलिटी) नियमों के तहत, SIM (Subscriber Identity Module / सब्सक्राइबर आइडेंटिटी मॉड्यूल) बदलने के बाद 7 दिनों तक नंबर पोर्ट नहीं किया जा सकता, ताकि असली मालिक किसी धोखाधड़ी को पकड़ सके (और बिना अनुमति 1900 पर भेजे गए PORT अनुरोध को 24 घंटे में CANCEL लिखकर रद्द किया जा सकता है)। वहीं, स्थायी रूप से बंद हुए नंबर को कम से कम 90 दिनों तक नए ग्राहक को जारी नहीं किया जाता।"
+      },
+      "key_takeaway": {
+        "en": "SIM Swap Porting Freeze = 7 days | Disconnected Number Reissue Cooling Period = 90 days.",
+        "hi": "SIM स्वैप के बाद पोर्टिंग रोक = 7 दिन | बंद नंबर दोबारा जारी करने की अवधि = कम से कम 90 दिन।"
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "[State Predictor | Booklet: DPDP Act 2023] Under India's Digital Personal Data Protection (DPDP) Act, 2023, what is the individual whose personal data is collected called, and what must a platform obtain before processing the data of a child under 18?",
+        "hi": "[राज्य स्तर संभावित | पुस्तिका: DPDP अधिनियम 2023] भारत के डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम, 2023 के तहत, जिस व्यक्ति का डेटा एकत्र किया जाता है उसे क्या कहते हैं, और 18 वर्ष से कम उम्र के बच्चे का डेटा संसाधित करने से पहले प्लेटफॉर्म को क्या प्राप्त करना अनिवार्य है?"
+      },
+      "options": {
+        "a": {
+          "en": "Data Fiduciary; only an automated email confirmation",
+          "hi": "डेटा फ़िड्यूशरी (Data Fiduciary); केवल स्वचालित ईमेल पुष्टि"
+        },
+        "b": {
+          "en": "Adjudicating Officer; a ₹500 registration fee",
+          "hi": "न्यायनिर्णायक अधिकारी; ₹500 का पंजीकरण शुल्क"
+        },
+        "c": {
+          "en": "System Integrator; a Digital Signature from TRAI",
+          "hi": "सिस्टम इंटीग्रेटर; TRAI से डिजिटल हस्ताक्षर"
+        },
+        "d": {
+          "en": "Data Principal; verifiable consent of a parent or guardian (with no tracking or targeted ads)",
+          "hi": "डेटा प्रिंसिपल (Data Principal); माता-पिता या अभिभावक की सत्यापन योग्य सहमति (और कोई ट्रैकिंग या लक्षित विज्ञापन नहीं)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Distinguish between the 'Principal' (the person the data belongs to) and the 'Fiduciary' (the organization deciding how to use it).",
+        "hi": "'प्रिंसिपल' (जिस व्यक्ति का डेटा है) और 'फ़िड्यूशरी' (जो संस्था डेटा का उपयोग तय करती है) के बीच अंतर करें।"
+      },
+      "explanation": {
+        "en": "Under the DPDP (Digital Personal Data Protection) Act, 2023, the individual whose personal data is collected is the Data Principal, while the organization deciding how to process it is the Data Fiduciary. Before processing the data of a child under 18, platforms must obtain verifiable consent from a parent or guardian and must not track children or target ads at them. (Note: TRAI stands for Telecom Regulatory Authority of India).",
+        "hi": "DPDP (Digital Personal Data Protection / डिजिटल व्यक्तिगत डेटा संरक्षण) अधिनियम, 2023 के तहत, जिस व्यक्ति का डेटा एकत्र किया जाता है उसे डेटा प्रिंसिपल (Data Principal) कहा जाता है, जबकि डेटा के उपयोग का निर्णय लेने वाली संस्था को डेटा फ़िड्यूशरी (Data Fiduciary) कहते हैं। 18 वर्ष से कम उम्र के बच्चे का डेटा संसाधित करने से पहले माता-पिता या अभिभावक की सत्यापन योग्य सहमति लेना अनिवार्य है, और बच्चों की ट्रैकिंग या उन पर लक्षित विज्ञापन (Targeted Ads) प्रतिबंधित हैं। (TRAI = Telecom Regulatory Authority of India)।"
+      },
+      "key_takeaway": {
+        "en": "DPDP Act 2023: User = Data Principal | Organisation = Data Fiduciary | Under-18 = Verifiable parental consent + no tracking/ads.",
+        "hi": "DPDP एक्ट 2023: व्यक्ति = डेटा प्रिंसिपल | संस्था = डेटा फ़िड्यूशरी | 18 से कम उम्र = अभिभावक की सहमति + नो ट्रैकिंग/ऐड्स।"
+      }
+    }
+  ]
+}
