@@ -1,0 +1,787 @@
+{
+  "metadata": {
+    "chapter_number": 0,
+    "domain_number": 0,
+    "part": 6,
+    "chapter_title": "State Round Untouched Areas Pack (All 12 Domains)",
+    "domain_title": "State Round Untouched Areas Pack (All 12 Domains)",
+    "chapter_title_hindi": "राज्य स्तर अछूते विषय पैक (सभी 12 डोमेन)",
+    "domain_title_hindi": "राज्य स्तर अछूते विषय पैक (सभी 12 डोमेन)",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 20,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-21T00:10:00Z",
+    "version": "1.0",
+    "note": "20 completely unique State/Zonal-level questions built exclusively from untouched areas of the DoT study material, with zero overlap against all 520 existing questions and full forms of every short form in all explanations."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-21T00:10:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and cross-checked for zero overlap against all 520 existing questions across 38 JSON files. Balanced option distribution: a=5, b=5, c=5, d=5."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Untouched Area | Domain 5 — Handset Radiation] A student wants to check their smartphone's Specific Absorption Rate (SAR) before buying or using it. Which dial code shows this value, and what is India's maximum permitted SAR limit for mobile handsets?",
+        "hi": "[अछूता क्षेत्र | डोमेन 5 — हैंडसेट विकिरण] एक छात्र अपने स्मार्टफोन का विशिष्ट अवशोषण दर (SAR) मान जांचना चाहता है। कौन सा डायल कोड यह मान दिखाता है, और भारत में मोबाइल हैंडसेट के लिए अधिकतम अनुमत SAR सीमा क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "*#06# — maximum limit of 10 W/kg averaged over 10 grams of tissue",
+          "hi": "*#06# — 10 ग्राम ऊतक पर औसत 10 W/kg की अधिकतम सीमा"
+        },
+        "b": {
+          "en": "*#07# — maximum limit of 1.6 W/kg averaged over 1 gram of tissue",
+          "hi": "*#07# — 1 ग्राम ऊतक पर औसत 1.6 W/kg की अधिकतम सीमा"
+        },
+        "c": {
+          "en": "*#07# — maximum limit of 5.0 W/m² measured at the nearest tower",
+          "hi": "*#07# — निकटतम टावर पर मापी गई 5.0 W/m² की अधिकतम सीमा"
+        },
+        "d": {
+          "en": "*99# — maximum limit of 1.6 W/kg averaged over 10 grams of tissue",
+          "hi": "*99# — 10 ग्राम ऊतक पर औसत 1.6 W/kg की अधिकतम सीमा"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Do not confuse *#06# (IMEI) or tower power density (W/m²) with handset tissue absorption (W/kg).",
+        "hi": "*#06# (IMEI) या टावर पावर घनत्व (W/m²) को हैंडसेट ऊतक अवशोषण (W/kg) के साथ भ्रमित न करें।"
+      },
+      "explanation": {
+        "en": "Dialing *#07# displays a mobile handset's SAR (Specific Absorption Rate), which measures the rate at which RF (Radio Frequency) energy is absorbed by human body tissue. In India, the prescribed handset limit is 1.6 W/kg (Watts per kilogram) averaged over 1 gram of tissue. By contrast, *#06# displays the IMEI (International Mobile Equipment Identity), *99# is for offline UPI (Unified Payments Interface) banking, and W/m² (Watts per square metre) measures base station EMF (Electromagnetic Field) power density.",
+        "hi": "*#07# डायल करने से मोबाइल हैंडसेट का SAR (Specific Absorption Rate / विशिष्ट अवशोषण दर) दिखाई देता है, जो मानव शरीर के ऊतकों द्वारा RF (Radio Frequency / रेडियो आवृत्ति) ऊर्जा के अवशोषण की दर मापता है। भारत में हैंडसेट के लिए निर्धारित सीमा 1 ग्राम ऊतक पर औसत 1.6 W/kg (Watts per kilogram / वाट प्रति किलोग्राम) है। इसके विपरीत, *#06# से IMEI (International Mobile Equipment Identity), *99# से ऑफलाइन UPI (Unified Payments Interface) बैंकिंग और W/m² (Watts per square metre) से टावर का EMF (Electromagnetic Field) घनत्व मापा जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Dial *#07# to check handset SAR; India's limit is 1.6 W/kg averaged over 1 gram of tissue.",
+        "hi": "हैंडसेट का SAR देखने के लिए *#07# डायल करें; भारत में इसकी सीमा 1 ग्राम ऊतक पर 1.6 W/kg है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Untouched Area | Domain 5 & 6 — Panic Button & Childline] In an urgent physical emergency on a mobile phone sold in India, which hardware action triggers a panic call to 112, and which separate 24x7 toll-free helpline serves children in need of help?",
+        "hi": "[अछूता क्षेत्र | डोमेन 5 और 6 — पैनिक बटन व चाइल्डलाइन] भारत में बिकने वाले मोबाइल फोन पर किसी तात्कालिक शारीरिक आपात स्थिति में कौन सी हार्डवेयर क्रिया 112 पर पैनिक कॉल भेजती है, और ज़रूरतमंद बच्चों के लिए कौन सी अलग 24x7 निःशुल्क हेल्पलाइन है?"
+      },
+      "options": {
+        "a": {
+          "en": "Pressing the power button three times quickly triggers 112; 1098 is CHILDLINE",
+          "hi": "पावर बटन को जल्दी-जल्दी तीन बार दबाने से 112 पर कॉल जाती है; 1098 चाइल्डलाइन (CHILDLINE) है"
+        },
+        "b": {
+          "en": "Pressing the volume-down button five times triggers 112; 1909 is CHILDLINE",
+          "hi": "वॉल्यूम-डाउन बटन पाँच बार दबाने से 112 पर कॉल जाती है; 1909 चाइल्डलाइन है"
+        },
+        "c": {
+          "en": "Pressing the power button three times quickly triggers 1930; 1098 is for DND",
+          "hi": "पावर बटन तीन बार दबाने से 1930 पर कॉल जाती है; 1098 DND के लिए है"
+        },
+        "d": {
+          "en": "Dialing *#06# triggers 112; 14422 is CHILDLINE",
+          "hi": "*#06# डायल करने से 112 पर कॉल जाती है; 14422 चाइल्डलाइन है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Remember: 112 is the single emergency number (Police/Ambulance/Fire), whereas 1909 is DND and 1930 is financial cybercrime.",
+        "hi": "याद रखें: 112 एकल आपातकालीन नंबर है, जबकि 1909 DND और 1930 वित्तीय साइबर अपराध के लिए है।"
+      },
+      "explanation": {
+        "en": "Phones sold in India feature a mandatory panic button: pressing the power button three times quickly sends an emergency call to 112 (the single national emergency number for police, ambulance, and fire). Separately, 1098 is CHILDLINE, a free round-the-clock helpline for children in need. By contrast, 1909 is for DND (Do Not Disturb) spam registration, 1930 is the cybercrime helpline, and 14422 is for KYM (Know Your Mobile) IMEI (International Mobile Equipment Identity) checks.",
+        "hi": "भारत में बिकने वाले फोन में पैनिक बटन सुविधा होती है: पावर बटन को जल्दी-जल्दी तीन बार दबाने से 112 (पुलिस, एम्बुलेंस और अग्निशमन के लिए एकल राष्ट्रीय आपातकालीन नंबर) पर आपातकालीन कॉल जाती है। इसके अलावा, 1098 चाइल्डलाइन (CHILDLINE) है, जो ज़रूरतमंद बच्चों के लिए चौबीसों घंटे निःशुल्क हेल्पलाइन है। वहीं 1909 DND (Do Not Disturb) के लिए, 1930 साइबर अपराध के लिए और 14422 KYM (Know Your Mobile) IMEI (International Mobile Equipment Identity) जांच के लिए है।"
+      },
+      "key_takeaway": {
+        "en": "Power button 3 times = 112 emergency panic call; 1098 = 24x7 CHILDLINE helpline.",
+        "hi": "पावर बटन 3 बार = 112 पैनिक कॉल; 1098 = 24x7 चाइल्डलाइन हेल्पलाइन।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Untouched Area | Domain 5 — Juice Jacking & E-Waste] What is 'juice jacking', and what is the exact safe sequence recommended before selling or giving away an old mobile phone for recycling?",
+        "hi": "[अछूता क्षेत्र | डोमेन 5 — जूस जैकिंग और ई-कचरा] 'जूस जैकिंग' (Juice Jacking) क्या है, और पुराना मोबाइल फोन बेचने या रीसाइक्लिंग के लिए देने से पहले कौन सा सही और सुरक्षित क्रम अपनाने की सलाह दी जाती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Battery overheating during fast charging; simply remove the SIM card and sell it",
+          "hi": "फास्ट चार्जिंग के दौरान बैटरी गर्म होना; केवल SIM कार्ड निकालकर फोन बेच दें"
+        },
+        "b": {
+          "en": "Data theft via a tampered public USB charging port; back up data, sign out of accounts, and perform a factory reset",
+          "hi": "छेड़छाड़ किए गए सार्वजनिक USB चार्जिंग पोर्ट से डेटा चोरी; डेटा का बैकअप लें, खातों से साइन आउट करें और फैक्टरी रीसेट करें"
+        },
+        "c": {
+          "en": "Stealing Wi-Fi passwords over Bluetooth; delete only the call log before recycling",
+          "hi": "ब्लूटूथ से Wi-Fi पासवर्ड चुराना; रीसाइक्लिंग से पहले केवल कॉल लॉग हटा दें"
+        },
+        "d": {
+          "en": "Installing apps from the official app store; format only the external memory card",
+          "hi": "आधिकारिक ऐप स्टोर से ऐप इंस्टॉल करना; केवल बाहरी मेमोरी कार्ड को फॉर्मेट करें"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Public USB ports carry both electrical power and data lines; deleting only a few files leaves accounts signed in.",
+        "hi": "सार्वजनिक USB पोर्ट में बिजली और डेटा दोनों लाइनें होती हैं; केवल कुछ फाइलें हटाने से खाते साइन-इन रह जाते हैं।"
+      },
+      "explanation": {
+        "en": "Juice jacking is data theft or malware infection carried out through a tampered public USB (Universal Serial Bus) charging port. Before selling, giving away, or disposing of an old phone as e-waste (electronic waste) through authorised channels, users should follow three steps: back up needed data, sign out of all accounts, and perform a factory reset to erase personal data securely, while also removing the SIM (Subscriber Identity Module). Wi-Fi (Wireless Fidelity) and Bluetooth are unrelated to USB port tampering.",
+        "hi": "जूस जैकिंग (Juice Jacking) छेड़छाड़ किए गए सार्वजनिक USB (Universal Serial Bus / यूनिवर्सल सीरियल बस) चार्जिंग पोर्ट के माध्यम से होने वाली डेटा चोरी है। पुराना फोन बेचने या अधिकृत माध्यमों से e-waste (Electronic Waste / ई-कचरा) के रूप में देने से पहले तीन कदम ज़रूरी हैं: ज़रूरी डेटा का बैकअप लें, सभी खातों से साइन आउट करें, और व्यक्तिगत डेटा सुरक्षित रूप से मिटाने के लिए फैक्टरी रीसेट करें (साथ ही SIM / Subscriber Identity Module निकाल लें)। Wi-Fi (Wireless Fidelity) का इससे संबंध नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "Juice jacking steals data via tampered public USB ports; before disposal, always Back Up → Sign Out → Factory Reset.",
+        "hi": "जूस जैकिंग सार्वजनिक USB पोर्ट से डेटा चुराती है; पुराना फोन देने से पहले बैकअप → साइन आउट → फैक्टरी रीसेट ज़रूरी है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Untouched Area | Domain 8 — Device Setu (ICDR) & MTCTE Scope] Which portal lets manufacturers and importers register devices and obtain IMEI certificates free of charge to keep duplicate IMEIs out, and which equipment falls under MTCTE?",
+        "hi": "[अछूता क्षेत्र | डोमेन 8 — डिवाइस सेतु (ICDR) व MTCTE का दायरा] कौन सा पोर्टल निर्माताओं व आयातकों को नकली/डुप्लिकेट IMEI रोकने के लिए निःशुल्क IMEI प्रमाणपत्र प्राप्त करने की सुविधा देता है, और कौन सा उपकरण MTCTE के दायरे में आता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Tarang Sanchar; household refrigerators and ceiling fans fall under MTCTE",
+          "hi": "तरंग संचार; घरेलू रेफ्रिजरेटर और छत के पंखे MTCTE के अंतर्गत आते हैं"
+        },
+        "b": {
+          "en": "TAFCOP; only personal SIM cards fall under MTCTE",
+          "hi": "TAFCOP; केवल व्यक्तिगत SIM कार्ड MTCTE के अंतर्गत आते हैं"
+        },
+        "c": {
+          "en": "Device Setu (ICDR); telecom transmission gear such as an Optical Network Terminal (ONT) falls under MTCTE",
+          "hi": "डिवाइस सेतु (ICDR); ऑप्टिकल नेटवर्क टर्मिनल (ONT) जैसे दूरसंचार उपकरण MTCTE के अंतर्गत आते हैं"
+        },
+        "d": {
+          "en": "Chakshu; only satellite DTH dishes fall under MTCTE",
+          "hi": "चक्षु; केवल सैटेलाइट DTH डिश MTCTE के अंतर्गत आती हैं"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "MTCTE applies strictly to notified telecom equipment tested by TEC, never to ordinary kitchen or home appliances.",
+        "hi": "MTCTE केवल TEC द्वारा जाँचे गए अधिसूचित दूरसंचार उपकरणों पर लागू होता है, घरेलू बिजली के उपकरणों पर नहीं।"
+      },
+      "explanation": {
+        "en": "Device Setu, also known as ICDR (Indian Counterfeited Device Restriction), allows manufacturers and importers to register devices and obtain IMEI (International Mobile Equipment Identity) certificates free of charge, keeping fake and duplicate IMEIs out of the market. Meanwhile, MTCTE (Mandatory Testing and Certification of Telecom Equipment), administered by TEC (Telecommunication Engineering Centre), covers notified telecom equipment such as an ONT (Optical Network Terminal), but not household appliances like fans or refrigerators. Tarang Sanchar tracks EMF (Electromagnetic Field), TAFCOP (Telecom Analytics for Fraud management and Consumer Protection) checks SIMs (Subscriber Identity Modules), and DTH (Direct To Home) is satellite TV.",
+        "hi": "डिवाइस सेतु (Device Setu), जिसे ICDR (Indian Counterfeited Device Restriction) भी कहते हैं, निर्माताओं और आयातकों को निःशुल्क उपकरण पंजीकरण और IMEI (International Mobile Equipment Identity) प्रमाणपत्र दिलाता है ताकि नकली व डुप्लिकेट IMEI बाज़ार से बाहर रहें। वहीं TEC (Telecommunication Engineering Centre) के तहत MTCTE (Mandatory Testing and Certification of Telecom Equipment) में ONT (Optical Network Terminal) जैसे दूरसंचार उपकरण आते हैं, न कि पंखे या फ्रिज। तरंग संचार EMF (Electromagnetic Field) और TAFCOP (Telecom Analytics for Fraud management and Consumer Protection) SIM (Subscriber Identity Module) के लिए हैं, तथा DTH (Direct To Home) टीवी सेवा है।"
+      },
+      "key_takeaway": {
+        "en": "Device Setu (ICDR) issues free IMEI certificates to curb fake IMEIs; MTCTE certifies telecom gear like ONTs, not home appliances.",
+        "hi": "डिवाइस सेतु (ICDR) नकली IMEI रोकने को निःशुल्क प्रमाणपत्र देता है; MTCTE में ONT जैसे दूरसंचार उपकरण आते हैं, घरेलू उपकरण नहीं।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Untouched Area | Domain 6 — Social Engineering & '-ishing' Trio] A fraudster calls pretending to be a bank manager and asks for your ATM PIN and CVV, while another sends an SMS with a malicious link. What are these two specific forms of social engineering called?",
+        "hi": "[अछूता क्षेत्र | डोमेन 6 — सोशल इंजीनियरिंग व '-इशिंग' परिवार] एक धोखेबाज़ 'बैंक मैनेजर' बनकर कॉल पर आपका ATM PIN और CVV माँगता है, जबकि दूसरा खतरनाक लिंक वाला SMS भेजता है। सोशल इंजीनियरिंग के इन दोनों विशिष्ट रूपों को क्या कहा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Voice call = Smishing; SMS link = Vishing",
+          "hi": "वॉयस कॉल = स्मिशिंग (Smishing); SMS लिंक = विशिंग (Vishing)"
+        },
+        "b": {
+          "en": "Voice call = Ransomware; SMS link = Firewall",
+          "hi": "वॉयस कॉल = रैंसमवेयर; SMS लिंक = फ़ायरवॉल"
+        },
+        "c": {
+          "en": "Voice call = Typosquatting; SMS link = Netiquette",
+          "hi": "वॉयस कॉल = टाइपोस्क्वैटिंग; SMS लिंक = नेटिकेट"
+        },
+        "d": {
+          "en": "Voice call = Vishing; SMS link = Smishing",
+          "hi": "वॉयस कॉल = विशिंग (Vishing); SMS लिंक = स्मिशिंग (Smishing)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Match the first letters: 'V' stands for Voice, and 'Sm' stands for SMS.",
+        "hi": "पहले अक्षरों को मिलाएँ: 'V' का अर्थ Voice (वॉयस) और 'Sm' का अर्थ SMS है।"
+      },
+      "explanation": {
+        "en": "Almost every scam uses social engineering—manipulating human psychology via urgency, fear/greed, or requests for confidential details. Within the '-ishing' family, Vishing (Voice Phishing) occurs through voice calls (such as a fake bank manager asking for your ATM [Automated Teller Machine] PIN [Personal Identification Number] or CVV [Card Verification Value]), whereas Smishing (SMS [Short Message Service] Phishing) uses text messages with malicious links. Typosquatting uses look-alike URLs (Uniform Resource Locators), and Netiquette means polite online behaviour.",
+        "hi": "लगभग हर घोटाला सोशल इंजीनियरिंग (तत्काल दबाव, डर/लालच या गोपनीय जानकारी माँगकर मनोवैज्ञानिक हेरफेर) का उपयोग करता है। '-इशिंग' परिवार में Vishing (Voice Phishing) वॉयस कॉल से होती है—जैसे नकली बैंक मैनेजर द्वारा ATM (Automated Teller Machine) PIN (Personal Identification Number) या CVV (Card Verification Value) माँगना—जबकि Smishing (SMS Phishing) खतरनाक लिंक वाले SMS (Short Message Service) के ज़रिए होती है। Typosquatting मिलते-जुलते URL (Uniform Resource Locator) का उपयोग करती है।"
+      },
+      "key_takeaway": {
+        "en": "Vishing = Voice-call phishing; Smishing = SMS-link phishing (both exploit urgency, fear, or greed).",
+        "hi": "Vishing = वॉयस कॉल द्वारा धोखाधड़ी; Smishing = SMS लिंक द्वारा धोखाधड़ी।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Untouched Area | Domain 6 — Typosquatting & Money Mule] A student notices a website address 'sb1-online-kyc.com' (using digit '1' instead of 'i') and simultaneously receives an online offer to earn commission by letting strangers route money through their bank account. Which two cyber risks are shown here?",
+        "hi": "[अछूता क्षेत्र | डोमेन 6 — टाइपोस्क्वैटिंग व मनी म्यूल] एक छात्र 'sb1-online-kyc.com' (जिसमें 'i' की जगह '1' है) जैसा वेब पता देखता है और साथ ही उसे अपने बैंक खाते से अजनबियों का पैसा आगे भेजने पर कमीशन का ऑफर मिलता है। यहाँ कौन से दो साइबर जोखिम दिख रहे हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Typosquatting and becoming a Money Mule in money laundering",
+          "hi": "टाइपोस्क्वैटिंग (Typosquatting) और मनी लॉन्ड्रिंग में 'मनी म्यूल' (Money Mule) बनना"
+        },
+        "b": {
+          "en": "Carrier Aggregation and Network Slicing",
+          "hi": "कैरियर एग्रीगेशन और नेटवर्क स्लाइसिंग"
+        },
+        "c": {
+          "en": "Net Neutrality and Spectrum Refarming",
+          "hi": "नेट न्यूट्रैलिटी और स्पेक्ट्रम रीफार्मिंग"
+        },
+        "d": {
+          "en": "Digital Signature and Least Privilege",
+          "hi": "डिजिटल हस्ताक्षर और न्यूनतम विशेषाधिकार"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "A subtle spelling swap in a URL tricks your eyes, while lending your bank account to move illicit cash makes you part of the crime.",
+        "hi": "URL में अक्षर-बदल आँखों को धोखा देती है, और अवैध पैसा घुमाने के लिए बैंक खाता देना आपको अपराध का हिस्सा बना देता है।"
+      },
+      "explanation": {
+        "en": "Typosquatting uses a look-alike URL (Uniform Resource Locator) such as 'sb1-online-kyc.com' or 'mybnak.com' to steal login or KYC (Know Your Customer) details. Meanwhile, allowing others to use your bank account to transfer funds in exchange for commission can make you a 'money mule' in illegal money laundering. The remaining options belong to 5G (Fifth Generation) radio/core engineering, spectrum policy, and system security controls.",
+        "hi": "Typosquatting में 'sb1-online-kyc.com' या 'mybnak.com' जैसे मिलते-जुलते URL (Uniform Resource Locator) बनाकर लॉगिन या KYC (Know Your Customer) विवरण चुराए जाते हैं। वहीं, कमीशन के बदले किसी अन्य व्यक्ति को अपने बैंक खाते से पैसे घुमाने की अनुमति देना आपको अवैध धनशोधन में 'मनी म्यूल' (Money Mule) बना सकता है। अन्य विकल्प 5G (Fifth Generation) तकनीक, स्पेक्ट्रम नीति और सिस्टम सुरक्षा नियमों से जुड़े हैं।"
+      },
+      "key_takeaway": {
+        "en": "Look-alike URLs = Typosquatting; lending your bank account to move others' money = Money Mule risk.",
+        "hi": "मिलते-जुलते नकली URL = Typosquatting; दूसरों का पैसा घुमाने के लिए खाता देना = Money Mule जोखिम।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Untouched Area | Domain 6 — AI Voice Cloning & Deepfakes] A parent receives an urgent phone call that sounds exactly like their child's voice asking for immediate money due to an accident. According to the DoT booklet, what simple family precaution best defeats AI voice-cloning scams?",
+        "hi": "[अछूता क्षेत्र | डोमेन 6 — AI वॉयस क्लोनिंग व डीपफेक] एक अभिभावक को अचानक कॉल आता है जिसमें बिल्कुल उनके बच्चे जैसी आवाज़ में दुर्घटना बताकर तुरंत पैसे माँगे जाते हैं। DoT पुस्तिका के अनुसार, AI वॉयस-क्लोनिंग घोटाले को विफल करने का सबसे सरल पारिवारिक उपाय क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Switching the phone to 2G mode permanently",
+          "hi": "फोन को स्थायी रूप से 2G मोड पर कर देना"
+        },
+        "b": {
+          "en": "Asking the caller for a pre-decided family 'safe word' and verifying on the known number",
+          "hi": "कॉल करने वाले से पहले से तय पारिवारिक 'सेफ वर्ड' (गुप्त शब्द) पूछना और ज्ञात नंबर पर कॉल कर पुष्टि करना"
+        },
+        "c": {
+          "en": "Sending a small ₹1 UPI test payment first",
+          "hi": "पहले ₹1 का छोटा UPI परीक्षण भुगतान भेजना"
+        },
+        "d": {
+          "en": "Sharing your Aadhaar OTP to confirm the caller's identity",
+          "hi": "कॉल करने वाले की पहचान के लिए अपना आधार OTP साझा करना"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "An AI model can copy a voice from a short social-media clip, but it cannot guess a private secret shared only inside your home.",
+        "hi": "AI मॉडल आवाज़ की नकल कर सकता है, लेकिन आपके परिवार के निजी गुप्त शब्द का अनुमान नहीं लगा सकता।"
+      },
+      "explanation": {
+        "en": "AI (Artificial Intelligence) voice cloning can imitate a relative's voice, while deepfakes manipulate audio, video, or images. As recommended in the DoT (Department of Telecommunications) booklet, a private family 'safe word' known only to family members—combined with calling the person back on their known number—defeats AI voice-cloning scams. Never send test UPI (Unified Payments Interface) payments or share OTPs (One Time Passwords) under 2G (Second Generation) or any network.",
+        "hi": "AI (Artificial Intelligence / कृत्रिम बुद्धिमत्ता) वॉयस क्लोनिंग किसी रिश्तेदार की आवाज़ की हूबहू नकल कर सकती है, जबकि डीपफेक ऑडियो-वीडियो को बदल देते हैं। DoT (Department of Telecommunications / दूरसंचार विभाग) पुस्तिका के अनुसार, केवल परिवार के सदस्यों को पता एक गुप्त 'सेफ वर्ड' (Safe Word) पूछना और उनके ज्ञात नंबर पर कॉल कर पुष्टि करना इस घोटाले को विफल करता है। कभी भी UPI (Unified Payments Interface) भुगतान न करें और न ही OTP (One Time Password) या 2G (Second Generation) सेटिंग्स पर भरोसा करें।"
+      },
+      "key_takeaway": {
+        "en": "A private family 'safe word' + calling back on the known number defeats AI voice-cloning scams.",
+        "hi": "निजी पारिवारिक 'सेफ वर्ड' और ज्ञात नंबर पर कॉलबैक AI वॉयस-क्लोनिंग घोटाले को नाकाम करता है।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Untouched Area | Domain 6 — UCC, DND & 140-Series] A citizen receives unwanted marketing calls from a 10-digit personal mobile number instead of a 140-series number. What are such unwanted marketing communications officially called, and which code/portal is used to register DND and complain?",
+        "hi": "[अछूता क्षेत्र | डोमेन 6 — UCC, DND व 140-सीरीज़] एक नागरिक को पंजीकृत 140-सीरीज़ के बजाय किसी सामान्य 10-अंकीय मोबाइल नंबर से अवांछित मार्केटिंग कॉल आते हैं। ऐसे अवांछित प्रचार संचार को आधिकारिक तौर पर क्या कहते हैं, और DND पंजीकरण व शिकायत किस कोड से होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "AGR (Adjusted Gross Revenue); report via *#07#",
+          "hi": "AGR (Adjusted Gross Revenue); *#07# से शिकायत करें"
+        },
+        "b": {
+          "en": "VoNR (Voice over New Radio); report via 1900",
+          "hi": "VoNR (Voice over New Radio); 1900 से शिकायत करें"
+        },
+        "c": {
+          "en": "UCC (Unsolicited Commercial Communication); register/complain via 1909 (NCPR) or TRAI DND app",
+          "hi": "UCC (अवांछित वाणिज्यिक संचार); 1909 (NCPR) या TRAI DND ऐप से पंजीकरण व शिकायत करें"
+        },
+        "d": {
+          "en": "eMBB (Enhanced Mobile Broadband); report via 14422",
+          "hi": "eMBB (Enhanced Mobile Broadband); 14422 से शिकायत करें"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of the exact expansion of UCC and the four-digit TRAI spam-blocking short code.",
+        "hi": "UCC के सटीक विस्तार और स्पैम रोकने वाले चार-अंकीय TRAI कोड के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "Unwanted marketing calls and SMS (Short Message Service) are officially termed UCC (Unsolicited Commercial Communication). Citizens can register for DND (Do Not Disturb)—also known as NCPR (National Customer Preference Register)—by sending an SMS to 1909 or via the TRAI (Telecom Regulatory Authority of India) DND app. Registered telemarketers must use the 140 number series for promotional calls, and templates are registered on a blockchain DLT (Distributed Ledger Technology) system. By contrast, AGR (Adjusted Gross Revenue), VoNR (Voice over New Radio), and eMBB (Enhanced Mobile Broadband) are unrelated to spam.",
+        "hi": "अवांछित मार्केटिंग कॉल और SMS (Short Message Service) को आधिकारिक रूप से UCC (Unsolicited Commercial Communication / अवांछित वाणिज्यिक संचार) कहा जाता है। नागरिक 1909 पर SMS भेजकर या TRAI (Telecom Regulatory Authority of India) के DND (Do Not Disturb) ऐप (जिसे NCPR / National Customer Preference Register भी कहते हैं) के माध्यम से पंजीकरण व शिकायत कर सकते हैं। टेलीमार्केटरों को प्रचार कॉल के लिए 140 सीरीज़ का उपयोग करना होता है और टेम्पलेट DLT (Distributed Ledger Technology) पर दर्ज होते हैं। AGR (Adjusted Gross Revenue), VoNR (Voice over New Radio) और eMBB (Enhanced Mobile Broadband) इससे संबंधित नहीं हैं।"
+      },
+      "key_takeaway": {
+        "en": "Unwanted marketing calls/SMS = UCC; block and report via 1909 (DND/NCPR), while registered telemarketers use 140-series.",
+        "hi": "अवांछित मार्केटिंग कॉल/SMS = UCC; 1909 (DND/NCPR) से ब्लॉक व शिकायत करें, टेलीमार्केटर 140-सीरीज़ उपयोग करते हैं।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Untouched Area | Domain 7 — 5G Core (SBA) vs 4G Core (EPC)] How does the architecture of the 5G Core (5GC) differ fundamentally from the 4G Evolved Packet Core (EPC)?",
+        "hi": "[अछूता क्षेत्र | डोमेन 7 — 5G कोर (SBA) बनाम 4G कोर (EPC)] 5G कोर (5GC) की संरचना 4G के इवॉल्व्ड पैकेट कोर (EPC) से मूल रूप से किस प्रकार भिन्न है?"
+      },
+      "options": {
+        "a": {
+          "en": "5G Core uses Service-Based Architecture (SBA) with separated control and user planes",
+          "hi": "5G कोर में अलग-अलग कंट्रोल प्लेन और यूज़र प्लेन के साथ सर्विस-बेस्ड आर्किटेक्चर (SBA) का उपयोग होता है"
+        },
+        "b": {
+          "en": "5G Core relies entirely on manual circuit-switched trunk exchanges",
+          "hi": "5G कोर पूरी तरह से मैनुअल सर्किट-स्विच्ड ट्रंक एक्सचेंज पर निर्भर करता है"
+        },
+        "c": {
+          "en": "5G Core removes all authentication and session management functions",
+          "hi": "5G कोर सभी प्रमाणीकरण और सत्र प्रबंधन कार्यों को हटा देता है"
+        },
+        "d": {
+          "en": "5G Core operates only on licence-exempt 2.4 GHz Wi-Fi channels",
+          "hi": "5G कोर केवल लाइसेंस-मुक्त 2.4 GHz Wi-Fi चैनलों पर काम करता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "In 5GC, core functions offer services to each other via standard interfaces, while signalling and actual user traffic travel on separate planes.",
+        "hi": "5GC में कोर के कार्य मानक इंटरफ़ेस से एक-दूसरे को सेवाएँ देते हैं, और सिग्नलिंग व वास्तविक डेटा अलग-अलग प्लेन पर चलते हैं।"
+      },
+      "explanation": {
+        "en": "The 5GC (5G Core) manages authentication, session management, and connectivity using SBA (Service-Based Architecture), where network functions offer services to each other over standard interfaces, separating the control plane (signalling) from the user plane (actual data). By contrast, the 4G (Fourth Generation) core is called the EPC (Evolved Packet Core), and 5G (Fifth Generation) air-interface base stations are called gNB (next-generation NodeB) under 5G NR (New Radio). Wi-Fi (Wireless Fidelity) 2.4 GHz (Gigahertz) is unlicensed local wireless.",
+        "hi": "5GC (5G Core) प्रमाणीकरण, सत्र प्रबंधन और कनेक्टिविटी के लिए SBA (Service-Based Architecture / सर्विस-बेस्ड आर्किटेक्चर) का उपयोग करता है, जिसमें कोर कार्य मानक इंटरफ़ेस के माध्यम से सेवाएँ देते हैं और कंट्रोल प्लेन (सिग्नलिंग) को यूज़र प्लेन (वास्तविक डेटा) से अलग रखा जाता है। इसके विपरीत, 4G (Fourth Generation) कोर को EPC (Evolved Packet Core) कहते हैं और 5G (Fifth Generation) NR (New Radio) बेस स्टेशन को gNB (next-generation NodeB) कहते हैं। Wi-Fi (Wireless Fidelity) 2.4 GHz (Gigahertz) लाइसेंस-मुक्त बैंड है।"
+      },
+      "key_takeaway": {
+        "en": "4G core = EPC; 5G core = SBA (Service-Based Architecture) with separate control and user planes.",
+        "hi": "4G कोर = EPC; 5G कोर = SBA (सर्विस-बेस्ड आर्किटेक्चर) जिसमें कंट्रोल और यूज़र प्लेन अलग होते हैं।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Untouched Area | Domain 7 — VoNR, Carrier Aggregation & RSRP] Which 5G voice technology is the direct equivalent of 4G VoLTE, and what do Carrier Aggregation and RSRP respectively do?",
+        "hi": "[अछूता क्षेत्र | डोमेन 7 — VoNR, कैरियर एग्रीगेशन व RSRP] कौन सी 5G वॉयस तकनीक 4G VoLTE के समान है, और कैरियर एग्रीगेशन तथा RSRP क्रमशः क्या करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "VoWiFi; Carrier Aggregation reduces bandwidth and RSRP measures battery temperature",
+          "hi": "VoWiFi; कैरियर एग्रीगेशन बैंडविड्थ घटाता है और RSRP बैटरी तापमान मापता है"
+        },
+        "b": {
+          "en": "VoNR; Carrier Aggregation combines multiple carriers to boost bandwidth and RSRP measures received signal strength",
+          "hi": "VoNR; कैरियर एग्रीगेशन बैंडविड्थ बढ़ाने के लिए कई कैरियर जोड़ता है और RSRP प्राप्त सिग्नल की शक्ति मापता है"
+        },
+        "c": {
+          "en": "GPRS; Carrier Aggregation splits one tower into 2G cells and RSRP blocks spam calls",
+          "hi": "GPRS; कैरियर एग्रीगेशन टावर को 2G सेल में बाँटता है और RSRP स्पैम कॉल रोकता है"
+        },
+        "d": {
+          "en": "EDGE; Carrier Aggregation encrypts SIM cards and RSRP calculates monthly ARPU",
+          "hi": "EDGE; कैरियर एग्रीगेशन SIM कार्ड एन्क्रिप्ट करता है और RSRP मासिक ARPU निकालता है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Voice over 5G New Radio gives the acronym, 'aggregation' means combining, and 'RSRP' includes 'Signal Received Power'.",
+        "hi": "5G न्यू रेडियो पर वॉयस से नाम बनता है, 'एग्रीगेशन' का अर्थ जोड़ना है, और RSRP में 'सिग्नल रिसीव्ड पावर' शामिल है।"
+      },
+      "explanation": {
+        "en": "In 5G, VoNR (Voice over New Radio) is the packet-voice equivalent of 4G LTE's (Long Term Evolution) VoLTE (Voice over LTE). Carrier Aggregation—introduced in LTE-Advanced—combines multiple frequency carriers to increase total bandwidth, while RSRP (Reference Signal Received Power) measures received signal strength. By contrast, VoWiFi (Voice over Wi-Fi) routes calls over Wi-Fi (Wireless Fidelity), GPRS (General Packet Radio Service) and EDGE (Enhanced Data rates for GSM [Global System for Mobile Communications] Evolution) are 2.5G technologies, and ARPU (Average Revenue Per User) is a business metric.",
+        "hi": "5G में VoNR (Voice over New Radio) 4G LTE (Long Term Evolution) के VoLTE (Voice over LTE) के समकक्ष वॉयस तकनीक है। कैरियर एग्रीगेशन कुल बैंडविड्थ बढ़ाने के लिए कई कैरियर को जोड़ता है, जबकि RSRP (Reference Signal Received Power) प्राप्त सिग्नल की शक्ति मापता है। वहीं VoWiFi (Voice over Wi-Fi) Wi-Fi (Wireless Fidelity) पर कॉल है, GPRS (General Packet Radio Service) व EDGE (Enhanced Data rates for GSM / Global System for Mobile Communications Evolution) 2.5G तकनीकें हैं, और ARPU (Average Revenue Per User) एक व्यावसायिक आँकड़ा है।"
+      },
+      "key_takeaway": {
+        "en": "VoNR = 5G packet voice; Carrier Aggregation = combines carriers for higher bandwidth; RSRP = received signal strength.",
+        "hi": "VoNR = 5G वॉयस; कैरियर एग्रीगेशन = बैंडविड्थ बढ़ाने को कई कैरियर जोड़ना; RSRP = सिग्नल शक्ति का माप।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Untouched Area | Domain 7 — Network Slicing & Small Cells] During a packed cricket match in a stadium, an operator deploys extra low-power base stations for dense capacity while separately guaranteeing an uninterrupted network lane for emergency medical services on the same infrastructure. Which two 5G concepts are being used?",
+        "hi": "[अछूता क्षेत्र | डोमेन 7 — नेटवर्क स्लाइसिंग व स्मॉल सेल] खचाखच भरे क्रिकेट स्टेडियम में एक ऑपरेटर भीड़ के लिए अतिरिक्त कम-शक्ति वाले बेस स्टेशन लगाता है और उसी ढांचे पर आपातकालीन चिकित्सा सेवाओं के लिए अलग गारंटीशुदा नेटवर्क लेन भी आरक्षित करता है। यहाँ किन दो 5G अवधारणाओं का उपयोग हो रहा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Small Cells (for dense local capacity) and Network Slicing (for guaranteed virtual networks)",
+          "hi": "स्मॉल सेल (सघन स्थानीय क्षमता के लिए) और नेटवर्क स्लाइसिंग (गारंटीशुदा वर्चुअल नेटवर्क के लिए)"
+        },
+        "b": {
+          "en": "Macro Cells only and Guard Bands",
+          "hi": "केवल मैक्रो सेल और गार्ड बैंड"
+        },
+        "c": {
+          "en": "Submarine Cables and GEO Satellites",
+          "hi": "समुद्री केबल और GEO उपग्रह"
+        },
+        "d": {
+          "en": "Typosquatting and Call Forwarding",
+          "hi": "टाइपोस्क्वैटिंग और कॉल फॉरवर्डिंग"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Smaller cells add capacity in crowded venues, while 'slicing' carves virtual lanes with guaranteed performance on one physical network.",
+        "hi": "भीड़भाड़ वाले स्थानों पर छोटे सेल क्षमता बढ़ाते हैं, और 'स्लाइसिंग' एक ही भौतिक नेटवर्क पर अलग वर्चुअल लेन बनाती है।"
+      },
+      "explanation": {
+        "en": "A small cell covers a smaller area than a traditional macro cell and is deployed densely in crowded places like stadiums to boost capacity. Meanwhile, network slicing creates multiple virtual networks on a single shared physical 5G (Fifth Generation) network, each with guaranteed performance—for example, reserving one slice for hospitals and another for factories. Guard bands prevent interference between adjacent spectrum bands, and GEO (Geostationary Earth Orbit) satellites orbit at ~36,000 km.",
+        "hi": "स्मॉल सेल (Small Cell) पारंपरिक मैक्रो सेल की तुलना में छोटे क्षेत्र को कवर करता है और स्टेडियम जैसी भीड़ वाली जगहों पर क्षमता बढ़ाने के लिए सघनता से लगाया जाता है। वहीं नेटवर्क स्लाइसिंग (Network Slicing) एक ही साझा भौतिक 5G (Fifth Generation) नेटवर्क पर अलग-अलग वर्चुअल नेटवर्क बनाती है—जैसे अस्पतालों या कारखानों के लिए गारंटीशुदा अलग लेन। गार्ड बैंड दो बैंड के बीच हस्तक्षेप रोकते हैं और GEO (Geostationary Earth Orbit) उपग्रह ~36,000 किमी ऊँचाई पर रहते हैं।"
+      },
+      "key_takeaway": {
+        "en": "Small Cells boost capacity in dense crowds; Network Slicing carves guaranteed virtual networks on one physical network.",
+        "hi": "स्मॉल सेल भीड़ में क्षमता बढ़ाते हैं; नेटवर्क स्लाइसिंग एक ही भौतिक नेटवर्क पर गारंटीशुदा वर्चुअल नेटवर्क बनाती है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Untouched Area | Domain 3 — IPv4 vs IPv6, DHCP & NAT] Why is the transition from IPv4 to IPv6 essential for billions of IoT devices, and how do DHCP and NAT support home/office networks?",
+        "hi": "[अछूता क्षेत्र | डोमेन 3 — IPv4 बनाम IPv6, DHCP व NAT] अरबों IoT उपकरणों के लिए IPv4 से IPv6 पर जाना क्यों आवश्यक है, और DHCP तथा NAT घर/दफ्तर के नेटवर्क में कैसे मदद करते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "IPv6 uses 32 bits; DHCP encrypts emails and NAT translates domain names into URLs",
+          "hi": "IPv6 32 बिट का होता है; DHCP ईमेल एन्क्रिप्ट करता है और NAT डोमेन नाम को URL में बदलता है"
+        },
+        "b": {
+          "en": "IPv6 uses 128 bits (vs 32-bit IPv4) for vastly more addresses; DHCP auto-assigns IP addresses and NAT lets many devices share one public IP",
+          "hi": "IPv6 में 128 बिट (32-बिट IPv4 की तुलना में) से बहुत अधिक पते मिलते हैं; DHCP स्वतः IP देता है और NAT कई उपकरणों को एक पब्लिक IP साझा करने देता है"
+        },
+        "c": {
+          "en": "IPv6 works without routers; DHCP blocks spam SMS and NAT measures SAR values",
+          "hi": "IPv6 बिना राउटर के काम करता है; DHCP स्पैम SMS रोकता है और NAT SAR मान मापता है"
+        },
+        "d": {
+          "en": "IPv6 uses 64 bits; DHCP replaces optical fibre and NAT replaces SIM cards",
+          "hi": "IPv6 64 बिट का होता है; DHCP ऑप्टिकल फाइबर की जगह लेता है और NAT SIM कार्ड की"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember the exact bit lengths (32 vs 128) and the literal words 'Dynamic Host Configuration' and 'Address Translation'.",
+        "hi": "सटीक बिट लंबाई (32 बनाम 128) और 'डायनेमिक होस्ट कॉन्फ़िगरेशन' तथा 'एड्रेस ट्रांसलेशन' शब्दों पर ध्यान दें।"
+      },
+      "explanation": {
+        "en": "IPv4 (Internet Protocol version 4) uses 32-bit addresses, whereas IPv6 (Internet Protocol version 6) uses 128-bit addresses, providing vastly more numerical IP (Internet Protocol) addresses for billions of new IoT (Internet of Things) devices. Inside networks, DHCP (Dynamic Host Configuration Protocol) assigns IP addresses automatically, while NAT (Network Address Translation) allows multiple local devices to share a single public IP address. Domain names are translated by DNS (Domain Name System), URLs (Uniform Resource Locators) are full web addresses, and SAR (Specific Absorption Rate) measures RF (Radio Frequency) absorption.",
+        "hi": "IPv4 (Internet Protocol version 4) में 32-बिट पते होते हैं, जबकि IPv6 (Internet Protocol version 6) में 128-बिट पते होते हैं, जिससे अरबों IoT (Internet of Things) उपकरणों के लिए विशाल संख्या में IP (Internet Protocol) पते उपलब्ध होते हैं। नेटवर्क में DHCP (Dynamic Host Configuration Protocol) स्वतः IP पते देता है और NAT (Network Address Translation) कई उपकरणों को एक ही पब्लिक IP साझा करने देता है। डोमेन नाम DNS (Domain Name System) बदलता है, URL (Uniform Resource Locator) वेब पता है और SAR (Specific Absorption Rate) RF (Radio Frequency) अवशोषण मापता है।"
+      },
+      "key_takeaway": {
+        "en": "IPv4 = 32-bit, IPv6 = 128-bit; DHCP auto-assigns IPs; NAT lets many devices share one public IP.",
+        "hi": "IPv4 = 32-बिट, IPv6 = 128-बिट; DHCP स्वतः IP देता है; NAT एक पब्लिक IP को कई उपकरणों में साझा कराता है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Untouched Area | Domain 7 — Bharat 6G Alliance, THz & 5G Testbed] Which institute led India's indigenous 5G Testbed, what target has the Bharat 6G Alliance set for global 6G patents by 2030, and which extreme frequency bands are explored for 6G speeds up to 1 Tbps?",
+        "hi": "[अछूता क्षेत्र | डोमेन 7 — भारत 6G एलायंस, THz व 5G टेस्टबेड] भारत के स्वदेशी 5G टेस्टबेड का नेतृत्व किस संस्थान ने किया, भारत 6G एलायंस ने 2030 तक वैश्विक 6G पेटेंट का कितना लक्ष्य रखा है, और 1 Tbps तक की 6G गति के लिए कौन से बैंड तलाशे जा रहे हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "IIT Bombay; 50% of global 6G patents; 700 MHz low band",
+          "hi": "IIT बॉम्बे; वैश्विक 6G पेटेंट का 50%; 700 MHz निम्न बैंड"
+        },
+        "b": {
+          "en": "ISRO; 25% of global 6G patents; 88–108 MHz FM band",
+          "hi": "ISRO; वैश्विक 6G पेटेंट का 25%; 88–108 MHz FM बैंड"
+        },
+        "c": {
+          "en": "IIT Madras; 10% of global 6G patents by 2030; Terahertz (THz) and sub-THz bands",
+          "hi": "IIT मद्रास; 2030 तक वैश्विक 6G पेटेंट का 10%; टेराहर्ट्ज़ (THz) और सब-THz बैंड"
+        },
+        "d": {
+          "en": "TRAI; 5% of global 6G patents; 2.4 GHz unlicensed band",
+          "hi": "TRAI; वैश्विक 6G पेटेंट का 5%; 2.4 GHz लाइसेंस-मुक्त बैंड"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The 5G Testbed was led by a southern IIT, and 6G aims for a tenth of global patents using frequencies above gigahertz.",
+        "hi": "5G टेस्टबेड का नेतृत्व दक्षिण भारत के एक IIT ने किया, और 6G का लक्ष्य गीगाहर्ट्ज़ से ऊपर की आवृत्तियों के साथ 10% पेटेंट है।"
+      },
+      "explanation": {
+        "en": "India's indigenous 5G (Fifth Generation) Testbed was led by IIT (Indian Institute of Technology) Madras. Under the Bharat 6G (Sixth Generation) Vision (2023), the Bharat 6G Alliance brings industry and academia together with a target of holding 10% of global 6G patents by 2030, exploring THz (Terahertz) and sub-THz bands for extreme speeds up to 1 Tbps (Terabit per second) alongside ISAC (Integrated Sensing and Communication). By contrast, ISRO (Indian Space Research Organisation) leads space missions and TRAI (Telecom Regulatory Authority of India) is the sector regulator.",
+        "hi": "भारत के स्वदेशी 5G (Fifth Generation) टेस्टबेड का नेतृत्व IIT (Indian Institute of Technology) मद्रास ने किया। भारत 6G (Sixth Generation) विज़न (2023) के तहत भारत 6G एलायंस ने 2030 तक वैश्विक 6G पेटेंट का 10% हासिल करने का लक्ष्य रखा है, जिसमें ISAC (Integrated Sensing and Communication) के साथ 1 Tbps (Terabit per second) तक की गति के लिए THz (Terahertz / टेराहर्ट्ज़) और सब-THz बैंड तलाशे जा रहे हैं। ISRO (Indian Space Research Organisation) अंतरिक्ष और TRAI (Telecom Regulatory Authority of India) दूरसंचार नियामक है।"
+      },
+      "key_takeaway": {
+        "en": "5G Testbed = IIT Madras; Bharat 6G Alliance = 10% of global 6G patents by 2030; 6G explores THz bands (up to 1 Tbps).",
+        "hi": "5G टेस्टबेड = IIT मद्रास; भारत 6G एलायंस = 2030 तक 10% वैश्विक पेटेंट; 6G में 1 Tbps हेतु THz बैंड।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Untouched Area | Domain 11 & 12 — Administrative Satellite Spectrum] Under the Telecommunications Act, 2023, commercial terrestrial mobile spectrum is normally assigned by auction. How is spectrum assigned for satellite-based services such as GMPCS listed in the First Schedule?",
+        "hi": "[अछूता क्षेत्र | डोमेन 11 और 12 — प्रशासनिक उपग्रह स्पेक्ट्रम] दूरसंचार अधिनियम, 2023 के तहत वाणिज्यिक मोबाइल स्पेक्ट्रम सामान्यतः नीलामी से दिया जाता है। पहली अनुसूची में सूचीबद्ध GMPCS जैसी उपग्रह सेवाओं के लिए स्पेक्ट्रम कैसे आवंटित किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Through open online spectrum auctions only",
+          "hi": "केवल खुली ऑनलाइन स्पेक्ट्रम नीलामी के माध्यम से"
+        },
+        "b": {
+          "en": "Without any licence or government authorisation, like home Wi-Fi",
+          "hi": "घरेलू Wi-Fi की तरह बिना किसी लाइसेंस या सरकारी अनुमति के"
+        },
+        "c": {
+          "en": "By state municipal corporations through local tenders",
+          "hi": "स्थानीय निविदाओं के माध्यम से नगर निगमों द्वारा"
+        },
+        "d": {
+          "en": "Administratively by the Government without an auction",
+          "hi": "नीलामी के बिना सरकार द्वारा प्रशासनिक रूप से (Administratively)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "The First Schedule of the 2023 Act creates a specific legal exception to auctions for satellite communication and public-interest uses.",
+        "hi": "2023 के अधिनियम की पहली अनुसूची उपग्रह संचार व जनहित के उपयोगों के लिए नीलामी से एक विशेष कानूनी अपवाद बनाती है।"
+      },
+      "explanation": {
+        "en": "Under the Telecommunications Act, 2023, commercial mobile spectrum is normally assigned through transparent online auctions. However, uses listed in the First Schedule—including satellite-based communication services such as GMPCS (Global Mobile Personal Communication by Satellite)—are assigned administratively by the Government without an auction. DoT (Department of Telecommunications) issues the GMPCS licence, unlike licence-exempt home Wi-Fi (Wireless Fidelity).",
+        "hi": "दूरसंचार अधिनियम, 2023 के तहत वाणिज्यिक मोबाइल स्पेक्ट्रम सामान्यतः पारदर्शी ऑनलाइन नीलामी से दिया जाता है। लेकिन अधिनियम की पहली अनुसूची में सूचीबद्ध उपयोगों—जिनमें GMPCS (Global Mobile Personal Communication by Satellite) जैसी उपग्रह सेवाएँ शामिल हैं—के लिए स्पेक्ट्रम नीलामी के बिना सरकार द्वारा प्रशासनिक रूप से (Administratively) आवंटित किया जाता है। GMPCS लाइसेंस DoT (Department of Telecommunications) जारी करता है, यह लाइसेंस-मुक्त Wi-Fi (Wireless Fidelity) जैसा नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "Under the Telecom Act 2023, First Schedule uses (including GMPCS satellite services) receive spectrum administratively without auction.",
+        "hi": "टेलीकॉम एक्ट 2023 की पहली अनुसूची के उपयोगों (जैसे GMPCS उपग्रह सेवा) को स्पेक्ट्रम बिना नीलामी के प्रशासनिक रूप से मिलता है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Untouched Area | Domain 11 — SACFA Tower Clearances] Before installing a tall mobile tower—especially near an airport—which DoT committee must clear the tower's height and location?",
+        "hi": "[अछूता क्षेत्र | डोमेन 11 — SACFA टावर मंज़ूरी] विशेष रूप से हवाई अड्डों के पास ऊँचा मोबाइल टावर लगाने से पहले, DoT की कौन सी समिति टावर की ऊँचाई और स्थान को मंज़ूरी देती है?"
+      },
+      "options": {
+        "a": {
+          "en": "TAFCOP (Telecom Analytics for Fraud management and Consumer Protection)",
+          "hi": "TAFCOP (धोखाधड़ी प्रबंधन और उपभोक्ता संरक्षण के लिए दूरसंचार विश्लेषण)"
+        },
+        "b": {
+          "en": "TDSAT (Telecom Disputes Settlement and Appellate Tribunal)",
+          "hi": "TDSAT (दूरसंचार विवाद समाधान और अपील अधिकरण)"
+        },
+        "c": {
+          "en": "SACFA (Standing Advisory Committee on Radio Frequency Allocation)",
+          "hi": "SACFA (रेडियो आवृत्ति आवंटन पर स्थायी सलाहकार समिति)"
+        },
+        "d": {
+          "en": "NPCI (National Payments Corporation of India)",
+          "hi": "NPCI (भारतीय राष्ट्रीय भुगतान निगम)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Do not confuse the tower-siting committee with the dispute tribunal (TDSAT) or SIM-checking portal (TAFCOP).",
+        "hi": "टावर स्थान मंज़ूरी समिति को विवाद अधिकरण (TDSAT) या SIM जाँच पोर्टल (TAFCOP) से न मिलाएँ।"
+      },
+      "explanation": {
+        "en": "SACFA (Standing Advisory Committee on Radio Frequency Allocation) under DoT (Department of Telecommunications) clears the height and exact location of telecom towers, particularly near airports, to ensure aviation safety and interference-free wireless operation. By contrast, TDSAT (Telecom Disputes Settlement and Appellate Tribunal) settles legal disputes, TAFCOP (Telecom Analytics for Fraud management and Consumer Protection) checks SIMs (Subscriber Identity Modules) in your name, and NPCI (National Payments Corporation of India) runs UPI (Unified Payments Interface).",
+        "hi": "DoT (Department of Telecommunications) के अंतर्गत SACFA (Standing Advisory Committee on Radio Frequency Allocation / रेडियो आवृत्ति आवंटन पर स्थायी सलाहकार समिति) विशेष रूप से हवाई अड्डों के पास मोबाइल टावरों की ऊँचाई और स्थान को मंज़ूरी देती है। इसके विपरीत, TDSAT (Telecom Disputes Settlement and Appellate Tribunal) विवाद सुलझाता है, TAFCOP (Telecom Analytics for Fraud management and Consumer Protection) आपके नाम पर SIM (Subscriber Identity Module) दिखाता है, और NPCI (National Payments Corporation of India) UPI (Unified Payments Interface) चलाता है।"
+      },
+      "key_takeaway": {
+        "en": "SACFA clears mobile tower height and location, especially near airports.",
+        "hi": "SACFA विशेष रूप से हवाई अड्डों के पास मोबाइल टावरों की ऊँचाई और स्थान को मंज़ूरी देता है।"
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "[Untouched Area | Domain 11 — Frequency Reuse, Refarming & Sharing] A telecom operator shifts radio bands previously used for older 2G/3G services to run newer, more efficient 4G/5G services. What is this spectrum efficiency technique called?",
+        "hi": "[अछूता क्षेत्र | डोमेन 11 — फ़्रीक्वेंसी रीयूज़, रीफार्मिंग व शेयरिंग] एक टेलीकॉम ऑपरेटर पहले से पुरानी 2G/3G सेवाओं के लिए उपयोग किए जा रहे रेडियो बैंड को नई, अधिक कुशल 4G/5G सेवाओं के लिए स्थानांतरित करता है। इस स्पेक्ट्रम दक्षता तकनीक को क्या कहते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "Guard Band isolation",
+          "hi": "गार्ड बैंड पृथक्करण (Guard Band isolation)"
+        },
+        "b": {
+          "en": "CLI Spoofing",
+          "hi": "CLI स्पूफिंग (CLI Spoofing)"
+        },
+        "c": {
+          "en": "Spectrum Auctioning",
+          "hi": "स्पेक्ट्रम नीलामी (Spectrum Auctioning)"
+        },
+        "d": {
+          "en": "Spectrum Refarming",
+          "hi": "स्पेक्ट्रम रीफार्मिंग (Spectrum Refarming)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Just like re-purposing farmland for a better crop, old 2G/3G airwaves are repurposed for 4G/5G.",
+        "hi": "जैसे खेत को नई और बेहतर फसल के लिए तैयार किया जाता है, वैसे ही पुराने 2G/3G बैंड को 4G/5G के लिए बदला जाता है।"
+      },
+      "explanation": {
+        "en": "Spectrum refarming means moving frequency bands earlier used by older technologies like 2G (Second Generation) and 3G (Third Generation) to newer, more efficient ones like 4G (Fourth Generation) and 5G (Fifth Generation). By comparison, frequency reuse reuses the same frequency in non-adjacent cells across a city, spectrum sharing pools two operators' holdings in the same band, a guard band is an unused gap between adjacent bands, and CLI (Caller Line Identification) spoofing is an illegal caller-ID fraud.",
+        "hi": "स्पेक्ट्रम रीफार्मिंग (Spectrum Refarming) का अर्थ पुरानी तकनीकों जैसे 2G (Second Generation) और 3G (Third Generation) द्वारा उपयोग किए जा रहे बैंड को नई, अधिक कुशल 4G (Fourth Generation) और 5G (Fifth Generation) तकनीकों में स्थानांतरित करना है। इसके विपरीत, फ़्रीक्वेंसी रीयूज़ में गैर-निकटवर्ती सेल में एक ही आवृत्ति दोहराई जाती है, स्पेक्ट्रम शेयरिंग में दो ऑपरेटर बैंड साझा करते हैं, गार्ड बैंड दो बैंड के बीच खाली अंतर है, और CLI (Caller Line Identification) स्पूफिंग एक धोखाधड़ी है।"
+      },
+      "key_takeaway": {
+        "en": "Spectrum Refarming = shifting old 2G/3G bands to modern 4G/5G; Frequency Reuse = reusing bands in non-adjacent cells.",
+        "hi": "स्पेक्ट्रम रीफार्मिंग = पुराने 2G/3G बैंड को 4G/5G में बदलना; फ़्रीक्वेंसी रीयूज़ = दूर-दूर स्थित सेल में वही आवृत्ति दोहराना।"
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "[Untouched Area | Domain 11 — UL (VNO) Licensing] Under India's telecom licensing framework, how does a Virtual Network Operator licensed under UL (VNO) differ from a regular telecom operator or an IP-I?",
+        "hi": "[अछूता क्षेत्र | डोमेन 11 — UL (VNO) लाइसेंसिंग] भारत के दूरसंचार लाइसेंस ढांचे में UL (VNO) के तहत लाइसेंस प्राप्त वर्चुअल नेटवर्क ऑपरेटर, सामान्य टेलीकॉम ऑपरेटर या IP-I से किस प्रकार भिन्न है?"
+      },
+      "options": {
+        "a": {
+          "en": "A VNO only manufactures mobile chargers under BIS standards",
+          "hi": "VNO केवल BIS मानकों के तहत मोबाइल चार्जर बनाता है"
+        },
+        "b": {
+          "en": "A VNO builds and owns only passive towers and optical fibre without selling services to customers",
+          "hi": "VNO ग्राहकों को सेवा बेचे बिना केवल निष्क्रिय टावर और ऑप्टिकल फाइबर का मालिक होता है"
+        },
+        "c": {
+          "en": "A VNO resells telecom services to customers by using another operator's network",
+          "hi": "VNO किसी अन्य ऑपरेटर के नेटवर्क का उपयोग करके ग्राहकों को दूरसंचार सेवाएँ दोबारा बेचता है"
+        },
+        "d": {
+          "en": "A VNO auctions spectrum directly to state governments",
+          "hi": "VNO सीधे राज्य सरकारों को स्पेक्ट्रम की नीलामी करता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The word 'Virtual' tells you it does not need its own full radio network; do not confuse it with IP-I (which provides towers/fibre).",
+        "hi": "'वर्चुअल' शब्द बताता है कि इसके पास अपना पूरा रेडियो नेटवर्क नहीं होता; इसे टावर/फाइबर देने वाले IP-I से अलग समझें।"
+      },
+      "explanation": {
+        "en": "Under the UL (Unified Licence) framework, UL (VNO) [Unified Licence for Virtual Network Operators] allows VNOs (Virtual Network Operators) to resell telecom services to customers using another TSP's (Telecom Service Provider) network. By contrast, an IP-I (Infrastructure Provider Category-I) supplies passive infrastructure such as towers and OFC (Optical Fibre Cable) to operators, while BIS (Bureau of Indian Standards) certifies chargers and handsets, and DoT (Department of Telecommunications) conducts spectrum auctions.",
+        "hi": "UL (Unified Licence) ढांचे के तहत UL (VNO) [Unified Licence for Virtual Network Operators] लाइसेंस वाले VNO (Virtual Network Operator) किसी अन्य TSP (Telecom Service Provider) के नेटवर्क का उपयोग करके ग्राहकों को दूरसंचार सेवाएँ दोबारा बेचते हैं। इसके विपरीत, IP-I (Infrastructure Provider Category-I) ऑपरेटरों को टावर व OFC (Optical Fibre Cable) जैसी अवसंरचना देता है, BIS (Bureau of Indian Standards) चार्जर/फ़ोन प्रमाणित करता है, और DoT (Department of Telecommunications) नीलामी करता है।"
+      },
+      "key_takeaway": {
+        "en": "UL (VNO) = resells telecom services using another operator's network; IP-I = supplies towers and fibre.",
+        "hi": "UL (VNO) = दूसरे ऑपरेटर के नेटवर्क से सेवाएँ बेचना; IP-I = टावर और फाइबर उपलब्ध कराना।"
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "[Untouched Area | Domain 2 — Tarang Sanchar & BTS Self-Certification] On which DoT portal can citizens inspect nearby mobile towers and request an EMF measurement, and how often must operators submit EMF self-certification for each BTS?",
+        "hi": "[अछूता क्षेत्र | डोमेन 2 — तरंग संचार व BTS स्व-प्रमाणन] नागरिक किस DoT पोर्टल पर नजदीकी मोबाइल टावरों की जानकारी देख सकते हैं व EMF माप का अनुरोध कर सकते हैं, और ऑपरेटरों को प्रत्येक BTS के लिए कितनी बार EMF स्व-प्रमाणन जमा करना होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Saral Sanchar; once every 10 years only",
+          "hi": "सरल संचार; केवल हर 10 साल में एक बार"
+        },
+        "b": {
+          "en": "Trusted Telecom Portal; only when a citizen complains",
+          "hi": "ट्रस्टेड टेलीकॉम पोर्टल; केवल किसी नागरिक की शिकायत होने पर"
+        },
+        "c": {
+          "en": "cybercrime.gov.in; every 6 months",
+          "hi": "cybercrime.gov.in; हर 6 महीने में"
+        },
+        "d": {
+          "en": "tarangsanchar.gov.in; at installation, after any upgrade, and once every three years",
+          "hi": "tarangsanchar.gov.in; स्थापना के समय, किसी भी अपग्रेड के बाद और हर तीन साल में एक बार"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "'Tarang' means wave; remember the three mandatory triggers for tower EMF self-certification.",
+        "hi": "'तरंग' का अर्थ वेव (तरंग) है; टावर EMF स्व-प्रमाणन के तीनों अनिवार्य अवसरों को याद रखें।"
+      },
+      "explanation": {
+        "en": "Citizens can visit tarangsanchar.gov.in (Tarang Sanchar, run by DoT [Department of Telecommunications]) to view nearby mobile towers, verify EMF (Electromagnetic Field) compliance, and request an EMF measurement. Operators must submit EMF self-certification for every BTS (Base Transceiver Station) at installation, after any upgrade, and once every three years, while DoT's LSA (Licensed Service Area) units conduct field audits. By contrast, Saral Sanchar handles licences, TTP (Trusted Telecom Portal) handles trusted equipment, and cybercrime.gov.in is run by I4C (Indian Cyber Crime Coordination Centre).",
+        "hi": "नागरिक DoT (Department of Telecommunications) के tarangsanchar.gov.in (तरंग संचार) पोर्टल पर नजदीकी मोबाइल टावरों की जानकारी देख सकते हैं और EMF (Electromagnetic Field) माप का अनुरोध कर सकते हैं। ऑपरेटरों को प्रत्येक BTS (Base Transceiver Station) के लिए स्थापना के समय, किसी भी अपग्रेड के बाद और हर तीन साल में एक बार EMF स्व-प्रमाणन देना होता है, जिसकी जाँच DoT की LSA (Licensed Service Area) इकाइयाँ करती हैं। सरल संचार लाइसेंस, TTP (Trusted Telecom Portal) विश्वसनीय उपकरण और cybercrime.gov.in I4C (Indian Cyber Crime Coordination Centre) के लिए है।"
+      },
+      "key_takeaway": {
+        "en": "Tarang Sanchar checks tower EMF; BTS self-certification is required at installation, after upgrades, and every 3 years.",
+        "hi": "तरंग संचार पोर्टल टावर EMF दिखाता है; BTS स्व-प्रमाणन स्थापना पर, अपग्रेड के बाद और हर 3 साल में अनिवार्य है।"
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "[Untouched Area | Domain 2 & 3 — 2025 Market Milestones & IMC] Which historic milestone did India cross in both total internet connections (June 2025) and broadband connections (November 2025), and what is India's annual flagship telecom innovation event called?",
+        "hi": "[अछूता क्षेत्र | डोमेन 2 और 3 — 2025 बाज़ार मील के पत्थर व IMC] भारत ने जून 2025 में कुल इंटरनेट कनेक्शन और नवंबर 2025 में ब्रॉडबैंड कनेक्शन के मामले में कौन सा ऐतिहासिक आंकड़ा पार किया, और भारत के वार्षिक प्रमुख दूरसंचार नवाचार कार्यक्रम का नाम क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Crossed 100 crore (1 billion) connections; India Mobile Congress (IMC)",
+          "hi": "100 करोड़ (1 बिलियन) कनेक्शन पार किए; इंडिया मोबाइल कांग्रेस (IMC)"
+        },
+        "b": {
+          "en": "Crossed 50 crore connections; National Optical Fibre Fair",
+          "hi": "50 करोड़ कनेक्शन पार किए; नेशनल ऑप्टिकल फाइबर मेला"
+        },
+        "c": {
+          "en": "Crossed 25 crore connections; World Telegraph Summit",
+          "hi": "25 करोड़ कनेक्शन पार किए; विश्व टेलीग्राफ शिखर सम्मेलन"
+        },
+        "d": {
+          "en": "Crossed 200 crore connections; BharatNet Udyami Expo",
+          "hi": "200 करोड़ कनेक्शन पार किए; भारतनेट उद्यमी एक्सपो"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "India is the world's second-largest telecom and internet market (after China) and crossed the 1-billion mark in 2025.",
+        "hi": "भारत चीन के बाद विश्व का दूसरा सबसे बड़ा टेलीकॉम बाज़ार है और 2025 में उसने 1 बिलियन (100 करोड़) का आंकड़ा पार किया।"
+      },
+      "explanation": {
+        "en": "According to TRAI (Telecom Regulatory Authority of India) data, India's total internet connections crossed 100 crore (1 billion) in June 2025, and broadband connections alone crossed 100 crore in November 2025, making India the world's second-largest telecom market and internet user base after China. Meanwhile, IMC (India Mobile Congress) is India's annual flagship telecom event showcasing 5G (Fifth Generation), 6G (Sixth Generation), AI (Artificial Intelligence), and digital innovations.",
+        "hi": "TRAI (Telecom Regulatory Authority of India / भारतीय दूरसंचार विनियामक प्राधिकरण) के आंकड़ों के अनुसार, भारत के कुल इंटरनेट कनेक्शन जून 2025 में 100 करोड़ (1 बिलियन) के पार पहुँच गए और अकेले ब्रॉडबैंड कनेक्शन नवंबर 2025 में 100 करोड़ पार कर गए। वहीं IMC (India Mobile Congress / इंडिया मोबाइल कांग्रेस) भारत का वार्षिक प्रमुख दूरसंचार कार्यक्रम है जहाँ 5G (Fifth Generation), 6G (Sixth Generation) और AI (Artificial Intelligence) नवाचार प्रदर्शित किए जाते हैं।"
+      },
+      "key_takeaway": {
+        "en": "India crossed 100 crore internet & broadband connections in 2025; its annual flagship telecom event is IMC (India Mobile Congress).",
+        "hi": "भारत ने 2025 में 100 करोड़ इंटरनेट व ब्रॉडबैंड कनेक्शन पार किए; प्रमुख वार्षिक कार्यक्रम IMC (इंडिया मोबाइल कांग्रेस) है।"
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "[Untouched Area | Domain 8 — ITI Limited & 5Gi] Which was India's first post-independence Public Sector Undertaking (PSU) focused on telecom manufacturing, and why was India's 5Gi standard (accepted by ITU in 2021) developed?",
+        "hi": "[अछूता क्षेत्र | डोमेन 8 — ITI लिमिटेड व 5Gi] स्वतंत्रता के बाद दूरसंचार विनिर्माण पर केंद्रित भारत का पहला सार्वजनिक क्षेत्र का उपक्रम (PSU) कौन सा था, और भारत का 5Gi मानक (जिसे 2021 में ITU ने स्वीकार किया) मुख्य रूप से क्यों विकसित किया गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "BSNL; 5Gi was designed exclusively for submarine optical fibre cables",
+          "hi": "BSNL; 5Gi केवल समुद्री ऑप्टिकल फाइबर केबल के लिए बनाया गया था"
+        },
+        "b": {
+          "en": "MTNL; 5Gi was designed only for geostationary DTH television broadcasts",
+          "hi": "MTNL; 5Gi केवल भू-स्थिर DTH टीवी प्रसारण के लिए बनाया गया"
+        },
+        "c": {
+          "en": "VSNL; 5Gi was designed to replace home Wi-Fi routers with telegraph lines",
+          "hi": "VSNL; 5Gi को घरेलू Wi-Fi राउटर की जगह टेलीग्राफ लाइनें लगाने के लिए बनाया गया"
+        },
+        "d": {
+          "en": "ITI Limited; 5Gi was designed via TSDSI for wide-area 5G coverage in rural and remote areas with fewer towers",
+          "hi": "ITI लिमिटेड; 5Gi को TSDSI द्वारा कम टावरों के साथ ग्रामीण व दूरदराज के क्षेत्रों में व्यापक 5G कवरेज के लिए बनाया गया"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Remember that BSNL was formed later in 2000, whereas the telecom manufacturing PSU came right after independence.",
+        "hi": "याद रखें कि BSNL का गठन बाद में वर्ष 2000 में हुआ था, जबकि दूरसंचार विनिर्माण PSU स्वतंत्रता के तुरंत बाद बना था।"
+      },
+      "explanation": {
+        "en": "ITI (Indian Telephone Industries) Limited was India's first PSU (Public Sector Undertaking) after independence focused on telecom manufacturing. Separately, 5Gi is India's indigenous 5G (Fifth Generation) radio standard developed through TSDSI (Telecommunications Standards Development Society, India) and accepted by the ITU (International Telecommunication Union) in 2021 to provide wide-area 5G coverage in rural and remote regions using fewer towers. By contrast, BSNL (Bharat Sanchar Nigam Limited, formed 2000), VSNL (Videsh Sanchar Nigam Limited), MTNL (Mahanagar Telephone Nigam Limited), Wi-Fi (Wireless Fidelity), and DTH (Direct To Home) serve different roles.",
+        "hi": "ITI (Indian Telephone Industries) लिमिटेड स्वतंत्रता के बाद दूरसंचार विनिर्माण पर केंद्रित भारत का पहला PSU (Public Sector Undertaking / सार्वजनिक क्षेत्र का उपक्रम) था। वहीं 5Gi भारत का स्वदेशी 5G (Fifth Generation) रेडियो मानक है, जिसे TSDSI (Telecommunications Standards Development Society, India) के माध्यम से विकसित किया गया और 2021 में ITU (International Telecommunication Union) ने कम टावरों के साथ ग्रामीण व दूरदराज के क्षेत्रों में व्यापक 5G कवरेज देने के लिए स्वीकार किया। इसके विपरीत, BSNL (Bharat Sanchar Nigam Limited, 2000), VSNL (Videsh Sanchar Nigam Limited), MTNL (Mahanagar Telephone Nigam Limited), Wi-Fi (Wireless Fidelity) और DTH (Direct To Home) की भूमिकाएँ अलग हैं।"
+      },
+      "key_takeaway": {
+        "en": "ITI Limited = India's first post-independence telecom PSU; 5Gi (TSDSI, ITU 2021) = wider rural 5G coverage with fewer towers.",
+        "hi": "ITI लिमिटेड = स्वतंत्रता के बाद पहला दूरसंचार PSU; 5Gi (TSDSI, ITU 2021) = कम टावरों से व्यापक ग्रामीण 5G कवरेज।"
+      }
+    }
+  ]
+}
