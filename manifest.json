@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T07:59:50.427Z",
-  "count": 118,
+  "updatedAt": "2026-12-21T08:10:45.953Z",
+  "count": 119,
   "files": [
     "jsons/Class-10/Comp. Sc./10-CS-01-Digital Literacy (Advanced).json",
     "jsons/Class-10/Comp. Sc./10-CS-02-Network and Internet Concepts.json",
@@ -93,6 +93,7 @@
     "jsons/DOT/Booster/Domain_12_Part_3_Satellite_Communications_Booster.json",
     "jsons/DOT/State-Quiz-Practice/State_Round_Practice_001.json",
     "jsons/DOT/State-Quiz-Practice/State_Round_Practice_002.json",
+    "jsons/DOT/State-Quiz-Practice/State_Round_Untouched_Areas_20Q.json",
     "jsons/DOT/Telecom-Quiz/Domain_01_Part_1_History_of_Telecommunications.json",
     "jsons/DOT/Telecom-Quiz/Domain_01_Part_2_History_of_Telecommunications.json",
     "jsons/DOT/Telecom-Quiz/Domain_02_Part_1_DoT_and_Telecom_Sector.json",
