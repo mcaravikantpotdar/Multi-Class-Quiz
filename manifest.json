@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T08:34:41.966Z",
-  "count": 125,
+  "updatedAt": "2026-12-28T10:09:04.829Z",
+  "count": 141,
   "files": [
     "jsons/Class-10/Comp. Sc./10-CS-01-Digital Literacy (Advanced).json",
     "jsons/Class-10/Comp. Sc./10-CS-02-Network and Internet Concepts.json",
@@ -127,6 +127,22 @@
     "jsons/ELC/2026/Part1.json",
     "jsons/ELC/2026/Part2.json",
     "jsons/ELC/2026/Part3.json",
-    "jsons/ELC/2026/Part4.json"
+    "jsons/ELC/2026/Part4.json",
+    "jsons/HPRCA (COMPUTER)/01-Data Structures and Algorithms.json",
+    "jsons/HPRCA (COMPUTER)/02-Programming Languages C, C++ and OOP.json",
+    "jsons/HPRCA (COMPUTER)/04-Operating Systems.json",
+    "jsons/HPRCA (COMPUTER)/05-Computer System Architecture.json",
+    "jsons/HPRCA (COMPUTER)/06-Computer Networks.json",
+    "jsons/HPRCA (COMPUTER)/07-Database Management Systems and SQL.json",
+    "jsons/HPRCA (COMPUTER)/08-Internet Technology and Web Design HTML, CSS and JavaScript.json",
+    "jsons/HPRCA (COMPUTER)/09-Programming Languages PHP and Python.json",
+    "jsons/HPRCA (COMPUTER)/1-Software Engineering, Office Automation Tools and Cloud Computing.json",
+    "jsons/HPRCA (COMPUTER)/11-Artificial Intelligence, Computer Fundamentals and Society, Law and Ethics.json",
+    "jsons/HPRCA (COMPUTER)/12-Himachal Pradesh General Knowledge and Economic Survey.json",
+    "jsons/HPRCA (COMPUTER)/13-Everyday Science and Logical Reasoning.json",
+    "jsons/HPRCA (COMPUTER)/14-General English, General Hindi and Social Science.json",
+    "jsons/HPRCA (COMPUTER)/15-Current Affairs 2026.json",
+    "jsons/HPRCA (COMPUTER)/16-One Year B.Ed. Pedagogy and ICT in Teaching-Learning.json",
+    "jsons/HPRCA (COMPUTER)/3-Theory of Computation and Compilers.json"
   ]
 }
