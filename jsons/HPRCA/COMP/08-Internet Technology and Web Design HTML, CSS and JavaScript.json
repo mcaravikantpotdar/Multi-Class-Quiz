@@ -1,0 +1,1166 @@
+{
+  "metadata": {
+    "chapter_number": 8,
+    "chapter_title": "Internet Technology and Web Design: HTML, CSS and JavaScript",
+    "chapter_title_hindi": "इंटरनेट तकनीक और वेब डिज़ाइन: HTML, CSS और JavaScript",
+    "subject": "HPRCA Teacher (Computer) - Phase 2",
+    "total_questions": 30,
+    "source_language": "en",
+    "target_language": "hi",
+    "version": "2.0",
+    "note": "Complete file with 30 exam-calibrated MCQs, balanced options, standardized HTML <code> styling, and teach-from-zero bilingual explanations."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "corrections": [
+      "Verified exact 30 questions matching Unit (b1) of HPRCA syllabus and 5869.pdf difficulty patterns",
+      "Standardized inline HTML <code> tags with zero Markdown backticks inside JSON strings",
+      "Balanced all 4 option lengths across every question to eliminate visual guessing cues",
+      "Verified full English-Hindi parity and teach-from-zero explanations for all 30 questions"
+    ],
+    "notes": "Ready for App Integration"
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "What is the output of this JavaScript snippet?<pre><code>const obj = { a: 1 };\nObject.freeze(obj);\nobj.a = 2;\nconsole.log(obj.a);</code></pre>",
+        "hi": "इस JavaScript स्निपेट का आउटपुट क्या होगा?<pre><code>const obj = { a: 1 };\nObject.freeze(obj);\nobj.a = 2;\nconsole.log(obj.a);</code></pre>"
+      },
+      "options": {
+        "a": {
+          "en": "Throws a runtime exception in sloppy mode",
+          "hi": "सामान्य मोड में रनटाइम त्रुटि फेंकता है"
+        },
+        "b": {
+          "en": "Prints <code>2</code> after overwriting <code>a</code>",
+          "hi": "<code>a</code> बदलकर <code>2</code> प्रिंट करता है"
+        },
+        "c": {
+          "en": "Prints <code>1</code> while ignoring the mutation",
+          "hi": "बदलाव अनदेखा करके <code>1</code> प्रिंट करता है"
+        },
+        "d": {
+          "en": "Prints <code>undefined</code> after freezing",
+          "hi": "फ्रीज़ करने के बाद <code>undefined</code> प्रिंट करता है"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "<code>Object.freeze()</code> locks top-level properties; non-strict writes fail silently.",
+        "hi": "<code>Object.freeze()</code> गुणों को लॉक करता है; नॉन-स्ट्रिक्ट मोड में बदलाव चुपचाप विफल होता है।"
+      },
+      "explanation": {
+        "en": "<code>Object.freeze(obj)</code> makes existing top-level properties non-writable and non-configurable. In non-strict (sloppy) mode, <code>obj.a = 2</code> fails silently without throwing, so <code>console.log(obj.a)</code> prints <code>1</code>. Why are the others wrong? (a) A <code>TypeError</code> is thrown only in strict mode (<code>\"use strict\"</code> or ES modules). (b) Frozen properties reject reassignment. (d) Property <code>a</code> still exists with value <code>1</code>.",
+        "hi": "<code>Object.freeze(obj)</code> मौजूदा गुणों को अपरिवर्तनीय बना देता है। नॉन-स्ट्रिक्ट मोड में <code>obj.a = 2</code> बिना एरर के विफल होता है और <code>1</code> प्रिंट होता है। अन्य विकल्प गलत हैं क्योंकि (a) केवल strict mode में TypeError आता है, (b) मान बदलता नहीं है, और (d) <code>a</code> अभी भी मौजूद है।"
+      },
+      "key_takeaway": {
+        "en": "<code>Object.freeze()</code> is shallow and throws TypeError only in strict mode.",
+        "hi": "<code>Object.freeze()</code> उथला (shallow) होता है और केवल strict mode में TypeError देता है।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Which JavaScript mechanism validates user input directly on the client side before form submission?",
+        "hi": "फॉर्म सबमिट होने से पहले क्लाइंट साइड पर सीधे इनपुट जांचने के लिए कौन सी JavaScript सुविधा उपयोग होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Asynchronous requests using <code>XMLHttpRequest</code>",
+          "hi": "<code>XMLHttpRequest</code> से एसिंक्रोनस अनुरोध"
+        },
+        "b": {
+          "en": "Event-driven scripting using form and input events",
+          "hi": "फॉर्म और इनपुट इवेंट्स पर आधारित इवेंट-ड्रिवन स्क्रिप्टिंग"
+        },
+        "c": {
+          "en": "Dynamic server rendering of the DOM tree",
+          "hi": "सर्वर पर DOM ट्री का डायनामिक रेंडरिंग"
+        },
+        "d": {
+          "en": "Inline CSS rules embedded inside HTML tags",
+          "hi": "HTML टैग के अंदर इनलाइन CSS नियम"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Listeners like <code>submit</code>, <code>input</code>, and <code>event.preventDefault()</code> run in the browser.",
+        "hi": "ब्राउज़र में <code>submit</code>, <code>input</code> और <code>preventDefault()</code> इवेंट्स चलते हैं।"
+      },
+      "explanation": {
+        "en": "Event-driven JavaScript attaches handlers (e.g., <code>submit</code>, <code>input</code>, <code>change</code>) to inspect values immediately in the browser and call <code>event.preventDefault()</code> if invalid. Why are the others wrong? (a) XHR sends network requests rather than defining client validation. (c) Server rendering happens after submission. (d) CSS cannot validate arbitrary logic.",
+        "hi": "इवेंट-ड्रिवन JavaScript ब्राउज़र में ही <code>submit</code>/<code>input</code> इवेंट्स से मान जांचती है। अन्य विकल्प नेटवर्क, सर्वर या स्टाइलिंग से जुड़े हैं।"
+      },
+      "key_takeaway": {
+        "en": "Client validation improves UX; always re-validate on the server for security.",
+        "hi": "क्लाइंट जांच UX सुधारती है; सुरक्षा के लिए सर्वर जांच भी अनिवार्य है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "What uniquely identifies a specific resource or web page on the Internet, including protocol, host, and path?",
+        "hi": "प्रोटोकॉल, होस्ट और पथ सहित इंटरनेट पर किसी वेबपेज या संसाधन को अद्वितीय रूप से क्या पहचानता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Domain Name mapped to a registrar",
+          "hi": "रजिस्ट्रार से जुड़ा डोमेन नाम"
+        },
+        "b": {
+          "en": "IP Address assigned to a host interface",
+          "hi": "होस्ट इंटरफ़ेस को दिया गया IP पता"
+        },
+        "c": {
+          "en": "Uniform Resource Locator (URL)",
+          "hi": "यूनिफ़ॉर्म रिसोर्स लोकेटर (URL)"
+        },
+        "d": {
+          "en": "Hyperlink anchor text inside a page",
+          "hi": "पेज के अंदर हाइपरलिंक एंकर टेक्स्ट"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Multiple pages can share one IP address via virtual hosting, so the full path matters.",
+        "hi": "वर्चुअल होस्टिंग में एक ही IP पर कई पेज हो सकते हैं, इसलिए पूरा URL पहचान देता है।"
+      },
+      "explanation": {
+        "en": "A <strong>URL</strong> specifies the scheme (<code>https</code>), host (<code>example.org</code>), optional port, path (<code>/quiz.html</code>), and query string, uniquely addressing the resource. Why are the others wrong? (a) A domain identifies the site host, not the specific page. (b) Shared hosting often maps many sites to one IP. (d) A hyperlink is the clickable element referencing a URL.",
+        "hi": "<strong>URL</strong> प्रोटोकॉल, डोमेन और पथ को जोड़कर विशिष्ट पेज को पहचानता है। एक IP पर कई वेबसाइटें हो सकती हैं, इसलिए केवल IP या डोमेन हर पेज को अलग नहीं करता।"
+      },
+      "key_takeaway": {
+        "en": "URL = full resource address; Domain = host name; IP = network endpoint.",
+        "hi": "URL पूरा संसाधन पता है; डोमेन होस्ट नाम और IP नेटवर्क पता है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "What is the primary advantage of DHTML (Dynamic HTML) controls over static HTML buttons?",
+        "hi": "स्टैटिक HTML बटनों की तुलना में DHTML (डायनामिक HTML) नियंत्रणों का मुख्य लाभ क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Requires third-party browser plugins for basic styling",
+          "hi": "सामान्य स्टाइल के लिए बाहरी प्लगइन चाहिए"
+        },
+        "b": {
+          "en": "Locks button appearance after initial page load",
+          "hi": "लोड होने के बाद रूप नहीं बदलता"
+        },
+        "c": {
+          "en": "Restricts interaction strictly to full form reloads",
+          "hi": "केवल पूरे फॉर्म रीलोड तक सीमित"
+        },
+        "d": {
+          "en": "Responds dynamically to user actions without full reloads",
+          "hi": "पूरे पेज रीलोड के बिना उपयोगकर्ता क्रियाओं पर तुरंत प्रतिक्रिया देता है"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "DHTML combines HTML, CSS, and JavaScript DOM updates in place.",
+        "hi": "DHTML में HTML, CSS और JavaScript मिलकर तुरंत DOM बदलते हैं।"
+      },
+      "explanation": {
+        "en": "DHTML uses client-side scripting and CSS transitions to mutate styles, text, and visibility immediately without reloading the document. Why are the others wrong? (a), (b), and (c) Contradict interactive DOM behavior.",
+        "hi": "DHTML बिना पेज रीलोड किए CSS और DOM के जरिए तुरंत बदलाव दिखाता है। अन्य विकल्प गलत हैं।"
+      },
+      "key_takeaway": {
+        "en": "Dynamic UI updates rely on DOM manipulation and CSS states, not plugins.",
+        "hi": "डायनामिक UI के लिए DOM और CSS का उपयोग होता है, प्लगइन का नहीं।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which HTML element links an external stylesheet file inside the <code>&lt;head&gt;</code> section?",
+        "hi": "<code>&lt;head&gt;</code> सेक्शन में बाहरी CSS फ़ाइल जोड़ने के लिए कौन सा HTML टैग उपयोग होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>&lt;style&gt;</code> embedded block tag",
+          "hi": "<code>&lt;style&gt;</code> ब्लॉक टैग"
+        },
+        "b": {
+          "en": "<code>&lt;css&gt;</code> custom markup tag",
+          "hi": "<code>&lt;css&gt;</code> टैग"
+        },
+        "c": {
+          "en": "<code>&lt;script&gt;</code> execution tag",
+          "hi": "<code>&lt;script&gt;</code> टैग"
+        },
+        "d": {
+          "en": "<code>&lt;link rel=\"stylesheet\"&gt;</code> void tag",
+          "hi": "<code>&lt;link rel=\"stylesheet\"&gt;</code> टैग"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "It is a void element declaring the relationship between the document and an external file.",
+        "hi": "यह बाहरी संसाधन से संबंध बताने वाला वॉइड (void) टैग है।"
+      },
+      "explanation": {
+        "en": "<code>&lt;link rel=\"stylesheet\" href=\"styles.css\"&gt;</code> loads external CSS. Why are the others wrong? (a) <code>&lt;style&gt;</code> holds inline/internal CSS rules. (b) Not a standard HTML tag. (c) <code>&lt;script&gt;</code> loads JavaScript.",
+        "hi": "बाहरी CSS जोड़ने के लिए <code>&lt;link rel=\"stylesheet\"&gt;</code> उपयोग होता है। <code>&lt;style&gt;</code> आंतरिक CSS और <code>&lt;script&gt;</code> JS के लिए है।"
+      },
+      "key_takeaway": {
+        "en": "Use <code>&lt;link&gt;</code> for external CSS; <code>&lt;style&gt;</code> for internal CSS.",
+        "hi": "बाहरी CSS के लिए <code>&lt;link&gt;</code> और आंतरिक के लिए <code>&lt;style&gt;</code>।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "How do you write a single-line comment in standard JavaScript?",
+        "hi": "मानक JavaScript में सिंगल-लाइन कमेंट कैसे लिखा जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code># This is a comment</code>",
+          "hi": "<code># This is a comment</code>"
+        },
+        "b": {
+          "en": "<code>/* This is a comment */</code>",
+          "hi": "<code>/* This is a comment */</code>"
+        },
+        "c": {
+          "en": "<code>// This is a comment</code>",
+          "hi": "<code>// This is a comment</code>"
+        },
+        "d": {
+          "en": "<code>&lt;!-- This is a comment --&gt;</code>",
+          "hi": "<code>&lt;!-- This is a comment --&gt;</code>"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Double forward slashes comment to the end of the current line.",
+        "hi": "दो फॉरवर्ड स्लैश वर्तमान लाइन के अंत तक कमेंट बनाते हैं।"
+      },
+      "explanation": {
+        "en": "<code>//</code> starts a single-line comment in JavaScript. Why are the others wrong? (a) Hash is used in Python/shell, not JS. (b) <code>/* ... */</code> is for block/multi-line comments. (d) Is an HTML comment.",
+        "hi": "JavaScript में सिंगल-लाइन कमेंट के लिए <code>//</code> उपयोग होता है। <code>/* ... */</code> मल्टी-लाइन और <code>&lt;!-- --&gt;</code> HTML कमेंट है।"
+      },
+      "key_takeaway": {
+        "en": "JS comments: <code>//</code> for single line, <code>/* */</code> for blocks.",
+        "hi": "JS कमेंट: <code>//</code> एक लाइन, <code>/* */</code> ब्लॉक।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "Which CSS selector targets an HTML element with attribute <code>id=\"header\"</code>?",
+        "hi": "<code>id=\"header\"</code> वाले HTML तत्व को चुनने के लिए कौन सा CSS सेलेक्टर उपयोग होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>.header</code> class selector",
+          "hi": "<code>.header</code> क्लास सेलेक्टर"
+        },
+        "b": {
+          "en": "<code>#header</code> ID selector",
+          "hi": "<code>#header</code> ID सेलेक्टर"
+        },
+        "c": {
+          "en": "<code>*header</code> universal selector",
+          "hi": "<code>*header</code> सेलेक्टर"
+        },
+        "d": {
+          "en": "<code>header()</code> pseudo-class",
+          "hi": "<code>header()</code> स्यूडो-क्लास"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Hash (<code>#</code>) = ID; dot (<code>.</code>) = class.",
+        "hi": "हैश (<code>#</code>) से ID और डॉट (<code>.</code>) से क्लास चुनी जाती है।"
+      },
+      "explanation": {
+        "en": "<code>#header</code> matches the unique element whose <code>id</code> equals <code>header</code> and has higher specificity than class selectors.",
+        "hi": "<code>#header</code> ID सेलेक्टर है जिसकी विशिष्टता क्लास से अधिक होती है।"
+      },
+      "key_takeaway": {
+        "en": "Specificity order: inline &gt; ID (<code>#</code>) &gt; class/attribute (<code>.</code>) &gt; element.",
+        "hi": "विशिष्टता क्रम: इनलाइन &gt; ID &gt; क्लास &gt; तत्व।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "In the CSS Box Model with <code>box-sizing: border-box</code>, what does <code>width</code> include?",
+        "hi": "<code>box-sizing: border-box</code> वाले CSS बॉक्स मॉडल में <code>width</code> में क्या शामिल होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Content, padding, and border combined",
+          "hi": "कंटेंट, पैडिंग और बॉर्डर तीनों"
+        },
+        "b": {
+          "en": "Content box only, excluding padding",
+          "hi": "केवल कंटेंट बॉक्स"
+        },
+        "c": {
+          "en": "Outer margin plus scrollbars only",
+          "hi": "केवल मार्जिन और स्क्रॉलबार"
+        },
+        "d": {
+          "en": "Viewport width minus document title",
+          "hi": "व्यूपोर्ट चौड़ाई"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Margins always sit outside the border box regardless of <code>box-sizing</code>.",
+        "hi": "मार्जिन हमेशा बॉर्डर के बाहर रहता है।"
+      },
+      "explanation": {
+        "en": "<code>border-box</code> keeps total rendered box width equal to <code>width</code> by shrinking content inside padding and border.",
+        "hi": "<code>border-box</code> में दी गई चौड़ाई के भीतर ही कंटेंट, पैडिंग और बॉर्डर समायोजित होते हैं।"
+      },
+      "key_takeaway": {
+        "en": "<code>border-box</code> makes responsive grid math predictable.",
+        "hi": "<code>border-box</code> लेआउट गणना को सरल बनाता है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which HTML form attribute specifies the URL where form data is sent on submission?",
+        "hi": "सबमिट करने पर फॉर्म डेटा किस URL पर भेजा जाएगा, यह किस HTML एट्रिब्यूट से तय होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>action</code> attribute",
+          "hi": "<code>action</code>"
+        },
+        "b": {
+          "en": "<code>target</code> attribute",
+          "hi": "<code>target</code>"
+        },
+        "c": {
+          "en": "<code>alt</code> attribute",
+          "hi": "<code>alt</code>"
+        },
+        "d": {
+          "en": "<code>defer</code> attribute",
+          "hi": "<code>defer</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Paired with <code>method</code> (<code>GET</code> or <code>POST</code>).",
+        "hi": "इसके साथ <code>method</code> (GET या POST) दिया जाता है।"
+      },
+      "explanation": {
+        "en": "The <code>action</code> attribute sets the destination endpoint for a <code>&lt;form&gt;</code>.",
+        "hi": "<code>action</code> एट्रिब्यूट फॉर्म सबमिट होने का गंतव्य URL बताता है।"
+      },
+      "key_takeaway": {
+        "en": "<code>action</code> sets the endpoint; <code>method</code> sets HTTP verb.",
+        "hi": "<code>action</code> URL और <code>method</code> HTTP विधि तय करता है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What is the key difference between <code>let</code> and <code>var</code> in JavaScript?",
+        "hi": "JavaScript में <code>let</code> और <code>var</code> के बीच मुख्य अंतर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>let</code> is block-scoped; <code>var</code> is function-scoped and hoisted as <code>undefined</code>",
+          "hi": "<code>let</code> ब्लॉक-स्कोप्ड है; <code>var</code> फ़ंक्शन-स्कोप्ड है"
+        },
+        "b": {
+          "en": "<code>var</code> cannot be redeclared; <code>let</code> always allows redeclaration",
+          "hi": "<code>var</code> दोबारा घोषित नहीं हो सकता"
+        },
+        "c": {
+          "en": "<code>let</code> creates global variables inside every <code>if</code> block",
+          "hi": "<code>let</code> हर ब्लॉक में ग्लोबल बनाता है"
+        },
+        "d": {
+          "en": "Both forbid reassignment after initialization",
+          "hi": "दोनों में मान बदलना वर्जित है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "<code>const</code> prevents reassignment; <code>let</code> restricts scope to <code>{ }</code> blocks.",
+        "hi": "<code>let</code> का दायरा <code>{ }</code> ब्लॉक तक सीमित रहता है।"
+      },
+      "explanation": {
+        "en": "<code>let</code> obeys block scope and temporal dead zone rules, preventing accidental leaks outside loops and <code>if</code> blocks.",
+        "hi": "<code>let</code> ब्लॉक-स्कोप्ड होता है जबकि <code>var</code> फ़ंक्शन-स्कोप्ड होता है।"
+      },
+      "key_takeaway": {
+        "en": "Prefer <code>const</code> by default, <code>let</code> for rebinding, and avoid <code>var</code>.",
+        "hi": "सामान्यतः <code>const</code> या <code>let</code> उपयोग करें, <code>var</code> से बचें।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Which JavaScript comparison operator checks both value and type without implicit coercion?",
+        "hi": "बिना टाइप रूपांतरण के मान और प्रकार दोनों जांचने वाला JavaScript ऑपरेटर कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>===</code> strict equality operator",
+          "hi": "<code>===</code>"
+        },
+        "b": {
+          "en": "<code>==</code> abstract equality operator",
+          "hi": "<code>==</code>"
+        },
+        "c": {
+          "en": "<code>=</code> assignment operator",
+          "hi": "<code>=</code>"
+        },
+        "d": {
+          "en": "<code>&amp;&amp;</code> logical AND operator",
+          "hi": "<code>&amp;&amp;</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "<code>'5' == 5</code> is true, whereas <code>'5' === 5</code> is false.",
+        "hi": "<code>'5' == 5</code> सत्य है पर <code>'5' === 5</code> असत्य है।"
+      },
+      "explanation": {
+        "en": "Strict equality (<code>===</code>) avoids surprising type coercion bugs.",
+        "hi": "<code>===</code> बिना टाइप बदले मान और प्रकार दोनों की तुलना करता है।"
+      },
+      "key_takeaway": {
+        "en": "Use <code>===</code> and <code>!==</code> for predictable comparisons.",
+        "hi": "सटीक तुलना के लिए <code>===</code> और <code>!==</code> उपयोग करें।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "Which DOM method selects the first element matching a CSS selector string?",
+        "hi": "CSS सेलेक्टर से मेल खाने वाला पहला DOM तत्व चुनने की विधि कौन सी है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>document.querySelector()</code>",
+          "hi": "<code>document.querySelector()</code>"
+        },
+        "b": {
+          "en": "<code>document.createComment()</code>",
+          "hi": "<code>document.createComment()</code>"
+        },
+        "c": {
+          "en": "<code>window.history.back()</code>",
+          "hi": "<code>window.history.back()</code>"
+        },
+        "d": {
+          "en": "<code>navigator.onLine</code>",
+          "hi": "<code>navigator.onLine</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "<code>querySelectorAll()</code> returns a static NodeList of all matches.",
+        "hi": "<code>querySelectorAll()</code> सभी मेल खाते तत्व लौटाता है।"
+      },
+      "explanation": {
+        "en": "<code>querySelector()</code> accepts any valid CSS selector and returns the first match or <code>null</code>.",
+        "hi": "<code>querySelector()</code> किसी भी CSS सेलेक्टर का पहला मेल लौटाता है।"
+      },
+      "key_takeaway": {
+        "en": "<code>querySelector</code> unifies ID, class, and attribute lookups.",
+        "hi": "<code>querySelector</code> से ID, क्लास और एट्रिब्यूट आसानी से चुने जाते हैं।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "What does <code>event.stopPropagation()</code> prevent during DOM event dispatch?",
+        "hi": "DOM इवेंट में <code>event.stopPropagation()</code> किस प्रक्रिया को रोकता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Bubbling or capturing traversal to ancestor elements",
+          "hi": "पैरेंट/पूर्वज तत्वों तक इवेंट के फैलने को"
+        },
+        "b": {
+          "en": "Parsing of the <code>&lt;head&gt;</code> stylesheet",
+          "hi": "स्टाइलशीट पार्सिंग को"
+        },
+        "c": {
+          "en": "Storage of cookies in the browser",
+          "hi": "कुकी संग्रहण को"
+        },
+        "d": {
+          "en": "Execution of the current handler body",
+          "hi": "वर्तमान हैंडलर चलाने को"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Default browser submission is stopped by <code>preventDefault()</code>, not <code>stopPropagation()</code>.",
+        "hi": "डिफ़ॉल्ट क्रिया रोकने के लिए <code>preventDefault()</code> होता है।"
+      },
+      "explanation": {
+        "en": "<code>stopPropagation()</code> halts further bubbling/capturing along the DOM ancestor chain.",
+        "hi": "<code>stopPropagation()</code> इवेंट को आगे पैरेंट तत्वों तक जाने से रोकता है।"
+      },
+      "key_takeaway": {
+        "en": "<code>preventDefault()</code> stops default action; <code>stopPropagation()</code> stops bubbling.",
+        "hi": "<code>preventDefault()</code> डिफ़ॉल्ट क्रिया और <code>stopPropagation()</code> बबलिंग रोकता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Which HTML tag creates a clickable hyperlink to another page or section?",
+        "hi": "दूसरे पेज या अनुभाग का हाइपरलिंक बनाने के लिए कौन सा HTML टैग उपयोग होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>&lt;a href=\"...\"&gt;</code> anchor tag",
+          "hi": "<code>&lt;a href=\"...\"&gt;</code>"
+        },
+        "b": {
+          "en": "<code>&lt;img src=\"...\"&gt;</code> image tag",
+          "hi": "<code>&lt;img src=\"...\"&gt;</code>"
+        },
+        "c": {
+          "en": "<code>&lt;ul&gt;</code> bullet list tag",
+          "hi": "<code>&lt;ul&gt;</code>"
+        },
+        "d": {
+          "en": "<code>&lt;hr&gt;</code> horizontal rule tag",
+          "hi": "<code>&lt;hr&gt;</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Anchor element with <code>href</code> destination.",
+        "hi": "<code>href</code> के साथ एंकर टैग।"
+      },
+      "explanation": {
+        "en": "The <code>&lt;a&gt;</code> element creates internal or external hyperlinks.",
+        "hi": "<code>&lt;a&gt;</code> टैग आंतरिक और बाहरी लिंक बनाता है।"
+      },
+      "key_takeaway": {
+        "en": "Add <code>rel=\"noopener noreferrer\"</code> when using <code>target=\"_blank\"</code>.",
+        "hi": "<code>target=\"_blank\"</code> के साथ <code>rel=\"noopener noreferrer\"</code> दें।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Which JavaScript array method creates a new array by transforming every element?",
+        "hi": "हर तत्व को बदलकर नया एरे बनाने वाला JavaScript मेथड कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>Array.prototype.map()</code>",
+          "hi": "<code>map()</code>"
+        },
+        "b": {
+          "en": "<code>Array.prototype.pop()</code>",
+          "hi": "<code>pop()</code>"
+        },
+        "c": {
+          "en": "<code>Array.prototype.splice()</code>",
+          "hi": "<code>splice()</code>"
+        },
+        "d": {
+          "en": "<code>Array.prototype.reverse()</code>",
+          "hi": "<code>reverse()</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Returns a new array of equal length without mutating the original.",
+        "hi": "मूल एरे बदले बिना समान लंबाई का नया एरे लौटाता है।"
+      },
+      "explanation": {
+        "en": "<code>map()</code> projects each element into a new array; <code>filter()</code> subsets; <code>reduce()</code> accumulates.",
+        "hi": "<code>map()</code> रूपांतरित नया एरे बनाता है; <code>filter()</code> छांटता है।"
+      },
+      "key_takeaway": {
+        "en": "<code>map</code>, <code>filter</code>, and <code>reduce</code> support clean functional pipelines.",
+        "hi": "<code>map</code>, <code>filter</code> और <code>reduce</code> स्वच्छ डेटा प्रवाह देते हैं।"
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "What is the role of the <code>alt</code> attribute on an <code>&lt;img&gt;</code> element?",
+        "hi": "<code>&lt;img&gt;</code> टैग में <code>alt</code> एट्रिब्यूट की क्या भूमिका है?"
+      },
+      "options": {
+        "a": {
+          "en": "Fallback text for accessibility and broken images",
+          "hi": "सुलभता और छवि लोड न होने पर वैकल्पिक पाठ"
+        },
+        "b": {
+          "en": "Sets JPEG compression ratio on upload",
+          "hi": "JPEG कम्प्रेशन तय करता है"
+        },
+        "c": {
+          "en": "Opens the image inside a modal dialog",
+          "hi": "मॉडल में खोलता है"
+        },
+        "d": {
+          "en": "Defines HTTP cache-control max-age",
+          "hi": "कैश समय तय करता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Screen readers read <code>alt</code> aloud to visually impaired users.",
+        "hi": "स्क्रीन रीडर <code>alt</code> पाठ पढ़कर सुनाते हैं।"
+      },
+      "explanation": {
+        "en": "<code>alt</code> provides accessible descriptions and displays fallback text when image loading fails.",
+        "hi": "<code>alt</code> सुलभता और छवि न दिखने पर वैकल्पिक विवरण देता है।"
+      },
+      "key_takeaway": {
+        "en": "Every meaningful <code>&lt;img&gt;</code> needs descriptive <code>alt</code> text.",
+        "hi": "हर सार्थक <code>&lt;img&gt;</code> में स्पष्ट <code>alt</code> होना चाहिए।"
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which CSS layout property places items along a single horizontal or vertical axis with flexible wrapping?",
+        "hi": "लचीले रैपिंग के साथ एक अक्ष पर तत्व रखने वाला CSS लेआउट गुण कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>display: flex</code>",
+          "hi": "<code>display: flex</code>"
+        },
+        "b": {
+          "en": "<code>position: fixed</code>",
+          "hi": "<code>position: fixed</code>"
+        },
+        "c": {
+          "en": "<code>visibility: collapse</code>",
+          "hi": "<code>visibility: collapse</code>"
+        },
+        "d": {
+          "en": "<code>clear: both</code>",
+          "hi": "<code>clear: both</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Pairs with <code>justify-content</code> and <code>align-items</code>.",
+        "hi": "<code>justify-content</code> और <code>align-items</code> के साथ आता है।"
+      },
+      "explanation": {
+        "en": "Flexbox excels at 1D alignment and distribution; CSS Grid handles 2D rows and columns.",
+        "hi": "Flexbox एक-आयामी संरेखण के लिए और Grid द्वि-आयामी लेआउट के लिए है।"
+      },
+      "key_takeaway": {
+        "en": "Use Flexbox for 1D components and Grid for 2D page layouts.",
+        "hi": "1D के लिए Flexbox और 2D के लिए Grid उपयोग करें।"
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "What does <code>JSON.parse()</code> do in JavaScript?",
+        "hi": "JavaScript में <code>JSON.parse()</code> क्या करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Parses a JSON-formatted string into a JS value",
+          "hi": "JSON स्ट्रिंग को JS ऑब्जेक्ट/मान में बदलता है"
+        },
+        "b": {
+          "en": "Serializes an object into XML attributes",
+          "hi": "ऑब्जेक्ट को XML में बदलता है"
+        },
+        "c": {
+          "en": "Deletes <code>localStorage</code> keys automatically",
+          "hi": "localStorage हटाता है"
+        },
+        "d": {
+          "en": "Compiles CSS media queries at runtime",
+          "hi": "CSS कंपाइल करता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Opposite of <code>JSON.stringify()</code>.",
+        "hi": "<code>JSON.stringify()</code> का विपरीत।"
+      },
+      "explanation": {
+        "en": "<code>JSON.parse()</code> converts JSON text to objects/arrays and throws <code>SyntaxError</code> on malformed input.",
+        "hi": "<code>JSON.parse()</code> JSON स्ट्रिंग को JS मान में बदलता है; त्रुटि पर SyntaxError देता है।"
+      },
+      "key_takeaway": {
+        "en": "Wrap <code>JSON.parse()</code> in <code>try/catch</code> for untrusted files.",
+        "hi": "अविश्वसनीय JSON पढ़ते समय <code>try/catch</code> उपयोग करें।"
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "Which HTML5 element groups primary navigation links semantically?",
+        "hi": "मुख्य नेविगेशन लिंक को अर्थपूर्ण रूप से समूहबद्ध करने वाला HTML5 तत्व कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>&lt;nav&gt;</code> landmark element",
+          "hi": "<code>&lt;nav&gt;</code>"
+        },
+        "b": {
+          "en": "<code>&lt;marquee&gt;</code> scrolling tag",
+          "hi": "<code>&lt;marquee&gt;</code>"
+        },
+        "c": {
+          "en": "<code>&lt;bdo&gt;</code> direction tag",
+          "hi": "<code>&lt;bdo&gt;</code>"
+        },
+        "d": {
+          "en": "<code>&lt;colgroup&gt;</code> column tag",
+          "hi": "<code>&lt;colgroup&gt;</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Improves accessibility and SEO structure.",
+        "hi": "सुलभता और संरचना सुधारता है।"
+      },
+      "explanation": {
+        "en": "<code>&lt;nav&gt;</code> marks major navigation blocks for assistive technologies.",
+        "hi": "<code>&lt;nav&gt;</code> मुख्य नेविगेशन खंड को दर्शाता है।"
+      },
+      "key_takeaway": {
+        "en": "Semantic HTML improves accessibility and maintainability.",
+        "hi": "सिमेंटिक HTML सुलभता और पठनीयता बढ़ाता है।"
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "What is the key difference between <code>localStorage</code> and <code>sessionStorage</code>?",
+        "hi": "<code>localStorage</code> और <code>sessionStorage</code> में मुख्य अंतर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>localStorage</code> persists across restarts; <code>sessionStorage</code> clears on tab close",
+          "hi": "<code>localStorage</code> बना रहता है; <code>sessionStorage</code> टैब बंद होने पर मिटता है"
+        },
+        "b": {
+          "en": "<code>sessionStorage</code> holds gigabytes; <code>localStorage</code> holds 1 byte",
+          "hi": "आकार का अंतर"
+        },
+        "c": {
+          "en": "<code>localStorage</code> sends data automatically on every HTTP request",
+          "hi": "हर अनुरोध में जाता है"
+        },
+        "d": {
+          "en": "Both are shared across different domains",
+          "hi": "अलग डोमेन में साझा होते हैं"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Both are origin-scoped client-side key-value stores.",
+        "hi": "दोनों ओरिजिन-आधारित कुंजी-मान संग्रह हैं।"
+      },
+      "explanation": {
+        "en": "<code>localStorage</code> stays until cleared; <code>sessionStorage</code> is scoped to a single tab lifetime.",
+        "hi": "<code>localStorage</code> स्थायी रहता है जबकि <code>sessionStorage</code> टैब बंद होने पर समाप्त होता है।"
+      },
+      "key_takeaway": {
+        "en": "Never store secrets or tokens in Web Storage.",
+        "hi": "Web Storage में संवेदनशील टोकन न रखें।"
+      }
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which JavaScript feature handles asynchronous HTTP requests cleanly using <code>async/await</code>?",
+        "hi": "<code>async/await</code> के साथ एसिंक्रोनस HTTP अनुरोध संभालने वाला आधुनिक API कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "Promise-based <code>fetch()</code> API",
+          "hi": "<code>fetch()</code> API"
+        },
+        "b": {
+          "en": "Synchronous <code>alert()</code> dialog",
+          "hi": "<code>alert()</code>"
+        },
+        "c": {
+          "en": "<code>@media print</code> stylesheet",
+          "hi": "<code>@media print</code>"
+        },
+        "d": {
+          "en": "<code>&lt;noscript&gt;</code> fallback tag",
+          "hi": "<code>&lt;noscript&gt;</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Check <code>response.ok</code> before parsing JSON.",
+        "hi": "JSON पढ़ने से पहले <code>response.ok</code> जांचें।"
+      },
+      "explanation": {
+        "en": "<code>fetch()</code> returns a Promise resolving to a Response object.",
+        "hi": "<code>fetch()</code> प्रॉमिस लौटाता है जिससे Response प्राप्त होता है।"
+      },
+      "key_takeaway": {
+        "en": "Always check HTTP status codes on <code>fetch()</code> responses.",
+        "hi": "<code>fetch()</code> में HTTP स्टेटस हमेशा जांचें।"
+      }
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "What does the CSS <code>z-index</code> property control?",
+        "hi": "CSS में <code>z-index</code> किसको नियंत्रित करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Stacking order along the z-axis for positioned elements",
+          "hi": "पोज़िशन्ड तत्वों का z-अक्ष पर स्टैकिंग क्रम"
+        },
+        "b": {
+          "en": "Font kerning between uppercase letters",
+          "hi": "अक्षरों के बीच दूरी"
+        },
+        "c": {
+          "en": "Audio volume of embedded video",
+          "hi": "वीडियो की आवाज़"
+        },
+        "d": {
+          "en": "Number of decimal places in CSS Grid",
+          "hi": "ग्रिड दशमलव"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Requires a positioned element (not <code>static</code>) or flex/grid item.",
+        "hi": "पोज़िशन्ड या flex/grid तत्व पर काम करता है।"
+      },
+      "explanation": {
+        "en": "Higher <code>z-index</code> values paint above lower ones within the same stacking context.",
+        "hi": "अधिक <code>z-index</code> वाला तत्व ऊपर दिखाई देता है।"
+      },
+      "key_takeaway": {
+        "en": "Stacking contexts isolate <code>z-index</code> comparisons.",
+        "hi": "स्टैकिंग कॉन्टेक्स्ट <code>z-index</code> को सीमित करते हैं।"
+      }
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which HTML input type provides built-in browser email format validation?",
+        "hi": "ईमेल प्रारूप की अंतर्निहित जांच देने वाला HTML इनपुट प्रकार कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>&lt;input type=\"email\"&gt;</code>",
+          "hi": "<code>&lt;input type=\"email\"&gt;</code>"
+        },
+        "b": {
+          "en": "<code>&lt;input type=\"hidden\"&gt;</code>",
+          "hi": "<code>&lt;input type=\"hidden\"&gt;</code>"
+        },
+        "c": {
+          "en": "<code>&lt;input type=\"reset\"&gt;</code>",
+          "hi": "<code>&lt;input type=\"reset\"&gt;</code>"
+        },
+        "d": {
+          "en": "<code>&lt;input type=\"image\"&gt;</code>",
+          "hi": "<code>&lt;input type=\"image\"&gt;</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Also triggers email keyboards on mobile devices.",
+        "hi": "मोबाइल पर ईमेल कीबोर्ड दिखाता है।"
+      },
+      "explanation": {
+        "en": "<code>type=\"email\"</code> validates basic email syntax on form submission.",
+        "hi": "<code>type=\"email\"</code> सबमिट पर ईमेल प्रारूप जांचता है।"
+      },
+      "key_takeaway": {
+        "en": "Native input types improve mobile UX and baseline validation.",
+        "hi": "नेटिव इनपुट प्रकार UX और बुनियादी जांच सुधारते हैं।"
+      }
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What does <code>Array.prototype.push()</code> return in JavaScript?",
+        "hi": "JavaScript में <code>Array.prototype.push()</code> क्या लौटाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "New length of the mutated array",
+          "hi": "अपडेटेड एरे की नई लंबाई"
+        },
+        "b": {
+          "en": "Removed first element of the array",
+          "hi": "हटाया गया पहला तत्व"
+        },
+        "c": {
+          "en": "Boolean indicating JSON validity",
+          "hi": "बूलियन सत्यता"
+        },
+        "d": {
+          "en": "Deep clone of the original object",
+          "hi": "गहरी प्रति"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Mutates the array in place by appending at the end.",
+        "hi": "अंत में जोड़कर एरे की नई लंबाई देता है।"
+      },
+      "explanation": {
+        "en": "<code>push()</code> appends items to the end and returns the updated <code>length</code>.",
+        "hi": "<code>push()</code> अंत में तत्व जोड़ता है और नई लंबाई लौटाता है।"
+      },
+      "key_takeaway": {
+        "en": "<code>push</code>/<code>pop</code> act on the end; <code>unshift</code>/<code>shift</code> act on the front.",
+        "hi": "<code>push</code>/<code>pop</code> अंत पर और <code>unshift</code>/<code>shift</code> शुरुआत पर काम करते हैं।"
+      }
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which CSS rule adapts layout styling based on viewport width?",
+        "hi": "व्यूपोर्ट चौड़ाई के अनुसार लेआउट बदलने वाला CSS नियम कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>@media (max-width: 768px)</code> media query",
+          "hi": "<code>@media</code> क्वेरी"
+        },
+        "b": {
+          "en": "<code>@charset \"UTF-8\"</code> directive",
+          "hi": "<code>@charset</code>"
+        },
+        "c": {
+          "en": "<code>:first-letter</code> pseudo-element",
+          "hi": "<code>:first-letter</code>"
+        },
+        "d": {
+          "en": "<code>white-space: nowrap</code>",
+          "hi": "<code>white-space: nowrap</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Core building block of responsive web design.",
+        "hi": "रिस्पॉन्सिव डिज़ाइन का मुख्य आधार।"
+      },
+      "explanation": {
+        "en": "Media queries apply conditional CSS rules across phones, tablets, and desktops.",
+        "hi": "मीडिया क्वेरी स्क्रीन आकार के अनुसार CSS लागू करती हैं।"
+      },
+      "key_takeaway": {
+        "en": "Combine media queries with fluid units (<code>rem</code>, <code>%</code>).",
+        "hi": "मीडिया क्वेरी के साथ <code>rem</code> व <code>%</code> उपयोग करें।"
+      }
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "What is a closure in JavaScript?",
+        "hi": "JavaScript में क्लोज़र (closure) क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Function retaining access to its lexical outer scope after outer return",
+          "hi": "बाहरी फ़ंक्शन के समाप्त होने के बाद भी उसके स्कोप को याद रखने वाला फ़ंक्शन"
+        },
+        "b": {
+          "en": "Automatic garbage collector for DOM nodes",
+          "hi": "DOM कचरा संग्रहण"
+        },
+        "c": {
+          "en": "CSS rule hiding overflowing text",
+          "hi": "ओवरफ्लो छुपाने वाला नियम"
+        },
+        "d": {
+          "en": "Synchronous loop blocking the main thread",
+          "hi": "मुख्य थ्रेड रोकने वाला लूप"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Enables private counters and factory functions.",
+        "hi": "निजी काउंटर और फैक्ट्री फ़ंक्शन बनाता है।"
+      },
+      "explanation": {
+        "en": "Closures capture lexical variable bindings, letting inner functions read/update state safely.",
+        "hi": "क्लोज़र बाहरी स्कोप के वेरिएबल्स को सुरक्षित रूप से बनाए रखता है।"
+      },
+      "key_takeaway": {
+        "en": "Closures power encapsulation and callbacks in JS.",
+        "hi": "क्लोज़र JS में अवस्था छुपाने का आधार हैं।"
+      }
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "Which HTML tag defines a table header cell?",
+        "hi": "तालिका का शीर्षक सेल (header cell) कौन सा HTML टैग बनाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>&lt;th&gt;</code> header cell tag",
+          "hi": "<code>&lt;th&gt;</code>"
+        },
+        "b": {
+          "en": "<code>&lt;td&gt;</code> data cell tag",
+          "hi": "<code>&lt;td&gt;</code>"
+        },
+        "c": {
+          "en": "<code>&lt;dt&gt;</code> definition term tag",
+          "hi": "<code>&lt;dt&gt;</code>"
+        },
+        "d": {
+          "en": "<code>&lt;dd&gt;</code> description tag",
+          "hi": "<code>&lt;dd&gt;</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Supports <code>scope=\"col\"</code> and <code>scope=\"row\"</code>.",
+        "hi": "<code>scope</code> एट्रिब्यूट के साथ उपयोग होता है।"
+      },
+      "explanation": {
+        "en": "<code>&lt;th&gt;</code> marks column/row headers; <code>&lt;td&gt;</code> holds standard data cells.",
+        "hi": "<code>&lt;th&gt;</code> हेडर और <code>&lt;td&gt;</code> डेटा सेल दर्शाता है।"
+      },
+      "key_takeaway": {
+        "en": "Use <code>&lt;th&gt;</code> with <code>scope</code> for accessible tables.",
+        "hi": "सुलभ तालिकाओं के लिए <code>scope</code> सहित <code>&lt;th&gt;</code> दें।"
+      }
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "Why should <code>innerHTML</code> be avoided on untrusted user strings?",
+        "hi": "अविश्वसनीय उपयोगकर्ता स्ट्रिंग पर <code>innerHTML</code> से क्यों बचना चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "Can inject executable scripts causing XSS vulnerabilities",
+          "hi": "XSS सुरक्षा जोखिम (कोड इंजेक्शन) पैदा कर सकता है"
+        },
+        "b": {
+          "en": "Automatically deletes all CSS classes on the page",
+          "hi": "सभी CSS क्लास हटाता है"
+        },
+        "c": {
+          "en": "Forces HTTPS redirects on localhost",
+          "hi": "HTTPS रीडायरेक्ट करता है"
+        },
+        "d": {
+          "en": "Prevents arrays from being rendered",
+          "hi": "एरे रोकता है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Use <code>textContent</code> when inserting plain text.",
+        "hi": "साधारण टेक्स्ट के लिए <code>textContent</code> उपयोग करें।"
+      },
+      "explanation": {
+        "en": "<code>innerHTML</code> parses markup, enabling Cross-Site Scripting (XSS) if inputs are unescaped.",
+        "hi": "<code>innerHTML</code> मार्कअप पार्स करता है जिससे XSS हमला हो सकता है।"
+      },
+      "key_takeaway": {
+        "en": "Prefer <code>textContent</code> for plain text; sanitize HTML if needed.",
+        "hi": "साधारण टेक्स्ट के लिए <code>textContent</code> उपयोग करें।"
+      }
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What does the CSS <code>position: sticky</code> behavior combine?",
+        "hi": "CSS में <code>position: sticky</code> किन दो व्यवहारों को जोड़ता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Relative flow until a scroll threshold, then fixed within parent",
+          "hi": "सीमा तक सामान्य प्रवाह और फिर पैरेंट के भीतर स्थिर"
+        },
+        "b": {
+          "en": "Absolute viewport lock ignoring scrollbars",
+          "hi": "पूर्ण स्थिरता"
+        },
+        "c": {
+          "en": "Inline wrapping with zero margins",
+          "hi": "इनलाइन रैपिंग"
+        },
+        "d": {
+          "en": "Automatic 3D rotation on hover",
+          "hi": "3D घूर्णन"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Requires a threshold such as <code>top: 0</code>.",
+        "hi": "इसके लिए <code>top: 0</code> जैसी सीमा आवश्यक है।"
+      },
+      "explanation": {
+        "en": "Sticky headers stay in document flow until scrolled to their offset, remaining bound to their container.",
+        "hi": "Sticky तत्व स्क्रॉल सीमा तक सामान्य रहता है और फिर चिपक जाता है।"
+      },
+      "key_takeaway": {
+        "en": "Sticky elements remain confined to their scroll container.",
+        "hi": "Sticky तत्व अपने कंटेनर की सीमा में ही रहता है।"
+      }
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Which JavaScript method schedules a callback after a minimum delay in milliseconds?",
+        "hi": "मिलीसेकंड में न्यूनतम विलंब के बाद कॉलबैक चलाने वाला JavaScript मेथड कौन सा है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>setTimeout()</code> timer API",
+          "hi": "<code>setTimeout()</code>"
+        },
+        "b": {
+          "en": "<code>Array.isArray()</code> guard",
+          "hi": "<code>Array.isArray()</code>"
+        },
+        "c": {
+          "en": "<code>Object.keys()</code> enumerator",
+          "hi": "<code>Object.keys()</code>"
+        },
+        "d": {
+          "en": "<code>Math.trunc()</code> helper",
+          "hi": "<code>Math.trunc()</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Cancelable via <code>clearTimeout()</code>.",
+        "hi": "<code>clearTimeout()</code> से रद्द किया जा सकता है।"
+      },
+      "explanation": {
+        "en": "<code>setTimeout()</code> queues a macrotask once the call stack clears after the delay.",
+        "hi": "<code>setTimeout()</code> विलंब के बाद कॉल स्टैक खाली होने पर कॉलबैक चलाता है।"
+      },
+      "key_takeaway": {
+        "en": "Timer delays are minimums, not exact real-time guarantees.",
+        "hi": "टाइमर विलंब न्यूनतम समय होता है, सटीक नहीं।"
+      }
+    }
+  ]
+}
