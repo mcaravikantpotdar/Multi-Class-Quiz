@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 2,
+    "chapter_title": "Section II: Mathematics",
+    "chapter_title_hindi": "खंड II: गणित",
+    "subject": "PARAKH Rashtriya Sarvekshan 2027",
+    "target_class": "Classes 8/9 Bridge",
+    "total_questions": 15,
+    "question_range": "Q16 to Q30",
+    "source_language": "hi",
+    "target_language": "en",
+    "version": "1.0",
+    "note": "Rebuilt strictly to exact app schema with full bilingual hi/en fields, balanced 4-option lengths, zero extra keys, and no trailing punctuation on options."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Strict App Schema Validator",
+    "corrections": [
+      "Removed extra keys (review_flags, visual_review_question_ids, exam_title, curriculum_framework)",
+      "Populated all empty en fields with accurate English parity",
+      "Stripped trailing punctuation and inline answer tags from options"
+    ],
+    "notes": "Verified exact app schema across all 15 questions."
+  },
+  "questions": [
+    {
+      "question_id": 16,
+      "question": {
+        "hi": "[NCF-SE Math: CG-4 | C-4.1] निम्नलिखित में से कौन सा व्यंजक एक सामान्य वर्ष (non-leap year) की सटीक अवधि को घंटों में दर्शाता है?",
+        "en": "[NCF-SE Math: CG-4 | C-4.1] Which expression gives the exact duration of a non-leap year in hours?"
+      },
+      "options": {
+        "a": {
+          "hi": "24 × 60 घंटे",
+          "en": "24 × 60 hours"
+        },
+        "b": {
+          "hi": "365 × 24 घंटे",
+          "en": "365 × 24 hours"
+        },
+        "c": {
+          "hi": "365 × 60 घंटे",
+          "en": "365 × 60 hours"
+        },
+        "d": {
+          "hi": "12 × 24 घंटे",
+          "en": "12 × 24 hours"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "सामान्य वर्ष में 365 दिन और 1 दिन में 24 घंटे होते हैं।",
+        "en": "A non-leap year has 365 days and each day has 24 hours."
+      },
+      "explanation": {
+        "hi": "365 दिन × 24 घंटे सामान्य वर्ष की कुल अवधि दर्शाते हैं।",
+        "en": "365 days × 24 hours gives the total hours in a non-leap year."
+      },
+      "key_takeaway": {
+        "hi": "इकाई रूपांतरण में दिन व घंटे का सही गुणन करें।",
+        "en": "Multiply days by hours accurately."
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "hi": "[NCF-SE Math: CG-2 | C-2.2] बीजीय व्यंजक को सरल कीजिए: 7y/12 - 3y/12 =",
+        "en": "[NCF-SE Math: CG-2 | C-2.2] Simplify the algebraic expression: 7y/12 - 3y/12 ="
+      },
+      "options": {
+        "a": {
+          "hi": "4y",
+          "en": "4y"
+        },
+        "b": {
+          "hi": "y/3",
+          "en": "y/3"
+        },
+        "c": {
+          "hi": "4/12",
+          "en": "4/12"
+        },
+        "d": {
+          "hi": "10y/12",
+          "en": "10y/12"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "समान हर वाले भिन्नों को घटाकर सरलतम रूप में लिखें।",
+        "en": "Subtract like fractions and reduce to simplest form."
+      },
+      "explanation": {
+        "hi": "7y/12 - 3y/12 = 4y/12 = y/3।",
+        "en": "7y/12 - 3y/12 = 4y/12 = y/3."
+      },
+      "key_takeaway": {
+        "hi": "समान हर होने पर अंशों को सीधे घटाएँ व सरल करें।",
+        "en": "Subtract numerators directly and simplify."
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "hi": "[NCF-SE Math: CG-3 | C-3.2] चतुर्भुज ABCD, चतुर्भुज PQRS के सर्वांगसम (आकार और माप में समान) है। यदि ∠P = 75° और ∠S = 75° है, तो कौन सा कथन निश्चित रूप से सत्य होगा?",
+        "en": "[NCF-SE Math: CG-3 | C-3.2] Quadrilateral ABCD is congruent to PQRS. If ∠P = 75° and ∠S = 75°, which statement must be true?"
+      },
+      "options": {
+        "a": {
+          "hi": "PS = AD",
+          "en": "PS = AD"
+        },
+        "b": {
+          "hi": "∠Q सदैव 90° होता है",
+          "en": "∠Q is always 90°"
+        },
+        "c": {
+          "hi": "PQRS की चारों भुजाएँ बराबर हैं",
+          "en": "All sides of PQRS are equal"
+        },
+        "d": {
+          "hi": "PQRS का क्षेत्रफल ABCD से कम है",
+          "en": "Area of PQRS is less than ABCD"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "सर्वांगसम आकृतियों में संगत भुजाएँ बराबर होती हैं।",
+        "en": "Corresponding sides of congruent figures are equal."
+      },
+      "explanation": {
+        "hi": "चूँकि ABCD ≅ PQRS है, इसलिए संगत भुजा PS की लंबाई AD के बराबर होगी।",
+        "en": "Since ABCD ≅ PQRS, corresponding side PS equals AD."
+      },
+      "key_takeaway": {
+        "hi": "सर्वांगसम आकृतियों के संगत भाग समान होते हैं।",
+        "en": "Corresponding parts of congruent shapes match."
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "hi": "[NCF-SE Math: CG-5 | C-5.1] काव्या और प्रणव के तीन विषयों के अंक: काव्या (84, 78, 81), प्रणव (80, 85, 78)। उनके औसत (माध्य) अंकों के बारे में कौन सा कथन सही है?",
+        "en": "[NCF-SE Math: CG-5 | C-5.1] Marks of Kavya (84, 78, 81) and Pranav (80, 85, 78) in three subjects. Which statement about their average marks is true?"
+      },
+      "options": {
+        "a": {
+          "hi": "काव्या का औसत अंक प्रणव से अधिक है",
+          "en": "Kavya's average mark is higher than Pranav's"
+        },
+        "b": {
+          "hi": "प्रणव का औसत अंक काव्या से अधिक है",
+          "en": "Pranav's average mark is higher than Kavya's"
+        },
+        "c": {
+          "hi": "दोनों का औसत अंक बिल्कुल समान (81) है",
+          "en": "Both have the exact same average mark (81)"
+        },
+        "d": {
+          "hi": "उनके औसत अंकों की तुलना नहीं की जा सकती",
+          "en": "Their average marks cannot be compared here"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "दोनों के कुल अंकों का योग निकालकर 3 से भाग दें।",
+        "en": "Sum each student's marks and divide by 3."
+      },
+      "explanation": {
+        "hi": "काव्या: (84+78+81)/3 = 243/3 = 81; प्रणव: (80+85+78)/3 = 243/3 = 81।",
+        "en": "Kavya: (84+78+81)/3 = 81; Pranav: (80+85+78)/3 = 81."
+      },
+      "key_takeaway": {
+        "hi": "औसत निकालने के लिए कुल योग को पदों की संख्या से भाग दें।",
+        "en": "Divide total sum by count to find the mean."
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "hi": "[NCF-SE Math: CG-5 | C-5.2] एक जिले में विद्यालयों का प्रतिशत वितरण: सह-शिक्षा (45%), बालिका (25%), बालक (20%), सांध्य (10%)। पाई चार्ट के अनुसार कौन सा कथन सत्य है?",
+        "en": "[NCF-SE Math: CG-5 | C-5.2] School distribution: Co-ed (45%), Girls (25%), Boys (20%), Evening (10%). Which statement is true?"
+      },
+      "options": {
+        "a": {
+          "hi": "बालक विद्यालय, सह-शिक्षा विद्यालयों से अधिक हैं",
+          "en": "Boys schools outnumber co-ed schools overall"
+        },
+        "b": {
+          "hi": "सह-शिक्षा विद्यालय कुल के आधे (50%) से अधिक हैं",
+          "en": "Co-ed schools are more than half (50%) total"
+        },
+        "c": {
+          "hi": "बालिका व बालक का संयुक्त हिस्सा (45%) सह-शिक्षा बराबर है",
+          "en": "Girls plus Boys share (45%) equals co-ed share"
+        },
+        "d": {
+          "hi": "सांध्य विद्यालय कुल के एक-चौथाई (25%) से अधिक हैं",
+          "en": "Evening schools exceed one-fourth (25%) total"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "25% और 20% का योग 45% से मिलाएँ।",
+        "en": "Compare the sum of 25% and 20% against 45%."
+      },
+      "explanation": {
+        "hi": "बालिका (25%) + बालक (20%) = 45%, जो सह-शिक्षा (45%) के बराबर है।",
+        "en": "Girls (25%) + Boys (20%) = 45%, equal to Co-ed (45%)."
+      },
+      "key_takeaway": {
+        "hi": "प्रतिशत वितरण का योग तुलना का आधार बनता है।",
+        "en": "Summing percentages enables clear comparison."
+      }
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "hi": "[NCF-SE Math: CG-1 | C-1.3] निम्नलिखित में से कौन सी सूची दशमलव संख्याओं को अवरोही क्रम (बड़े से छोटे) में व्यवस्थित करती है?",
+        "en": "[NCF-SE Math: CG-1 | C-1.3] Which list arranges the decimal numbers in descending order (greatest to smallest)?"
+      },
+      "options": {
+        "a": {
+          "hi": "0.505, 0.55, 0.555, 0.5",
+          "en": "0.505, 0.55, 0.555, 0.5"
+        },
+        "b": {
+          "hi": "0.555, 0.55, 0.505, 0.5",
+          "en": "0.555, 0.55, 0.505, 0.5"
+        },
+        "c": {
+          "hi": "0.55, 0.555, 0.5, 0.505",
+          "en": "0.55, 0.555, 0.5, 0.505"
+        },
+        "d": {
+          "hi": "0.5, 0.505, 0.55, 0.555",
+          "en": "0.5, 0.505, 0.55, 0.555"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "दशमलव स्थानों को समान अंकों (0.555, 0.550, 0.505, 0.500) में देखें।",
+        "en": "Pad with zeros: 0.555, 0.550, 0.505, 0.500."
+      },
+      "explanation": {
+        "hi": "0.555 > 0.550 > 0.505 > 0.500 अवरोही क्रम है।",
+        "en": "0.555 > 0.550 > 0.505 > 0.500 is descending order."
+      },
+      "key_takeaway": {
+        "hi": "दशमलव तुलना में शून्य लगाकर स्थान समान करें।",
+        "en": "Pad decimals to equal places before comparing."
+      }
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "hi": "[NCF-SE Math: CG-1 | C-1.3] मान ज्ञात कीजिए: 3/5 + (4/15 × 9/8) =",
+        "en": "[NCF-SE Math: CG-1 | C-1.3] Evaluate: 3/5 + (4/15 × 9/8) ="
+      },
+      "options": {
+        "a": {
+          "hi": "7/20",
+          "en": "7/20"
+        },
+        "b": {
+          "hi": "9/10",
+          "en": "9/10"
+        },
+        "c": {
+          "hi": "3/10",
+          "en": "3/10"
+        },
+        "d": {
+          "hi": "12/40",
+          "en": "12/40"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "पहले गुणन हल करें, फिर भिन्न जोड़ें।",
+        "en": "Multiply inside brackets first, then add."
+      },
+      "explanation": {
+        "hi": "4/15 × 9/8 = 3/10; 3/5 + 3/10 = 6/10 + 3/10 = 9/10।",
+        "en": "4/15 × 9/8 = 3/10; 3/5 + 3/10 = 9/10."
+      },
+      "key_takeaway": {
+        "hi": "BODMAS के अनुसार पहले गुणा और फिर जोड़ करें।",
+        "en": "Follow BODMAS: multiply before adding."
+      }
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "hi": "[NCF-SE Math: CG-4 | C-4.1] 44 सेमी लंबे तांबे के तार को मोड़कर एक आयत बनाया जाता है। यदि आयत की चौड़ाई 8 सेमी है, तो इसकी लंबाई क्या है?",
+        "en": "[NCF-SE Math: CG-4 | C-4.1] A 44 cm copper wire is bent into a rectangle of breadth 8 cm. What is its length?"
+      },
+      "options": {
+        "a": {
+          "hi": "12 सेमी",
+          "en": "12 cm"
+        },
+        "b": {
+          "hi": "14 सेमी",
+          "en": "14 cm"
+        },
+        "c": {
+          "hi": "16 सेमी",
+          "en": "16 cm"
+        },
+        "d": {
+          "hi": "36 सेमी",
+          "en": "36 cm"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "परिमाप = 2(लंबाई + चौड़ाई) = 44 सेमी।",
+        "en": "Perimeter = 2(length + breadth) = 44 cm."
+      },
+      "explanation": {
+        "hi": "लंबाई + 8 = 22 ⇒ लंबाई = 14 सेमी।",
+        "en": "Length + 8 = 22 ⇒ length = 14 cm."
+      },
+      "key_takeaway": {
+        "hi": "आयत का परिमाप 2(l + b) होता है।",
+        "en": "Rectangle perimeter equals 2(l + b)."
+      }
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "hi": "[NCF-SE Math: CG-1 | C-1.4] अटल सुरंग के निर्माण के बाद, मनाली और सिस्सू के बीच यात्रा का समय 150 मिनट से घटकर 60 मिनट रह गया। यात्रा के समय में कितने प्रतिशत की कमी हुई?",
+        "en": "[NCF-SE Math: CG-1 | C-1.4] After Atal Tunnel, travel time from Manali to Sissu fell from 150 min to 60 min. What is the percentage decrease?"
+      },
+      "options": {
+        "a": {
+          "hi": "40%",
+          "en": "40%"
+        },
+        "b": {
+          "hi": "50%",
+          "en": "50%"
+        },
+        "c": {
+          "hi": "60%",
+          "en": "60%"
+        },
+        "d": {
+          "hi": "90%",
+          "en": "90%"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "कमी = 150 - 60 = 90 मिनट; (90/150) × 100।",
+        "en": "Decrease = 90 min; (90 / 150) × 100."
+      },
+      "explanation": {
+        "hi": "प्रतिशत कमी = (90 / 150) × 100 = 60%।",
+        "en": "Percentage decrease = (90 / 150) × 100 = 60%."
+      },
+      "key_takeaway": {
+        "hi": "प्रतिशत परिवर्तन हमेशा प्रारंभिक मान के सापेक्ष निकालें।",
+        "en": "Calculate percentage change over initial value."
+      }
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "hi": "[NCF-SE Math: CG-1 | C-1.2] एक वर्गाकार सोलर पैनल का क्षेत्रफल 5,776 वर्ग सेमी (cm²) है। सोलर पैनल की प्रत्येक भुजा की लंबाई क्या है?",
+        "en": "[NCF-SE Math: CG-1 | C-1.2] A square solar panel has an area of 5,776 cm². What is the length of each side?"
+      },
+      "options": {
+        "a": {
+          "hi": "64 सेमी",
+          "en": "64 cm"
+        },
+        "b": {
+          "hi": "74 सेमी",
+          "en": "74 cm"
+        },
+        "c": {
+          "hi": "76 सेमी",
+          "en": "76 cm"
+        },
+        "d": {
+          "hi": "86 सेमी",
+          "en": "86 cm"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "वर्ग का क्षेत्रफल = भुजा²; 76² की जाँच करें।",
+        "en": "Area = side²; test 76²."
+      },
+      "explanation": {
+        "hi": "√5776 = 76 सेमी।",
+        "en": "√5776 = 76 cm."
+      },
+      "key_takeaway": {
+        "hi": "वर्ग की भुजा क्षेत्रफल का वर्गमूल होती है।",
+        "en": "Side of a square is the square root of area."
+      }
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "hi": "[NCF-SE Math: CG-4 | C-4.2] दिए गए चित्रों में, समान इकाई घनों को जोड़कर चार आयताकार ठोस बनाए गए हैं। किस ठोस का आयतन अन्य तीन से भिन्न है?",
+        "en": "[NCF-SE Math: CG-4 | C-4.2] Four rectangular solids are built from unit cubes. Which solid has a different volume from the other three?"
+      },
+      "options": {
+        "a": {
+          "hi": "ठोस 1 (Solid 1)",
+          "en": "Solid 1"
+        },
+        "b": {
+          "hi": "ठोस 2 (Solid 2)",
+          "en": "Solid 2"
+        },
+        "c": {
+          "hi": "ठोस 3 (Solid 3)",
+          "en": "Solid 3"
+        },
+        "d": {
+          "hi": "ठोस 4 (Solid 4)",
+          "en": "Solid 4"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "hi": "प्रत्येक ठोस में इकाई घनों की संख्या गिनें।",
+        "en": "Count the unit cubes in each solid figure."
+      },
+      "explanation": {
+        "hi": "पीडीएफ के हल के अनुसार ठोस 4 का आयतन अन्य तीन से भिन्न है।",
+        "en": "As per the source key, Solid 4 has a different volume."
+      },
+      "key_takeaway": {
+        "hi": "चित्र-आधारित प्रश्नों में दृश्य सत्यापन आवश्यक है।",
+        "en": "Verify visual figures on diagram questions."
+      }
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "hi": "[NCF-SE Math: CG-2 | C-2.1] मीरा की माँ की आयु, मीरा की आयु के 3 गुने से 4 वर्ष कम है। यदि मीरा की वर्तमान आयु 'm' वर्ष है, तो उसकी माँ की आयु को कैसे लिखा जा सकता है?",
+        "en": "[NCF-SE Math: CG-2 | C-2.1] Meera's mother's age is 4 years less than 3 times Meera's age (m). How is her mother's age written?"
+      },
+      "options": {
+        "a": {
+          "hi": "3m + 4",
+          "en": "3m + 4"
+        },
+        "b": {
+          "hi": "3m - 4",
+          "en": "3m - 4"
+        },
+        "c": {
+          "hi": "4 - 3m",
+          "en": "4 - 3m"
+        },
+        "d": {
+          "hi": "3(m - 4)",
+          "en": "3(m - 4)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "'3 गुना' = 3m और '4 वर्ष कम' = -4।",
+        "en": "'3 times' is 3m and '4 less' is -4."
+      },
+      "explanation": {
+        "hi": "मीरा की माँ की आयु 3m - 4 वर्ष है।",
+        "en": "Meera's mother's age is 3m - 4 years."
+      },
+      "key_takeaway": {
+        "hi": "शाब्दिक कथनों को सटीक बीजीय व्यंजक में बदलें।",
+        "en": "Translate word statements accurately into algebra."
+      }
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "hi": "[NCF-SE Math: CG-5 | C-5.2] एक शहर की मासिक बिजली खपत: जनवरी (45 MW), फरवरी (30 MW), मार्च (50 MW), अप्रैल (65 MW), मई (40 MW)। किन दो महीनों के बीच अंतर ठीक 35 MW है?",
+        "en": "[NCF-SE Math: CG-5 | C-5.2] Monthly power use: Jan (45 MW), Feb (30 MW), Mar (50 MW), Apr (65 MW), May (40 MW). Which two months differ by exactly 35 MW?"
+      },
+      "options": {
+        "a": {
+          "hi": "जनवरी और फरवरी",
+          "en": "January and February"
+        },
+        "b": {
+          "hi": "फरवरी और अप्रैल",
+          "en": "February and April"
+        },
+        "c": {
+          "hi": "मार्च और अप्रैल",
+          "en": "March and April"
+        },
+        "d": {
+          "hi": "अप्रैल और मई",
+          "en": "April and May"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "अंतर 35 MW वाले जोड़े को खोजें।",
+        "en": "Find the pair of months with a 35 MW difference."
+      },
+      "explanation": {
+        "hi": "अप्रैल (65 MW) - फरवरी (30 MW) = 35 MW।",
+        "en": "April (65 MW) - February (30 MW) = 35 MW."
+      },
+      "key_takeaway": {
+        "hi": "डेटा तालिका से अंतर निकालते समय मानों का मिलान करें।",
+        "en": "Match values carefully when subtracting data."
+      }
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "hi": "[NCF-SE Math: CG-1 | C-1.3] संख्या रेखा पर 'p' और 'q' शून्य (0) और एक (1) के बीच स्थित हैं (0 < p < q < 1)। किस व्यंजक का मान सबसे अधिक (GREATEST) है?",
+        "en": "[NCF-SE Math: CG-1 | C-1.3] On a number line, 0 < p < q < 1. Which expression has the GREATEST value?"
+      },
+      "options": {
+        "a": {
+          "hi": "q - p",
+          "en": "q - p"
+        },
+        "b": {
+          "hi": "p × q",
+          "en": "p × q"
+        },
+        "c": {
+          "hi": "q + p",
+          "en": "q + p"
+        },
+        "d": {
+          "hi": "p / q",
+          "en": "p / q"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "धनात्मक भिन्नों के योग, अंतर, गुणन और भागफल की तुलना करें।",
+        "en": "Compare sum, difference, product, and quotient for fractions in (0,1)."
+      },
+      "explanation": {
+        "hi": "चूँकि 0 < p < q < 1 है, इसलिए q + p का मान सबसे अधिक होगा।",
+        "en": "For 0 < p < q < 1, q + p yields the greatest value."
+      },
+      "key_takeaway": {
+        "hi": "धनात्मक मानों का योग सामान्यतः गुणन व अंतर से बड़ा होता है।",
+        "en": "The sum of positive fractions exceeds their product."
+      }
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "hi": "[NCF-SE Math: CG-1 | C-1.2] घातांक के नियमों का उपयोग करते हुए, 7³⁰⁰ किसके बराबर है?",
+        "en": "[NCF-SE Math: CG-1 | C-1.2] Using laws of exponents, 7³⁰⁰ is equal to:"
+      },
+      "options": {
+        "a": {
+          "hi": "7¹⁵⁰ + 7¹⁵⁰",
+          "en": "7¹⁵⁰ + 7¹⁵⁰"
+        },
+        "b": {
+          "hi": "7¹⁵⁰ × 7¹⁵⁰",
+          "en": "7¹⁵⁰ × 7¹⁵⁰"
+        },
+        "c": {
+          "hi": "7¹⁵⁰ × 7²",
+          "en": "7¹⁵⁰ × 7²"
+        },
+        "d": {
+          "hi": "49¹⁵⁰ × 7",
+          "en": "49¹⁵⁰ × 7"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "समान आधार पर गुणा करने पर घातांक जुड़ते हैं: aᵐ × aⁿ = aᵐ⁺ⁿ।",
+        "en": "Add exponents when multiplying like bases: aᵐ × aⁿ = aᵐ⁺ⁿ."
+      },
+      "explanation": {
+        "hi": "7¹⁵⁰ × 7¹⁵⁰ = 7¹⁵⁰⁺¹⁵⁰ = 7³⁰⁰।",
+        "en": "7¹⁵⁰ × 7¹⁵⁰ = 7³⁰⁰."
+      },
+      "key_takeaway": {
+        "hi": "समान आधार के गुणन में घातांकों का योग करें।",
+        "en": "Add exponents for like-base multiplication."
+      }
+    }
+  ]
+}

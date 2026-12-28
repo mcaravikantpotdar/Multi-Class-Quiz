@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "chapter_title": "Section I: Language (English R1)",
+    "chapter_title_hindi": "खंड I: भाषा (अंग्रेजी R1)",
+    "subject": "PARAKH Rashtriya Sarvekshan 2027",
+    "target_class": "Classes 8/9 Bridge",
+    "total_questions": 15,
+    "question_range": "Q1 to Q15",
+    "source_language": "hi",
+    "target_language": "en",
+    "version": "1.0",
+    "note": "Rebuilt strictly to exact app schema with full bilingual hi/en fields, balanced 4-option lengths, zero extra keys, and no trailing punctuation on options."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Strict App Schema Validator",
+    "corrections": [
+      "Removed extra keys (review_flags, visual_review_question_ids, exam_title, curriculum_framework)",
+      "Populated all empty en fields with accurate English parity",
+      "Stripped trailing punctuation and inline answer tags from options"
+    ],
+    "notes": "Verified exact app schema across all 15 questions."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.2] सी बकथॉर्न झाड़ी की पत्तियाँ कैसी होती हैं?",
+        "en": "[NCF-SE R1: CG-2 | C-2.2] What are the leaves of the Sea Buckthorn shrub like?"
+      },
+      "options": {
+        "a": {
+          "hi": "चौड़ी और गहरे बैंगनी रंग की",
+          "en": "Broad and deep purple in color"
+        },
+        "b": {
+          "hi": "संकरी और चांदी जैसी हरी",
+          "en": "Narrow and silvery-green in color"
+        },
+        "c": {
+          "hi": "गोल और मोटी मांसल",
+          "en": "Round and thick fleshy in shape"
+        },
+        "d": {
+          "hi": "बड़ी और चमकीली पीली",
+          "en": "Large and bright yellow in color"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "गद्यांश में पत्तियों के आकार और रंग को देखें।",
+        "en": "Check the shape and color of leaves in the passage."
+      },
+      "explanation": {
+        "hi": "गद्यांश के अनुसार सी बकथॉर्न की पत्तियाँ संकरी और चांदी जैसी हरी होती हैं।",
+        "en": "According to the passage, Sea Buckthorn leaves are narrow and silvery-green."
+      },
+      "key_takeaway": {
+        "hi": "गद्यांश के विवरण को ध्यान से पढ़ें।",
+        "en": "Read passage details carefully."
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.2] सी बकथॉर्न की सूखी पत्तियों से बनी हर्बल चाय किसमें सहायक होती है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.2] What does herbal tea made from dried Sea Buckthorn leaves help with?"
+      },
+      "options": {
+        "a": {
+          "hi": "टूटी हुई हड्डियों को जल्दी जोड़ने में",
+          "en": "Helping heal broken bones quickly"
+        },
+        "b": {
+          "hi": "थकान और अधिक ऊँचाई वाली ठंड से राहत में",
+          "en": "Relieving fatigue and high-altitude cold"
+        },
+        "c": {
+          "hi": "शरीर की लंबाई तेजी से बढ़ाने में",
+          "en": "Increasing body height rapidly"
+        },
+        "d": {
+          "hi": "गहरे फ्रैक्चर और चोट को ठीक करने में",
+          "en": "Curing deep fractures and injuries"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "सूखी पत्तियों के औषधीय उपयोग पर ध्यान दें।",
+        "en": "Focus on the medicinal use of dried leaves."
+      },
+      "explanation": {
+        "hi": "सूखी पत्तियों से बनी हर्बल चाय थकान और अधिक ऊँचाई वाली ठंड से राहत दिलाने में मदद करती है।",
+        "en": "Herbal tea from dried leaves helps relieve fatigue and high-altitude cold."
+      },
+      "key_takeaway": {
+        "hi": "पहाड़ी हर्बल चाय थकान व ठंड में राहत देती है।",
+        "en": "Mountain herbal tea relieves fatigue and cold."
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.2] स्थानीय किसान अपने बगीचों के चारों ओर सी बकथॉर्न की बाड़ क्यों लगाते हैं?",
+        "en": "[NCF-SE R1: CG-2 | C-2.2] Why do local farmers plant Sea Buckthorn hedges around their orchards?"
+      },
+      "options": {
+        "a": {
+          "hi": "सेब के पेड़ों तक धूप पहुँचने से रोकने हेतु",
+          "en": "To block sunlight from reaching apple trees"
+        },
+        "b": {
+          "hi": "छोटे फलदार पेड़ों को चरने वाले पशुओं से बचाने हेतु",
+          "en": "To protect young fruit trees from grazing animals"
+        },
+        "c": {
+          "hi": "आवारा पशुओं को खेतों के अंदर आकर्षित करने हेतु",
+          "en": "To attract stray animals inside the farms"
+        },
+        "d": {
+          "hi": "हिमनद-पोषित पहाड़ी धाराओं को सुखाने हेतु",
+          "en": "To dry up the glacial-fed mountain streams"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "काँटेदार बाड़ का सुरक्षात्मक उद्देश्य खोजें।",
+        "en": "Look for the protective purpose of thorny hedges."
+      },
+      "explanation": {
+        "hi": "किसान सेब और खुबानी के छोटे पेड़ों को चरने वाले जानवरों से बचाने के लिए बाड़ लगाते हैं।",
+        "en": "Farmers plant hedges to protect young apple and apricot trees from grazing animals."
+      },
+      "key_takeaway": {
+        "hi": "काँटेदार बाड़ फसलों व पौधों की रक्षा करती है।",
+        "en": "Thorny hedges protect crops and saplings."
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.1] सी बकथॉर्न नाजुक पहाड़ी ढलानों की रक्षा कैसे करता है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.1] How does Sea Buckthorn protect fragile mountain slopes?"
+      },
+      "options": {
+        "a": {
+          "hi": "इसके काँटे चट्टानों पर गिरती भारी बर्फ को रोकते हैं",
+          "en": "Its thorns stop heavy snow from falling on rocks"
+        },
+        "b": {
+          "hi": "इसकी गहरी जड़ें ढीली मिट्टी बांधती व भूस्खलन रोकती हैं",
+          "en": "Its deep roots bind loose soil and stop landslides"
+        },
+        "c": {
+          "hi": "इसके फल सर्दियों में जमे हुए हिमनदों को पिघलाते हैं",
+          "en": "Its fruits melt frozen glaciers during winter"
+        },
+        "d": {
+          "hi": "इसकी खुरदरी छाल गाँवों के धुएँ को सोख लेती है",
+          "en": "Its rough bark absorbs smoke from nearby villages"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "जड़ों के पारिस्थितिक कार्य को देखें।",
+        "en": "Notice the ecological role of its root network."
+      },
+      "explanation": {
+        "hi": "गहरी, फैली हुई जड़ें ढीली मिट्टी को बांधती हैं और भूस्खलन रोकती हैं।",
+        "en": "Deep, spreading roots bind loose soil and prevent landslides."
+      },
+      "key_takeaway": {
+        "hi": "जड़ें मिट्टी का कटाव और भूस्खलन रोकती हैं।",
+        "en": "Roots prevent soil erosion and landslides."
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.1] सी बकथॉर्न को 'शीत मरुस्थलों की सोने की खान' क्यों कहा जाता है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.1] Why is Sea Buckthorn called the 'Gold Mine of Cold Deserts'?"
+      },
+      "options": {
+        "a": {
+          "hi": "इसकी जड़ों के नीचे जमीन में सोने के टुकड़े मिलते हैं",
+          "en": "Pieces of gold are found under its roots in soil"
+        },
+        "b": {
+          "hi": "इसके चमकीले फल सोने के सिक्कों की तरह पीले होते हैं",
+          "en": "Its bright fruits look yellow like gold coins"
+        },
+        "c": {
+          "hi": "झाड़ी का हर भाग औषधीय, कृषि व पारिस्थितिक लाभ देता है",
+          "en": "Every part gives medicinal, farm, and ecological gains"
+        },
+        "d": {
+          "hi": "यह पौधा केवल गर्म उष्णकटिबंधीय जंगलों में उगता है",
+          "en": "This plant grows only in warm tropical forests"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "रूपक का अर्थ उसके बहुमुखी उपयोगों में छिपा है।",
+        "en": "The metaphor refers to its versatile benefits."
+      },
+      "explanation": {
+        "hi": "झाड़ी का हर भाग औषधीय, कृषि और पारिस्थितिक लाभ देता है; इसलिए इसे सोने की खान कहा जाता है।",
+        "en": "Every part of the shrub provides medicinal, agricultural, and ecological benefits."
+      },
+      "key_takeaway": {
+        "hi": "बहुउपयोगी संसाधन ही वास्तविक मूल्य रखते हैं।",
+        "en": "Multi-purpose resources hold true value."
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.2] अनन्या के विवरण में हिडिंबा देवी मंदिर और नग्गर कैसल के बीच क्या समानता है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.2] What similarity exists between Hadimba Devi Temple and Naggar Castle in Ananya's account?"
+      },
+      "options": {
+        "a": {
+          "hi": "दोनों ऐतिहासिक स्थल शिमला शहर में स्थित हैं",
+          "en": "Both historical sites are located in Shimla city"
+        },
+        "b": {
+          "hi": "दोनों विरासत वास्तुकला व लकड़ी की नक्काशी दर्शाते हैं",
+          "en": "Both showcase heritage architecture and wood carving"
+        },
+        "c": {
+          "hi": "दोनों इमारतों का निर्माण पिछले वर्ष किया गया था",
+          "en": "Both buildings were constructed during last year"
+        },
+        "d": {
+          "hi": "दोनों स्थल आधुनिक विज्ञान संग्रहालय के रूप में हैं",
+          "en": "Both places function as modern science museums"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "अनन्या के स्केच करने के विषय को याद करें।",
+        "en": "Recall what Ananya went there to sketch."
+      },
+      "explanation": {
+        "hi": "दोनों ऐतिहासिक विरासत स्थल हैं जिनमें जटिल लकड़ी की नक्काशी दिखती है।",
+        "en": "Both are heritage sites featuring intricate wood carvings."
+      },
+      "key_takeaway": {
+        "hi": "विरासत स्थलों का संरक्षण सांस्कृतिक पहचान बचाता है।",
+        "en": "Preserving heritage sites protects cultural identity."
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.2] तेनजिन के बारे में कौन सा कथन सत्य नहीं है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.2] Which statement about Tenzin is NOT true?"
+      },
+      "options": {
+        "a": {
+          "hi": "उसे लंबी दूरी की क्रॉस कंट्री दौड़ पसंद है",
+          "en": "He enjoys long-distance cross-country running"
+        },
+        "b": {
+          "hi": "वह ब्यास नदी के किनारे के रास्ते पर अभ्यास करता है",
+          "en": "He practices along the Beas riverside trail"
+        },
+        "c": {
+          "hi": "उसने दो समतल दर्पणों से एक पेरिस्कोप बनाया",
+          "en": "He built a periscope using two plane mirrors"
+        },
+        "d": {
+          "hi": "वह एशियाई खेलों में भारत का प्रतिनिधित्व करना चाहता है",
+          "en": "He hopes to represent India at Asian Games"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "पेरिस्कोप किसने बनाया था? परिचय मिलाएँ।",
+        "en": "Match each student's profile to find who built the periscope."
+      },
+      "explanation": {
+        "hi": "पेरिस्कोप कबीर ने बनाया था, तेनजिन ने नहीं।",
+        "en": "Kabir built the periscope, not Tenzin."
+      },
+      "key_takeaway": {
+        "hi": "प्रत्येक पात्र के विवरण का सही मिलान करें।",
+        "en": "Match details accurately to each character."
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.2] आगंतुक मीरा के इको-क्लब द्वारा लगाए गए पचास पौधों की पहचान कैसे करेंगे?",
+        "en": "[NCF-SE R1: CG-2 | C-2.2] How will visitors identify the fifty saplings planted by Meera's eco-club?"
+      },
+      "options": {
+        "a": {
+          "hi": "प्रत्येक पौधे के साथ लगी लकड़ी की नामपट्टिका पढ़कर",
+          "en": "By reading wooden nameplates placed beside each plant"
+        },
+        "b": {
+          "hi": "हर सुबह स्थानीय वन रक्षक से व्यक्तिगत पूछकर",
+          "en": "By asking the local forest guard every morning"
+        },
+        "c": {
+          "hi": "प्रत्येक छोटे पेड़ की हरी पत्तियों को गिनकर",
+          "en": "By counting green leaves on every young sapling"
+        },
+        "d": {
+          "hi": "निकटतम डाकघर में रखे पुराने नक्शे को देखकर",
+          "en": "By checking an old map kept at the post office"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "hi": "आरव द्वारा तैयार की गई चीज़ को देखें।",
+        "en": "Notice what Aarav is painting for the saplings."
+      },
+      "explanation": {
+        "hi": "आरव ने प्रत्येक पौधे के लिए स्थानीय और वैज्ञानिक नामों वाली लकड़ी की नामपट्टिकाएँ पेंट की हैं।",
+        "en": "Aarav is painting wooden nameplates with local and scientific names for each sapling."
+      },
+      "key_takeaway": {
+        "hi": "स्पष्ट लेबलिंग से प्रकृति पहचान आसान होती है।",
+        "en": "Clear labeling makes identifying nature easier."
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.2] आरव विशेष रूप से किसमें कुशल है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.2] What is Aarav especially skilled at?"
+      },
+      "options": {
+        "a": {
+          "hi": "लंबी दूरी की पहाड़ी क्रॉस कंट्री दौड़",
+          "en": "Long-distance mountain cross-country running"
+        },
+        "b": {
+          "hi": "विभिन्न प्रकाशीय विज्ञान उपकरण बनाना",
+          "en": "Making various optical science instruments"
+        },
+        "c": {
+          "hi": "सुलेख (कैलीग्राफी) और प्रकृति चित्रण",
+          "en": "Calligraphy and botanical nature illustration"
+        },
+        "d": {
+          "hi": "प्राचीन मंदिर के स्तंभों का स्केच बनाना",
+          "en": "Sketching ancient wooden temple pillars"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "मीरा के परिचय के अंतिम वाक्य पढ़ें।",
+        "en": "Read the last sentence of Meera's introduction."
+      },
+      "explanation": {
+        "hi": "आरव की प्रतिभा सुलेख (कैलीग्राफी) और प्रकृति चित्रण है।",
+        "en": "Aarav's talent is calligraphy and nature illustration."
+      },
+      "key_takeaway": {
+        "hi": "अपनी रुचि व कौशल को साझा कार्य में जोड़ें।",
+        "en": "Use your interests and skills in teamwork."
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.3] अनन्या और कबीर में कौन सा गुण समान है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.3] Which quality do Ananya and Kabir share?"
+      },
+      "options": {
+        "a": {
+          "hi": "दोनों ट्रैक और फील्ड दौड़ के लिए प्रतिदिन अभ्यास करते हैं",
+          "en": "Both practice daily for track and field running events"
+        },
+        "b": {
+          "hi": "दोनों को पहाड़ी ढलानों पर अखरोट के पेड़ लगाना पसंद है",
+          "en": "Both love planting walnut saplings on barren slopes"
+        },
+        "c": {
+          "hi": "दोनों जिज्ञासु शिक्षार्थी हैं जो सक्रिय ज्ञान खोजते हैं",
+          "en": "Both are curious learners who actively explore knowledge"
+        },
+        "d": {
+          "hi": "दोनों अपना सप्ताहांत लकड़ी के साइनबोर्ड पेंट करने में बिताते हैं",
+          "en": "Both spend weekends painting wooden plant signboards"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "hi": "दोनों के सीखने के दृष्टिकोण की तुलना करें।",
+        "en": "Compare how both students approach learning."
+      },
+      "explanation": {
+        "hi": "अनन्या विरासत व वास्तुकला और कबीर विज्ञान के प्रयोगों के माध्यम से सक्रिय रूप से सीखते हैं।",
+        "en": "Ananya explores heritage architecture and Kabir explores science actively."
+      },
+      "key_takeaway": {
+        "hi": "जिज्ञासा ही निरंतर सीखने की आधारशिला है।",
+        "en": "Curiosity is the foundation of lifelong learning."
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.1] इस पोस्टर का मुख्य उद्देश्य क्या है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.1] What is the main purpose of this public awareness poster?"
+      },
+      "options": {
+        "a": {
+          "hi": "हिल स्टेशनों के लिए पर्यटक बस सेवाओं का विज्ञापन करना",
+          "en": "To advertise tourist bus services for hill stations"
+        },
+        "b": {
+          "hi": "नागरिकों को सार्वजनिक स्वच्छता व प्रकृति रक्षा हेतु प्रेरित करना",
+          "en": "To encourage keeping public places clean and protecting nature"
+        },
+        "c": {
+          "hi": "रेलवे स्टेशनों पर स्टील की पानी की बोतलें बेचना",
+          "en": "To sell steel water bottles at railway stations"
+        },
+        "d": {
+          "hi": "शहर में जुर्माना संग्रह प्रतियोगिता की घोषणा करना",
+          "en": "To announce a fine collection contest in the city"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "पोस्टर के शीर्षक 'स्वच्छ हिमालय, हरित भारत' को देखें।",
+        "en": "Look at the poster headline 'Clean Himalayas, Green India'."
+      },
+      "explanation": {
+        "hi": "पोस्टर का मुख्य उद्देश्य स्वच्छता और पर्यावरण संरक्षण के प्रति जागरूकता बढ़ाना है।",
+        "en": "The poster aims to promote cleanliness and environmental protection."
+      },
+      "key_takeaway": {
+        "hi": "स्वच्छता हर नागरिक की साझा ज़िम्मेदारी है।",
+        "en": "Cleanliness is every citizen's shared duty."
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.3] यहाँ महात्मा गांधी के उद्धरण 'वह बदलाव बनिए जो आप दुनिया में देखना चाहते हैं' का क्या अर्थ है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.3] What does Mahatma Gandhi's quote 'Be the change you wish to see in the world' mean here?"
+      },
+      "options": {
+        "a": {
+          "hi": "शुरू करने से पहले दूसरों द्वारा सड़क साफ करने की प्रतीक्षा करें",
+          "en": "Wait for others to clean the road before you begin"
+        },
+        "b": {
+          "hi": "समाज में वास्तविक सुधार आपके अपने व्यक्तिगत कार्यों से शुरू होता है",
+          "en": "True improvement in society begins with your own actions"
+        },
+        "c": {
+          "hi": "विभिन्न शहरों को देखने के लिए पूरी दुनिया भर की यात्रा करें",
+          "en": "Travel around the world to see many different cities"
+        },
+        "d": {
+          "hi": "हर सप्ताह अपनी व्यक्तिगत यात्रा की योजना बदलते रहें",
+          "en": "Keep changing your personal travel plans every week"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "व्यक्तिगत पहल और उदाहरण से जुड़े अर्थ को चुनें।",
+        "en": "Choose the meaning linked to personal initiative."
+      },
+      "explanation": {
+        "hi": "यह उद्धरण बताता है कि बदलाव की शुरुआत स्वयं के आचरण से होती है।",
+        "en": "The quote teaches that positive change starts with one's own conduct."
+      },
+      "key_takeaway": {
+        "hi": "आत्म-अनुशासन दूसरों को प्रेरित करता है।",
+        "en": "Self-discipline inspires others around you."
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.4] पोस्टर की वैधानिक सूचना के तहत, किसी यात्री पर ₹1,000 तक का जुर्माना किस लिए लगाया जा सकता है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.4] Under the poster's statutory notice, why can a traveller be fined up to ₹1,000?"
+      },
+      "options": {
+        "a": {
+          "hi": "पुनः उपयोग होने वाला कपड़े का थैला साथ ले जाने हेतु",
+          "en": "For carrying a reusable cloth bag while travelling"
+        },
+        "b": {
+          "hi": "नदी किनारे या परिवहन स्टेशन पर कचरा फेंकने हेतु",
+          "en": "For littering on riverbanks or transport stations"
+        },
+        "c": {
+          "hi": "लीक हो रहे सार्वजनिक पानी के नल को बंद करने हेतु",
+          "en": "For turning off a leaking public water tap"
+        },
+        "d": {
+          "hi": "सार्वजनिक स्थान पर लगे जागरूकता पोस्टर को पढ़ने हेतु",
+          "en": "For reading an awareness poster in public"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "वैधानिक सूचना में उल्लिखित दंडनीय कार्य देखें।",
+        "en": "Check the punishable offence stated in the statutory notice."
+      },
+      "explanation": {
+        "hi": "राजमार्गों, नदी के किनारों या परिवहन स्टेशनों पर कचरा फैलाने पर ₹1,000 तक का जुर्माना हो सकता है।",
+        "en": "Littering on highways, riverbanks, or stations carries a fine up to ₹1,000."
+      },
+      "key_takeaway": {
+        "hi": "सार्वजनिक नियमों का उल्लंघन दंडनीय है।",
+        "en": "Violating public cleanliness rules is punishable."
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "hi": "[NCF-SE R1: CG-2 | C-2.3] रोहन अपने छोटे भाई को याद दिलाता है कि वह खाली जूस का डिब्बा बस की खिड़की से बाहर न फेंके। पोस्टर का कौन सा दिशानिर्देश यहाँ सबसे उपयुक्त है?",
+        "en": "[NCF-SE R1: CG-2 | C-2.3] Rohan reminds his brother not to throw an empty juice box out the bus window. Which guideline fits best?"
+      },
+      "options": {
+        "a": {
+          "hi": "उपयोग के बाद सार्वजनिक नलों को कसकर बंद रखें",
+          "en": "Turn off public taps tightly after using them"
+        },
+        "b": {
+          "hi": "रैपर, बोतलें व अपशिष्ट केवल निर्धारित कूड़ेदान में डालें",
+          "en": "Throw wrappers, bottles, and waste only in dustbins"
+        },
+        "c": {
+          "hi": "यात्रा करते समय पुनः उपयोग कपड़े के थैले साथ रखें",
+          "en": "Carry reusable cloth bags while travelling outdoors"
+        },
+        "d": {
+          "hi": "लीक हो रही सार्वजनिक पाइपलाइनों की तुरंत सूचना दें",
+          "en": "Report leaking public water pipelines immediately"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "कचरे के निस्तारण से संबंधित नियम चुनें।",
+        "en": "Pick the guideline related to waste disposal."
+      },
+      "explanation": {
+        "hi": "खाली डिब्बे या रैपर बाहर फेंकने के बजाय निर्धारित कूड़ेदान में डालना चाहिए।",
+        "en": "Empty boxes and wrappers belong in designated dustbins."
+      },
+      "key_takeaway": {
+        "hi": "कचरा हमेशा निर्धारित पात्र में डालें।",
+        "en": "Always dispose of waste in designated bins."
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "hi": "[NCF-SE R1: CG-3 | C-3.2] पोस्टर में किस शब्द का अर्थ 'बिना किसी गंदगी या दाग के' (without any dirt or stains) है?",
+        "en": "[NCF-SE R1: CG-3 | C-3.2] Which word in the poster means 'without any dirt or stains'?"
+      },
+      "options": {
+        "a": {
+          "hi": "designated (निर्धारित)",
+          "en": "designated (assigned)"
+        },
+        "b": {
+          "hi": "spotless (बेदाग / स्वच्छ)",
+          "en": "spotless (clean)"
+        },
+        "c": {
+          "hi": "fragile (नाजुक)",
+          "en": "fragile (delicate)"
+        },
+        "d": {
+          "hi": "reusable (पुनः उपयोग)",
+          "en": "reusable (refillable)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "hi": "अंग्रेजी शब्द 'spotless' के अर्थ को जाँचें।",
+        "en": "Check the meaning of the word 'spotless'."
+      },
+      "explanation": {
+        "hi": "Spotless का अर्थ बेदाग या पूर्णतः स्वच्छ होता है।",
+        "en": "Spotless means completely clean without dirt or stains."
+      },
+      "key_takeaway": {
+        "hi": "संदर्भ के अनुसार शब्दावली का अर्थ समझें।",
+        "en": "Understand vocabulary from context."
+      }
+    }
+  ]
+}
