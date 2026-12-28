@@ -1,0 +1,787 @@
+{
+  "metadata": {
+    "chapter_number": 0,
+    "domain_number": 0,
+    "part": 8,
+    "chapter_title": "State Round Test-Day Final 20Q Pack (All 12 Domains)",
+    "domain_title": "State Round Test-Day Final 20Q Pack (All 12 Domains)",
+    "chapter_title_hindi": "राज्य स्तर परीक्षा-दिवस अंतिम 20 प्रश्न पैक (सभी 12 डोमेन)",
+    "domain_title_hindi": "राज्य स्तर परीक्षा-दिवस अंतिम 20 प्रश्न पैक (सभी 12 डोमेन)",
+    "subject": "National Telecom Quiz (DoT) / राष्ट्रीय दूरसंचार प्रश्नोत्तरी",
+    "total_questions": 20,
+    "source_language": "en",
+    "target_language": "hi",
+    "created_at": "2026-12-28T00:35:00Z",
+    "version": "1.0",
+    "note": "20 final test-day high-probability and remaining micro-topic MCQs grounded in studyMaterial-mx93snbz.pdf, with full forms of every short form in all explanations and balanced keys (5a, 5b, 5c, 5d)."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "Telecom Quiz Expert System",
+    "checked_at": "2026-12-28T00:35:00Z",
+    "corrections": [],
+    "notes": "Verified against official DoT Study Material (studyMaterial-mx93snbz.pdf) and cross-checked against all 560 existing questions. Balanced option distribution: a=5, b=5, c=5, d=5."
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 9 — Universal Service] Under Digital Bharat Nidhi (DBN) and universal service principles in the DoT booklet, which of the following is NOT one of the 'Three A's of Universal Service'?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 9 — सार्वभौमिक सेवा] DoT पुस्तिका में डिजिटल भारत निधि (DBN) और सार्वभौमिक सेवा सिद्धांतों के तहत, निम्नलिखित में से कौन सा 'सार्वभौमिक सेवा के तीन A' (Three A's) में शामिल नहीं है?"
+      },
+      "options": {
+        "a": {
+          "en": "Availability — same level of service everywhere without geographic discrimination",
+          "hi": "उपलब्धता (Availability) — भौगोलिक भेदभाव के बिना हर जगह समान स्तर की सेवा"
+        },
+        "b": {
+          "en": "Accessibility — non-discriminatory treatment on price, service, and quality",
+          "hi": "पहुँच (Accessibility) — कीमत, सेवा और गुणवत्ता में भेदभाव-रहित व्यवहार"
+        },
+        "c": {
+          "en": "Affordability — prices that do not keep people from using the service",
+          "hi": "सामर्थ्य (Affordability) — ऐसी कीमतें जो लोगों को सेवा का उपयोग करने से न रोकें"
+        },
+        "d": {
+          "en": "Auctionability — selling every rural tower site to the highest commercial bidder",
+          "hi": "नीलामी योग्यता (Auctionability) — हर ग्रामीण टावर साइट को सबसे अधिक बोली लगाने वाले को बेचना"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Universal service exists precisely because remote areas are not commercially profitable on their own.",
+        "hi": "सार्वभौमिक सेवा इसी कारण बनाई गई है क्योंकि दूरदराज़ के क्षेत्र अपने आप व्यावसायिक रूप से लाभदायक नहीं होते।"
+      },
+      "explanation": {
+        "en": "The Three A's of Universal Service funded through DBN (Digital Bharat Nidhi, formerly USOF — Universal Service Obligation Fund) under DoT (Department of Telecommunications) are Availability, Accessibility, and Affordability. 'Auctionability' is not one of the Three A's.",
+        "hi": "DoT (Department of Telecommunications / दूरसंचार विभाग) के अंतर्गत DBN (Digital Bharat Nidhi / डिजिटल भारत निधि, पूर्व में USOF — Universal Service Obligation Fund) द्वारा समर्थित सार्वभौमिक सेवा के तीन 'A' हैं: Availability (उपलब्धता), Accessibility (पहुँच) और Affordability (सामर्थ्य)। 'Auctionability' इनमें शामिल नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "The Three A's of Universal Service are Availability, Accessibility, and Affordability.",
+        "hi": "सार्वभौमिक सेवा के तीन 'A' हैं — उपलब्धता, पहुँच और सामर्थ्य।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 9 — 4G Saturation Check] Under Digital Bharat Nidhi (DBN) projects, engineers take about 20 signal samples at key village spots (Anganwadi, Panchayat, school, market). When is a village officially treated as 'covered'?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 9 — 4G सैचुरेशन जाँच] डिजिटल भारत निधि (DBN) परियोजनाओं के तहत, इंजीनियर गाँव के प्रमुख स्थानों (आंगनवाड़ी, पंचायत, विद्यालय, बाज़ार) पर लगभग 20 सिग्नल नमूने लेते हैं। किसी गाँव को आधिकारिक तौर पर 'कवर' (Covered) कब माना जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "When more than 60% of 4G samples are stronger than about -110 dBm",
+          "hi": "जब 60% से अधिक 4G नमूने लगभग -110 dBm से अधिक मज़बूत हों"
+        },
+        "b": {
+          "en": "When at least 10% of 2G voice samples reach -50 dBm at the Panchayat office",
+          "hi": "जब पंचायत कार्यालय में कम से कम 10% 2G वॉयस नमूने -50 dBm तक पहुँचें"
+        },
+        "c": {
+          "en": "When 100% of households in the village subscribe to paid FTTH broadband",
+          "hi": "जब गाँव के 100% घर सशुल्क FTTH ब्रॉडबैंड कनेक्शन ले लें"
+        },
+        "d": {
+          "en": "When at least one satellite phone is installed at the nearest railway station",
+          "hi": "जब निकटतम रेलवे स्टेशन पर कम से कम एक सैटेलाइट फ़ोन लगा हो"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Remember the exact threshold: 60% of 4G samples and -110 dBm.",
+        "hi": "सटीक सीमा याद रखें: 60% 4G नमूने और -110 dBm।"
+      },
+      "explanation": {
+        "en": "Under DBN (Digital Bharat Nidhi) 4G (Fourth Generation) Saturation checks, engineers test around 20 key village spots. A village is marked as 'covered' when more than 60% of those 4G samples are stronger than about -110 dBm (decibel-milliwatts). FTTH (Fibre To The Home) and 2G (Second Generation) are not the criterion here.",
+        "hi": "DBN (Digital Bharat Nidhi / डिजिटल भारत निधि) के तहत 4G (Fourth Generation / चौथी पीढ़ी) सैचुरेशन जाँच में इंजीनियर गाँव के लगभग 20 प्रमुख स्थानों पर नमूने लेते हैं। गाँव को 'कवर' तब माना जाता है जब 60% से अधिक 4G नमूने लगभग -110 dBm (decibel-milliwatts / डेसिबल-मिलीवॉट) से अधिक मज़बूत हों। FTTH (Fibre To The Home) या 2G (Second Generation) इसका मानदंड नहीं हैं।"
+      },
+      "key_takeaway": {
+        "en": "DBN marks a village 4G-covered when >60% of 20 test samples exceed -110 dBm.",
+        "hi": "DBN के तहत >60% 4G नमूने -110 dBm से बेहतर होने पर गाँव 'कवर' माना जाता है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 9 — BharatNet Udyami] Under the Amended BharatNet Programme (2023), what is the target for rural home fibre connections under the 'BharatNet Udyami' model, and how is installation charged for a BharatNet FTTH connection?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 9 — भारतनेट उद्यमी] संशोधित भारतनेट कार्यक्रम (2023) के तहत, 'भारतनेट उद्यमी' मॉडल के माध्यम से ग्रामीण घरों में कितने फाइबर कनेक्शन का लक्ष्य रखा गया है, और भारतनेट FTTH कनेक्शन के लिए इंस्टॉलेशन शुल्क कितना है?"
+      },
+      "options": {
+        "a": {
+          "en": "10 lakh home connections; ₹5,000 mandatory installation fee",
+          "hi": "10 लाख घरेलू कनेक्शन; ₹5,000 अनिवार्य इंस्टॉलेशन शुल्क"
+        },
+        "b": {
+          "en": "1.5 crore rural home connections; installation is free (only monthly plan is charged)",
+          "hi": "1.5 करोड़ ग्रामीण घरेलू कनेक्शन; इंस्टॉलेशन निःशुल्क है (केवल मासिक प्लान का शुल्क लगता है)"
+        },
+        "c": {
+          "en": "50 crore home connections; free lifetime internet with no monthly plan",
+          "hi": "50 करोड़ घरेलू कनेक्शन; बिना किसी मासिक प्लान के आजीवन मुफ्त इंटरनेट"
+        },
+        "d": {
+          "en": "2.5 lakh home connections; restricted only to urban metro cities",
+          "hi": "2.5 लाख घरेलू कनेक्शन; केवल शहरी महानगरों तक सीमित"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of 1.5 crore rural home FTTH connections with zero upfront installation cost.",
+        "hi": "1.5 करोड़ ग्रामीण घरेलू FTTH कनेक्शन और शून्य शुरुआती इंस्टॉलेशन शुल्क के बारे में सोचें।"
+      },
+      "explanation": {
+        "en": "The Amended BharatNet Programme (2023), managed by BSNL (Bharat Sanchar Nigam Limited) as PMA (Project Management Agency), targets 1.5 crore FTTH (Fibre To The Home) connections inside rural homes via the BharatNet Udyami model. For a BharatNet FTTH connection, installation is free and only the monthly plan is charged.",
+        "hi": "संशोधित भारतनेट कार्यक्रम (2023), जिसमें BSNL (Bharat Sanchar Nigam Limited / भारत संचार निगम लिमिटेड) PMA (Project Management Agency / परियोजना प्रबंधन एजेंसी) के रूप में कार्य करता है, के तहत भारतनेट उद्यमी मॉडल से 1.5 करोड़ ग्रामीण घरेलू FTTH (Fibre To The Home / फाइबर टू द होम) कनेक्शन का लक्ष्य है। इसके लिए इंस्टॉलेशन निःशुल्क है और केवल मासिक प्लान का शुल्क लिया जाता है।"
+      },
+      "key_takeaway": {
+        "en": "BharatNet Udyami targets 1.5 crore rural FTTH connections with free installation.",
+        "hi": "भारतनेट उद्यमी का लक्ष्य निःशुल्क इंस्टॉलेशन के साथ 1.5 करोड़ ग्रामीण FTTH कनेक्शन है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 4 — India Stack] Which three shared digital public infrastructure building blocks are highlighted in the DoT booklet as the core examples of 'India Stack'?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 4 — इंडिया स्टैक] DoT पुस्तिका में 'इंडिया स्टैक' (India Stack) के मुख्य उदाहरणों के रूप में किन तीन साझा डिजिटल सार्वजनिक अवसंरचना घटकों को प्रमुखता से बताया गया है?"
+      },
+      "options": {
+        "a": {
+          "en": "C-DOT (Core), Tejas Networks (RAN), and TCS (Integrator)",
+          "hi": "C-DOT (कोर), तेजस नेटवर्क्स (RAN), और TCS (इंटीग्रेटर)"
+        },
+        "b": {
+          "en": "CEIR (Handsets), TAFCOP (SIMs), and Chakshu (Fraud)",
+          "hi": "CEIR (हैंडसेट), TAFCOP (SIM), और चक्षु (धोखाधड़ी)"
+        },
+        "c": {
+          "en": "Aadhaar (Identity), UPI (Payments), and DigiLocker (Documents)",
+          "hi": "आधार (पहचान), UPI (भुगतान), और डिजीलॉकर (दस्तावेज़)"
+        },
+        "d": {
+          "en": "GEO (36,000 km), LEO (500–2,000 km), and NavIC (1,500 km)",
+          "hi": "GEO (36,000 किमी), LEO (500–2,000 किमी), और NavIC (1,500 किमी)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Match Identity + Payments + Documents.",
+        "hi": "पहचान + भुगतान + दस्तावेज़ का सही मेल पहचानें।"
+      },
+      "explanation": {
+        "en": "India Stack is India's open digital public infrastructure built on shared layers: Aadhaar (digital identity), UPI (Unified Payments Interface, for instant payments), and DigiLocker (paperless government-issued documents). C-DOT (Centre for Development of Telematics), RAN (Radio Access Network), TCS (Tata Consultancy Services), CEIR (Central Equipment Identity Register), TAFCOP (Telecom Analytics for Fraud management and Consumer Protection), SIM (Subscriber Identity Module), GEO (Geostationary Earth Orbit), LEO (Low Earth Orbit), and NavIC (Navigation with Indian Constellation) belong to telecom hardware, security, and space.",
+        "hi": "इंडिया स्टैक भारत की खुली डिजिटल सार्वजनिक अवसंरचना है, जिसके तीन प्रमुख स्तंभ हैं: आधार (डिजिटल पहचान), UPI (Unified Payments Interface / यूनिफाइड पेमेंट्स इंटरफेस — भुगतान) और डिजीलॉकर (डिजिटल दस्तावेज़)। C-DOT (Centre for Development of Telematics), RAN (Radio Access Network), TCS (Tata Consultancy Services), CEIR (Central Equipment Identity Register), TAFCOP (Telecom Analytics for Fraud management and Consumer Protection), SIM (Subscriber Identity Module), GEO (Geostationary Earth Orbit), LEO (Low Earth Orbit) और NavIC (Navigation with Indian Constellation) अन्य डोमेन के घटक हैं।"
+      },
+      "key_takeaway": {
+        "en": "India Stack's three core layers are Aadhaar (Identity), UPI (Payments), and DigiLocker (Documents).",
+        "hi": "इंडिया स्टैक के तीन प्रमुख घटक: आधार (पहचान), UPI (भुगतान) और डिजीलॉकर (दस्तावेज़)।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 3 & 4 — E-Governance Match] A student needs QR-coded NCERT school textbooks, their elder sister wants free university-level online courses, and their grandfather needs a remote doctor consultation. Which trio of government platforms matches these three needs in exact order?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 3 व 4 — ई-गवर्नेंस मिलान] एक छात्र को QR-कोड वाली NCERT पाठ्यपुस्तकें चाहिए, उसकी बड़ी बहन को मुफ्त ऑनलाइन कोर्स चाहिए, और उनके दादाजी को दूर से डॉक्टर की सलाह लेनी है। सही क्रम में इन तीनों ज़रूरतों से कौन से तीन सरकारी प्लेटफॉर्म मेल खाते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "UMANG → CBuD → SACHET",
+          "hi": "UMANG → CBuD → SACHET"
+        },
+        "b": {
+          "en": "Sanchar Mitra → DigiLocker → PM-WANI",
+          "hi": "संचार मित्र → डिजीलॉकर → PM-WANI"
+        },
+        "c": {
+          "en": "e-Sanjeevani → DIKSHA → SWAYAM",
+          "hi": "ई-संजीवनी → दीक्षा → स्वयं"
+        },
+        "d": {
+          "en": "DIKSHA → SWAYAM → e-Sanjeevani",
+          "hi": "दीक्षा (DIKSHA) → स्वयं (SWAYAM) → ई-संजीवनी (e-Sanjeevani)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "NCERT school content = DIKSHA; free online courses = SWAYAM; telemedicine = e-Sanjeevani.",
+        "hi": "NCERT स्कूल सामग्री = दीक्षा; मुफ्त ऑनलाइन कोर्स = स्वयं; टेलीमेडिसिन = ई-संजीवनी।"
+      },
+      "explanation": {
+        "en": "DIKSHA (Digital Infrastructure for Knowledge Sharing) is NCERT's (National Council of Educational Research and Training) school-education platform with QR-coded (Quick Response) textbooks; SWAYAM (Study Webs of Active-Learning for Young Aspiring Minds) offers free online courses; and e-Sanjeevani is the Government's telemedicine platform. UMANG (Unified Mobile Application for New-age Governance), CBuD (Call Before u Dig), and PM-WANI (Prime Minister Wi-Fi Access Network Interface) serve different functions.",
+        "hi": "DIKSHA (Digital Infrastructure for Knowledge Sharing) NCERT (National Council of Educational Research and Training) का स्कूली शिक्षा प्लेटफॉर्म है जिसमें QR-कोड (Quick Response) वाली किताबें हैं; SWAYAM मुफ्त ऑनलाइन कोर्स प्रदान करता है; और e-Sanjeevani (ई-संजीवनी) सरकारी टेलीमेडिसिन सेवा है। UMANG (Unified Mobile Application for New-age Governance), CBuD (Call Before u Dig) और PM-WANI (Prime Minister Wi-Fi Access Network Interface) अन्य सेवाओं के लिए हैं।"
+      },
+      "key_takeaway": {
+        "en": "DIKSHA = NCERT school e-content, SWAYAM = free online courses, e-Sanjeevani = telemedicine.",
+        "hi": "DIKSHA = NCERT स्कूली सामग्री, SWAYAM = मुफ्त ऑनलाइन कोर्स, e-Sanjeevani = टेलीमेडिसिन।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 4 — PM-WANI Scenario] A tea-stall owner near a school wants to offer paid public Wi-Fi under PM-WANI (2020). Which statement correctly describes how the ecosystem works?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 4 — PM-WANI परिदृश्य] एक स्कूल के पास चाय की दुकान चलाने वाला व्यक्ति PM-WANI (2020) के तहत सार्वजनिक Wi-Fi देना चाहता है। कौन सा कथन इस व्यवस्था को सही ढंग से दर्शाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "The owner acts as a PDO (needing no licence or fee), partners with a PDOA aggregator, and the Central Registry is run by C-DOT",
+          "hi": "दुकानदार बिना लाइसेंस या शुल्क के PDO बनता है, PDOA एग्रीगेटर से जुड़ता है, और केंद्रीय रजिस्ट्री C-DOT चलाता है"
+        },
+        "b": {
+          "en": "The owner must win a 26 GHz spectrum auction from WPC and obtain a Category A ISP licence",
+          "hi": "दुकानदार को WPC से 26 GHz स्पेक्ट्रम नीलामी जीतनी होगी और Category A ISP लाइसेंस लेना होगा"
+        },
+        "c": {
+          "en": "The owner must register as an IP-I provider and lay submarine optical fibre cables",
+          "hi": "दुकानदार को IP-I प्रदाता के रूप में पंजीकरण कराकर समुद्री ऑप्टिकल फाइबर केबल बिछानी होगी"
+        },
+        "d": {
+          "en": "The owner must apply to TDSAT for a 20-year GMPCS satellite authorisation",
+          "hi": "दुकानदार को 20-वर्षीय GMPCS सैटेलाइट प्राधिकरण के लिए TDSAT में आवेदन करना होगा"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "PM-WANI was designed so small shops can become Public Data Offices without any DoT licence or fee.",
+        "hi": "PM-WANI को इसलिए बनाया गया ताकि छोटी दुकानें बिना किसी DoT लाइसेंस या शुल्क के PDO बन सकें।"
+      },
+      "explanation": {
+        "en": "Under PM-WANI (Prime Minister Wi-Fi Access Network Interface, launched 2020), a local shopkeeper becomes a PDO (Public Data Office) without needing any licence, registration, or fee to DoT (Department of Telecommunications). A PDOA (Public Data Office Aggregator) handles authorisation and accounting, while C-DOT (Centre for Development of Telematics) runs the Central Registry. WPC (Wireless Planning and Coordination), ISP (Internet Service Provider), IP-I (Infrastructure Provider Category-I), TDSAT (Telecom Disputes Settlement and Appellate Tribunal), and GMPCS (Global Mobile Personal Communication by Satellite) are unrelated here.",
+        "hi": "PM-WANI (Prime Minister Wi-Fi Access Network Interface, 2020) के तहत एक छोटा दुकानदार बिना किसी DoT (Department of Telecommunications) लाइसेंस या शुल्क के PDO (Public Data Office / पब्लिक डेटा ऑफिस) बन सकता है। PDOA (Public Data Office Aggregator) उन्हें जोड़ता है और C-DOT (Centre for Development of Telematics) केंद्रीय रजिस्ट्री चलाता है। WPC (Wireless Planning and Coordination), ISP (Internet Service Provider), IP-I (Infrastructure Provider Category-I), TDSAT (Telecom Disputes Settlement and Appellate Tribunal) और GMPCS (Global Mobile Personal Communication by Satellite) यहाँ लागू नहीं होते।"
+      },
+      "key_takeaway": {
+        "en": "PM-WANI: PDO (no licence/fee) + PDOA (aggregator) + C-DOT (Central Registry).",
+        "hi": "PM-WANI: PDO (बिना लाइसेंस/शुल्क) + PDOA (एग्रीगेटर) + C-DOT (केंद्रीय रजिस्ट्री)।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 10 — TTDF & M2M] What percentage of Digital Bharat Nidhi (DBN) collections is earmarked for the Telecom Technology Development Fund (TTDF) to fund Indian R&D, and how many digits does an Indian M2M SIM number have?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 10 — TTDF व M2M] भारतीय अनुसंधान एवं विकास (R&D) को बढ़ावा देने के लिए डिजिटल भारत निधि (DBN) के संग्रह का कितना प्रतिशत दूरसंचार प्रौद्योगिकी विकास कोष (TTDF) के लिए निर्धारित है, और भारत में M2M SIM नंबर कितने अंकों का होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "1% of DBN collections; 10-digit M2M numbers",
+          "hi": "DBN संग्रह का 1%; 10-अंकीय M2M नंबर"
+        },
+        "b": {
+          "en": "5% of DBN collections; 13-digit M2M numbers",
+          "hi": "DBN संग्रह का 5%; 13-अंकीय M2M नंबर"
+        },
+        "c": {
+          "en": "25% of DBN collections; 15-digit M2M numbers",
+          "hi": "DBN संग्रह का 25%; 15-अंकीय M2M नंबर"
+        },
+        "d": {
+          "en": "50% of DBN collections; 8-digit M2M numbers",
+          "hi": "DBN संग्रह का 50%; 8-अंकीय M2M नंबर"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember 5% for R&D grants and 13 digits (unlike standard 10-digit mobile numbers or 15-digit IMEIs).",
+        "hi": "R&D अनुदान के लिए 5% और M2M के लिए 13 अंक (सामान्य 10-अंकीय मोबाइल नंबर और 15-अंकीय IMEI से अलग) याद रखें।"
+      },
+      "explanation": {
+        "en": "TTDF (Telecom Technology Development Fund) provides R&D (Research and Development) grants to Indian start-ups, MSMEs (Micro, Small and Medium Enterprises), and academia using 5% of DBN (Digital Bharat Nidhi) collections. Separately, M2M (Machine-to-Machine) SIM (Subscriber Identity Module) numbers in India use a special 13-digit numbering plan, distinct from 10-digit consumer numbers and 15-digit IMEI (International Mobile Equipment Identity) numbers.",
+        "hi": "TTDF (Telecom Technology Development Fund / दूरसंचार प्रौद्योगिकी विकास कोष) भारतीय स्टार्टअप, MSMEs (Micro, Small and Medium Enterprises) और शैक्षणिक संस्थानों को R&D (Research and Development) अनुदान देने के लिए DBN (Digital Bharat Nidhi) संग्रह का 5% उपयोग करता है। भारत में M2M (Machine-to-Machine) SIM (Subscriber Identity Module) नंबर 13 अंकों के होते हैं (उपभोक्ता नंबर 10 अंकों के और IMEI — International Mobile Equipment Identity — 15 अंकों का होता है)।"
+      },
+      "key_takeaway": {
+        "en": "TTDF receives 5% of DBN collections; Indian M2M SIMs use 13-digit numbers.",
+        "hi": "TTDF को DBN का 5% मिलता है; भारत में M2M SIM नंबर 13 अंकों के होते हैं।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 11 — Cyber Security Rules 2024] Under the Telecom Cyber Security Rules, 2024 framed under the Telecommunications Act, 2023, within how many hours must a telecom entity report a security incident to the Government after becoming aware of it?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 11 — दूरसंचार साइबर सुरक्षा नियम 2024] दूरसंचार अधिनियम, 2023 के तहत बनाए गए दूरसंचार साइबर सुरक्षा नियम, 2024 के अनुसार, किसी दूरसंचार इकाई को सुरक्षा घटना की जानकारी मिलने के कितने घंटों के भीतर सरकार को रिपोर्ट करनी होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Within 30 days",
+          "hi": "30 दिनों के भीतर"
+        },
+        "b": {
+          "en": "Within 7 days",
+          "hi": "7 दिनों के भीतर"
+        },
+        "c": {
+          "en": "Within 6 hours",
+          "hi": "6 घंटों के भीतर"
+        },
+        "d": {
+          "en": "Within 90 days",
+          "hi": "90 दिनों के भीतर"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Do not confuse this with Chakshu's 30-day window or SIM-swap's 7-day porting freeze—it is measured in hours.",
+        "hi": "इसे चक्षु की 30-दिन की अवधि या SIM स्वैप के 7-दिन के नियम से न उलझाएँ—यह घंटों में है।"
+      },
+      "explanation": {
+        "en": "Under the Telecom Cyber Security Rules, 2024 (notified under the Telecommunications Act, 2023), a telecom entity must report a security incident to the Government within 6 hours of becoming aware of it. By comparison, 30 days is the reporting window on Chakshu (Sanchar Saathi), 7 days is the MNP (Mobile Number Portability) freeze after a SIM (Subscriber Identity Module) swap, and 90 days is the cooling period before reissuing a disconnected number.",
+        "hi": "दूरसंचार अधिनियम, 2023 के तहत बने दूरसंचार साइबर सुरक्षा नियम, 2024 के अनुसार, किसी भी सुरक्षा घटना की जानकारी मिलने के 6 घंटों के भीतर सरकार को रिपोर्ट करना अनिवार्य है। तुलना के लिए: 30 दिन चक्षु (संचार साथी) पर शिकायत की सीमा है, 7 दिन SIM (Subscriber Identity Module) स्वैप के बाद MNP (Mobile Number Portability) रोक है, और 90 दिन बंद नंबर को दोबारा जारी करने की प्रतीक्षा अवधि है।"
+      },
+      "key_takeaway": {
+        "en": "Telecom Cyber Security Rules, 2024 mandate reporting security incidents within 6 hours.",
+        "hi": "दूरसंचार साइबर सुरक्षा नियम, 2024 के तहत 6 घंटों के भीतर सुरक्षा घटना की रिपोर्ट अनिवार्य है।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 11 — Regulatory Sandboxes] Which section of the Telecommunications Act, 2023 provides for 'Regulatory Sandboxes' to test new telecom technologies, products, or services in a controlled environment?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 11 — रेगुलेटरी सैंडबॉक्स] दूरसंचार अधिनियम, 2023 की कौन सी धारा नई दूरसंचार प्रौद्योगिकियों, उत्पादों या सेवाओं का नियंत्रित वातावरण में परीक्षण करने के लिए 'रेगुलेटरी सैंडबॉक्स' (Regulatory Sandboxes) का प्रावधान करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Section 60",
+          "hi": "धारा 60 (Section 60)"
+        },
+        "b": {
+          "en": "Section 66C",
+          "hi": "धारा 66C (Section 66C)"
+        },
+        "c": {
+          "en": "First Schedule",
+          "hi": "प्रथम अनुसूची (First Schedule)"
+        },
+        "d": {
+          "en": "Section 27",
+          "hi": "धारा 27 (Section 27)"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Section 60 repealed old laws; Section 66C is in the IT Act 2000; the First Schedule covers administrative spectrum.",
+        "hi": "धारा 60 ने पुराने कानून रद्द किए; धारा 66C IT अधिनियम 2000 में है; प्रथम अनुसूची प्रशासनिक स्पेक्ट्रम से जुड़ी है।"
+      },
+      "explanation": {
+        "en": "Section 27 of the Telecommunications Act, 2023 provides for Regulatory Sandboxes to encourage innovation in a controlled environment. By contrast, Section 60 repealed the 1885 and 1933 Acts, the First Schedule lists non-auction administrative spectrum uses, and Section 66C of the IT (Information Technology) Act, 2000 covers identity theft.",
+        "hi": "दूरसंचार अधिनियम, 2023 की धारा 27 (Section 27) नवाचार को बढ़ावा देने के लिए नियंत्रित वातावरण में 'रेगुलेटरी सैंडबॉक्स' का प्रावधान करती है। इसके विपरीत, धारा 60 ने 1885 व 1933 के कानून निरस्त किए, प्रथम अनुसूची प्रशासनिक स्पेक्ट्रम से संबंधित है, और IT (Information Technology) अधिनियम, 2000 की धारा 66C पहचान की चोरी से जुड़ी है।"
+      },
+      "key_takeaway": {
+        "en": "Section 27 of the Telecommunications Act, 2023 enables Regulatory Sandboxes.",
+        "hi": "दूरसंचार अधिनियम, 2023 की धारा 27 रेगुलेटरी सैंडबॉक्स की अनुमति देती है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 11 — Spectrum Bands] A telecom planner needs wide rural coverage from fewer towers, a 5G capacity/coverage balance in towns, and ultra-high capacity inside a packed convention hall. Which exact sequence of Indian spectrum bands fits these three needs?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 11 — स्पेक्ट्रम बैंड] एक नेटवर्क योजनाकार को कम टावरों से विस्तृत ग्रामीण कवरेज, शहरों में 5G क्षमता व कवरेज का संतुलन, और खचाखच भरे कन्वेंशन हॉल में अत्यधिक उच्च क्षमता चाहिए। इन तीनों ज़रूरतों के लिए भारतीय स्पेक्ट्रम बैंड का सही क्रम क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "700 MHz (Low) → 3.3–3.6 GHz / n78 (Mid) → 26 GHz mmWave (High)",
+          "hi": "700 MHz (निम्न बैंड) → 3.3–3.6 GHz / n78 (मध्य बैंड) → 26 GHz mmWave (उच्च बैंड)"
+        },
+        "b": {
+          "en": "26 GHz (Low) → 700 MHz (Mid) → 3.3–3.6 GHz (High)",
+          "hi": "26 GHz (निम्न) → 700 MHz (मध्य) → 3.3–3.6 GHz (उच्च)"
+        },
+        "c": {
+          "en": "88–108 MHz → 2.4 GHz Wi-Fi → 1800 MHz",
+          "hi": "88–108 MHz → 2.4 GHz Wi-Fi → 1800 MHz"
+        },
+        "d": {
+          "en": "26 GHz → 2300 MHz → 700 MHz",
+          "hi": "26 GHz → 2300 MHz → 700 MHz"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Lower frequencies travel farthest; higher frequencies (mmWave) deliver huge capacity over short range.",
+        "hi": "कम आवृत्तियाँ दूर तक जाती हैं; उच्च आवृत्तियाँ (mmWave) कम दूरी पर बहुत अधिक क्षमता देती हैं।"
+      },
+      "explanation": {
+        "en": "In India's 5G (Fifth Generation) spectrum framework: 700 MHz (Megahertz) is the low band for wide rural reach; 3.3–3.6 GHz (Gigahertz, Band n78) is the 5G mid-band balancing coverage and capacity; and 26 GHz mmWave (Millimetre Wave) provides massive capacity over short distances with weaker wall penetration. FM (Frequency Modulation) radio uses 88–108 MHz, and 2.4 GHz Wi-Fi (Wireless Fidelity) is licence-exempt.",
+        "hi": "भारत के 5G (Fifth Generation) स्पेक्ट्रम ढाँचे में: 700 MHz (Megahertz) विस्तृत ग्रामीण कवरेज के लिए निम्न बैंड है; 3.3–3.6 GHz (Gigahertz, बैंड n78) कवरेज और क्षमता के संतुलन वाला 5G मध्य बैंड है; और 26 GHz mmWave (Millimetre Wave) कम दूरी पर विशाल क्षमता देता है। 88–108 MHz FM (Frequency Modulation) रेडियो के लिए और 2.4 GHz Wi-Fi (Wireless Fidelity) लाइसेंस-मुक्त बैंड हैं।"
+      },
+      "key_takeaway": {
+        "en": "700 MHz = rural reach; 3.3–3.6 GHz (n78) = 5G mid-band balance; 26 GHz mmWave = dense capacity.",
+        "hi": "700 MHz = ग्रामीण कवरेज; 3.3–3.6 GHz (n78) = 5G संतुलन; 26 GHz mmWave = उच्च क्षमता।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 1 — 2.5G & 3G Milestones] Which 2.5G upgrade introduced widespread packet-based mobile data at a theoretical peak of ~171 kbps before 3G (IMT-2000) targeted 2 Mbps for stationary users?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 1 — 2.5G व 3G पड़ाव] 3G (IMT-2000, स्थिर उपयोगकर्ताओं के लिए 2 Mbps लक्ष्य) से पहले किस 2.5G उन्नयन ने लगभग 171 kbps की सैद्धांतिक अधिकतम दर पर पैकेट-आधारित मोबाइल डेटा की व्यापक शुरुआत की?"
+      },
+      "options": {
+        "a": {
+          "en": "VoNR (Voice over New Radio)",
+          "hi": "VoNR (Voice over New Radio)"
+        },
+        "b": {
+          "en": "GPRS (General Packet Radio Service)",
+          "hi": "GPRS (General Packet Radio Service)"
+        },
+        "c": {
+          "en": "5G NR (New Radio)",
+          "hi": "5G NR (New Radio)"
+        },
+        "d": {
+          "en": "QKD (Quantum Key Distribution)",
+          "hi": "QKD (Quantum Key Distribution)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Remember the speed ladder in Domain 1: GPRS -> HSPA -> LTE -> 5G.",
+        "hi": "डोमेन 1 की गति की सीढ़ी याद रखें: GPRS -> HSPA -> LTE -> 5G।"
+      },
+      "explanation": {
+        "en": "GPRS (General Packet Radio Service), a 2.5G (Second-and-a-half Generation) upgrade alongside EDGE (Enhanced Data rates for GSM Evolution, where GSM is Global System for Mobile Communications), introduced packet-based mobile data with a theoretical peak of about 171 kbps (kilobits per second), followed by 3G (Third Generation) under ITU's (International Telecommunication Union) IMT-2000 (International Mobile Telecommunications-2000) targeting ~2 Mbps stationary / 384 kbps moving. VoNR (Voice over New Radio), 5G NR (Fifth Generation New Radio), and QKD (Quantum Key Distribution) belong to 5G and emerging security.",
+        "hi": "GPRS (General Packet Radio Service) ने EDGE (Enhanced Data rates for GSM Evolution, जहाँ GSM = Global System for Mobile Communications) के साथ 2.5G चरण में लगभग 171 kbps (kilobits per second) की सैद्धांतिक अधिकतम दर के साथ पैकेट-आधारित मोबाइल डेटा शुरू किया। इसके बाद ITU (International Telecommunication Union) के IMT-2000 (International Mobile Telecommunications-2000) के तहत 3G (Third Generation) आया। VoNR (Voice over New Radio), 5G NR (Fifth Generation New Radio) और QKD (Quantum Key Distribution) आधुनिक तकनीकें हैं।"
+      },
+      "key_takeaway": {
+        "en": "GPRS (~171 kbps) and EDGE were 2.5G packet-data upgrades on the ladder: GPRS -> HSPA -> LTE -> 5G.",
+        "hi": "GPRS (~171 kbps) और EDGE 2.5G के पैकेट-डेटा उन्नयन थे (सीढ़ी: GPRS -> HSPA -> LTE -> 5G)।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 4 — Disaster & Utility Apps] A municipal road contractor needs to excavate a street without cutting underground OFC or gas lines, while a coastal district authority needs to send cyclone alerts to phones in the affected area. Which two initiatives serve these two purposes?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 4 — आपदा व उपयोगिता ऐप] एक नगर निगम ठेकेदार को भूमिगत ऑप्टिकल फाइबर केबल (OFC) या गैस पाइपलाइन को नुकसान पहुँचाए बिना सड़क खोदनी है, जबकि एक तटीय जिला प्रशासन को प्रभावित क्षेत्र के फ़ोन पर चक्रवात चेतावनी भेजनी है। इन दोनों उद्देश्यों के लिए कौन सी दो पहलें हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "TAFCOP for excavation; KYM for cyclone alerts",
+          "hi": "खुदाई के लिए TAFCOP; चक्रवात चेतावनी के लिए KYM"
+        },
+        "b": {
+          "en": "Saral Sanchar for excavation; MTCTE for cyclone alerts",
+          "hi": "खुदाई के लिए सरल संचार; चक्रवात चेतावनी के लिए MTCTE"
+        },
+        "c": {
+          "en": "Call Before u Dig (CBuD) for excavation; SACHET (NDMA) for cyclone alerts",
+          "hi": "खुदाई के लिए Call Before u Dig (CBuD); चक्रवात चेतावनी के लिए SACHET (NDMA)"
+        },
+        "d": {
+          "en": "Device Setu for excavation; BharatNet Udyami for cyclone alerts",
+          "hi": "खुदाई के लिए डिवाइस सेतु; चक्रवात चेतावनी के लिए भारतनेट उद्यमी"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "CBuD protects buried utilities; SACHET sends location-based disaster alerts.",
+        "hi": "CBuD भूमिगत केबल/पाइप की रक्षा करता है; SACHET स्थान-आधारित आपदा अलर्ट भेजता है।"
+      },
+      "explanation": {
+        "en": "The Call Before u Dig (CBuD) app alerts owners of underground OFC (Optical Fibre Cable), gas, and water lines before excavation. SACHET, associated with NDMA (National Disaster Management Authority), sends location-specific disaster alerts to mobile phones. TAFCOP (Telecom Analytics for Fraud management and Consumer Protection), KYM (Know Your Mobile), and MTCTE (Mandatory Testing and Certification of Telecom Equipment) have different roles.",
+        "hi": "Call Before u Dig (CBuD) ऐप खुदाई से पहले भूमिगत OFC (Optical Fibre Cable / ऑप्टिकल फाइबर केबल), गैस और पानी की लाइनों के मालिकों को सतर्क करता है। NDMA (National Disaster Management Authority / राष्ट्रीय आपदा प्रबंधन प्राधिकरण) से जुड़ा SACHET प्रभावित क्षेत्र के फ़ोन पर स्थान-आधारित आपदा चेतावनी भेजता है। TAFCOP (Telecom Analytics for Fraud management and Consumer Protection), KYM (Know Your Mobile) और MTCTE (Mandatory Testing and Certification of Telecom Equipment) अन्य कार्यों के लिए हैं।"
+      },
+      "key_takeaway": {
+        "en": "CBuD prevents digging damage to underground cables; SACHET (NDMA) delivers location-based disaster alerts.",
+        "hi": "CBuD खुदाई में केबल कटने से बचाता है; SACHET (NDMA) स्थान-आधारित आपदा अलर्ट भेजता है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 11 — RoW Rules 2024] Under the Right of Way (RoW) Rules, 2024 (in force from 1 January 2025), what is mandatory before a telecom provider enters private land to lay fibre or install a tower?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 11 — RoW नियम 2024] 1 जनवरी 2025 से लागू राइट ऑफ वे (RoW) नियम, 2024 के तहत, किसी दूरसंचार प्रदाता को फाइबर बिछाने या टावर लगाने के लिए निजी भूमि में प्रवेश करने से पहले क्या अनिवार्य है?"
+      },
+      "options": {
+        "a": {
+          "en": "Only a verbal notice to the local Panchayat 24 hours later",
+          "hi": "केवल 24 घंटे बाद स्थानीय पंचायत को मौखिक सूचना"
+        },
+        "b": {
+          "en": "Only an auction bid with WPC without informing the landowner",
+          "hi": "भूमि स्वामी को बताए बिना केवल WPC में नीलामी बोली"
+        },
+        "c": {
+          "en": "Approval from TRAI's DND registry instead of the property owner",
+          "hi": "भूमि स्वामी के बजाय TRAI के DND रजिस्टर की अनुमति"
+        },
+        "d": {
+          "en": "The property owner's prior consent and a formal agreement",
+          "hi": "भूमि स्वामी की पूर्व सहमति (Prior Consent) और औपचारिक समझौता"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Public land applications go through the online RoW portal; private land always needs the owner's consent first.",
+        "hi": "सार्वजनिक भूमि के लिए ऑनलाइन RoW पोर्टल होता है; निजी भूमि के लिए हमेशा मालिक की पूर्व सहमति और समझौता ज़रूरी है।"
+      },
+      "explanation": {
+        "en": "Under the RoW (Right of Way) Rules, 2024 (in force from 1 January 2025), applications for public property go to the owning public entity via the online RoW portal, whereas entering private land requires the landowner's prior consent and an agreement. WPC (Wireless Planning and Coordination), TRAI (Telecom Regulatory Authority of India), and DND (Do Not Disturb) do not grant private land entry.",
+        "hi": "RoW (Right of Way / मार्ग का अधिकार) नियम, 2024 (1 जनवरी 2025 से लागू) के तहत, सार्वजनिक संपत्ति के लिए ऑनलाइन RoW पोर्टल के माध्यम से संबंधित सरकारी निकाय में आवेदन किया जाता है, जबकि निजी भूमि में प्रवेश से पहले मालिक की पूर्व सहमति और समझौता अनिवार्य है। WPC (Wireless Planning and Coordination), TRAI (Telecom Regulatory Authority of India) और DND (Do Not Disturb) इसका विकल्प नहीं हैं।"
+      },
+      "key_takeaway": {
+        "en": "RoW Rules 2024 (from 1 Jan 2025) require prior consent and an agreement before entering private land.",
+        "hi": "RoW नियम 2024 (1 जनवरी 2025 से लागू) में निजी भूमि के लिए पूर्व सहमति व समझौता अनिवार्य है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 6 — IT Act 2000] Which pair of sections of the Information Technology (IT) Act, 2000 deals with 'identity theft' and 'cheating by personation using a computer resource', while which section was struck down by the Supreme Court?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 6 — IT अधिनियम 2000] सूचना प्रौद्योगिकी (IT) अधिनियम, 2000 की कौन सी दो धाराएँ 'पहचान की चोरी' (Identity Theft) और 'रूप धारण कर धोखाधड़ी' (Cheating by Personation) से संबंधित हैं, तथा किस धारा को सर्वोच्च न्यायालय द्वारा रद्द किया गया था?"
+      },
+      "options": {
+        "a": {
+          "en": "66C (identity theft) and 66D (cheating by personation); 66A was struck down",
+          "hi": "66C (पहचान की चोरी) और 66D (रूप धारण कर धोखा); 66A को रद्द किया गया था"
+        },
+        "b": {
+          "en": "66A (identity theft) and 66B (cheating by personation); 66D was struck down",
+          "hi": "66A (पहचान की चोरी) और 66B (रूप धारण कर धोखा); 66D को रद्द किया गया था"
+        },
+        "c": {
+          "en": "Section 27 (identity theft) and Section 60 (cheating by personation); 66C was struck down",
+          "hi": "धारा 27 (पहचान की चोरी) और धारा 60 (रूप धारण कर धोखा); 66C को रद्द किया गया था"
+        },
+        "d": {
+          "en": "Section 1930 (identity theft) and Section 1963 (cheating by personation); 1900 was struck down",
+          "hi": "धारा 1930 (पहचान की चोरी) और धारा 1963 (रूप धारण कर धोखा); 1900 को रद्द किया गया था"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "66C = Identity theft; 66D = Cheating by personation; 66A = struck down.",
+        "hi": "66C = पहचान की चोरी; 66D = रूप धारण कर धोखा; 66A = रद्द।"
+      },
+      "explanation": {
+        "en": "Under the IT (Information Technology) Act, 2000, Section 66C punishes identity theft and Section 66D punishes cheating by personation using computer resources, whereas Section 66A was struck down by the Supreme Court. Sections 27 and 60 belong to the Telecommunications Act, 2023, while 1930, 1963, and 1900 are telecom/cyber helplines.",
+        "hi": "IT (Information Technology / सूचना प्रौद्योगिकी) अधिनियम, 2000 के तहत, धारा 66C पहचान की चोरी और धारा 66D कंप्यूटर संसाधन द्वारा रूप धारण कर धोखाधड़ी के लिए है, जबकि धारा 66A को सर्वोच्च न्यायालय ने रद्द कर दिया था। धारा 27 व 60 दूरसंचार अधिनियम 2023 की हैं, तथा 1930, 1963 और 1900 हेल्पलाइन/शॉर्ट कोड हैं।"
+      },
+      "key_takeaway": {
+        "en": "IT Act 2000: 66C = Identity Theft, 66D = Cheating by Personation, 66A = Struck down.",
+        "hi": "IT अधिनियम 2000: 66C = पहचान की चोरी, 66D = रूप धारण कर धोखा, 66A = रद्द।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 6 — TAFCOP Status] While checking mobile connections registered in your name on Sanchar Saathi's TAFCOP portal, you see (1) an unfamiliar number you never bought, and (2) an old number you stopped using years ago. Which exact two options should you select?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 6 — TAFCOP विकल्प] संचार साथी के TAFCOP पोर्टल पर अपने नाम पर दर्ज मोबाइल नंबर जांचते समय आपको (1) एक अनजान नंबर दिखता है जिसे आपने कभी नहीं खरीदा, और (2) एक पुराना नंबर दिखता है जिसका आप अब उपयोग नहीं करते। आपको कौन से दो सटीक विकल्प चुनने चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "'CEIR Block' for the unfamiliar number and '1900 PORT' for the old number",
+          "hi": "अनजान नंबर के लिए 'CEIR Block' और पुराने नंबर के लिए '1900 PORT'"
+        },
+        "b": {
+          "en": "'Not My Number' for the unfamiliar number and 'Not Required' for the old unused number",
+          "hi": "अनजान नंबर के लिए 'Not My Number' और पुराने अप्रयुक्त नंबर के लिए 'Not Required'"
+        },
+        "c": {
+          "en": "'Chakshu' for the unfamiliar number and '1930' for the old unused number",
+          "hi": "अनजान नंबर के लिए 'Chakshu' और पुराने अप्रयुक्त नंबर के लिए '1930'"
+        },
+        "d": {
+          "en": "'KYM' for the unfamiliar number and 'DND' for the old unused number",
+          "hi": "अनजान नंबर के लिए 'KYM' और पुराने अप्रयुक्त नंबर के लिए 'DND'"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "TAFCOP gives two specific labels: one for numbers that aren't yours, and one for old numbers you no longer need.",
+        "hi": "TAFCOP में दो स्पष्ट विकल्प होते हैं: एक जो आपका नंबर नहीं है, और दूसरा जिसकी अब आवश्यकता नहीं है।"
+      },
+      "explanation": {
+        "en": "On DoT's (Department of Telecommunications) Sanchar Saathi TAFCOP (Telecom Analytics for Fraud management and Consumer Protection) facility, you mark unfamiliar numbers as 'Not My Number' and old unused numbers as 'Not Required'. CEIR (Central Equipment Identity Register), KYM (Know Your Mobile), and DND (Do Not Disturb) are separate tools.",
+        "hi": "DoT (Department of Telecommunications) के संचार साथी पोर्टल की TAFCOP (Telecom Analytics for Fraud management and Consumer Protection) सुविधा में, अनजान नंबर को 'Not My Number' (मेरा नंबर नहीं) और पुराने अप्रयुक्त नंबर को 'Not Required' (आवश्यक नहीं) चिह्नित किया जाता है। CEIR (Central Equipment Identity Register), KYM (Know Your Mobile) और DND (Do Not Disturb) अलग सुविधाएँ हैं।"
+      },
+      "key_takeaway": {
+        "en": "On TAFCOP: mark unknown numbers 'Not My Number' and old unused ones 'Not Required'.",
+        "hi": "TAFCOP पर अनजान नंबर को 'Not My Number' और पुराने अप्रयुक्त नंबर को 'Not Required' चुनें।"
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 3 — Digital India Vision] The Digital India programme (launched 2015) works across three vision areas. Which of the following correctly lists all three vision areas?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 3 — डिजिटल इंडिया विज़न] डिजिटल इंडिया कार्यक्रम (2015 में शुरू) तीन प्रमुख विज़न क्षेत्रों में कार्य करता है। निम्नलिखित में से कौन सा विकल्प इन तीनों विज़न क्षेत्रों को सही ढंग से सूचीबद्ध करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "1. Only urban 5G auctions; 2. Banning all foreign apps; 3. Replacing fibre with DTH",
+          "hi": "1. केवल शहरी 5G नीलामी; 2. सभी विदेशी ऐप्स पर प्रतिबंध; 3. फाइबर की जगह DTH"
+        },
+        "b": {
+          "en": "1. Only submarine cables; 2. Only satellite TV; 3. Only postal parcel delivery",
+          "hi": "1. केवल समुद्री केबल; 2. केवल सैटेलाइट टीवी; 3. केवल डाक पार्सल डिलीवरी"
+        },
+        "c": {
+          "en": "1. Digital infrastructure as a core utility; 2. Governance and services on demand; 3. Digital empowerment of citizens",
+          "hi": "1. प्रत्येक नागरिक के लिए मुख्य उपयोगिता के रूप में डिजिटल अवसंरचना; 2. मांग पर शासन और सेवाएँ; 3. नागरिकों का डिजिटल सशक्तिकरण"
+        },
+        "d": {
+          "en": "1. Fixed licence fees; 2. Paper-only CAF forms; 3. Discontinuing e-KYC",
+          "hi": "1. निश्चित लाइसेंस शुल्क; 2. केवल कागज़ी CAF फॉर्म; 3. e-KYC को बंद करना"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Infrastructure + Governance on demand + Empowerment of citizens.",
+        "hi": "डिजिटल अवसंरचना + मांग पर सेवाएँ + नागरिकों का डिजिटल सशक्तिकरण।"
+      },
+      "explanation": {
+        "en": "Digital India (2015) aims to transform India into a digitally empowered society and knowledge economy across three vision areas: (1) Digital infrastructure as a core utility for every citizen, (2) Governance and services on demand, and (3) Digital empowerment of citizens. DTH (Direct To Home), CAF (Customer Acquisition Form), and e-KYC (Electronic Know Your Customer) are specific telecom terms, not the three vision pillars.",
+        "hi": "डिजिटल इंडिया (2015) का उद्देश्य भारत को डिजिटल रूप से सशक्त समाज और ज्ञान अर्थव्यवस्था बनाना है। इसके तीन विज़न क्षेत्र हैं: (1) प्रत्येक नागरिक के लिए मुख्य उपयोगिता के रूप में डिजिटल अवसंरचना, (2) मांग पर शासन और सेवाएँ, और (3) नागरिकों का डिजिटल सशक्तिकरण। DTH (Direct To Home), CAF (Customer Acquisition Form) और e-KYC (Electronic Know Your Customer) इसके तीन विज़न स्तंभ नहीं हैं।"
+      },
+      "key_takeaway": {
+        "en": "Digital India's 3 vision areas: Core Digital Infrastructure, Services on Demand, Digital Empowerment.",
+        "hi": "डिजिटल इंडिया के 3 विज़न क्षेत्र: मुख्य डिजिटल अवसंरचना, मांग पर सेवाएँ, डिजिटल सशक्तिकरण।"
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 9 — Telemedicine Readiness] A village health centre connected via BharatNet wants to begin live telemedicine (such as e-Sanjeevani) consultations with city specialists. According to the DoT booklet, what three things does it need?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 9 — टेलीमेडिसिन तैयारी] भारतनेट से जुड़ा एक ग्रामीण स्वास्थ्य केंद्र शहर के विशेषज्ञ डॉक्टरों के साथ लाइव टेलीमेडिसिन (जैसे ई-संजीवनी) परामर्श शुरू करना चाहता है। DoT पुस्तिका के अनुसार, इसके लिए किन तीन चीज़ों की आवश्यकता होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "A GEO satellite dish, a SIM box, and a 26 GHz mmWave tower",
+          "hi": "एक GEO सैटेलाइट डिश, एक SIM बॉक्स, और एक 26 GHz mmWave टावर"
+        },
+        "b": {
+          "en": "An OPGW power line, a 140-series telemarketer line, and a VPN",
+          "hi": "एक OPGW पावर लाइन, एक 140-सीरीज़ टेलीमार्केटर लाइन, और एक VPN"
+        },
+        "c": {
+          "en": "A leased submarine cable, a DTH set-top box, and a SAR meter",
+          "hi": "एक लीज़्ड समुद्री केबल, एक DTH सेट-टॉप बॉक्स, और एक SAR मीटर"
+        },
+        "d": {
+          "en": "A reliable internet connection, a device with a camera, and trained staff",
+          "hi": "एक विश्वसनीय इंटरनेट कनेक्शन, कैमरे वाला एक उपकरण, और प्रशिक्षित स्टाफ"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Look for the practical essentials for a doctor-patient video consultation.",
+        "hi": "डॉक्टर-मरीज़ वीडियो परामर्श के लिए व्यावहारिक आवश्यकताओं को चुनें।"
+      },
+      "explanation": {
+        "en": "DoT's (Department of Telecommunications) Domain 9 explicitly states that for a village health centre to start telemedicine, it needs three essentials: a reliable internet connection, a device with a camera, and trained staff. GEO (Geostationary Earth Orbit), SIM (Subscriber Identity Module), OPGW (Optical Ground Wire), VPN (Virtual Private Network), DTH (Direct To Home), and SAR (Specific Absorption Rate) are unrelated distractions.",
+        "hi": "DoT (Department of Telecommunications) के डोमेन 9 में स्पष्ट रूप से कहा गया है कि किसी ग्रामीण स्वास्थ्य केंद्र में टेलीमेडिसिन शुरू करने के लिए तीन चीज़ें ज़रूरी हैं: एक विश्वसनीय इंटरनेट कनेक्शन, कैमरे वाला उपकरण, और प्रशिक्षित स्टाफ। GEO (Geostationary Earth Orbit), SIM (Subscriber Identity Module), OPGW (Optical Ground Wire), VPN (Virtual Private Network), DTH (Direct To Home) और SAR (Specific Absorption Rate) यहाँ असंगत हैं।"
+      },
+      "key_takeaway": {
+        "en": "Village telemedicine requires: reliable internet + camera device + trained staff.",
+        "hi": "ग्रामीण टेलीमेडिसिन के लिए आवश्यक: विश्वसनीय इंटरनेट + कैमरे वाला उपकरण + प्रशिक्षित स्टाफ।"
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 9 — Backhaul Upgrade] A remote hill-village tower currently has no optical fibre and uses microwave radio or satellite backhaul. What is the single best way to improve broadband speed at that village tower?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 9 — बैकहॉल सुधार] एक दूरदराज़ पहाड़ी गाँव के मोबाइल टावर तक अभी ऑप्टिकल फाइबर नहीं है और वह माइक्रोवेव रेडियो या सैटेलाइट बैकहॉल का उपयोग कर रहा है। उस टावर पर ब्रॉडबैंड गति सुधारने का सबसे अच्छा तरीका क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Connecting the tower to high-capacity optical fibre cable",
+          "hi": "टावर को उच्च क्षमता वाले ऑप्टिकल फाइबर केबल (OFC) से जोड़ना"
+        },
+        "b": {
+          "en": "Replacing 4G antennas with 1G analog voice transmitters",
+          "hi": "4G एंटीना को बदलकर 1G एनालॉग वॉयस ट्रांसमीटर लगाना"
+        },
+        "c": {
+          "en": "Asking villagers to dial *99# before opening web browsers",
+          "hi": "ग्रामीणों से वेब ब्राउज़र खोलने से पहले *99# डायल करने को कहना"
+        },
+        "d": {
+          "en": "Switching the tower from licensed spectrum to public 2.4 GHz Wi-Fi",
+          "hi": "टावर को लाइसेंस प्राप्त स्पेक्ट्रम से हटाकर सार्वजनिक 2.4 GHz Wi-Fi पर चलाना"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Optical fibre carries huge bandwidth as pulses of light and is the gold standard for tower backhaul.",
+        "hi": "ऑप्टिकल फाइबर प्रकाश की तरंगों के रूप में विशाल बैंडविड्थ ले जाता है और टावर बैकहॉल का सर्वश्रेष्ठ माध्यम है।"
+      },
+      "explanation": {
+        "en": "When a remote tower lacks OFC (Optical Fibre Cable), it relies on microwave radio or satellite backhaul; connecting that tower to high-capacity optical fibre is the best way to boost broadband speed. 1G (First Generation), 4G (Fourth Generation), *99# USSD (Unstructured Supplementary Service Data), and licence-exempt Wi-Fi (Wireless Fidelity) cannot match optical fibre backhaul.",
+        "hi": "जब किसी दूरदराज़ के टावर तक OFC (Optical Fibre Cable / ऑप्टिकल फाइबर केबल) नहीं होता, तो वह माइक्रोवेव रेडियो या उपग्रह बैकहॉल का उपयोग करता है; उस टावर को उच्च क्षमता वाले ऑप्टिकल फाइबर से जोड़ना ब्रॉडबैंड गति सुधारने का सबसे अच्छा तरीका है। 1G (First Generation), 4G (Fourth Generation), *99# USSD (Unstructured Supplementary Service Data) और Wi-Fi (Wireless Fidelity) इसका विकल्प नहीं हैं।"
+      },
+      "key_takeaway": {
+        "en": "Fibre-connecting a tower (replacing microwave/satellite backhaul) is the best way to boost rural broadband speed.",
+        "hi": "टावर को उच्च क्षमता वाले ऑप्टिकल फाइबर से जोड़ना ग्रामीण ब्रॉडबैंड गति बढ़ाने का सर्वश्रेष्ठ उपाय है।"
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 2 & 7 — EMF & 5G Safety] Why does 5G NOT cause ionising radiation damage like X-rays, and how does RF field strength behave as you move away from a mobile tower antenna?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 2 व 7 — EMF और 5G सुरक्षा] 5G, X-रे की तरह आयनकारी विकिरण (Ionising Radiation) नुकसान क्यों नहीं पहुँचाता, और मोबाइल टावर के एंटीना से दूर जाने पर RF क्षेत्र की तीव्रता (Field Strength) पर क्या प्रभाव पड़ता है?"
+      },
+      "options": {
+        "a": {
+          "en": "5G uses nuclear gamma rays; field strength increases rapidly with distance",
+          "hi": "5G परमाणु गामा किरणों का उपयोग करता है; दूरी बढ़ने पर तीव्रता तेज़ी से बढ़ती है"
+        },
+        "b": {
+          "en": "5G uses non-ionising radio frequency waves; field strength decreases with distance",
+          "hi": "5G गैर-आयनकारी (Non-ionising) रेडियो आवृत्ति तरंगों का उपयोग करता है; दूरी बढ़ने पर तीव्रता कम होती है"
+        },
+        "c": {
+          "en": "5G uses sound waves; field strength stays identical at 1 m and 10 km",
+          "hi": "5G ध्वनि तरंगों का उपयोग करता है; 1 मीटर और 10 किमी पर तीव्रता समान रहती है"
+        },
+        "d": {
+          "en": "5G uses X-rays below 100 Hz; field strength only depends on the phone's IMEI",
+          "hi": "5G 100 Hz से कम की X-रे का उपयोग करता है; तीव्रता केवल फ़ोन के IMEI पर निर्भर करती है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "All mobile networks use non-ionising RF waves, and EMF power density drops as you move away from the antenna.",
+        "hi": "सभी मोबाइल नेटवर्क गैर-आयनकारी RF तरंगों का उपयोग करते हैं, और एंटीना से दूर जाने पर EMF तीव्रता घटती है।"
+      },
+      "explanation": {
+        "en": "Like all mobile networks, 5G (Fifth Generation) uses non-ionising RF (Radio Frequency) waves—never X-rays, gamma rays, or nuclear radiation. EMF (Electromagnetic Field) power density is measured in W/m² (Watts per square metre) aligned with ICNIRP (International Commission on Non-Ionizing Radiation Protection) limits, and field strength decreases with distance from the antenna. IMEI (International Mobile Equipment Identity) is unrelated to tower emissions.",
+        "hi": "सभी मोबाइल नेटवर्क की तरह 5G (Fifth Generation) भी गैर-आयनकारी RF (Radio Frequency / रेडियो आवृत्ति) तरंगों का उपयोग करता है—X-रे, गामा किरणों या परमाणु विकिरण का नहीं। EMF (Electromagnetic Field) शक्ति घनत्व को W/m² (Watts per square metre) में ICNIRP (International Commission on Non-Ionizing Radiation Protection) मानकों के अनुसार मापा जाता है, और एंटीना से दूरी बढ़ने पर क्षेत्र की तीव्रता कम होती जाती है। IMEI (International Mobile Equipment Identity) का इससे कोई संबंध नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "5G uses non-ionising RF waves, and EMF field strength decreases with distance from the antenna.",
+        "hi": "5G गैर-आयनकारी RF तरंगों का उपयोग करता है, और एंटीना से दूरी बढ़ने पर EMF तीव्रता घटती है।"
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "[Test-Day High-Probability | Domain 4 — Sanchar Mitra & India's Scale] Which DoT scheme engages students in spreading telecom awareness, digital literacy, and cyber safety through outreach activities, and what milestone did India's internet connections cross in 2025?",
+        "hi": "[परीक्षा-दिवस संभावित | डोमेन 4 — संचार मित्र व भारत की उपलब्धि] DoT की कौन सी योजना छात्रों को आउटरीच गतिविधियों के माध्यम से दूरसंचार जागरूकता, डिजिटल साक्षरता और साइबर सुरक्षा फैलाने से जोड़ती है, तथा 2025 में भारत के इंटरनेट कनेक्शन किस आंकड़े को पार कर गए?"
+      },
+      "options": {
+        "a": {
+          "en": "Device Setu; crossed 10 crore connections in 2025",
+          "hi": "डिवाइस सेतु; 2025 में 10 करोड़ कनेक्शन पार किए"
+        },
+        "b": {
+          "en": "Tarang Sanchar; crossed 25 crore connections in 2025",
+          "hi": "तरंग संचार; 2025 में 25 करोड़ कनेक्शन पार किए"
+        },
+        "c": {
+          "en": "Sanchar Mitra; crossed 100 crore internet connections in 2025",
+          "hi": "संचार मित्र (Sanchar Mitra); 2025 में 100 करोड़ इंटरनेट कनेक्शन पार किए"
+        },
+        "d": {
+          "en": "Saral Sanchar; crossed 50 lakh connections in 2025",
+          "hi": "सरल संचार; 2025 में 50 लाख कनेक्शन पार किए"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Think of student ambassadors ('Mitra') and the 100-crore (1 billion+) internet milestone in 2025.",
+        "hi": "छात्र दूत ('मित्र') और 2025 में 100 करोड़ इंटरनेट कनेक्शन के मील के पत्थर को याद करें।"
+      },
+      "explanation": {
+        "en": "DoT's (Department of Telecommunications) Sanchar Mitra scheme involves students in telecom awareness and cyber safety outreach. In 2025, India—the world's 2nd-largest telecom market—crossed 100 crore internet connections. Device Setu (ICDR — Indian Counterfeited Device Restriction), Tarang Sanchar (tower EMF — Electromagnetic Field compliance), and Saral Sanchar (licensing portal) are separate DoT platforms.",
+        "hi": "DoT (Department of Telecommunications / दूरसंचार विभाग) की 'संचार मित्र' (Sanchar Mitra) योजना छात्रों को दूरसंचार जागरूकता और साइबर सुरक्षा फैलाने से जोड़ती है। 2025 में भारत (विश्व का दूसरा सबसे बड़ा दूरसंचार बाज़ार) ने 100 करोड़ इंटरनेट कनेक्शन का आंकड़ा पार किया। Device Setu (ICDR — Indian Counterfeited Device Restriction), तरंग संचार (EMF — Electromagnetic Field जाँच) और सरल संचार (लाइसेंस पोर्टल) अन्य DoT पोर्टल हैं।"
+      },
+      "key_takeaway": {
+        "en": "Sanchar Mitra engages students in telecom/cyber awareness; India crossed 100 crore internet connections in 2025.",
+        "hi": "संचार मित्र छात्रों को जागरूकता से जोड़ता है; भारत ने 2025 में 100 करोड़ इंटरनेट कनेक्शन पार किए।"
+      }
+    }
+  ]
+}
