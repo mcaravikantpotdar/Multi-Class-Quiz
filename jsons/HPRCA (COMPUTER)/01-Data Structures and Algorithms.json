@@ -1,0 +1,1166 @@
+{
+  "metadata": {
+    "chapter_number": 1,
+    "chapter_title": "Data Structures and Algorithms",
+    "chapter_title_hindi": "डेटा स्ट्रक्चर्स और एल्गोरिदम",
+    "subject": "HPRCA Teacher (Computer) - Phase 1",
+    "total_questions": 30,
+    "source_language": "en",
+    "target_language": "hi",
+    "version": "2.0",
+    "note": "Complete file with 30 exam-calibrated MCQs, balanced options, standardized HTML <code> styling, and teach-from-zero bilingual explanations."
+  },
+  "validation_report": {
+    "is_valid": true,
+    "checked_by": "AI Tutor",
+    "corrections": [
+      "Verified exact 30 questions matching Unit (c) of HPRCA syllabus and 5869.pdf difficulty patterns",
+      "Standardized inline HTML <code> tags with zero Markdown backticks inside JSON strings",
+      "Balanced all 4 option lengths across every question to eliminate visual guessing cues",
+      "Verified full English-Hindi parity and teach-from-zero explanations for all 30 questions"
+    ],
+    "notes": "Ready for App Integration"
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": {
+        "en": "Which step is essential to correctly insert a new node at the beginning of a singly linked list without losing existing nodes?",
+        "hi": "मौजूदा नोड्स को खोए बिना सिंगली लिंक्ड लिस्ट की शुरुआत में एक नया नोड सही ढंग से डालने के लिए कौन सा चरण आवश्यक है?"
+      },
+      "options": {
+        "a": {
+          "en": "Set the new node's next pointer to the current head, then update head",
+          "hi": "नए नोड के next पॉइंटर को वर्तमान head पर सेट करें, फिर head को अपडेट करें"
+        },
+        "b": {
+          "en": "Assign the head pointer to the new node before linking its next pointer",
+          "hi": "नए नोड का next पॉइंटर लिंक करने से पहले head पॉइंटर को नए नोड पर सेट करें"
+        },
+        "c": {
+          "en": "Traverse the entire list to the last node before updating head",
+          "hi": "head को अपडेट करने से पहले पूरी लिस्ट में अंतिम नोड तक ट्रैवर्स करें"
+        },
+        "d": {
+          "en": "Modify the tail pointer to point to the new node before linking it",
+          "hi": "नए नोड को लिंक करने से पहले tail पॉइंटर को नए नोड की ओर इंगित करें"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Imagine adding a new coach at the front of a train: couple it to the existing engine first before shifting the 'front' label.",
+        "hi": "ट्रेन के आगे नया डिब्बा जोड़ने की कल्पना करें: 'फ्रंट' का लेबल बदलने से पहले उसे मौजूदा इंजन से जोड़ें।"
+      },
+      "explanation": {
+        "en": "Think of a singly linked list as a treasure hunt where each node holds data and a single clue (<code>next</code> pointer) to the next node, and <code>head</code> is the starting clue. To insert a new node at the front safely: (1) First set <code>newNode-&gt;next = head</code> so the new node now holds the address of the rest of the list. (2) Then update <code>head = newNode</code>. Why are the other options wrong? (b) If you update <code>head</code> first, you immediately overwrite the only reference to the original list, causing a memory leak and losing all existing nodes. (c) Traversing to the end is only needed for insertion at the tail, not the front. (d) The <code>tail</code> pointer tracks the last node, so modifying it does not insert at the beginning.",
+        "hi": "सिंगली लिंक्ड लिस्ट को एक खजाने की खोज की तरह समझें जहाँ प्रत्येक नोड में डेटा और अगले नोड का एकमात्र पता (<code>next</code> पॉइंटर) होता है, और <code>head</code> शुरुआती पता होता है। शुरुआत में नया नोड सुरक्षित रूप से जोड़ने के लिए: (1) पहले <code>newNode-&gt;next = head</code> सेट करें ताकि नया नोड बाकी पूरी लिस्ट से जुड़ जाए। (2) इसके बाद <code>head = newNode</code> अपडेट करें। अन्य विकल्प गलत क्यों हैं? (b) यदि आप पहले <code>head</code> को बदल देंगे, तो मूल लिस्ट का एकमात्र पता खो जाएगा और मेमोरी लीक हो जाएगी। (c) अंतिम नोड तक ट्रैवर्स करना केवल अंत में नोड जोड़ने के लिए आवश्यक है। (d) <code>tail</code> पॉइंटर अंतिम नोड को दर्शाता है, शुरुआत में जोड़ने से उसका कोई संबंध नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "Always link the new node to the existing head before moving the head pointer.",
+        "hi": "head पॉइंटर को बदलने से पहले हमेशा नए नोड को मौजूदा head से लिंक करें।"
+      }
+    },
+    {
+      "question_id": 2,
+      "question": {
+        "en": "Which data structure is most suitable and sufficient for implementing a stack using linked nodes with O(1) push and pop?",
+        "hi": "O(1) push और pop के साथ लिंक्ड नोड्स का उपयोग करके स्टैक को लागू करने के लिए कौन सा डेटा स्ट्रक्चर सबसे उपयुक्त और पर्याप्त है?"
+      },
+      "options": {
+        "a": {
+          "en": "Doubly linked list with forward and backward pointers",
+          "hi": "आगे और पीछे के पॉइंटर्स वाली डबली लिंक्ड लिस्ट"
+        },
+        "b": {
+          "en": "Circular linked list connecting tail back to head",
+          "hi": "tail को वापस head से जोड़ने वाली सर्कुलर लिंक्ड लिस्ट"
+        },
+        "c": {
+          "en": "Singly linked list operating at the head pointer",
+          "hi": "head पॉइंटर पर काम करने वाली सिंगली लिंक्ड लिस्ट"
+        },
+        "d": {
+          "en": "Fixed-size static array with manual shifting",
+          "hi": "मैनुअल शिफ्टिंग के साथ निश्चित आकार का स्टैटिक एरे"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "A stack only ever adds and removes elements from one single end (the top).",
+        "hi": "स्टैक केवल एक ही सिरे (top) से तत्वों को जोड़ता और हटाता है।"
+      },
+      "explanation": {
+        "en": "A Stack follows LIFO (Last In, First Out)—like a stack of plates where you only add (<code>push</code>) or remove (<code>pop</code>) from the very top. When using a <code>singly linked list</code>, treating the <code>head</code> as the top lets both <code>push</code> (insert at beginning) and <code>pop</code> (delete from beginning) run in <code>O(1)</code> constant time with only one pointer per node. Why are the others wrong? (a) A doubly linked list works, but the extra backward pointer wastes memory since a stack never needs to move backwards. (b) A circular linked list adds unnecessary tail-wrapping logic. (d) A fixed-size static array is not linked-node based and cannot grow dynamically.",
+        "hi": "स्टैक LIFO (लास्ट इन, फर्स्ट आउट) सिद्धांत पर काम करता है—जैसे प्लेटों का ढेर जहाँ आप केवल सबसे ऊपर से प्लेट रखते (<code>push</code>) या हटाते (<code>pop</code>) हैं। <code>सिंगली लिंक्ड लिस्ट</code> में <code>head</code> को टॉप मान लेने से दोनों ऑपरेशन केवल एक पॉइंटर के साथ <code>O(1)</code> समय में हो जाते हैं। अन्य विकल्प गलत क्यों हैं? (a) डबली लिंक्ड लिस्ट में अतिरिक्त बैकवर्ड पॉइंटर मेमोरी बर्बाद करता है क्योंकि स्टैक को पीछे जाने की आवश्यकता नहीं होती। (b) सर्कुलर लिंक्ड लिस्ट में अनावश्यक टेल-लिंकिंग जटिलता होती है। (d) स्टैटिक एरे लिंक्ड नोड्स का उपयोग नहीं करता और इसका आकार निश्चित होता है।"
+      },
+      "key_takeaway": {
+        "en": "A singly linked list at the head is memory-minimal and sufficient for an O(1) stack.",
+        "hi": "O(1) स्टैक के लिए head पर काम करने वाली सिंगली लिंक्ड लिस्ट सबसे पर्याप्त और कुशल है।"
+      }
+    },
+    {
+      "question_id": 3,
+      "question": {
+        "en": "Which statement best defines an Abstract Data Type (ADT) in data structures and algorithms?",
+        "hi": "डेटा स्ट्रक्चर्स और एल्गोरिदम में एब्सट्रैक्ट डेटा टाइप (ADT) को कौन सा कथन सबसे अच्छी तरह परिभाषित करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "A specific machine-level algorithm for sorting bytes in RAM",
+          "hi": "RAM में बाइट्स को सॉर्ट करने के लिए एक विशिष्ट मशीन-स्तरीय एल्गोरिदम"
+        },
+        "b": {
+          "en": "A logical description of data values and their permitted operations",
+          "hi": "डेटा मानों और उनके अनुमत ऑपरेशनों का एक तार्किक विवरण"
+        },
+        "c": {
+          "en": "A physical memory layout describing exact byte offsets of fields",
+          "hi": "फ़ील्ड्स के सटीक बाइट ऑफ़सेट का वर्णन करने वाला भौतिक मेमोरी लेआउट"
+        },
+        "d": {
+          "en": "A dedicated hardware register circuit used for organizing arrays",
+          "hi": "एरे को व्यवस्थित करने के लिए प्रयुक्त एक समर्पित हार्डवेयर रजिस्टर सर्किट"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "ADT focuses on 'what' operations are allowed, not 'how' they are coded in memory.",
+        "hi": "ADT इस बात पर ध्यान देता है कि 'क्या' ऑपरेशन अनुमत हैं, न कि वे मेमोरी में 'कैसे' लागू हैं।"
+      },
+      "explanation": {
+        "en": "An Abstract Data Type (ADT) is a mathematical or logical blueprint. For example, a <code>Stack ADT</code> states: you can store items and perform <code>push()</code>, <code>pop()</code>, and <code>peek()</code> in LIFO order. It completely hides whether you build it using an array or a linked list behind the scenes—just like a TV remote lets you press 'Volume Up' without knowing the wiring inside. Why are the others wrong? (a) Sorting algorithms are procedures, not ADTs. (c) Physical memory layout describes concrete implementation, which ADT intentionally hides. (d) ADTs are software concepts, not hardware circuits.",
+        "hi": "एब्सट्रैक्ट डेटा टाइप (ADT) एक तार्किक या गणितीय खाका (ब्लूप्रिंट) है। उदाहरण के लिए, एक <code>Stack ADT</code> बताता है कि आप LIFO क्रम में <code>push()</code>, <code>pop()</code> और <code>peek()</code> कर सकते हैं, लेकिन यह पूरी तरह छुपाता है कि अंदर एरे का उपयोग हुआ है या लिंक्ड लिस्ट का—बिल्कुल वैसे ही जैसे टीवी रिमोट बिना अंदरूनी सर्किट जाने चैनल बदलने देता है। अन्य विकल्प गलत क्यों हैं? (a) सॉर्टिंग एल्गोरिदम प्रक्रिया है, ADT नहीं। (c) भौतिक मेमोरी लेआउट ठोस कार्यान्वयन है जिसे ADT छुपाता है। (d) ADT एक सॉफ्टवेयर अवधारणा है, हार्डवेयर सर्किट नहीं।"
+      },
+      "key_takeaway": {
+        "en": "ADT specifies 'what' data and operations exist, independent of 'how' they are implemented.",
+        "hi": "ADT यह बताता है कि 'क्या' डेटा और ऑपरेशन मौजूद हैं, न कि उन्हें 'कैसे' लागू किया गया है।"
+      }
+    },
+    {
+      "question_id": 4,
+      "question": {
+        "en": "Which stack operation reads and returns the top element without removing it from the stack?",
+        "hi": "कौन सा स्टैक ऑपरेशन स्टैक से हटाए बिना शीर्ष (top) तत्व को पढ़ता और लौटाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Push operation inserting at the top pointer",
+          "hi": "टॉप पॉइंटर पर तत्व जोड़ने वाला Push ऑपरेशन"
+        },
+        "b": {
+          "en": "Pop operation deleting from the top pointer",
+          "hi": "टॉप पॉइंटर से तत्व हटाने वाला Pop ऑपरेशन"
+        },
+        "c": {
+          "en": "Peek operation inspecting the top element",
+          "hi": "शीर्ष तत्व का निरीक्षण करने वाला Peek ऑपरेशन"
+        },
+        "d": {
+          "en": "Dequeue operation removing from the front",
+          "hi": "फ्रंट से तत्व हटाने वाला Dequeue ऑपरेशन"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "The English word itself means taking a quick look without touching or taking anything.",
+        "hi": "इस अंग्रेजी शब्द का अर्थ ही बिना छुए या हटाए केवल झाँक कर देखना होता है।"
+      },
+      "explanation": {
+        "en": "In stack terminology, <code>Peek</code> (also called <code>Top</code>) lets you look at the top element while keeping the stack completely unchanged—just like glancing at the top card in a deck without picking it up. Why are the others wrong? (a) <code>Push</code> adds a new element onto the top. (b) <code>Pop</code> both retrieves AND permanently removes the top element. (d) <code>Dequeue</code> is a Queue operation (FIFO), not a Stack operation.",
+        "hi": "स्टैक शब्दावली में, <code>Peek</code> (जिसे <code>Top</code> भी कहा जाता है) आपको बिना कुछ बदले केवल सबसे ऊपर के तत्व को देखने की अनुमति देता है—जैसे ताश के पत्तों की गड्डी में ऊपर का पत्ता उठाए बिना उसे देखना। अन्य विकल्प गलत क्यों हैं? (a) <code>Push</code> सबसे ऊपर नया तत्व जोड़ता है। (b) <code>Pop</code> शीर्ष तत्व को वापस लौटाने के साथ-साथ स्टैक से हटा भी देता है। (d) <code>Dequeue</code> क्यू (Queue) का ऑपरेशन है, स्टैक का नहीं।"
+      },
+      "key_takeaway": {
+        "en": "Push adds, Pop removes and returns, and Peek only inspects the top element.",
+        "hi": "Push जोड़ता है, Pop हटाकर लौटाता है, और Peek केवल शीर्ष तत्व को देखता है।"
+      }
+    },
+    {
+      "question_id": 5,
+      "question": {
+        "en": "Which property of a Queue data structure directly supports handling incoming hardware interrupts in the exact order they are generated?",
+        "hi": "क्यू (Queue) डेटा स्ट्रक्चर का कौन सा गुण हार्डवेयर इंटरप्ट्स को उनके उत्पन्न होने के सटीक क्रम में संभालने में सीधे मदद करता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Last In First Out (LIFO) ordering for nested execution",
+          "hi": "नेस्टेड निष्पादन के लिए लास्ट इन फर्स्ट आउट (LIFO) क्रम"
+        },
+        "b": {
+          "en": "First In First Out (FIFO) processing in arrival order",
+          "hi": "आगमन क्रम में फर्स्ट इन फर्स्ट आउट (FIFO) प्रोसेसिंग"
+        },
+        "c": {
+          "en": "Priority-based dropping of repeated device interrupts",
+          "hi": "बार-बार आने वाले डिवाइस इंटरप्ट्स को प्राथमिकता के आधार पर हटाना"
+        },
+        "d": {
+          "en": "Random access indexing for merging similar interrupts",
+          "hi": "समान इंटरप्ट्स को मर्ज करने के लिए रैंडम एक्सेस इंडेक्सिंग"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of a ticket counter line: the person who arrives first gets served first.",
+        "hi": "टिकट काउंटर की लाइन के बारे में सोचें: जो पहले आता है उसे पहले सेवा मिलती है।"
+      },
+      "explanation": {
+        "en": "A Queue works strictly on <code>FIFO (First In, First Out)</code>—whichever item enters at the <code>rear</code> first is the very first to leave from the <code>front</code>. When multiple interrupts arrive in sequence, placing them into a FIFO queue guarantees fairness and processes them in the exact chronological order they were generated. Why are the others wrong? (a) LIFO describes a Stack, which would delay the earliest interrupt. (c) Queues do not automatically drop repeated events. (d) Queues do not use random access indexing or merge elements.",
+        "hi": "क्यू (Queue) सख्ती से <code>FIFO (फर्स्ट इन, फर्स्ट आउट)</code> नियम पर काम करती है—जो तत्व <code>rear</code> (पिछले हिस्से) से पहले प्रवेश करता है, वह <code>front</code> (अगले हिस्से) से सबसे पहले बाहर निकलता है। इसी कारण इंटरप्ट्स को उनके उत्पन्न होने के सटीक क्रम में निष्पादित करने के लिए FIFO क्यू आदर्श है। अन्य विकल्प गलत क्यों हैं? (a) LIFO स्टैक का गुण है। (c) सामान्य क्यू दोहराए गए इंटरप्ट्स को स्वयं नहीं हटाती। (d) क्यू में रैंडम एक्सेस इंडेक्सिंग नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "FIFO ensures items like interrupts and call-center requests are processed strictly in arrival order.",
+        "hi": "FIFO सुनिश्चित करता है कि इंटरप्ट्स और कॉल-सेंटर अनुरोध आगमन क्रम में ही संसाधित हों।"
+      }
+    },
+    {
+      "question_id": 6,
+      "question": {
+        "en": "What is the key difference between a standard array-based stack and a linked list-based stack?",
+        "hi": "साधारण एरे-आधारित स्टैक और लिंक्ड लिस्ट-आधारित स्टैक के बीच मुख्य अंतर क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Array-based stacks have fixed capacity while linked list stacks grow dynamically",
+          "hi": "एरे-आधारित स्टैक की क्षमता निश्चित होती है जबकि लिंक्ड लिस्ट स्टैक गतिशील रूप से बढ़ता है"
+        },
+        "b": {
+          "en": "Linked list-based stacks always use less memory per element than array stacks",
+          "hi": "लिंक्ड लिस्ट स्टैक हमेशा एरे स्टैक की तुलना में प्रति तत्व कम मेमोरी लेता है"
+        },
+        "c": {
+          "en": "Array-based stacks grow dynamically without limits while linked lists are fixed",
+          "hi": "एरे-आधारित स्टैक बिना सीमा के बढ़ता है जबकि लिंक्ड लिस्ट का आकार निश्चित होता है"
+        },
+        "d": {
+          "en": "Both implementations strictly require full array resizing on every push call",
+          "hi": "दोनों कार्यान्वयनों में प्रत्येक push कॉल पर पूर्ण एरे रीसाइज़िंग अनिवार्य होती है"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think about booking a fixed row of cinema seats versus adding chairs whenever a guest arrives.",
+        "hi": "सिनेमा हॉल की निश्चित सीटों की पंक्ति और जरूरत पड़ने पर नई कुर्सी जोड़ने के बीच अंतर सोचें।"
+      },
+      "explanation": {
+        "en": "A standard array allocates a contiguous block of memory whose size is fixed at creation—if it fills up, you get a <code>Stack Overflow</code>. A linked list allocates each new node on demand from heap memory, so it can grow and shrink dynamically until system memory runs out. Why are the others wrong? (b) Linked lists actually use <em>more</em> memory per element because every node stores a pointer alongside the data. (c) This reverses the actual behavior of arrays and linked lists. (d) Linked lists never require resizing; they simply link a new node.",
+        "hi": "एक सामान्य एरे निर्माण के समय निश्चित आकार की मेमोरी लेता है—भर जाने पर <code>Stack Overflow</code> होता है। इसके विपरीत, लिंक्ड लिस्ट आवश्यकता पड़ने पर हर नए नोड के लिए अलग से मेमोरी आवंटित करती है, इसलिए यह गतिशील (dynamic) रूप से बढ़ या घट सकती है। अन्य विकल्प गलत क्यों हैं? (b) लिंक्ड लिस्ट में हर नोड डेटा के साथ पॉइंटर भी स्टोर करता है, इसलिए प्रति तत्व अधिक मेमोरी लगती है। (c) यह दोनों का उल्टा कथन है। (d) लिंक्ड लिस्ट को कभी रीसाइज़ करने की जरूरत नहीं पड़ती।"
+      },
+      "key_takeaway": {
+        "en": "Arrays have fixed size with zero pointer overhead; linked lists grow dynamically with extra pointer memory.",
+        "hi": "एरे निश्चित आकार के होते हैं; लिंक्ड लिस्ट गतिशील होती हैं लेकिन अतिरिक्त पॉइंटर मेमोरी लेती हैं।"
+      }
+    },
+    {
+      "question_id": 7,
+      "question": {
+        "en": "In a circular queue of size N implemented using an array with indices 0 to N-1, what condition indicates that the queue is completely full?",
+        "hi": "0 से N-1 इंडेक्स वाले एरे का उपयोग करके लागू N आकार की सर्कुलर क्यू में कौन सी स्थिति दर्शाती है कि क्यू पूरी तरह भर चुकी है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>(rear + 1) % N == front</code>",
+          "hi": "<code>(rear + 1) % N == front</code>"
+        },
+        "b": {
+          "en": "<code>rear == front - 1</code>",
+          "hi": "<code>rear == front - 1</code>"
+        },
+        "c": {
+          "en": "<code>(front + 1) % N == rear</code>",
+          "hi": "<code>(front + 1) % N == rear</code>"
+        },
+        "d": {
+          "en": "<code>rear == N - 1</code>",
+          "hi": "<code>rear == N - 1</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Because the array wraps around like a clock, modulo (%) brings the last index back to 0.",
+        "hi": "क्योंकि एरे घड़ी की तरह गोल घूमता है, मॉड्यूलो (%) अंतिम इंडेक्स को वापस 0 पर ले आता है।"
+      },
+      "explanation": {
+        "en": "In a circular queue, the end of the array wraps back to index <code>0</code> using modulo arithmetic (<code>% N</code>). The queue is full when moving <code>rear</code> forward by one circular step would collide with <code>front</code>: <code>(rear + 1) % N == front</code>. Why are the others wrong? (b) This fails when <code>front == 0</code> and <code>rear == N - 1</code>. (c) That checks one step ahead of <code>front</code>, not <code>rear</code>. (d) <code>rear == N - 1</code> only detects a full condition in a <em>linear</em> queue, not a circular one where index 0 might be free.",
+        "hi": "सर्कुलर क्यू में मॉड्यूलो (<code>% N</code>) का उपयोग करके अंतिम इंडेक्स वापस <code>0</code> से जुड़ जाता है। जब <code>rear</code> को एक कदम आगे बढ़ाने पर वह सीधे <code>front</code> से टकराने वाला हो—अर्थात <code>(rear + 1) % N == front</code>—तब क्यू पूर्ण मानी जाती है। अन्य विकल्प गलत क्यों हैं? (b) यह स्थिति <code>front == 0</code> होने पर विफल हो जाती है। (c) यह <code>rear</code> की बजाय <code>front</code> को आगे बढ़ाता है। (d) <code>rear == N - 1</code> केवल सामान्य रैखिक क्यू के लिए सही है, सर्कुलर क्यू के लिए नहीं।"
+      },
+      "key_takeaway": {
+        "en": "Modulo arithmetic wraps rear around to index 0, preventing wasted empty slots at the front.",
+        "hi": "मॉड्यूलो गणित rear को वापस इंडेक्स 0 पर ले आता है जिससे आगे की खाली जगह बर्बाद नहीं होती।"
+      }
+    },
+    {
+      "question_id": 8,
+      "question": {
+        "en": "What is the postfix (Reverse Polish Notation) equivalent of the infix expression <code>A + B * C - D</code>?",
+        "hi": "इनफिक्स एक्सप्रेशन <code>A + B * C - D</code> का पोस्टफिक्स (रिवर्स पोलिश नोटेशन) समतुल्य क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>A B C * + D -</code>",
+          "hi": "<code>A B C * + D -</code>"
+        },
+        "b": {
+          "en": "<code>A B + C * D -</code>",
+          "hi": "<code>A B + C * D -</code>"
+        },
+        "c": {
+          "en": "<code>A B C * D - +</code>",
+          "hi": "<code>A B C * D - +</code>"
+        },
+        "d": {
+          "en": "<code>+ A * B C - D</code>",
+          "hi": "<code>+ A * B C - D</code>"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Multiply (*) has higher precedence than + and -. Group highest precedence first: (A + (B * C)) - D.",
+        "hi": "गुणा (*) की प्राथमिकता + और - से अधिक है। पहले उच्च प्राथमिकता को समूहबद्ध करें: (A + (B * C)) - D।"
+      },
+      "explanation": {
+        "en": "In postfix notation, every operator comes <em>after</em> its two operands. Follow operator precedence (BODMAS): (1) <code>B * C</code> becomes <code>B C *</code>. (2) Next, <code>+</code> and <code>-</code> have equal precedence and evaluate left-to-right, so <code>A + (B C *)</code> becomes <code>A B C * +</code>. (3) Finally, subtract <code>D</code>: <code>A B C * + D -</code>. Why are the others wrong? (b) Evaluates <code>A + B</code> before multiplication. (c) Evaluates subtraction before addition. (d) Uses prefix notation (operators before operands).",
+        "hi": "पोस्टफिक्स नोटेशन में हर ऑपरेटर अपने दोनों ऑपरेंड के <em>बाद</em> आता है। प्राथमिकता (BODMAS) के अनुसार: (1) <code>B * C</code> बनता है <code>B C *</code>। (2) फिर समान प्राथमिकता वाले <code>+</code> और <code>-</code> बाएं से दाएं चलते हैं, इसलिए <code>A + (B C *)</code> बनता है <code>A B C * +</code>। (3) अंत में <code>D</code> घटाएँ: <code>A B C * + D -</code>। अन्य विकल्प गलत क्यों हैं? (b) यह पहले जोड़ कर देता है। (c) यह पहले घटाव कर देता है। (d) यह प्रीफिक्स (Prefix) रूप है।"
+      },
+      "key_takeaway": {
+        "en": "Respect operator precedence first, then left-to-right associativity when converting to postfix.",
+        "hi": "पोस्टफिक्स में बदलते समय पहले ऑपरेटर प्राथमिकता और फिर बाएं-से-दाएं क्रम का पालन करें।"
+      }
+    },
+    {
+      "question_id": 9,
+      "question": {
+        "en": "Which asymptotic notation represents the tight (both upper and lower) bound on an algorithm's growth rate?",
+        "hi": "कौन सा असिम्टोटिक नोटेशन किसी एल्गोरिदम की वृद्धि दर पर सटीक (ऊपरी और निचली दोनों) सीमा दर्शाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Big-O notation (<code>O</code>) for worst-case upper limits",
+          "hi": "सबसे खराब स्थिति की ऊपरी सीमा के लिए Big-O नोटेशन (<code>O</code>)"
+        },
+        "b": {
+          "en": "Big-Omega notation (<code>&Omega;</code>) for lower limits",
+          "hi": "निचली सीमा के लिए Big-Omega नोटेशन (<code>&Omega;</code>)"
+        },
+        "c": {
+          "en": "Big-Theta notation (<code>&Theta;</code>) for exact tight bounds",
+          "hi": "सटीक (tight) सीमा के लिए Big-Theta नोटेशन (<code>&Theta;</code>)"
+        },
+        "d": {
+          "en": "Little-o notation (<code>o</code>) for strict upper limits",
+          "hi": "कठोर ऊपरी सीमा के लिए Little-o नोटेशन (<code>o</code>)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "One symbol acts like <= (upper), one like >= (lower), and one like = (exact sandwich).",
+        "hi": "एक प्रतीक <= (ऊपरी), एक >= (निचली) और एक = (सटीक बीच की सीमा) जैसा काम करता है।"
+      },
+      "explanation": {
+        "en": "Asymptotic notations measure how running time grows as input size <code>n</code> becomes huge. <code>Big-Theta (&Theta;)</code> sandwiches the function from both above and below—meaning the algorithm grows <em>at the exact same rate</em> in both bounds. Think of it like saying a trip takes strictly between 55 and 65 minutes (~1 hour). Why are the others wrong? (a) <code>Big-O</code> only gives a ceiling (upper bound, at most). (b) <code>Big-Omega</code> only gives a floor (lower bound, at least). (d) <code>Little-o</code> is a strict upper bound that is never equal.",
+        "hi": "असिम्टोटिक नोटेशन यह मापते हैं कि इनपुट आकार <code>n</code> बढ़ने पर समय कैसे बढ़ता है। <code>Big-Theta (&Theta;)</code> फ़ंक्शन को ऊपर और नीचे दोनों तरफ से बांधता है—यानी वृद्धि दर बिल्कुल सटीक (exact) होती है। अन्य विकल्प गलत क्यों हैं? (a) <code>Big-O</code> केवल अधिकतम (ऊपरी) सीमा बताता है। (b) <code>Big-Omega</code> केवल न्यूनतम (निचली) सीमा बताता है। (d) <code>Little-o</code> एक कठोर (strict) ऊपरी सीमा है।"
+      },
+      "key_takeaway": {
+        "en": "Big-O is upper bound (<=), Omega is lower bound (>=), and Theta is exact tight bound (=).",
+        "hi": "Big-O ऊपरी सीमा (<=), Omega निचली सीमा (>=), और Theta सटीक सीमा (=) है।"
+      }
+    },
+    {
+      "question_id": 10,
+      "question": {
+        "en": "What is the prerequisite condition required before applying Binary Search on an array of elements?",
+        "hi": "तत्वों के एक एरे पर बाइनरी सर्च लागू करने से पहले कौन सी आवश्यक शर्त पूरी होनी चाहिए?"
+      },
+      "options": {
+        "a": {
+          "en": "The array elements must be stored in sorted order",
+          "hi": "एरे के तत्व क्रमबद्ध (sorted) क्रम में संग्रहीत होने चाहिए"
+        },
+        "b": {
+          "en": "The array must contain only unique integer values",
+          "hi": "एरे में केवल अद्वितीय (unique) पूर्णांक मान होने चाहिए"
+        },
+        "c": {
+          "en": "The array length must strictly be a power of two",
+          "hi": "एरे की लंबाई सख्ती से दो की घात (power of two) होनी चाहिए"
+        },
+        "d": {
+          "en": "The array must be implemented as a linked list",
+          "hi": "एरे को लिंक्ड लिस्ट के रूप में लागू किया जाना चाहिए"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Think about looking up a word in a physical dictionary—why can you safely skip half the book?",
+        "hi": "शब्दकोश (dictionary) में शब्द खोजने के बारे में सोचें—आप आधी किताब को सुरक्षित रूप से क्यों छोड़ पाते हैं?"
+      },
+      "explanation": {
+        "en": "Binary Search checks the middle element and discards half of the remaining list every step. This works <em>only</em> because the array is <code>sorted</code>: if the target is smaller than the middle element, it is guaranteed not to be in the right half. That gives it blazing-fast <code>O(log n)</code> speed. Why are the others wrong? (b) Duplicates are fine; you still find a matching occurrence. (c) Any length works; integer division finds the middle index. (d) Linked lists lack <code>O(1)</code> random index access, making Binary Search slow on them.",
+        "hi": "बाइनरी सर्च बीच के तत्व को जांचता है और हर चरण में आधी लिस्ट को छोड़ देता है। यह केवल तभी संभव है जब एरे <code>क्रमबद्ध (sorted)</code> हो। इससे इसकी गति <code>O(log n)</code> हो जाती है। अन्य विकल्प गलत क्यों हैं? (b) डुप्लीकेट मान होने पर भी बाइनरी सर्च काम करता है। (c) एरे की लंबाई कुछ भी हो सकती है। (d) लिंक्ड लिस्ट में सीधे मिडिल इंडेक्स पर नहीं जा सकते इसलिए वहाँ बाइनरी सर्च प्रभावी नहीं होता।"
+      },
+      "key_takeaway": {
+        "en": "Binary Search achieves O(log n) time but requires sorted data with random access.",
+        "hi": "बाइनरी सर्च O(log n) समय लेता है लेकिन इसके लिए क्रमबद्ध डेटा और रैंडम एक्सेस आवश्यक है।"
+      }
+    },
+    {
+      "question_id": 11,
+      "question": {
+        "en": "Which traversal of a Binary Search Tree (BST) always produces its keys in strictly ascending sorted order?",
+        "hi": "बाइनरी सर्च ट्री (BST) का कौन सा ट्रैवर्सल हमेशा उसके मानों को बढ़ते क्रमबद्ध (ascending sorted) क्रम में देता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Preorder traversal (Root, Left, Right)",
+          "hi": "प्रीऑर्डर ट्रैवर्सल (Root, Left, Right)"
+        },
+        "b": {
+          "en": "Inorder traversal (Left, Root, Right)",
+          "hi": "इनऑर्डर ट्रैवर्सल (Left, Root, Right)"
+        },
+        "c": {
+          "en": "Postorder traversal (Left, Right, Root)",
+          "hi": "पोस्टऑर्डर ट्रैवर्सल (Left, Right, Root)"
+        },
+        "d": {
+          "en": "Level-order traversal (Breadth-First)",
+          "hi": "लेवल-ऑर्डर ट्रैवर्सल (ब्रेड्थ-फर्स्ट)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "In a BST, everything smaller is to the Left, and everything larger is to the Right.",
+        "hi": "BST में सभी छोटे मान बाएं (Left) और सभी बड़े मान दाएं (Right) होते हैं।"
+      },
+      "explanation": {
+        "en": "Every node in a Binary Search Tree obeys the rule: <code>Left &lt; Root &lt; Right</code>. Therefore, if you visit the entire <code>Left</code> subtree first, then the <code>Root</code>, and finally the <code>Right</code> subtree (<strong>Inorder</strong>), you naturally print all values from smallest to largest. Why are the others wrong? (a) Preorder prints the root before its children (useful for copying a tree). (c) Postorder prints children before the root (useful for deleting a tree). (d) Level-order prints row by row, not sorted order.",
+        "hi": "बाइनरी सर्च ट्री में हर नोड का नियम है: <code>Left &lt; Root &lt; Right</code>। इसलिए जब आप पहले <code>Left</code>, फिर <code>Root</code> और अंत में <code>Right</code> पर जाते हैं (<strong>Inorder</strong>), तो सभी मान अपने आप छोटे से बड़े क्रम में मिल जाते हैं। अन्य विकल्प गलत क्यों हैं? (a) Preorder पहले रूट प्रिंट करता है। (c) Postorder रूट सबसे अंत में प्रिंट करता है (ट्री हटाने के लिए उपयोगी)। (d) Level-order स्तर-दर-स्तर प्रिंट करता है।"
+      },
+      "key_takeaway": {
+        "en": "Inorder traversal (Left-Root-Right) on a BST always outputs values in ascending order.",
+        "hi": "BST पर इनऑर्डर ट्रैवर्सल (Left-Root-Right) हमेशा मानों को बढ़ते क्रम में देता है।"
+      }
+    },
+    {
+      "question_id": 12,
+      "question": {
+        "en": "What is the allowed range of the balance factor for every node in a valid height-balanced AVL tree?",
+        "hi": "एक वैध ऊंचाई-संतुलित (height-balanced) AVL ट्री में प्रत्येक नोड के लिए बैलेंस फैक्टर की अनुमत सीमा क्या होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Strictly 0 for every internal and leaf node",
+          "hi": "प्रत्येक आंतरिक और लीफ नोड के लिए केवल 0"
+        },
+        "b": {
+          "en": "Only values in the set {-1, 0, +1}",
+          "hi": "केवल {-1, 0, +1} समूह के मान"
+        },
+        "c": {
+          "en": "Any integer within the range {-2, -1, 0, +1, +2}",
+          "hi": "{-2, -1, 0, +1, +2} सीमा का कोई भी पूर्णांक"
+        },
+        "d": {
+          "en": "Any non-negative value greater than or equal to 0",
+          "hi": "0 या उससे बड़ा कोई भी गैर-ऋणात्मक मान"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Balance Factor = Height(Left subtree) - Height(Right subtree). It can lean by at most 1 level.",
+        "hi": "बैलेंस फैक्टर = बाएं सबट्री की ऊंचाई - दाएं सबट्री की ऊंचाई। यह अधिकतम 1 स्तर तक झुक सकता है।"
+      },
+      "explanation": {
+        "en": "An AVL tree prevents a BST from turning into a slow skewed linked list. Its balance factor is <code>Height(Left) - Height(Right)</code>. Every node must stay in <code>{-1, 0, +1}</code>. The moment any node hits <code>-2</code> or <code>+2</code>, the tree performs a rotation (LL, RR, LR, or RL) to rebalance itself. Why are the others wrong? (a) Only perfectly complete trees have 0 everywhere; that is too strict. (c) ±2 triggers an immediate rotation because it violates the AVL property. (d) Negative values (-1) simply mean the right subtree is 1 level taller, which is completely valid.",
+        "hi": "AVL ट्री किसी BST को एक धीमी तिरछी (skewed) लिस्ट बनने से रोकता है। इसका बैलेंस फैक्टर <code>Height(Left) - Height(Right)</code> होता है जो हमेशा <code>{-1, 0, +1}</code> में रहना चाहिए। जैसे ही यह <code>-2</code> या <code>+2</code> होता है, ट्री स्वयं को संतुलित करने के लिए रोटेशन करता है। अन्य विकल्प गलत क्यों हैं? (a) हर नोड पर 0 होना बहुत सख्त शर्त है। (c) ±2 AVL नियम का उल्लंघन है। (d) -1 का अर्थ केवल इतना है कि दायाँ सबट्री 1 स्तर ऊँचा है, जो वैध है।"
+      },
+      "key_takeaway": {
+        "en": "AVL Balance Factor must stay in {-1, 0, +1}; ±2 triggers a rebalancing rotation.",
+        "hi": "AVL बैलेंस फैक्टर {-1, 0, +1} में रहना चाहिए; ±2 होने पर रोटेशन होता है।"
+      }
+    },
+    {
+      "question_id": 13,
+      "question": {
+        "en": "Which sorting algorithm has the worst-case time complexity of O(n²) when the input array is already sorted and the first element is chosen as the pivot?",
+        "hi": "यदि इनपुट एरे पहले से क्रमबद्ध हो और पहले तत्व को पिवट चुना जाए, तो किस सॉर्टिंग एल्गोरिदम की सबसे खराब समय जटिलता O(n²) होती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Merge Sort dividing strictly into equal halves",
+          "hi": "बराबर हिस्सों में बाँटने वाला मर्ज सॉर्ट (Merge Sort)"
+        },
+        "b": {
+          "en": "Heap Sort using a binary max-heap structure",
+          "hi": "बाइनरी मैक्स-हीप का उपयोग करने वाला हीप सॉर्ट (Heap Sort)"
+        },
+        "c": {
+          "en": "Quick Sort using naive first-element partitioning",
+          "hi": "पहले तत्व को पिवट मानने वाला क्विक सॉर्ट (Quick Sort)"
+        },
+        "d": {
+          "en": "Insertion Sort scanning adjacent sorted elements",
+          "hi": "आसन्न क्रमबद्ध तत्वों को जांचने वाला इंसर्शन सॉर्ट (Insertion Sort)"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Picking the smallest item as pivot leaves 0 elements on the left and n-1 on the right every time.",
+        "hi": "सबसे छोटे तत्व को पिवट चुनने से हर बार बाएं 0 और दाएं n-1 तत्व बचते हैं।"
+      },
+      "explanation": {
+        "en": "Quick Sort is blazing fast on average (<code>O(n log n)</code>) when the pivot splits the array roughly in half. However, if the array is already sorted and you always pick the first element as pivot, every split is completely lopsided (size <code>0</code> and <code>n-1</code>), degrading runtime to <code>O(n²)</code>. Why are the others wrong? (a) Merge Sort always splits in the exact middle, guaranteeing <code>O(n log n)</code>. (b) Heap Sort is always <code>O(n log n)</code>. (d) Insertion Sort actually achieves its <em>best case</em> <code>O(n)</code> on an already sorted array!",
+        "hi": "क्विक सॉर्ट औसत स्थिति में <code>O(n log n)</code> की तेज़ गति से चलता है। लेकिन यदि एरे पहले से सॉर्ट हो और हमेशा पहले तत्व को पिवट चुना जाए, तो विभाजन एकतरफा (<code>0</code> और <code>n-1</code>) हो जाता है जिससे समय <code>O(n²)</code> हो जाता है। अन्य विकल्प गलत क्यों हैं? (a) मर्ज सॉर्ट हमेशा ठीक बीच से बाँटता है, इसलिए हमेशा <code>O(n log n)</code>। (b) हीप सॉर्ट भी हमेशा <code>O(n log n)</code>। (d) इंसर्शन सॉर्ट पहले से सॉर्ट किए गए एरे पर अपना <em>सर्वोत्तम</em> प्रदर्शन <code>O(n)</code> देता है।"
+      },
+      "key_takeaway": {
+        "en": "Quick Sort degrades to O(n²) with poor pivot choices; Insertion Sort runs in O(n) on sorted data.",
+        "hi": "गलत पिवट चुनने पर क्विक सॉर्ट O(n²) हो जाता है; क्रमबद्ध डेटा पर इंसर्शन सॉर्ट O(n) लेता है।"
+      }
+    },
+    {
+      "question_id": 14,
+      "question": {
+        "en": "Which sorting algorithm is universally regarded as best for sorting a nearly sorted array because of its O(n) best-case adaptive performance?",
+        "hi": "अपने O(n) सर्वोत्तम-केस अनुकूलनीय प्रदर्शन के कारण लगभग क्रमबद्ध (nearly sorted) एरे को सॉर्ट करने के लिए कौन सा एल्गोरिदम सबसे अच्छा माना जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Selection Sort scanning for the global minimum",
+          "hi": "न्यूनतम तत्व खोजने वाला सेलेक्शन सॉर्ट (Selection Sort)"
+        },
+        "b": {
+          "en": "Insertion Sort shifting elements into sorted place",
+          "hi": "तत्वों को सही स्थान पर रखने वाला इंसर्शन सॉर्ट (Insertion Sort)"
+        },
+        "c": {
+          "en": "Quick Sort with fixed end-element pivot",
+          "hi": "अंतिम तत्व पिवट वाला क्विक सॉर्ट (Quick Sort)"
+        },
+        "d": {
+          "en": "Heap Sort rebuilding the heap repeatedly",
+          "hi": "हीप को बार-बार बनाने वाला हीप सॉर्ट (Heap Sort)"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Think of sorting playing cards in your hand—if they are already almost in order, you barely move any card.",
+        "hi": "हाथ में ताश के पत्तों को जमाने की सोचें—यदि वे पहले से लगभग सही क्रम में हैं, तो बहुत कम पत्ते हिलाने पड़ते हैं।"
+      },
+      "explanation": {
+        "en": "Insertion Sort walks left to right and slides each element left until it sits in its proper sorted spot. If the array is nearly sorted, each inner loop terminates almost immediately after 1 comparison, giving near-linear <code>O(n)</code> performance. Why are the others wrong? (a) Selection Sort always scans the entire unsorted remainder—<code>O(n²)</code> even when sorted. (c) Quick Sort can degrade to <code>O(n²)</code> on nearly sorted data with naive pivots. (d) Heap Sort always takes <code>O(n log n)</code> overhead.",
+        "hi": "इंसर्शन सॉर्ट हर तत्व को बाईं ओर उसकी सही जगह पर सरकाता है। यदि एरे लगभग क्रमबद्ध है, तो प्रत्येक तुलना तुरंत समाप्त हो जाती है और यह लगभग <code>O(n)</code> समय में काम पूरा कर देता है। अन्य विकल्प गलत क्यों हैं? (a) सेलेक्शन सॉर्ट हर बार बाकी पूरा एरे स्कैन करता है (<code>O(n²)</code>)। (c) गलत पिवट के साथ क्विक सॉर्ट धीमा हो जाता है। (d) हीप सॉर्ट हमेशा <code>O(n log n)</code> समय लेता है।"
+      },
+      "key_takeaway": {
+        "en": "Insertion Sort is adaptive and shines on small or nearly sorted datasets with O(n) best-case time.",
+        "hi": "इंसर्शन सॉर्ट छोटे या लगभग क्रमबद्ध डेटा पर O(n) सर्वोत्तम समय के साथ सबसे प्रभावी है।"
+      }
+    },
+    {
+      "question_id": 15,
+      "question": {
+        "en": "Which auxiliary data structure is strictly used to implement Breadth-First Search (BFS) traversal on a graph?",
+        "hi": "ग्राफ पर ब्रेड्थ-फर्स्ट सर्च (BFS) ट्रैवर्सल लागू करने के लिए किस सहायक डेटा स्ट्रक्चर का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Stack operating on Last In First Out order",
+          "hi": "लास्ट इन फर्स्ट आउट क्रम पर काम करने वाला स्टैक"
+        },
+        "b": {
+          "en": "Queue operating on First In First Out order",
+          "hi": "फर्स्ट इन फर्स्ट आउट क्रम पर काम करने वाली क्यू (Queue)"
+        },
+        "c": {
+          "en": "Disjoint-set union structure with path compression",
+          "hi": "पाथ कम्प्रेशन के साथ डिसजॉइंट-सेट यूनियन स्ट्रक्चर"
+        },
+        "d": {
+          "en": "Hash table storing parent pointers exclusively",
+          "hi": "केवल पैरेंट पॉइंटर्स स्टोर करने वाली हैश टेबल"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "BFS explores ripples on a pond—visit all immediate neighbors first before going deeper.",
+        "hi": "BFS तालाब की लहरों की तरह फैलता है—गहराई में जाने से पहले सभी निकटवर्ती नोड्स को देखता है।"
+      },
+      "explanation": {
+        "en": "BFS explores a graph level by level: first the start vertex, then all vertices 1 step away, then 2 steps away, etc. A <code>Queue (FIFO)</code> guarantees that neighbors discovered earlier are expanded before deeper nodes discovered later. Why are the others wrong? (a) A <code>Stack (LIFO)</code> plunges as deep as possible down one path first, which produces <strong>DFS</strong> (Depth-First Search). (c) Disjoint-set union is used in Kruskal's MST algorithm. (d) A hash table does not enforce FIFO level order.",
+        "hi": "BFS ग्राफ को स्तर-दर-स्तर खोजता है: पहले शुरुआती नोड, फिर 1 कदम दूर सभी पड़ोसी, फिर 2 कदम दूर। <code>Queue (FIFO)</code> यह सुनिश्चित करती है कि पहले खोजे गए पड़ोसियों को आगे बढ़ाया जाए। अन्य विकल्प गलत क्यों हैं? (a) <code>Stack (LIFO)</code> गहराई में जाता है, जिससे <strong>DFS</strong> बनता है। (c) डिसजॉइंट-सेट का उपयोग क्रुस्कल (Kruskal) एल्गोरिदम में होता है। (d) हैश टेबल FIFO क्रम लागू नहीं करती।"
+      },
+      "key_takeaway": {
+        "en": "BFS uses a Queue (level-by-level); DFS uses a Stack (or recursion).",
+        "hi": "BFS क्यू (Queue) का उपयोग करता है (स्तर-दर-स्तर); DFS स्टैक (या रिकर्जन) का उपयोग करता है।"
+      }
+    },
+    {
+      "question_id": 16,
+      "question": {
+        "en": "Which graph traversal algorithm naturally finds the shortest path (minimum number of edges) in an unweighted graph?",
+        "hi": "बिना भार वाले (unweighted) ग्राफ में सबसे छोटा पथ (न्यूनतम किनारों की संख्या) स्वाभाविक रूप से कौन सा ट्रैवर्सल खोजता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Depth-First Search (DFS) using recursion",
+          "hi": "रिकर्जन का उपयोग करने वाला डेप्थ-फर्स्ट सर्च (DFS)"
+        },
+        "b": {
+          "en": "Breadth-First Search (BFS) using a queue",
+          "hi": "क्यू का उपयोग करने वाला ब्रेड्थ-फर्स्ट सर्च (BFS)"
+        },
+        "c": {
+          "en": "Inorder Traversal on the spanning tree",
+          "hi": "स्पैनिंग ट्री पर इनऑर्डर ट्रैवर्सल"
+        },
+        "d": {
+          "en": "Topological Sort on cyclic subgraphs",
+          "hi": "चक्रीय सबग्राफ पर टोपोलॉजिकल सॉर्ट"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Checking all 1-edge paths before any 2-edge path guarantees the first time you hit the goal is the shortest.",
+        "hi": "किसी भी 2-किनारे के पथ से पहले सभी 1-किनारे के पथों को जांचने से सबसे छोटा रास्ता सुनिश्चित होता है।"
+      },
+      "explanation": {
+        "en": "Because BFS explores vertices in strictly increasing order of distance (number of edges) from the start node, the very first time it reaches a target vertex in an <code>unweighted</code> graph is guaranteed to be via the shortest path. Why are the others wrong? (a) DFS might wander down a very long winding path before reaching the target. (c) Inorder is for binary trees, not general graphs. (d) Topological sort only applies to Directed Acyclic Graphs (DAGs).",
+        "hi": "क्योंकि BFS शुरुआती नोड से बढ़ती दूरी (किनारों की संख्या) के क्रम में नोड्स खोजता है, इसलिए बिना भार वाले ग्राफ में किसी लक्ष्य तक पहुँचने का पहला रास्ता ही हमेशा सबसे छोटा होता है। अन्य विकल्प गलत क्यों हैं? (a) DFS किसी लंबे रास्ते से होकर लक्ष्य तक पहुँच सकता है। (c) इनऑर्डर केवल बाइनरी ट्री के लिए होता है। (d) टोपोलॉजिकल सॉर्ट केवल DAG के लिए लागू होता है।"
+      },
+      "key_takeaway": {
+        "en": "Use BFS for shortest paths in unweighted graphs; use Dijkstra for non-negative weighted graphs.",
+        "hi": "बिना भार वाले ग्राफ में BFS और गैर-ऋणात्मक भार वाले ग्राफ में Dijkstra का उपयोग करें।"
+      }
+    },
+    {
+      "question_id": 17,
+      "question": {
+        "en": "Which edge-selection strategy defines Kruskal's algorithm for constructing a Minimum Spanning Tree (MST)?",
+        "hi": "न्यूनतम स्पैनिंग ट्री (MST) बनाने के लिए क्रुस्कल (Kruskal) के एल्गोरिदम की किनारा-चयन रणनीति क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "Always pick the global minimum-weight edge that does not form a cycle",
+          "hi": "हमेशा सबसे कम भार वाला किनारा चुनें जो कोई चक्र (cycle) न बनाए"
+        },
+        "b": {
+          "en": "Always expand outward from a single starting vertex using a priority queue",
+          "hi": "प्रायोरिटी क्यू का उपयोग करके एक शुरुआती वर्टेक्स से बाहर की ओर विस्तार करें"
+        },
+        "c": {
+          "en": "Always remove the highest-weight edge until the graph disconnects",
+          "hi": "ग्राफ के टूटने तक हमेशा सबसे अधिक भार वाले किनारे को हटाते जाएँ"
+        },
+        "d": {
+          "en": "Always pick edges strictly in alphabetical order of vertex labels",
+          "hi": "हमेशा वर्टेक्स नामों के वर्णमाला क्रम में किनारे चुनें"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Kruskal sorts all edges globally from cheapest to most expensive first.",
+        "hi": "क्रुस्कल पहले सभी किनारों को सबसे सस्ते से सबसे महंगे के क्रम में व्यवस्थित करता है।"
+      },
+      "explanation": {
+        "en": "Kruskal's algorithm is a greedy global approach: (1) Sort all edges in ascending order of weight. (2) Pick the smallest edge one by one and add it to the MST <em>only if</em> it does not create a cycle (checked using Disjoint-Set Union). Stop after adding <code>V - 1</code> edges. Why are the others wrong? (b) Growing outward from a single starting vertex describes <strong>Prim's algorithm</strong>. (c) Removing edges is the reverse-delete heuristic, not standard Kruskal's. (d) Alphabetical order ignores edge weights.",
+        "hi": "क्रुस्कल एल्गोरिदम एक ग्रीडी रणनीति है: (1) सभी किनारों को बढ़ते भार के क्रम में लगाएँ। (2) सबसे छोटा किनारा चुनें और उसे केवल तभी जोड़ें जब वह कोई चक्र (cycle) न बनाए। <code>V - 1</code> किनारे जुड़ते ही रुक जाएँ। अन्य विकल्प गलत क्यों हैं? (b) एक ही शुरुआती नोड से बढ़ना <strong>प्रिम्स (Prim's)</strong> एल्गोरिदम है। (c) किनारे हटाना क्रुस्कल नहीं है। (d) वर्णमाला क्रम भार को अनदेखा करता है।"
+      },
+      "key_takeaway": {
+        "en": "Kruskal grows a forest by picking cheapest safe edges globally; Prim grows one tree from a start vertex.",
+        "hi": "क्रुस्कल सबसे सस्ते सुरक्षित किनारे चुनता है; प्रिम्स एक शुरुआती नोड से एक ट्री बढ़ाता है।"
+      }
+    },
+    {
+      "question_id": 18,
+      "question": {
+        "en": "For a connected undirected graph with V vertices, exactly how many edges are present in any Spanning Tree?",
+        "hi": "V वर्टेक्स वाले जुड़े हुए अनडायरेक्टेड ग्राफ के किसी भी स्पैनिंग ट्री में ठीक कितने किनारे (edges) होते हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>V</code> edges forming a single closed loop",
+          "hi": "एक बंद लूप बनाने वाले <code>V</code> किनारे"
+        },
+        "b": {
+          "en": "<code>V - 1</code> edges with zero cycles",
+          "hi": "बिना किसी चक्र के <code>V - 1</code> किनारे"
+        },
+        "c": {
+          "en": "<code>V + 1</code> edges for redundant backups",
+          "hi": "अतिरिक्त बैकअप के लिए <code>V + 1</code> किनारे"
+        },
+        "d": {
+          "en": "<code>V(V - 1) / 2</code> edges connecting all pairs",
+          "hi": "सभी जोड़ियों को जोड़ने वाले <code>V(V - 1) / 2</code> किनारे"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "To connect 2 cities you need 1 road; to connect 3 cities without a loop you need 2 roads.",
+        "hi": "2 शहरों को जोड़ने के लिए 1 सड़क; बिना लूप के 3 शहरों को जोड़ने के लिए 2 सड़कें चाहिए।"
+      },
+      "explanation": {
+        "en": "A Spanning Tree connects all <code>V</code> vertices with the minimum possible number of edges and contains <strong>no cycles</strong>. For any tree with <code>V</code> vertices, the edge count is always exactly <code>V - 1</code>. Why are the others wrong? (a) Adding even one extra edge (<code>V</code> total) creates a cycle. (c) <code>V + 1</code> creates multiple cycles. (d) <code>V(V - 1)/2</code> is the total number of edges in a <em>complete</em> graph.",
+        "hi": "स्पैनिंग ट्री सभी <code>V</code> वर्टेक्स को बिना किसी चक्र के न्यूनतम किनारों से जोड़ता है। किसी भी ट्री में हमेशा ठीक <code>V - 1</code> किनारे होते हैं। अन्य विकल्प गलत क्यों हैं? (a) एक भी अतिरिक्त किनारा (<code>V</code>) चक्र बना देता है। (c) <code>V + 1</code> कई चक्र बनाता है। (d) <code>V(V - 1)/2</code> एक <em>पूर्ण (complete)</em> ग्राफ में किनारों की संख्या है।"
+      },
+      "key_takeaway": {
+        "en": "Every spanning tree on V vertices has strictly V - 1 edges and no cycles.",
+        "hi": "V वर्टेक्स वाले प्रत्येक स्पैनिंग ट्री में ठीक V - 1 किनारे और शून्य चक्र होते हैं।"
+      }
+    },
+    {
+      "question_id": 19,
+      "question": {
+        "en": "What is the key limitation of Dijkstra's shortest-path algorithm regarding edge weights?",
+        "hi": "किनारों के भार (edge weights) के संबंध में डाइक्स्ट्रा (Dijkstra) के शॉर्टेस्ट-पाथ एल्गोरिदम की मुख्य सीमा क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "It fails when the graph contains negative edge weights",
+          "hi": "जब ग्राफ में ऋणात्मक भार वाले किनारे होते हैं तो यह विफल हो जाता है"
+        },
+        "b": {
+          "en": "It fails when the graph contains any directed edges",
+          "hi": "जब ग्राफ में कोई भी डायरेक्टेड किनारा होता है तो यह विफल हो जाता है"
+        },
+        "c": {
+          "en": "It requires all edge weights to be strictly equal to 1",
+          "hi": "इसमें सभी किनारों का भार सख्ती से 1 होना आवश्यक होता है"
+        },
+        "d": {
+          "en": "It cannot handle graphs that contain closed cycles",
+          "hi": "यह ऐसे ग्राफ को संभाल नहीं सकता जिनमें बंद चक्र हों"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "Dijkstra assumes that once you finalize a vertex's shortest distance, walking further can only add positive distance.",
+        "hi": "डाइक्स्ट्रा यह मानकर चलता है कि किसी रास्ते पर आगे चलने से दूरी केवल बढ़ सकती है, घट नहीं सकती।"
+      },
+      "explanation": {
+        "en": "Dijkstra's greedy rule permanently locks in the shortest distance to a vertex as soon as it is popped from the priority queue. If a <code>negative edge weight</code> appears later down a longer path, it could reduce the total distance—breaking Dijkstra's guarantee. For negative weights, use <strong>Bellman-Ford</strong>. Why are the others wrong? (b) Dijkstra works seamlessly on both directed and undirected graphs. (c) Equal weights of 1 are handled faster by BFS, but Dijkstra supports arbitrary non-negative weights. (d) Cycles with non-negative weights pose no problem.",
+        "hi": "डाइक्स्ट्रा किसी नोड की सबसे छोटी दूरी को पक्का (finalize) कर देता है। लेकिन यदि आगे कोई <code>ऋणात्मक (negative)</code> भार वाला किनारा मिल जाए, तो वह बाद में दूरी को और कम कर सकता है जिससे उत्तर गलत हो जाता है। ऋणात्मक भार के लिए <strong>Bellman-Ford</strong> का उपयोग करें। अन्य विकल्प गलत क्यों हैं? (b) यह डायरेक्टेड और अनडायरेक्टेड दोनों पर काम करता है। (c) यह किसी भी गैर-ऋणात्मक भार का समर्थन करता है। (d) सकारात्मक भार वाले चक्र कोई समस्या नहीं हैं।"
+      },
+      "key_takeaway": {
+        "en": "Dijkstra requires non-negative weights; use Bellman-Ford when negative weights exist.",
+        "hi": "डाइक्स्ट्रा के लिए गैर-ऋणात्मक भार आवश्यक है; ऋणात्मक भार होने पर Bellman-Ford उपयोग करें।"
+      }
+    },
+    {
+      "question_id": 20,
+      "question": {
+        "en": "In a binary max-heap represented as a 0-indexed array, what is the index of the left child of a node located at index <code>i</code>?",
+        "hi": "0-इंडेक्स्ड एरे के रूप में दर्शाए गए बाइनरी मैक्स-हीप में, इंडेक्स <code>i</code> पर स्थित नोड के बाएं बच्चे (left child) का इंडेक्स क्या होता है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>2 * i</code>",
+          "hi": "<code>2 * i</code>"
+        },
+        "b": {
+          "en": "<code>2 * i + 1</code>",
+          "hi": "<code>2 * i + 1</code>"
+        },
+        "c": {
+          "en": "<code>2 * i + 2</code>",
+          "hi": "<code>2 * i + 2</code>"
+        },
+        "d": {
+          "en": "<code>(i - 1) / 2</code>",
+          "hi": "<code>(i - 1) / 2</code>"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Plug in i = 0 (the root): its left child sits at index 1 and right child sits at index 2.",
+        "hi": "i = 0 (रूट) रखकर देखें: उसका बायाँ बच्चा इंडेक्स 1 पर और दायाँ बच्चा इंडेक्स 2 पर होता है।"
+      },
+      "explanation": {
+        "en": "In a <code>0-indexed</code> array heap, the root sits at index <code>0</code>. Its left child is at <code>2 * 0 + 1 = 1</code>, and its right child is at <code>2 * 0 + 2 = 2</code>. Thus, for any node at <code>i</code>: Left child = <code>2i + 1</code>, Right child = <code>2i + 2</code>, and Parent = <code>floor((i - 1) / 2)</code>. Why are the others wrong? (a) <code>2 * i</code> is for a 1-indexed array heap. (c) <code>2 * i + 2</code> gives the right child. (d) <code>(i - 1) / 2</code> gives the parent index.",
+        "hi": "<code>0-इंडेक्स्ड</code> एरे हीप में रूट इंडेक्स <code>0</code> पर होता है। इसका बायाँ बच्चा <code>2 * 0 + 1 = 1</code> पर और दायाँ बच्चा <code>2 * 0 + 2 = 2</code> पर होता है। अन्य विकल्प गलत क्यों हैं? (a) <code>2 * i</code> 1-इंडेक्स्ड हीप के लिए है। (c) <code>2 * i + 2</code> दाएँ बच्चे का इंडेक्स है। (d) <code>(i - 1) / 2</code> पैरेंट नोड का इंडेक्स है।"
+      },
+      "key_takeaway": {
+        "en": "For 0-indexed heaps: Left = 2i+1, Right = 2i+2, Parent = (i-1)/2.",
+        "hi": "0-इंडेक्स्ड हीप के लिए: बायाँ = 2i+1, दायाँ = 2i+2, पैरेंट = (i-1)/2।"
+      }
+    },
+    {
+      "question_id": 21,
+      "question": {
+        "en": "Which collision resolution technique in hashing stores all colliding keys inside the hash table array itself by probing subsequent slots?",
+        "hi": "हैशिंग में कौन सी टकराव-समाधान (collision resolution) तकनीक अगले स्लॉट की जांच करके सभी टकराने वाले मानों को हैश टेबल एरे के भीतर ही स्टोर करती है?"
+      },
+      "options": {
+        "a": {
+          "en": "Separate chaining using external linked lists",
+          "hi": "बाहरी लिंक्ड लिस्ट का उपयोग करने वाली सेपरेट चेनिंग"
+        },
+        "b": {
+          "en": "Open addressing such as linear or quadratic probing",
+          "hi": "लीनियर या क्वाड्रेटिक प्रोबिंग जैसी ओपन एड्रेसिंग"
+        },
+        "c": {
+          "en": "Overflow bucketing onto secondary disk blocks",
+          "hi": "द्वितीयक डिस्क ब्लॉक्स पर ओवरफ़्लो बकेटिंग"
+        },
+        "d": {
+          "en": "AVL tree balancing across multiple hash tables",
+          "hi": "कई हैश टेबल में AVL ट्री बैलेंसिंग"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Every key finds an 'open' empty address inside the same parking lot rather than building a linked side-alley.",
+        "hi": "बाहर अलग गली (लिंक्ड लिस्ट) बनाने की बजाय उसी पार्किंग लॉट में अगली खाली जगह ढूँढी जाती है।"
+      },
+      "explanation": {
+        "en": "In <code>Open Addressing</code>, when a hash index is already occupied, we probe (search) other slots <em>inside the same table</em> using rules like Linear Probing (<code>+1, +2, +3...</code>), Quadratic Probing (<code>+1², +2², +3²...</code>), or Double Hashing until an empty slot is found. Why are the others wrong? (a) Separate chaining stores colliding elements <em>outside</em> the array in a linked list attached to each bucket. (c) Overflow bucketing uses external blocks. (d) Not a standard collision resolution scheme.",
+        "hi": "<code>ओपन एड्रेसिंग</code> में जब कोई स्लॉट पहले से भरा होता है, तो उसी टेबल के अंदर लीनियर प्रोबिंग (<code>+1, +2...</code>), क्वाड्रेटिक प्रोबिंग या डबल हैशिंग के माध्यम से अगला खाली स्लॉट खोजा जाता है। अन्य विकल्प गलत क्यों हैं? (a) सेपरेट चेनिंग में डेटा एरे के बाहर लिंक्ड लिस्ट में रखा जाता है। (c) ओवरफ़्लो बकेटिंग बाहरी ब्लॉक्स उपयोग करती है। (d) यह मानक विधि नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "Open addressing stays inside the table via probing; separate chaining links outside buckets.",
+        "hi": "ओपन एड्रेसिंग प्रोबिंग से टेबल के अंदर ही रहता है; सेपरेट चेनिंग बाहर लिंक्ड लिस्ट बनाती है।"
+      }
+    },
+    {
+      "question_id": 22,
+      "question": {
+        "en": "In a hash table using chaining, what is the average-case time complexity of searching for a key when the load factor α = n/m is kept constant?",
+        "hi": "चेनिंग का उपयोग करने वाली हैश टेबल में, जब लोड फैक्टर α = n/m स्थिर रखा जाता है, तो किसी कुंजी (key) को खोजने की औसत समय जटिलता क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>O(1)</code> constant average lookup time",
+          "hi": "<code>O(1)</code> स्थिर औसत खोज समय"
+        },
+        "b": {
+          "en": "<code>O(log n)</code> logarithmic lookup time",
+          "hi": "<code>O(log n)</code> लॉगरिदमिक खोज समय"
+        },
+        "c": {
+          "en": "<code>O(n)</code> linear full-table scan time",
+          "hi": "<code>O(n)</code> रैखिक पूर्ण-टेबल स्कैन समय"
+        },
+        "d": {
+          "en": "<code>O(n log n)</code> sort-and-search lookup time",
+          "hi": "<code>O(n log n)</code> सॉर्ट-एंड-सर्च खोज समय"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "A good hash function jumps directly to the right bucket in one arithmetic calculation.",
+        "hi": "एक अच्छा हैश फ़ंक्शन एक ही गणना में सीधे सही बकेट तक पहुँच जाता है।"
+      },
+      "explanation": {
+        "en": "If the hash function distributes keys uniformly and the load factor <code>&alpha; = n / m</code> (items per bucket) stays small and constant, each bucket chain only has a handful of elements. Computing the hash takes <code>O(1)</code> and scanning the tiny chain takes <code>O(&alpha;) = O(1)</code> average time. Why are the others wrong? (b) <code>O(log n)</code> is for balanced BSTs or binary search. (c) <code>O(n)</code> is the <em>worst-case</em> when every key collides into the exact same bucket. (d) Sorting is not performed during hash lookup.",
+        "hi": "यदि हैश फ़ंक्शन मानों को समान रूप से बाँटता है और लोड फैक्टर <code>&alpha; = n / m</code> स्थिर रहता है, तो हर बकेट में बहुत कम तत्व होते हैं। इसलिए औसत खोज समय <code>O(1)</code> रहता है। अन्य विकल्प गलत क्यों हैं? (b) <code>O(log n)</code> संतुलित BST या बाइनरी सर्च का है। (c) <code>O(n)</code> सबसे खराब स्थिति (जब सब एक ही बकेट में टकरा जाएँ) है। (d) हैश खोज में सॉर्टिंग नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "Hashing offers O(1) average lookup but degrades to O(n) in the worst-case collision storm.",
+        "hi": "हैशिंग O(1) औसत खोज समय देता है लेकिन अधिकतम टकराव की स्थिति में O(n) हो जाता है।"
+      }
+    },
+    {
+      "question_id": 23,
+      "question": {
+        "en": "Which sorting algorithm is NOT inherently stable in its standard in-place array implementation?",
+        "hi": "अपने मानक इन-प्लेस एरे कार्यान्वयन में कौन सा सॉर्टिंग एल्गोरिदम स्वाभाविक रूप से स्थिर (stable) नहीं है?"
+      },
+      "options": {
+        "a": {
+          "en": "Bubble Sort swapping only adjacent out-of-order pairs",
+          "hi": "केवल आसन्न गलत क्रम की जोड़ियों को बदलने वाला बबल सॉर्ट"
+        },
+        "b": {
+          "en": "Insertion Sort shifting elements strictly greater than key",
+          "hi": "केवल बड़े तत्वों को खिसकाने वाला इंसर्शन सॉर्ट"
+        },
+        "c": {
+          "en": "Merge Sort breaking ties in favor of the left subarray",
+          "hi": "बराबर मानों में बाएं हिस्से को प्राथमिकता देने वाला मर्ज सॉर्ट"
+        },
+        "d": {
+          "en": "Selection Sort swapping minimum directly with front index",
+          "hi": "न्यूनतम मान को सीधे शुरुआती इंडेक्स से बदलने वाला सेलेक्शन सॉर्ट"
+        }
+      },
+      "correct_option": "d",
+      "hint": {
+        "en": "Long-distance swaps across equal keys jump over earlier duplicates and flip their relative order.",
+        "hi": "लंबी दूरी की अदला-बदली बराबर मानों को एक-दूसरे के ऊपर से कुदाकर उनका मूल क्रम बदल देती है।"
+      },
+      "explanation": {
+        "en": "A sort is <strong>stable</strong> if two equal elements keep their original relative order after sorting (e.g., two students both scoring 90 stay in their original roll-number order). Standard <code>Selection Sort</code> swaps the minimum element across long distances, which can jump over an identical key and flip their order. Why are the others wrong? (a) Bubble Sort only swaps adjacent elements when strictly <code>&gt;</code>. (b) Insertion Sort preserves order for equal elements. (c) Merge Sort is famously stable when taking from the left subarray on ties.",
+        "hi": "कोई सॉर्ट <strong>स्थिर (stable)</strong> तब होता है जब दो बराबर मानों का मूल सापेक्ष क्रम सॉर्टिंग के बाद भी न बदले। मानक <code>सेलेक्शन सॉर्ट</code> लंबी दूरी के स्वैप करता है जिससे बराबर तत्वों का क्रम उलट सकता है। अन्य विकल्प गलत क्यों हैं? (a) बबल सॉर्ट केवल आसन्न बड़े तत्व बदलता है। (b) इंसर्शन सॉर्ट बराबर तत्वों का क्रम बचाए रखता है। (c) मर्ज सॉर्ट भी स्थिर होता है।"
+      },
+      "key_takeaway": {
+        "en": "Standard Bubble, Insertion, and Merge Sort are stable; Selection and Quick Sort are typically unstable.",
+        "hi": "बबल, इंसर्शन और मर्ज सॉर्ट स्थिर हैं; सेलेक्शन और क्विक सॉर्ट सामान्यतः अस्थिर होते हैं।"
+      }
+    },
+    {
+      "question_id": 24,
+      "question": {
+        "en": "What is the recurrence relation describing the time complexity of Merge Sort on an array of size n?",
+        "hi": "n आकार के एरे पर मर्ज सॉर्ट (Merge Sort) की समय जटिलता का वर्णन करने वाला रिकरेंस रिलेशन क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>T(n) = T(n - 1) + O(1)</code>",
+          "hi": "<code>T(n) = T(n - 1) + O(1)</code>"
+        },
+        "b": {
+          "en": "<code>T(n) = T(n / 2) + O(1)</code>",
+          "hi": "<code>T(n) = T(n / 2) + O(1)</code>"
+        },
+        "c": {
+          "en": "<code>T(n) = 2T(n / 2) + O(n)</code>",
+          "hi": "<code>T(n) = 2T(n / 2) + O(n)</code>"
+        },
+        "d": {
+          "en": "<code>T(n) = 2T(n - 1) + O(n)</code>",
+          "hi": "<code>T(n) = 2T(n - 1) + O(n)</code>"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "Merge Sort recursively solves TWO halves of size n/2, then takes linear O(n) time to merge them.",
+        "hi": "मर्ज सॉर्ट n/2 आकार के दो हिस्सों को हल करता है और फिर उन्हें जोड़ने (merge) में O(n) समय लेता है।"
+      },
+      "explanation": {
+        "en": "In Merge Sort: (1) Split the array into <strong>2 halves</strong> of size <code>n/2</code> → <code>2T(n/2)</code>. (2) Merge those two sorted halves linearly in <code>O(n)</code> time. Combining both gives <code>T(n) = 2T(n/2) + O(n)</code>, which solves to <code>O(n log n)</code> by the Master Theorem. Why are the others wrong? (a) Linear recursion like factorial (<code>O(n)</code>). (b) Binary Search recurrence (<code>O(log n)</code>). (d) Exponential recursion (<code>O(2^n)</code>).",
+        "hi": "मर्ज सॉर्ट में: (1) एरे को <code>n/2</code> आकार के <strong>2 हिस्सों</strong> में बाँटा जाता है → <code>2T(n/2)</code>। (2) दोनों क्रमबद्ध हिस्सों को जोड़ने में <code>O(n)</code> समय लगता है। मास्टर थ्योरम से इसका हल <code>O(n log n)</code> आता है। अन्य विकल्प गलत क्यों हैं? (a) <code>O(n)</code> रैखिक रिकर्जन है। (b) यह बाइनरी सर्च का सूत्र है (<code>O(log n)</code>)। (d) यह घातांकीय (exponential) है।"
+      },
+      "key_takeaway": {
+        "en": "T(n) = 2T(n/2) + O(n) always solves to O(n log n) via Master Theorem.",
+        "hi": "मास्टर थ्योरम से T(n) = 2T(n/2) + O(n) का हल हमेशा O(n log n) होता है।"
+      }
+    },
+    {
+      "question_id": 25,
+      "question": {
+        "en": "Which tree traversal order is strictly used when safely freeing (deleting) all dynamically allocated nodes of a binary tree?",
+        "hi": "बाइनरी ट्री के सभी गतिशील रूप से आवंटित नोड्स को सुरक्षित रूप से मुक्त (डिलीट) करते समय किस ट्रैवर्सल क्रम का उपयोग किया जाता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Preorder traversal deleting root before children",
+          "hi": "बच्चों से पहले रूट को हटाने वाला प्रीऑर्डर ट्रैवर्सल"
+        },
+        "b": {
+          "en": "Postorder traversal deleting children before root",
+          "hi": "रूट से पहले बच्चों को हटाने वाला पोस्टऑर्डर ट्रैवर्सल"
+        },
+        "c": {
+          "en": "Inorder traversal alternating between sides",
+          "hi": "दोनों तरफ के बीच बदलने वाला इनऑर्डर ट्रैवर्सल"
+        },
+        "d": {
+          "en": "Reverse level-order ignoring left pointers",
+          "hi": "बाएं पॉइंटर्स को अनदेखा करने वाला रिवर्स लेवल-ऑर्डर"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "You must clean out the child rooms before demolishing the doorway (parent) that leads to them.",
+        "hi": "जिस दरवाजे (parent) से बच्चों के कमरों तक पहुँचते हैं, उसे तोड़ने से पहले अंदर के कमरे साफ करने होंगे।"
+      },
+      "explanation": {
+        "en": "In <code>Postorder (Left, Right, Root)</code>, both child subtrees are completely visited and freed <em>before</em> the parent node itself is deleted. If you deleted the parent first (Preorder), you would lose the pointers to its children and leak memory. Why are the others wrong? (a) Preorder risks losing child pointers immediately. (c) Inorder frees the root before its right child, creating the same leak risk. (d) Ignoring left pointers leaks the entire left subtree.",
+        "hi": "<code>Postorder (Left, Right, Root)</code> में पैरेंट नोड को डिलीट करने से पहले उसके दोनों बच्चों के सबट्री सुरक्षित रूप से डिलीट हो जाते हैं। यदि पहले पैरेंट डिलीट कर दें, तो बच्चों के पते खो जाएँगे। अन्य विकल्प गलत क्यों हैं? (a) प्रीऑर्डर में बच्चों का पता खो जाता है। (c) इनऑर्डर में दाएं बच्चे से पहले रूट हट जाता है। (d) बाएं पॉइंटर्स को अनदेखा करने से पूरा बायाँ ट्री मेमोरी लीक कर देगा।"
+      },
+      "key_takeaway": {
+        "en": "Use Preorder to clone a tree, Inorder to sort a BST, and Postorder to delete a tree.",
+        "hi": "ट्री क्लोन करने के लिए प्रीऑर्डर, BST सॉर्ट करने के लिए इनऑर्डर, और डिलीट करने के लिए पोस्टऑर्डर।"
+      }
+    },
+    {
+      "question_id": 26,
+      "question": {
+        "en": "For a sparse graph where the number of edges E is much smaller than V², which graph representation is most space-efficient?",
+        "hi": "एक स्पार्स (sparse) ग्राफ जहाँ किनारों की संख्या E, V² की तुलना में बहुत कम है, उसके लिए कौन सा निरूपण सबसे अधिक मेमोरी-कुशल है?"
+      },
+      "options": {
+        "a": {
+          "en": "Adjacency matrix occupying O(V²) memory",
+          "hi": "O(V²) मेमोरी लेने वाला एडजसेंसी मैट्रिक्स"
+        },
+        "b": {
+          "en": "Adjacency list occupying O(V + E) memory",
+          "hi": "O(V + E) मेमोरी लेने वाली एडजसेंसी लिस्ट"
+        },
+        "c": {
+          "en": "Incidence matrix occupying O(V × E) memory",
+          "hi": "O(V × E) मेमोरी लेने वाला इंसिडेंस मैट्रिक्स"
+        },
+        "d": {
+          "en": "Complete distance matrix storing all pairs",
+          "hi": "सभी जोड़ियों को स्टोर करने वाला डिस्टेंस मैट्रिक्स"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Only store the roads that actually exist rather than making a giant grid full of zeros.",
+        "hi": "शून्य से भरी विशाल तालिका बनाने की बजाय केवल वही सड़कें लिखें जो वास्तव में मौजूद हैं।"
+      },
+      "explanation": {
+        "en": "An <code>Adjacency List</code> stores an array of vertices where each vertex keeps a short linked list of only its actual neighbors, taking <code>O(V + E)</code> space. For a sparse graph (like a road network where each city connects to only 3–4 neighbors), this saves massive memory. Why are the others wrong? (a) An adjacency matrix always allocates <code>V × V</code> cells even if 99% are zeros. (c) An incidence matrix uses <code>O(V × E)</code>, which is larger than <code>O(V + E)</code>. (d) Distance matrices also use <code>O(V²)</code> space.",
+        "hi": "<code>एडजसेंसी लिस्ट</code> केवल उन्हीं पड़ोसी नोड्स को स्टोर करती है जिनसे वास्तव में जुड़ाव है, इसलिए इसमें केवल <code>O(V + E)</code> मेमोरी लगती है। स्पार्स ग्राफ के लिए यह सबसे कुशल है। अन्य विकल्प गलत क्यों हैं? (a) एडजसेंसी मैट्रिक्स <code>V × V</code> जगह लेता है चाहे वह खाली ही क्यों न हो। (c) इंसिडेंस मैट्रिक्स <code>O(V × E)</code> लेता है। (d) डिस्टेंस मैट्रिक्स भी <code>O(V²)</code> जगह लेता है।"
+      },
+      "key_takeaway": {
+        "en": "Use Adjacency List for sparse graphs (O(V+E)) and Adjacency Matrix for dense graphs (O(V²)).",
+        "hi": "स्पार्स ग्राफ के लिए एडजसेंसी लिस्ट (O(V+E)) और डेंस ग्राफ के लिए मैट्रिक्स (O(V²)) उपयोग करें।"
+      }
+    },
+    {
+      "question_id": 27,
+      "question": {
+        "en": "What is the main advantage of a Doubly Linked List over a Singly Linked List when deleting a known node pointer?",
+        "hi": "किसी ज्ञात नोड पॉइंटर को डिलीट करते समय सिंगली लिंक्ड लिस्ट की तुलना में डबली लिंक्ड लिस्ट का मुख्य लाभ क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "It requires less memory per node due to shared links",
+          "hi": "साझा लिंक्स के कारण इसमें प्रति नोड कम मेमोरी लगती है"
+        },
+        "b": {
+          "en": "It deletes the node in O(1) time without traversing from head",
+          "hi": "यह head से ट्रैवर्स किए बिना O(1) समय में नोड को डिलीट कर देती है"
+        },
+        "c": {
+          "en": "It automatically sorts all elements in ascending order",
+          "hi": "यह सभी तत्वों को अपने आप बढ़ते क्रम में व्यवस्थित कर देती है"
+        },
+        "d": {
+          "en": "It provides O(1) direct random access by array index",
+          "hi": "यह एरे इंडेक्स द्वारा O(1) सीधा रैंडम एक्सेस प्रदान करती है"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "To unlink a node in a chain, you must reconnect its previous neighbor to its next neighbor.",
+        "hi": "चेन से किसी नोड को हटाने के लिए आपको उसके पिछले और अगले पड़ोसियों को आपस में जोड़ना पड़ता है।"
+      },
+      "explanation": {
+        "en": "Every node in a <code>Doubly Linked List</code> has both a <code>prev</code> and a <code>next</code> pointer. When given a pointer to a node to delete, you immediately access its predecessor via <code>node-&gt;prev</code> and stitch <code>prev-&gt;next = next</code> in <code>O(1)</code> time. Why are the others wrong? (a) It uses <em>more</em> memory because of the extra <code>prev</code> pointer. (c) Linked lists do not auto-sort. (d) Linked lists never support <code>O(1)</code> index access.",
+        "hi": "<code>डबली लिंक्ड लिस्ट</code> में हर नोड के पास <code>prev</code> और <code>next</code> दोनों पॉइंटर्स होते हैं। इसलिए किसी ज्ञात नोड को हटाते समय <code>node-&gt;prev</code> से तुरंत उसके पिछले नोड तक पहुँचकर उसे <code>O(1)</code> समय में हटाया जा सकता है। अन्य विकल्प गलत क्यों हैं? (a) अतिरिक्त पॉइंटर के कारण इसमें <em>अधिक</em> मेमोरी लगती है। (c) यह स्वयं सॉर्ट नहीं होती। (d) लिंक्ड लिस्ट में <code>O(1)</code> रैंडम एक्सेस नहीं होता।"
+      },
+      "key_takeaway": {
+        "en": "Having a prev pointer enables bidirectional traversal and O(1) deletion of a known node.",
+        "hi": "prev पॉइंटर दोनों दिशाओं में घूमने और किसी ज्ञात नोड को O(1) में हटाने की सुविधा देता है।"
+      }
+    },
+    {
+      "question_id": 28,
+      "question": {
+        "en": "What is the minimum number of stacks required to simulate a First-In First-Out (FIFO) Queue?",
+        "hi": "फर्स्ट-इन फर्स्ट-आउट (FIFO) क्यू (Queue) को सिम्युलेट करने के लिए न्यूनतम कितने स्टैक आवश्यक हैं?"
+      },
+      "options": {
+        "a": {
+          "en": "One single stack with direct top access",
+          "hi": "सीधे टॉप एक्सेस वाला एक अकेला स्टैक"
+        },
+        "b": {
+          "en": "Two stacks reversing LIFO order into FIFO",
+          "hi": "LIFO क्रम को FIFO में उलटने वाले दो स्टैक"
+        },
+        "c": {
+          "en": "Three stacks handling front, middle, and rear",
+          "hi": "फ्रंट, मिडिल और रियर संभालने वाले तीन स्टैक"
+        },
+        "d": {
+          "en": "Four stacks paired for even and odd entries",
+          "hi": "सम और विषम प्रविष्टियों के लिए चार स्टैक"
+        }
+      },
+      "correct_option": "b",
+      "hint": {
+        "en": "Pouring a stack of plates into a second empty stack flips the bottom plate onto the very top.",
+        "hi": "प्लेटों के एक ढेर को दूसरे खाली ढेर में पलटने से सबसे नीचे की प्लेट सबसे ऊपर आ जाती है।"
+      },
+      "explanation": {
+        "en": "Reversing a LIFO order twice turns it into FIFO! With <code>2 stacks</code> (<code>inStack</code> and <code>outStack</code>): you push every new item onto <code>inStack</code>. When dequeuing, if <code>outStack</code> is empty, pop all items from <code>inStack</code> into <code>outStack</code>—now the oldest item sits right at the top ready to be popped in amortized <code>O(1)</code> time. Why are the others wrong? (a) A single stack cannot reverse itself without extra recursion/call-stack storage. (c) and (d) More than two stacks are unnecessary.",
+        "hi": "LIFO क्रम को दो बार उलटने पर वह FIFO बन जाता है! <code>2 स्टैक</code> (<code>inStack</code> और <code>outStack</code>) के साथ, जब <code>inStack</code> के तत्वों को <code>outStack</code> में डाला जाता है तो सबसे पुराना तत्व सबसे ऊपर आ जाता है और पहले बाहर निकलता है। अन्य विकल्प गलत क्यों हैं? (a) एक स्टैक बिना अतिरिक्त कॉल-स्टैक के काम नहीं कर सकता। (c) और (d) दो से अधिक स्टैक की आवश्यकता नहीं है।"
+      },
+      "key_takeaway": {
+        "en": "Two stacks simulate a Queue (amortized O(1)), and two queues can simulate a Stack.",
+        "hi": "दो स्टैक से एक क्यू (amortized O(1)) और दो क्यू से एक स्टैक बनाया जा सकता है।"
+      }
+    },
+    {
+      "question_id": 29,
+      "question": {
+        "en": "What is the worst-case time complexity of searching for an element in a completely skewed (degenerate) Binary Search Tree with n nodes?",
+        "hi": "n नोड्स वाले पूरी तरह से तिरछे (skewed / degenerate) बाइनरी सर्च ट्री में किसी तत्व को खोजने की सबसे खराब समय जटिलता क्या है?"
+      },
+      "options": {
+        "a": {
+          "en": "<code>O(1)</code> constant direct lookup",
+          "hi": "<code>O(1)</code> स्थिर सीधी खोज"
+        },
+        "b": {
+          "en": "<code>O(log n)</code> balanced halving search",
+          "hi": "<code>O(log n)</code> संतुलित आधी-बाँट खोज"
+        },
+        "c": {
+          "en": "<code>O(n)</code> linear traversal down the chain",
+          "hi": "<code>O(n)</code> चेन में रैखिक ट्रैवर्सल"
+        },
+        "d": {
+          "en": "<code>O(n log n)</code> repeated tree rebalancing",
+          "hi": "<code>O(n log n)</code> बार-बार ट्री रीबैलेंसिंग"
+        }
+      },
+      "correct_option": "c",
+      "hint": {
+        "en": "If you insert 10, 20, 30, 40, 50 into a plain BST, it looks exactly like a straight line.",
+        "hi": "यदि आप सामान्य BST में 10, 20, 30, 40, 50 डालते हैं, तो वह बिल्कुल सीधी रेखा जैसा दिखता है।"
+      },
+      "explanation": {
+        "en": "When keys are inserted in sorted order into an unbalanced BST, every node only has one child, forming a straight chain of height <code>n</code>—identical to a singly linked list. Searching for the deepest node therefore takes <code>O(n)</code> time. That is the exact reason self-balancing trees like <strong>AVL</strong> and <strong>Red-Black Trees</strong> exist. Why are the others wrong? (a) Constant time is for hash tables. (b) <code>O(log n)</code> only holds when the BST is balanced. (d) Search never rebalances the tree.",
+        "hi": "असंतुलित BST में जब क्रमबद्ध डेटा डाला जाता है, तो हर नोड का केवल एक ही बच्चा होता है और यह एक सीधी लिंक्ड लिस्ट जैसा बन जाता है। इसलिए सबसे निचले नोड को खोजने में <code>O(n)</code> समय लगता है। इसी समस्या को हल करने के लिए <strong>AVL</strong> ट्री बनाए गए हैं। अन्य विकल्प गलत क्यों हैं? (a) <code>O(1)</code> हैश टेबल के लिए है। (b) <code>O(log n)</code> केवल संतुलित ट्री में मिलता है। (d) खोज प्रक्रिया में रीबैलेंसिंग नहीं होती।"
+      },
+      "key_takeaway": {
+        "en": "Unbalanced BST degrades to O(n) worst-case; AVL trees keep height O(log n).",
+        "hi": "असंतुलित BST सबसे खराब स्थिति में O(n) हो जाता है; AVL ट्री ऊंचाई O(log n) बनाए रखता है।"
+      }
+    },
+    {
+      "question_id": 30,
+      "question": {
+        "en": "Which problem-solving algorithmic paradigm splits a problem into independent subproblems, solves them recursively, and merges their solutions?",
+        "hi": "कौन सा समस्या-समाधान एल्गोरिदमिक दृष्टिकोण किसी समस्या को स्वतंत्र उप-समस्याओं में बाँटता है, उन्हें रिकर्सिव रूप से हल करता है और उनके हलों को जोड़ता है?"
+      },
+      "options": {
+        "a": {
+          "en": "Divide and Conquer paradigm (e.g., Merge Sort)",
+          "hi": "डिवाइड एंड कॉनकर दृष्टिकोण (जैसे मर्ज सॉर्ट)"
+        },
+        "b": {
+          "en": "Greedy choice paradigm (e.g., Kruskal's MST)",
+          "hi": "ग्रीडी दृष्टिकोण (जैसे क्रुस्कल का MST)"
+        },
+        "c": {
+          "en": "Backtracking search paradigm (e.g., N-Queens)",
+          "hi": "बैकट्रैकिंग खोज दृष्टिकोण (जैसे N-Queens)"
+        },
+        "d": {
+          "en": "Brute-force exhaustive enumeration of all cases",
+          "hi": "सभी संभावित स्थितियों की ब्रूट-फोर्स जांच"
+        }
+      },
+      "correct_option": "a",
+      "hint": {
+        "en": "It literally follows three words: Split, Solve, Combine.",
+        "hi": "यह तीन चरणों का पालन करता है: बाँटना, हल करना और जोड़ना।"
+      },
+      "explanation": {
+        "en": "<code>Divide and Conquer</code> works in three steps: (1) <strong>Divide</strong> the big problem into smaller independent subproblems. (2) <strong>Conquer</strong> them recursively until reaching a trivial base case. (3) <strong>Combine</strong> the sub-results into the final answer. Classic examples include Merge Sort, Quick Sort, and Binary Search. Why are the others wrong? (b) Greedy makes the locally best choice at each step without merging recursive splits. (c) Backtracking tries options and undoes dead-ends. (d) Brute-force checks every possible candidate without smart splitting.",
+        "hi": "<code>डिवाइड एंड कॉनकर</code> तीन चरणों में काम करता है: (1) बड़ी समस्या को छोटी स्वतंत्र उप-समस्याओं में <strong>बाँटें (Divide)</strong>। (2) उन्हें रिकर्सिव रूप से <strong>हल करें (Conquer)</strong>। (3) उप-परिणामों को <strong>जोड़कर (Combine)</strong> अंतिम उत्तर पाएँ। इसके उदाहरण मर्ज सॉर्ट, क्विक सॉर्ट और बाइनरी सर्च हैं। अन्य विकल्प गलत क्यों हैं? (b) ग्रीडी हर कदम पर स्थानीय रूप से सर्वोत्तम विकल्प चुनता है। (c) बैकट्रैकिंग गलत रास्ते से वापस लौटता है। (d) ब्रूट-फोर्स बिना स्मार्ट विभाजन के सभी विकल्प आजमाता है।"
+      },
+      "key_takeaway": {
+        "en": "Divide and Conquer powers Binary Search, Merge Sort, and Quick Sort via split-solve-combine.",
+        "hi": "डिवाइड एंड कॉनकर विभाजन-हल-संयोजन के माध्यम से बाइनरी सर्च, मर्ज सॉर्ट और क्विक सॉर्ट को चलाता है।"
+      }
+    }
+  ]
+}
