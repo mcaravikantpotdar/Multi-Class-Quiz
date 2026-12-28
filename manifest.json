@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:55:04.269Z",
-  "count": 120,
+  "updatedAt": "2026-12-28T07:25:18.887Z",
+  "count": 124,
   "files": [
     "jsons/Class-10/Comp. Sc./10-CS-01-Digital Literacy (Advanced).json",
     "jsons/Class-10/Comp. Sc./10-CS-02-Network and Internet Concepts.json",
@@ -71,6 +71,10 @@
     "jsons/Class-8/NMMS/_NMMS-Mock-MAT-Part-B.json",
     "jsons/Class-8/NMMS/_NMMS-Mock-SAT-Part-A.json",
     "jsons/Class-8/NMMS/_NMMS-Mock-SAT-Part-B.json",
+    "jsons/Class-8/Pre-Parakh-2027/PARAKH-2027-Section-1-English-R1-HI.json",
+    "jsons/Class-8/Pre-Parakh-2027/PARAKH-2027-Section-2-Mathematics-HI.json",
+    "jsons/Class-8/Pre-Parakh-2027/PARAKH-2027-Section-3-Science-HI.json",
+    "jsons/Class-8/Pre-Parakh-2027/PARAKH-2027-Section-4-Social-Science-HI.json",
     "jsons/Class-8/Wellbeing/Wellbeing.json",
     "jsons/Class-9/Comp. Sc./09-CS-01-Digital Literacy (Fundamental) Basics of Computer.json",
     "jsons/Class-9/Comp. Sc./09-CS-02-Basic Concepts of OS.json",
